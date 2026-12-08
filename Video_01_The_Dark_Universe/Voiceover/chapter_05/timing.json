@@ -1,0 +1,624 @@
+{
+ "chapter": 5,
+ "title": "Gravitational Lensing",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.118083333333334,
+   "text": "Chapter Five. Gravitational Lensing.",
+   "file": "title"
+  },
+  {
+   "start": 7.918083333333334,
+   "end": 15.886125,
+   "text": "In November nineteen fifteen, Albert Einstein presented the final form of his general theory of relativity.",
+   "file": "seg_00_00_03252302cf.wav"
+  },
+  {
+   "start": 16.481125,
+   "end": 21.36625,
+   "text": "In it, gravity is not simply a force pulling one object toward another.",
+   "file": "seg_00_01_c81f06f8f1.wav"
+  },
+  {
+   "start": 21.96125,
+   "end": 31.49925,
+   "text": "Matter and energy curve space and time, and objects moving freely follow the straightest paths available through that curved geometry.",
+   "file": "seg_00_02_1d1f763ce0.wav"
+  },
+  {
+   "start": 32.09425,
+   "end": 34.05554166666667,
+   "text": "Light is no exception.",
+   "file": "seg_00_03_766cd15714.wav"
+  },
+  {
+   "start": 34.65054166666667,
+   "end": 42.77854166666667,
+   "text": "A ray passing near a massive body arrives travelling in a slightly different direction from the one it started with.",
+   "file": "seg_00_04_4b6f3b164d.wav"
+  },
+  {
+   "start": 44.30854166666666,
+   "end": 46.45908333333333,
+   "text": "The prediction could be tested.",
+   "file": "seg_01_00_19735ab951.wav"
+  },
+  {
+   "start": 47.05408333333333,
+   "end": 55.221875,
+   "text": "Stars that appear close to the Sun are normally lost in its glare, but during a total eclipse they can be photographed.",
+   "file": "seg_01_01_b0df235a18.wav"
+  },
+  {
+   "start": 55.816875,
+   "end": 69.13595833333333,
+   "text": "Einstein's theory predicted that light grazing the Sun's edge should be deflected by about one and three quarter seconds of arc, twice the value suggested by a simpler Newtonian argument.",
+   "file": "seg_01_02_3e072414bb.wav"
+  },
+  {
+   "start": 69.73095833333333,
+   "end": 80.69879166666666,
+   "text": "In May nineteen nineteen, British expeditions observed an eclipse from the island of Príncipe, off the coast of Africa, and from Sobral in Brazil.",
+   "file": "seg_01_03_60f0d5982b.wav"
+  },
+  {
+   "start": 81.29379166666666,
+   "end": 85.24833333333333,
+   "text": "When the plates had been measured, the results favoured Einstein.",
+   "file": "seg_01_04_cbbcd53941.wav"
+  },
+  {
+   "start": 85.84333333333333,
+   "end": 90.14079166666667,
+   "text": "The announcement that November made him famous around the world.",
+   "file": "seg_01_05_8b416e5b54.wav"
+  },
+  {
+   "start": 91.67079166666667,
+   "end": 96.446,
+   "text": "An eclipse measurement involves a tiny shift near a single star.",
+   "file": "seg_02_00_ad8f94fdef.wav"
+  },
+  {
+   "start": 97.041,
+   "end": 99.934,
+   "text": "But the same physics permits something grander.",
+   "file": "seg_02_01_f179bdc8d6.wav"
+  },
+  {
+   "start": 100.529,
+   "end": 109.52058333333333,
+   "text": "If one object lies almost directly behind another, light from the farther one can travel around the nearer one by more than one route.",
+   "file": "seg_02_02_d58f44687e.wav"
+  },
+  {
+   "start": 110.11558333333333,
+   "end": 117.03879166666667,
+   "text": "The foreground mass then acts as a lens, producing magnified, stretched, or multiple images.",
+   "file": "seg_02_03_7e77c1cf40.wav"
+  },
+  {
+   "start": 117.63379166666667,
+   "end": 123.93233333333333,
+   "text": "Einstein examined the case of one star lensing another, and doubted it would ever be seen.",
+   "file": "seg_02_04_37a76009bc.wav"
+  },
+  {
+   "start": 124.52733333333333,
+   "end": 133.794,
+   "text": "In nineteen thirty-seven, Fritz Zwicky argued that galaxies and clusters of galaxies would make far more promising lenses.",
+   "file": "seg_02_05_64fb70b8ac.wav"
+  },
+  {
+   "start": 135.324,
+   "end": 139.28375,
+   "text": "It took more than forty years for observation to catch up.",
+   "file": "seg_03_00_b5542d1671.wav"
+  },
+  {
+   "start": 139.87875,
+   "end": 156.21745833333333,
+   "text": "In nineteen seventy-nine, Dennis Walsh, Robert Carswell, and Ray Weymann reported two quasars, extremely bright galactic cores, sitting very close together on the sky with strikingly similar spectra and the same redshift.",
+   "file": "seg_03_01_161d5625ab.wav"
+  },
+  {
+   "start": 156.81245833333332,
+   "end": 164.203,
+   "text": "They proposed that these were two images of one object, split by the gravity of something in the foreground.",
+   "file": "seg_03_02_9841d3a3ee.wav"
+  },
+  {
+   "start": 164.798,
+   "end": 167.44258333333335,
+   "text": "A lensing galaxy was soon found.",
+   "file": "seg_03_03_5200ddc1ad.wav"
+  },
+  {
+   "start": 168.03758333333334,
+   "end": 174.0635,
+   "text": "The twin quasar turned a theoretical curiosity into an observed phenomenon.",
+   "file": "seg_03_04_bae95d9275.wav"
+  },
+  {
+   "start": 175.5935,
+   "end": 183.5705,
+   "text": "In the middle of the nineteen eighties, astronomers noticed immense luminous arcs curving through certain galaxy clusters.",
+   "file": "seg_04_00_c396323fa0.wav"
+  },
+  {
+   "start": 184.1655,
+   "end": 188.81491666666668,
+   "text": "One of the most famous lies in the cluster called Abell 370.",
+   "file": "seg_04_01_70c1c5db95.wav"
+  },
+  {
+   "start": 189.40991666666667,
+   "end": 194.80020833333333,
+   "text": "Spectroscopy showed that its arc was far more distant than the cluster itself.",
+   "file": "seg_04_02_26bc133229.wav"
+  },
+  {
+   "start": 195.39520833333333,
+   "end": 201.75929166666666,
+   "text": "It was a background galaxy, drawn out into a long thin curve by the gravity in front of it.",
+   "file": "seg_04_03_096e2e89f5.wav"
+  },
+  {
+   "start": 202.35429166666665,
+   "end": 211.862875,
+   "text": "Deeper images from Hubble have since revealed clusters laced with dozens of such arcs and many families of repeated images.",
+   "file": "seg_04_04_a126c83675.wav"
+  },
+  {
+   "start": 213.392875,
+   "end": 226.3365,
+   "text": "When the alignment between source, lens, and observer is very close, and the foreground mass is suitably symmetrical, the distorted light can form a complete or nearly complete circle.",
+   "file": "seg_05_00_03cfecac25.wav"
+  },
+  {
+   "start": 226.9315,
+   "end": 229.49466666666666,
+   "text": "This is known as an Einstein ring.",
+   "file": "seg_05_01_7df74bf271.wav"
+  },
+  {
+   "start": 230.08966666666666,
+   "end": 241.119,
+   "text": "The first examples were identified in the late nineteen eighties using radio telescopes, and many have since been photographed in visible and infrared light.",
+   "file": "seg_05_02_cf95e21dde.wav"
+  },
+  {
+   "start": 241.714,
+   "end": 249.906,
+   "text": "The size of a ring is a direct measure of the mass enclosed within it, making each one a natural set of scales.",
+   "file": "seg_05_03_fb83a26940.wav"
+  },
+  {
+   "start": 251.436,
+   "end": 254.82108333333332,
+   "text": "Some rings have been hiding in familiar places.",
+   "file": "seg_06_00_fcb1b2ffdf.wav"
+  },
+  {
+   "start": 255.41608333333335,
+   "end": 274.7654166666667,
+   "text": "In early two thousand and twenty-five, the European Space Agency's Euclid mission revealed a delicate, complete ring around the core of a relatively nearby galaxy, NGC 6505, an object that had been catalogued for more than a century.",
+   "file": "seg_06_01_2ffae5d4cf.wav"
+  },
+  {
+   "start": 275.36041666666665,
+   "end": 278.84291666666667,
+   "text": "The ring is light from a much more distant galaxy.",
+   "file": "seg_06_02_d2f147801a.wav"
+  },
+  {
+   "start": 279.4379166666667,
+   "end": 289.4825416666667,
+   "text": "In November two thousand and twenty-six, Euclid's first large data release included around fifteen thousand candidate strong lenses.",
+   "file": "seg_06_03_7e9b7eb259.wav"
+  },
+  {
+   "start": 290.07754166666666,
+   "end": 299.5325833333333,
+   "text": "Many still need confirmation, but the number shows how quickly rare events accumulate when a telescope surveys wide areas sharply.",
+   "file": "seg_06_04_378a15c7a1.wav"
+  },
+  {
+   "start": 301.06258333333335,
+   "end": 304.8288333333333,
+   "text": "Strong lensing also acts as a natural telescope.",
+   "file": "seg_07_00_7f324eaf02.wav"
+  },
+  {
+   "start": 305.42383333333333,
+   "end": 315.0872083333333,
+   "text": "A massive cluster can magnify distant galaxies many times over, bringing into view objects that would otherwise be too faint to study.",
+   "file": "seg_07_01_c05b8acd5e.wav"
+  },
+  {
+   "start": 315.68220833333334,
+   "end": 331.4262083333333,
+   "text": "One of the first images released from the James Webb Space Telescope, in July two thousand and twenty-two, showed the cluster SMACS 0723 surrounded by stretched and magnified galaxies from the early universe.",
+   "file": "seg_07_02_e21dbb4536.wav"
+  },
+  {
+   "start": 332.02120833333333,
+   "end": 343.52883333333335,
+   "text": "To interpret such pictures, researchers build models of the cluster's mass, adjusting them until they reproduce the positions and shapes of the lensed images.",
+   "file": "seg_07_03_38f798ac5f.wav"
+  },
+  {
+   "start": 344.1238333333333,
+   "end": 350.9418333333333,
+   "text": "Those models require concentrations of dark matter well beyond the visible galaxies.",
+   "file": "seg_07_04_07793b7176.wav"
+  },
+  {
+   "start": 352.47183333333334,
+   "end": 354.94370833333335,
+   "text": "Lensing can even play with time.",
+   "file": "seg_08_00_a837ded394.wav"
+  },
+  {
+   "start": 355.5387083333333,
+   "end": 364.8979166666667,
+   "text": "Different light paths have different lengths and pass through different depths of gravity, so a change in the source appears in one image before another.",
+   "file": "seg_08_01_3947b92944.wav"
+  },
+  {
+   "start": 365.49291666666664,
+   "end": 375.73291666666665,
+   "text": "In two thousand and fourteen, Hubble observers found a distant supernova appearing as four points of light around a galaxy within a cluster.",
+   "file": "seg_08_02_3fc839f448.wav"
+  },
+  {
+   "start": 376.3279166666667,
+   "end": 383.2825833333333,
+   "text": "Models predicted that another image of the same explosion would appear in a different part of the cluster.",
+   "file": "seg_08_03_48d3f5be83.wav"
+  },
+  {
+   "start": 383.87758333333335,
+   "end": 387.207,
+   "text": "In December two thousand and fifteen, it did.",
+   "file": "seg_08_04_3d8f7626a8.wav"
+  },
+  {
+   "start": 387.802,
+   "end": 394.266,
+   "text": "Such delays also offer an independent way to measure the expansion rate of the universe.",
+   "file": "seg_08_05_77f93c5c4c.wav"
+  },
+  {
+   "start": 395.796,
+   "end": 402.5007083333333,
+   "text": "Most lines of sight through the universe do not pass so close to a dense concentration of mass.",
+   "file": "seg_09_00_d5ba3d8c9e.wav"
+  },
+  {
+   "start": 403.09570833333333,
+   "end": 405.43333333333334,
+   "text": "There the effect is far gentler.",
+   "file": "seg_09_01_4fc83177ec.wav"
+  },
+  {
+   "start": 406.0283333333333,
+   "end": 416.65295833333334,
+   "text": "A background galaxy is stretched by perhaps a percent or so, far too little to notice, because galaxies already come in many shapes and orientations.",
+   "file": "seg_09_02_1eec8a7b42.wav"
+  },
+  {
+   "start": 417.2479583333333,
+   "end": 419.842,
+   "text": "This regime is called weak lensing.",
+   "file": "seg_09_03_7ba4b61ea2.wav"
+  },
+  {
+   "start": 420.437,
+   "end": 424.72654166666666,
+   "text": "The trick is to study not one galaxy, but many thousands.",
+   "file": "seg_09_04_165fd899a4.wav"
+  },
+  {
+   "start": 425.3215416666667,
+   "end": 435.436875,
+   "text": "If their intrinsic orientations are random, then any shared tendency to line up in a particular direction reveals the gravity along the way.",
+   "file": "seg_09_05_13fd1177f3.wav"
+  },
+  {
+   "start": 436.966875,
+   "end": 439.17425,
+   "text": "The measurement is demanding.",
+   "file": "seg_10_00_8d3e2d8591.wav"
+  },
+  {
+   "start": 439.76925,
+   "end": 442.91379166666667,
+   "text": "The atmosphere blurs images from the ground.",
+   "file": "seg_10_01_a14ee9123c.wav"
+  },
+  {
+   "start": 443.50879166666664,
+   "end": 452.393625,
+   "text": "Telescope optics and detectors introduce their own distortions, which must be mapped using stars, which appear as points.",
+   "file": "seg_10_02_571768e8fc.wav"
+  },
+  {
+   "start": 452.988625,
+   "end": 459.72525,
+   "text": "Neighbouring galaxies may be physically aligned with one another for reasons unrelated to lensing.",
+   "file": "seg_10_03_8099d4c359.wav"
+  },
+  {
+   "start": 460.32025,
+   "end": 467.181625,
+   "text": "And the distances to millions of faint objects must be estimated, often from their colors alone.",
+   "file": "seg_10_04_60996d2c28.wav"
+  },
+  {
+   "start": 467.776625,
+   "end": 474.53933333333333,
+   "text": "In nineteen ninety, Anthony Tyson and colleagues detected weak distortions around clusters.",
+   "file": "seg_10_05_c44a8ebdbf.wav"
+  },
+  {
+   "start": 475.13433333333336,
+   "end": 486.0996666666667,
+   "text": "In the year two thousand, several teams independently measured the faint, pervasive signal produced by large-scale structure itself, known as cosmic shear.",
+   "file": "seg_10_06_4a703aea29.wav"
+  },
+  {
+   "start": 487.62966666666665,
+   "end": 492.170125,
+   "text": "From these patterns, astronomers can reconstruct maps of mass.",
+   "file": "seg_11_00_cf7bc7f908.wav"
+  },
+  {
+   "start": 492.765125,
+   "end": 506.5722916666667,
+   "text": "In two thousand and seven, the COSMOS project used Hubble images to chart the distribution of matter across a patch of sky, with an indication of how it was arranged at different distances.",
+   "file": "seg_11_01_a717e94ba7.wav"
+  },
+  {
+   "start": 507.16729166666664,
+   "end": 519.0922083333334,
+   "text": "The maps showed a loose network of clumps and filaments, broadly following the galaxies, and consistent with dark matter forming a framework in which ordinary matter gathered.",
+   "file": "seg_11_02_e84740df70.wav"
+  },
+  {
+   "start": 520.6222083333333,
+   "end": 525.20175,
+   "text": "The James Webb Space Telescope has recently sharpened that view.",
+   "file": "seg_12_00_6fe3fb8bc8.wav"
+  },
+  {
+   "start": 525.79675,
+   "end": 543.1145833333334,
+   "text": "A map published in two thousand and twenty-six, from a survey called COSMOS-Web, measured the shapes of far more galaxies in each patch of sky than Hubble could, achieving roughly twice the earlier resolution over a related region.",
+   "file": "seg_12_01_b26cd9a832.wav"
+  },
+  {
+   "start": 543.7095833333333,
+   "end": 552.5855416666667,
+   "text": "Features that had appeared as soft smudges separated into clusters, bridges of matter, and quieter regions between them.",
+   "file": "seg_12_02_fd2ebc7c48.wav"
+  },
+  {
+   "start": 554.1155416666667,
+   "end": 568.9835,
+   "text": "On far larger scales, ground-based projects including the Dark Energy Survey, the Kilo-Degree Survey, and Japan's Hyper Suprime-Cam program have measured shapes across large areas of sky.",
+   "file": "seg_13_00_1508212be6.wav"
+  },
+  {
+   "start": 569.4529166666666,
+   "end": 574.4934583333334,
+   "text": "Their results describe how clumpy matter has become over cosmic time.",
+   "file": "seg_13_01_4fe34ff744.wav"
+  },
+  {
+   "start": 575.0884583333333,
+   "end": 583.3801666666667,
+   "text": "For several years, some of these measurements seemed to find slightly less clumpiness than predicted from the microwave background.",
+   "file": "seg_13_02_976cb8664c.wav"
+  },
+  {
+   "start": 583.9751666666667,
+   "end": 594.3045833333333,
+   "text": "Newer analyses have narrowed the gap in several cases, though not identically, and the question of how well they agree is still being examined.",
+   "file": "seg_13_03_371dbb4d38.wav"
+  },
+  {
+   "start": 595.8345833333333,
+   "end": 609.50925,
+   "text": "Gravitational lensing offers something rare in astronomy, a way of detecting matter that does not depend on that matter shining, absorbing, or even behaving in any particular manner.",
+   "file": "seg_14_00_c490706fa9.wav"
+  },
+  {
+   "start": 610.10425,
+   "end": 614.158625,
+   "text": "It needs only gravity and a background of distant light.",
+   "file": "seg_14_01_d692894dd7.wav"
+  },
+  {
+   "start": 614.753625,
+   "end": 617.6730833333334,
+   "text": "It tells us where the mass is, and how much.",
+   "file": "seg_14_02_c031f3a435.wav"
+  },
+  {
+   "start": 618.2680833333334,
+   "end": 621.938875,
+   "text": "What it cannot tell us is what that mass is made of.",
+   "file": "seg_14_03_69f354c6d4.wav"
+  },
+  {
+   "start": 622.533875,
+   "end": 631.7243333333333,
+   "text": "That question has sent physicists deep underground, into radio-quiet chambers, and to the highest energy machines ever built.",
+   "file": "seg_14_04_312576936e.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.918083333333334,
+   "end": 44.30854166666666,
+   "vis": [
+    "einstein albert",
+    "einstein general relativity illustration",
+    "spacetime curvature illustration"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 44.30854166666666,
+   "end": 91.67079166666667,
+   "vis": [
+    "solar eclipse corona",
+    "total solar eclipse",
+    "1919 eclipse photograph eddington"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 91.67079166666667,
+   "end": 135.324,
+   "vis": [
+    "gravitational lensing diagram nasa",
+    "lensing illustration light bending galaxy cluster",
+    "gravitational lens schematic"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 135.324,
+   "end": 175.5935,
+   "vis": [
+    "twin quasar lens",
+    "quasar gravitational lens hubble",
+    "einstein cross quasar"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 175.5935,
+   "end": 213.392875,
+   "vis": [
+    "abell 370 hubble",
+    "giant arc galaxy cluster",
+    "cluster lensing arcs"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 213.392875,
+   "end": 251.436,
+   "vis": [
+    "einstein ring hubble",
+    "horseshoe einstein ring",
+    "einstein ring galaxy lens"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 251.436,
+   "end": 301.06258333333335,
+   "vis": [
+    "euclid einstein ring ngc 6505",
+    "euclid galaxy image",
+    "euclid space telescope"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 301.06258333333335,
+   "end": 352.47183333333334,
+   "vis": [
+    "webb first deep field smacs 0723",
+    "webb gravitational lensing cluster",
+    "abell 2744 webb"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 352.47183333333334,
+   "end": 395.796,
+   "vis": [
+    "supernova refsdal hubble",
+    "lensed supernova multiple images",
+    "macs j1149 hubble"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 395.796,
+   "end": 436.966875,
+   "vis": [
+    "weak lensing simulation",
+    "galaxy shapes distortion illustration",
+    "deep field many galaxies hubble"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 436.966875,
+   "end": 487.62966666666665,
+   "vis": [
+    "hubble space telescope optics",
+    "telescope point spread function stars",
+    "star field diffraction hubble"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 487.62966666666665,
+   "end": 520.6222083333333,
+   "vis": [
+    "dark matter map cosmos hubble 3d",
+    "hubble dark matter map",
+    "mass map weak lensing"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 520.6222083333333,
+   "end": 554.1155416666667,
+   "vis": [
+    "webb cosmos-web dark matter map",
+    "cosmos web webb galaxies",
+    "dark matter map webb 2026"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 554.1155416666667,
+   "end": 595.8345833333333,
+   "vis": [
+    "des dark matter map",
+    "dark energy survey map",
+    "kids survey dark matter map"
+   ]
+  },
+  {
+   "index": 14,
+   "start": 595.8345833333333,
+   "end": 631.7243333333333,
+   "vis": [
+    "galaxy cluster lensing webb beautiful",
+    "hubble frontier fields",
+    "deep space lensing"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.918083333333334
+ ],
+ "duration": 634.3333333333334,
+ "frames": 19030,
+ "pause_scale": 0.85,
+ "speech_seconds": 566.68625,
+ "words": 1271,
+ "wpm_effective": 122.24949653838833
+}

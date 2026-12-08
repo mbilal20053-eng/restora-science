@@ -1,0 +1,646 @@
+{
+ "chapter": 2,
+ "title": "The Expanding Universe",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.947291666666667,
+   "text": "Chapter Two. The Expanding Universe.",
+   "file": "title"
+  },
+  {
+   "start": 7.7472916666666665,
+   "end": 15.070333333333334,
+   "text": "At the start of the twentieth century, many astronomers thought the Milky Way might be the entire universe.",
+   "file": "seg_00_00_d04149a691.wav"
+  },
+  {
+   "start": 15.665333333333333,
+   "end": 24.708875,
+   "text": "Scattered across the sky were faint spiral shapes, known as spiral nebulae, and nobody could say with confidence what they were.",
+   "file": "seg_00_01_80ac8940f1.wav"
+  },
+  {
+   "start": 25.303875,
+   "end": 31.750083333333333,
+   "text": "Some argued that they were small, nearby clouds, perhaps new solar systems taking shape.",
+   "file": "seg_00_02_fdc0f4ba17.wav"
+  },
+  {
+   "start": 32.345083333333335,
+   "end": 38.343916666666665,
+   "text": "Others suspected that they were vast star systems of their own, immensely far away.",
+   "file": "seg_00_03_d652e17327.wav"
+  },
+  {
+   "start": 38.938916666666664,
+   "end": 49.541583333333335,
+   "text": "Both ideas had evidence in their favor, and settling the matter required something astronomy badly lacked: a reliable way to measure distance.",
+   "file": "seg_00_04_2cf9beb1ed.wav"
+  },
+  {
+   "start": 51.071583333333336,
+   "end": 60.078375,
+   "text": "Part of the answer came from the Harvard College Observatory, where Henrietta Leavitt studied photographic plates of the southern sky.",
+   "file": "seg_01_00_426d5f82d8.wav"
+  },
+  {
+   "start": 60.673375,
+   "end": 69.365125,
+   "text": "She catalogued stars whose brightness rises and falls in a regular rhythm, many of them in the Small Magellanic Cloud.",
+   "file": "seg_01_01_24aad86fda.wav"
+  },
+  {
+   "start": 69.960125,
+   "end": 77.98166666666667,
+   "text": "By nineteen twelve she had shown a clear pattern among one class of these stars, now called Cepheid variables.",
+   "file": "seg_01_02_132a819c48.wav"
+  },
+  {
+   "start": 78.57666666666667,
+   "end": 83.30554166666667,
+   "text": "The brighter a Cepheid was, the longer it took to complete each cycle.",
+   "file": "seg_01_03_09c7bbf9da.wav"
+  },
+  {
+   "start": 83.90054166666667,
+   "end": 92.17645833333333,
+   "text": "Because the stars in that cloud all lie at roughly the same distance, the pattern had to reflect their true output of light.",
+   "file": "seg_01_04_fe4a33e7bf.wav"
+  },
+  {
+   "start": 93.70645833333333,
+   "end": 96.76195833333334,
+   "text": "That relationship is a remarkable tool.",
+   "file": "seg_02_00_a8a08f3ed5.wav"
+  },
+  {
+   "start": 97.35695833333334,
+   "end": 103.74583333333334,
+   "text": "Time how long a Cepheid takes to brighten and fade, and you learn how luminous it really is.",
+   "file": "seg_02_01_667c77ac02.wav"
+  },
+  {
+   "start": 104.34083333333334,
+   "end": 108.52591666666666,
+   "text": "Compare that with how faint it appears, and the distance follows.",
+   "file": "seg_02_02_b24963a24e.wav"
+  },
+  {
+   "start": 109.12091666666667,
+   "end": 116.25475,
+   "text": "The method still needed calibration, but a single pulsing star could now serve as a surveyor's marker.",
+   "file": "seg_02_03_a343f59b84.wav"
+  },
+  {
+   "start": 117.78475,
+   "end": 131.30179166666667,
+   "text": "In October nineteen twenty-three, Edwin Hubble was photographing the Andromeda nebula with the hundred-inch Hooker telescope on Mount Wilson in California, then the largest in the world.",
+   "file": "seg_03_00_49d4eff7fa.wav"
+  },
+  {
+   "start": 131.89679166666667,
+   "end": 139.64395833333333,
+   "text": "On one plate he identified a star that changed in brightness, and eventually recognised it as a Cepheid.",
+   "file": "seg_03_01_9d8cc52a69.wav"
+  },
+  {
+   "start": 140.23895833333333,
+   "end": 146.55720833333334,
+   "text": "He crossed out an earlier note and wrote, in capital letters, the abbreviation for variable.",
+   "file": "seg_03_02_d802dd5687.wav"
+  },
+  {
+   "start": 147.15220833333333,
+   "end": 152.99908333333335,
+   "text": "The distance he derived placed Andromeda far beyond the boundaries of the Milky Way.",
+   "file": "seg_03_03_5e9e337f94.wav"
+  },
+  {
+   "start": 153.59408333333334,
+   "end": 158.60895833333333,
+   "text": "His figure was well short of the modern value, but the conclusion held.",
+   "file": "seg_03_04_909ff0b2c9.wav"
+  },
+  {
+   "start": 159.20395833333333,
+   "end": 161.6905,
+   "text": "The spiral was another galaxy.",
+   "file": "seg_03_05_749430e2cb.wav"
+  },
+  {
+   "start": 163.2205,
+   "end": 167.48095833333332,
+   "text": "Meanwhile, another line of work had been quietly accumulating.",
+   "file": "seg_04_00_d41704ccef.wav"
+  },
+  {
+   "start": 168.07595833333335,
+   "end": 178.35775,
+   "text": "Beginning in nineteen twelve, Vesto Slipher, working at Lowell Observatory in Arizona, spread the light of spiral nebulae into spectra.",
+   "file": "seg_04_01_dc7edb8e64.wav"
+  },
+  {
+   "start": 178.95275,
+   "end": 187.17541666666668,
+   "text": "Atoms absorb and emit light at precise wavelengths, producing patterns of fine lines that act like fingerprints.",
+   "file": "seg_04_02_48b5eec0df.wav"
+  },
+  {
+   "start": 187.77041666666668,
+   "end": 192.132,
+   "text": "Slipher found those fingerprints shifted from their usual positions.",
+   "file": "seg_04_03_02845a3771.wav"
+  },
+  {
+   "start": 192.727,
+   "end": 198.581625,
+   "text": "Andromeda's lines were displaced toward the blue, indicating that it was approaching.",
+   "file": "seg_04_04_30ff0826ab.wav"
+  },
+  {
+   "start": 199.176625,
+   "end": 207.80320833333334,
+   "text": "Most of the other spirals he measured were shifted toward the red, and many of the implied speeds were astonishingly large.",
+   "file": "seg_04_05_2d053c42ba.wav"
+  },
+  {
+   "start": 209.33320833333335,
+   "end": 214.45933333333332,
+   "text": "This displacement toward longer, redder wavelengths is known as redshift.",
+   "file": "seg_05_00_a4db6b5a05.wav"
+  },
+  {
+   "start": 215.05433333333335,
+   "end": 221.312375,
+   "text": "For nearby galaxies, it is convenient to describe it as a velocity of recession.",
+   "file": "seg_05_01_29fd629412.wav"
+  },
+  {
+   "start": 221.907375,
+   "end": 226.81404166666667,
+   "text": "What was missing was a connection between those velocities and distance.",
+   "file": "seg_05_02_18f377344f.wav"
+  },
+  {
+   "start": 228.34404166666667,
+   "end": 231.32120833333335,
+   "text": "Theory was arriving from another direction.",
+   "file": "seg_06_00_0cec7956d2.wav"
+  },
+  {
+   "start": 231.91620833333334,
+   "end": 242.48208333333332,
+   "text": "Einstein's general relativity, completed in nineteen fifteen, describes gravity as the shaping of space and time by matter and energy.",
+   "file": "seg_06_01_d0529b7b11.wav"
+  },
+  {
+   "start": 243.07708333333332,
+   "end": 253.03975,
+   "text": "In nineteen twenty-two the Russian mathematician Alexander Friedmann showed that its equations allow a universe that grows or shrinks.",
+   "file": "seg_06_02_e80c54202e.wav"
+  },
+  {
+   "start": 253.63475,
+   "end": 267.8562083333333,
+   "text": "In nineteen twenty-seven, the Belgian priest and physicist Georges Lemaître independently reached an expanding solution, connected it to the measured redshifts, and estimated the rate of expansion.",
+   "file": "seg_06_03_41f1306c9a.wav"
+  },
+  {
+   "start": 268.45120833333334,
+   "end": 274.4436666666667,
+   "text": "His paper, published in French in a Belgian journal, attracted little notice at first.",
+   "file": "seg_06_04_0099231879.wav"
+  },
+  {
+   "start": 275.97366666666665,
+   "end": 284.6293333333333,
+   "text": "In nineteen twenty-nine, Hubble published a study comparing distances and velocities for a modest sample of galaxies.",
+   "file": "seg_07_00_0cfeaecf80.wav"
+  },
+  {
+   "start": 285.22433333333333,
+   "end": 293.9950416666667,
+   "text": "Despite considerable scatter, a trend was visible: the farther away a galaxy was, the faster it appeared to be receding.",
+   "file": "seg_07_01_722d285ac6.wav"
+  },
+  {
+   "start": 294.59004166666665,
+   "end": 310.1207083333333,
+   "text": "Working with Milton Humason, a gifted observer who had begun at Mount Wilson as a mule driver and janitor, Hubble soon extended the relation to much greater distances, where the pattern became far harder to dismiss.",
+   "file": "seg_07_02_9ce4e7d744.wav"
+  },
+  {
+   "start": 310.71570833333334,
+   "end": 320.33704166666666,
+   "text": "Today it is often called the Hubble–Lemaître law, a name the International Astronomical Union recommended in two thousand and eighteen.",
+   "file": "seg_07_03_9c5d1ac744.wav"
+  },
+  {
+   "start": 321.8670416666667,
+   "end": 329.32375,
+   "text": "It is easy to picture this wrongly, as galaxies flying outward from an explosion at some central point.",
+   "file": "seg_08_00_c3a9984d35.wav"
+  },
+  {
+   "start": 329.91875,
+   "end": 332.8122916666667,
+   "text": "The modern interpretation is different.",
+   "file": "seg_08_01_8d9eefc624.wav"
+  },
+  {
+   "start": 333.40729166666665,
+   "end": 337.6984166666667,
+   "text": "It is the space between distant galaxies that is increasing.",
+   "file": "seg_08_02_0757e697fd.wav"
+  },
+  {
+   "start": 338.29341666666664,
+   "end": 342.34279166666664,
+   "text": "Imagine a loaf of raisin bread rising in the oven.",
+   "file": "seg_08_03_dd63c2d2af.wav"
+  },
+  {
+   "start": 342.93779166666667,
+   "end": 350.1695,
+   "text": "Every raisin moves away from every other, and a raisin twice as far off separates twice as quickly.",
+   "file": "seg_08_04_9b83d57399.wav"
+  },
+  {
+   "start": 350.7645,
+   "end": 352.770375,
+   "text": "No raisin is special.",
+   "file": "seg_08_05_8d37098806.wav"
+  },
+  {
+   "start": 353.365375,
+   "end": 360.92608333333334,
+   "text": "An observer on any one of them would see the same thing, and would be equally mistaken to think they sat at the center.",
+   "file": "seg_08_06_5e0b08dc41.wav"
+  },
+  {
+   "start": 362.4560833333333,
+   "end": 370.46158333333335,
+   "text": "The analogy has limits, since the loaf has an edge and a middle, while the universe, as far as we can tell, needs neither.",
+   "file": "seg_09_00_47ca90a5e2.wav"
+  },
+  {
+   "start": 371.0565833333333,
+   "end": 373.314,
+   "text": "Nor does everything expand.",
+   "file": "seg_09_01_9ab69156ac.wav"
+  },
+  {
+   "start": 373.909,
+   "end": 378.15708333333333,
+   "text": "Atoms, planets, and galaxies are held together too firmly.",
+   "file": "seg_09_02_6bcabd54c0.wav"
+  },
+  {
+   "start": 378.75208333333336,
+   "end": 385.83325,
+   "text": "Gravity binds the Milky Way and Andromeda so closely that they are currently approaching one another.",
+   "file": "seg_09_03_ae6920f037.wav"
+  },
+  {
+   "start": 386.42825,
+   "end": 393.729125,
+   "text": "Expansion dominates only across the larger distances between groups and clusters of galaxies.",
+   "file": "seg_09_04_225f74b36b.wav"
+  },
+  {
+   "start": 395.259125,
+   "end": 399.5611666666667,
+   "text": "For very distant objects, redshift tells a deeper story.",
+   "file": "seg_10_00_512e88392c.wav"
+  },
+  {
+   "start": 400.15616666666665,
+   "end": 410.70983333333334,
+   "text": "If the wavelengths of a galaxy's light have been stretched to twice their original length, then distances in the universe have doubled while that light was in flight.",
+   "file": "seg_10_01_5dba2f0b79.wav"
+  },
+  {
+   "start": 411.3048333333333,
+   "end": 414.6132083333333,
+   "text": "Astronomers write redshift as the letter z.",
+   "file": "seg_10_02_dbbb3e2bec.wav"
+  },
+  {
+   "start": 415.20820833333335,
+   "end": 426.6066666666667,
+   "text": "The James Webb Space Telescope has now confirmed galaxies with redshifts above fourteen, seen as they were less than three hundred million years after the Big Bang.",
+   "file": "seg_10_03_d342c1b327.wav"
+  },
+  {
+   "start": 427.20166666666665,
+   "end": 433.916125,
+   "text": "Their ultraviolet light left them compact and blue, and reaches us stretched deep into the infrared.",
+   "file": "seg_10_04_c60a394f20.wav"
+  },
+  {
+   "start": 435.446125,
+   "end": 448.566125,
+   "text": "Hubble's first estimate of the expansion rate was around five hundred kilometres per second for every megaparsec of distance, a megaparsec being a little over three million light-years.",
+   "file": "seg_11_00_f03911abab.wav"
+  },
+  {
+   "start": 449.161125,
+   "end": 453.697,
+   "text": "That figure implied a universe younger than the Earth appeared to be.",
+   "file": "seg_11_01_05e635c7b8.wav"
+  },
+  {
+   "start": 454.292,
+   "end": 461.8197916666667,
+   "text": "The error lay mainly in the distances, partly because different kinds of pulsating stars had been confused.",
+   "file": "seg_11_02_64775212bf.wav"
+  },
+  {
+   "start": 462.41479166666664,
+   "end": 468.2402083333333,
+   "text": "Walter Baade, Allan Sandage, and others stretched the cosmic scale again and again.",
+   "file": "seg_11_03_e2db8dc2e6.wav"
+  },
+  {
+   "start": 469.81516666666664,
+   "end": 477.81775,
+   "text": "Measuring the expansion rate became one of the central goals of the Hubble Space Telescope, launched in nineteen ninety.",
+   "file": "seg_12_00_6cfa17c4e1.wav"
+  },
+  {
+   "start": 478.41275,
+   "end": 495.56475,
+   "text": "By observing Cepheids in galaxies much farther away than ground-based telescopes could resolve, a large team narrowed the value, reporting in two thousand and one a figure of about seventy-two, with an uncertainty of around ten percent.",
+   "file": "seg_12_01_d9587e26f9.wav"
+  },
+  {
+   "start": 496.15975,
+   "end": 502.1562916666667,
+   "text": "After decades of dispute over factors of two, this was a genuine turning point.",
+   "file": "seg_12_02_094f178cfc.wav"
+  },
+  {
+   "start": 503.68629166666665,
+   "end": 506.4746666666667,
+   "text": "Expansion also implies a past.",
+   "file": "seg_13_00_5ca491d972.wav"
+  },
+  {
+   "start": 507.06966666666665,
+   "end": 511.086625,
+   "text": "Run it backwards, and the universe becomes denser and hotter.",
+   "file": "seg_13_01_8b83f79dad.wav"
+  },
+  {
+   "start": 511.681625,
+   "end": 527.1262083333334,
+   "text": "In nineteen sixty-four, Arno Penzias and Robert Wilson, working with a horn-shaped radio antenna at Bell Laboratories in New Jersey, encountered a faint, persistent noise that arrived from every direction.",
+   "file": "seg_13_02_843f9884a5.wav"
+  },
+  {
+   "start": 527.7212083333334,
+   "end": 541.2887916666666,
+   "text": "It was the cooled remnant of radiation from the hot early universe, now known as the cosmic microwave background, with a temperature of about two point seven degrees above absolute zero.",
+   "file": "seg_13_03_1cb7bd749e.wav"
+  },
+  {
+   "start": 541.8837916666666,
+   "end": 550.8407083333333,
+   "text": "Together with the recession of galaxies and the abundance of the lightest elements, it became a foundation of the Big Bang picture.",
+   "file": "seg_13_04_735d1bfdb0.wav"
+  },
+  {
+   "start": 552.3707083333334,
+   "end": 556.25875,
+   "text": "Modern measurements have grown precise enough to disagree.",
+   "file": "seg_14_00_f4fad067bb.wav"
+  },
+  {
+   "start": 556.85375,
+   "end": 569.049375,
+   "text": "When astronomers build outward from nearby distances, using Cepheids, other kinds of stars, and supernovae, several teams find an expansion rate near seventy-three.",
+   "file": "seg_14_01_64b4f7436e.wav"
+  },
+  {
+   "start": 569.689625,
+   "end": 580.8703333333333,
+   "text": "When cosmologists analyse the microwave background and use the standard model to predict today's rate, they obtain roughly sixty-seven to sixty-eight.",
+   "file": "seg_14_02_e1f24e1cb3.wav"
+  },
+  {
+   "start": 581.4653333333333,
+   "end": 584.0705833333334,
+   "text": "Some other methods fall in between.",
+   "file": "seg_14_03_7b3c06371d.wav"
+  },
+  {
+   "start": 584.6655833333333,
+   "end": 587.5294166666666,
+   "text": "This mismatch is called the Hubble tension.",
+   "file": "seg_14_04_93e875a1a1.wav"
+  },
+  {
+   "start": 588.1244166666667,
+   "end": 593.5105416666667,
+   "text": "It may point to subtle errors in measurement, or to something missing from the theory.",
+   "file": "seg_14_05_3ba8e13412.wav"
+  },
+  {
+   "start": 594.1055416666667,
+   "end": 598.8619166666666,
+   "text": "At present, nobody knows which, and scientists actively disagree.",
+   "file": "seg_14_06_97f08655d0.wav"
+  },
+  {
+   "start": 600.3919166666667,
+   "end": 609.1020416666667,
+   "text": "Galaxies carry the record of expansion in their light, and by reading many of them, we can reconstruct how space has changed.",
+   "file": "seg_15_00_6817799c65.wav"
+  },
+  {
+   "start": 609.6970416666667,
+   "end": 615.6282916666667,
+   "text": "To understand what drives those changes, we need to know what the universe contains.",
+   "file": "seg_15_01_95a82f9272.wav"
+  },
+  {
+   "start": 616.2232916666667,
+   "end": 621.6466666666666,
+   "text": "For that, we turn to the galaxies themselves, and to the curious way they spin.",
+   "file": "seg_15_02_20b0d7ebaa.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.7472916666666665,
+   "end": 51.071583333333336,
+   "vis": [
+    "lowell observatory telescope",
+    "historic observatory 1900s",
+    "andromeda galaxy photograph"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 51.071583333333336,
+   "end": 93.70645833333333,
+   "vis": [
+    "small magellanic cloud",
+    "large magellanic cloud stars",
+    "cepheid variable star hubble"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 93.70645833333333,
+   "end": 117.78475,
+   "vis": [
+    "cepheid variable star",
+    "variable star light curve",
+    "rs puppis hubble"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 117.78475,
+   "end": 163.2205,
+   "vis": [
+    "andromeda galaxy hubble cepheid",
+    "hooker telescope mount wilson",
+    "edwin hubble"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 163.2205,
+   "end": 209.33320833333335,
+   "vis": [
+    "spiral galaxy spectrum",
+    "galaxy collection hubble",
+    "spectrograph astronomy"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 209.33320833333335,
+   "end": 228.34404166666667,
+   "vis": [
+    "redshift illustration",
+    "galaxy spectrum redshift diagram",
+    "distant galaxies red"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 228.34404166666667,
+   "end": 275.97366666666665,
+   "vis": [
+    "georges lemaitre",
+    "expanding universe illustration",
+    "einstein general relativity"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 275.97366666666665,
+   "end": 321.8670416666667,
+   "vis": [
+    "edwin hubble telescope",
+    "galaxies at different distances",
+    "virgo cluster galaxies"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 321.8670416666667,
+   "end": 362.4560833333333,
+   "vis": [
+    "expanding universe diagram",
+    "galaxy field hubble deep",
+    "cosmic expansion visualization nasa"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 362.4560833333333,
+   "end": 395.259125,
+   "vis": [
+    "andromeda milky way collision illustration",
+    "local group galaxies",
+    "galaxy group hubble"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 395.259125,
+   "end": 435.446125,
+   "vis": [
+    "webb distant galaxy",
+    "jades deep field webb",
+    "early universe galaxy high redshift"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 435.446125,
+   "end": 469.81516666666664,
+   "vis": [
+    "hubble space telescope orbit",
+    "hubble cepheid galaxy",
+    "mount wilson observatory"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 469.81516666666664,
+   "end": 503.68629166666665,
+   "vis": [
+    "hubble space telescope",
+    "cepheid stars galaxy ngc hubble",
+    "spiral galaxy supernova host"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 503.68629166666665,
+   "end": 552.3707083333334,
+   "vis": [
+    "horn antenna holmdel",
+    "cosmic microwave background planck",
+    "cmb wmap map"
+   ]
+  },
+  {
+   "index": 14,
+   "start": 552.3707083333334,
+   "end": 600.3919166666667,
+   "vis": [
+    "planck satellite",
+    "cepheid calibration webb",
+    "hubble tension galaxy"
+   ]
+  },
+  {
+   "index": 15,
+   "start": 600.3919166666667,
+   "end": 621.6466666666666,
+   "vis": [
+    "galaxies deep field calm",
+    "large scale universe",
+    "galaxy cluster wide"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.7472916666666665
+ ],
+ "duration": 624.2666666666667,
+ "frames": 18728,
+ "pause_scale": 0.85,
+ "speech_seconds": 554.654375,
+ "words": 1250,
+ "wpm_effective": 122.16985886327056
+}

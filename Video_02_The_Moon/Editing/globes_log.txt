@@ -1,0 +1,137 @@
+g_rise 0 / 660
+g_rise 150 / 660
+g_rise 300 / 660
+g_rise 450 / 660
+g_rise 600 / 660
+done g_rise
+g_phases 0 / 660
+g_phases 150 / 660
+g_phases 300 / 660
+g_phases 450 / 660
+g_phases 600 / 660
+done g_phases
+g_libration 0 / 660
+g_libration 150 / 660
+g_libration 300 / 660
+g_libration 450 / 660
+g_libration 600 / 660
+done g_libration
+g_maria 0 / 660
+g_maria 150 / 660
+g_maria 300 / 660
+g_maria 450 / 660
+g_maria 600 / 660
+done g_maria
+g_crisium 0 / 660
+g_crisium 150 / 660
+g_crisium 300 / 660
+g_crisium 450 / 660
+g_crisium 600 / 660
+done g_crisium
+g_copernicus 0 / 660
+g_copernicus 150 / 660
+g_copernicus 300 / 660
+g_copernicus 450 / 660
+g_copernicus 600 / 660
+done g_copernicus
+g_tycho 0 / 660
+g_tycho 150 / 660
+g_tycho 300 / 660
+g_tycho 450 / 660
+g_tycho 600 / 660
+done g_tycho
+g_clavius 0 / 660
+g_clavius 150 / 660
+g_clavius 300 / 660
+g_clavius 450 / 660
+g_clavius 600 / 660
+done g_clavius
+g_rumker 0 / 660
+g_rumker 150 / 660
+g_rumker 300 / 660
+g_rumker 450 / 660
+g_rumker 600 / 660
+done g_rumker
+g_orientale 0 / 660
+g_orientale 150 / 660
+g_orientale 300 / 660
+g_orientale 450 / 660
+g_orientale 600 / 660
+done g_orientale
+g_apennines 0 / 660
+g_apennines 150 / 660
+g_apennines 300 / 660
+g_apennines 450 / 660
+g_apennines 600 / 660
+done g_apennines
+g_aristarchus 0 / 660
+g_aristarchus 150 / 660
+g_aristarchus 300 / 660
+g_aristarchus 450 / 660
+g_aristarchus 600 / 660
+done g_aristarchus
+g_apollo 0 / 660
+g_apollo 150 / 660
+g_apollo 300 / 660
+g_apollo 450 / 660
+g_apollo 600 / 660
+done g_apollo
+g_tranquility 0 / 660
+g_tranquility 150 / 660
+g_tranquility 300 / 660
+g_tranquility 450 / 660
+g_tranquility 600 / 660
+done g_tranquility
+g_taurus 0 / 660
+g_taurus 150 / 660
+g_taurus 300 / 660
+g_taurus 450 / 660
+g_taurus 600 / 660
+done g_taurus
+g_farside 0 / 660
+g_farside 150 / 660
+g_farside 300 / 660
+g_farside 450 / 660
+g_farside 600 / 660
+done g_farside
+g_spa 0 / 660
+g_spa 150 / 660
+g_spa 300 / 660
+g_spa 450 / 660
+g_spa 600 / 660
+done g_spa
+g_change 0 / 660
+g_change 150 / 660
+g_change 300 / 660
+g_change 450 / 660
+g_change 600 / 660
+done g_change
+g_hertz 0 / 660
+g_hertz 150 / 660
+g_hertz 300 / 660
+g_hertz 450 / 660
+g_hertz 600 / 660
+done g_hertz
+g_south 0 / 660
+g_south 150 / 660
+g_south 300 / 660
+g_south 450 / 660
+g_south 600 / 660
+done g_south
+g_north 0 / 660
+g_north 150 / 660
+g_north 300 / 660
+g_north 450 / 660
+g_north 600 / 660
+done g_north
+g_day 0 / 660
+g_day 150 / 660
+g_day 300 / 660
+g_day 450 / 660
+g_day 600 / 660
+done g_day
+g_night 0 / 660
+g_night 150 / 660
+g_night 300 / 660
+g_night 450 / 660
+g_night 600 / 660

@@ -1,0 +1,336 @@
+{
+ "chapter": 16,
+ "title": "A Cloud Collapses",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.512833333333333,
+   "text": "Chapter Sixteen. A Cloud Collapses.",
+   "file": "title"
+  },
+  {
+   "start": 8.312833333333334,
+   "end": 16.0645,
+   "text": "About four and a half billion years ago, a cloud of gas and dust in the Milky Way began to collapse.",
+   "file": "seg_00_00_2e7e9b54e8.wav"
+  },
+  {
+   "start": 17.6645,
+   "end": 27.210125,
+   "text": "The cloud contained hydrogen and helium from the Big Bang, mixed with heavier elements from many generations of stars.",
+   "file": "seg_00_01_fa13f89f0a.wav"
+  },
+  {
+   "start": 28.810125,
+   "end": 41.75658333333333,
+   "text": "Something may have triggered the collapse, perhaps the shock wave from a nearby supernova, or perhaps it simply happened as part of the normal evolution of a dense cloud.",
+   "file": "seg_00_02_03610f91a0.wav"
+  },
+  {
+   "start": 43.35658333333333,
+   "end": 51.642625,
+   "text": "The evidence from meteorites suggests that a supernova did contribute material to the young solar system.",
+   "file": "seg_00_03_bec6295dba.wav"
+  },
+  {
+   "start": 55.802625,
+   "end": 65.77504166666667,
+   "text": "As the cloud collapsed, it began to rotate faster and flattened into a disc, much as a spinning ball of pizza dough flattens.",
+   "file": "seg_01_00_188cd5487d.wav"
+  },
+  {
+   "start": 67.37504166666666,
+   "end": 71.679625,
+   "text": "Most of the mass fell to the centre, forming the young Sun.",
+   "file": "seg_01_01_29a5eb6396.wav"
+  },
+  {
+   "start": 73.279625,
+   "end": 83.11220833333333,
+   "text": "The rest remained in a rotating disc, the solar nebula, about a hundred times as wide as the distance from the Earth to the Sun.",
+   "file": "seg_01_02_625beac92c.wav"
+  },
+  {
+   "start": 84.71220833333334,
+   "end": 94.64520833333333,
+   "text": "Similar discs are seen around young stars today, and observations with ALMA reveal rings and gaps that hint at planets forming.",
+   "file": "seg_01_03_5db3abf6a3.wav"
+  },
+  {
+   "start": 98.80520833333334,
+   "end": 106.404625,
+   "text": "The Sun began to shine when its core reached about ten million degrees, and hydrogen fusion began.",
+   "file": "seg_02_00_26f2233605.wav"
+  },
+  {
+   "start": 108.004625,
+   "end": 118.835,
+   "text": "The newborn Sun was slightly dimmer than today, about seventy percent as bright, but it was more active, with strong magnetic fields and flares.",
+   "file": "seg_02_01_196dd6f4d1.wav"
+  },
+  {
+   "start": 120.435,
+   "end": 124.26379166666666,
+   "text": "Its stellar wind helped blow away gas from the disc.",
+   "file": "seg_02_02_5df8982fb5.wav"
+  },
+  {
+   "start": 125.86379166666667,
+   "end": 132.9305,
+   "text": "This is called the faint young Sun, and it poses a puzzle for early climate, as we shall see.",
+   "file": "seg_02_03_f9b990fec9.wav"
+  },
+  {
+   "start": 137.0905,
+   "end": 140.125,
+   "text": "How do we know when the Solar System formed?",
+   "file": "seg_03_00_066914495e.wav"
+  },
+  {
+   "start": 141.725,
+   "end": 144.498375,
+   "text": "The answer lies in meteorites.",
+   "file": "seg_03_01_03b50c47aa.wav"
+  },
+  {
+   "start": 146.098375,
+   "end": 159.282375,
+   "text": "Some of the oldest solids in the Solar System are tiny white inclusions in a type of meteorite called a carbonaceous chondrite, rich in calcium and aluminium.",
+   "file": "seg_03_02_3f2fc409a4.wav"
+  },
+  {
+   "start": 160.882375,
+   "end": 172.869,
+   "text": "Radioactive dating of these inclusions, using the decay of uranium to lead, gives an age of about four point five six seven billion years.",
+   "file": "seg_03_03_22d44912a8.wav"
+  },
+  {
+   "start": 174.469,
+   "end": 178.41554166666666,
+   "text": "This is taken as the beginning of the Solar System.",
+   "file": "seg_03_04_2a442389a7.wav"
+  },
+  {
+   "start": 182.57554166666668,
+   "end": 193.45908333333333,
+   "text": "Within the same meteorites are tiny glassy spheres, called chondrules, which formed when dust was briefly heated and melted, then cooled.",
+   "file": "seg_04_00_a67cdce2a6.wav"
+  },
+  {
+   "start": 195.05908333333332,
+   "end": 202.08141666666666,
+   "text": "They record events in the early disc, although the exact heating mechanism is still debated.",
+   "file": "seg_04_01_e3c6797c59.wav"
+  },
+  {
+   "start": 203.68141666666668,
+   "end": 212.20104166666667,
+   "text": "Meteorites that fell to Earth thus act as time capsules, preserving the composition of the solar nebula.",
+   "file": "seg_04_02_4829cb2d0b.wav"
+  },
+  {
+   "start": 213.80104166666666,
+   "end": 220.30366666666666,
+   "text": "Many contain minerals, organic compounds and presolar grains from before the Sun.",
+   "file": "seg_04_03_5e5c5c3cea.wav"
+  },
+  {
+   "start": 224.46366666666665,
+   "end": 231.73833333333334,
+   "text": "In the disc, tiny dust grains stuck together, forming larger grains, then pebbles, then boulders.",
+   "file": "seg_05_00_e9deb4dfab.wav"
+  },
+  {
+   "start": 233.33833333333334,
+   "end": 235.58508333333333,
+   "text": "The growth was not easy.",
+   "file": "seg_05_01_02b8df1f37.wav"
+  },
+  {
+   "start": 237.18508333333332,
+   "end": 244.93270833333332,
+   "text": "As objects reach a certain size, they tend to drift inward and collide at speeds that break them apart.",
+   "file": "seg_05_02_451a3d8150.wav"
+  },
+  {
+   "start": 246.53270833333335,
+   "end": 263.919375,
+   "text": "Several theories describe how this barrier was overcome, including streaming instabilities, where clumps of pebbles gather and collapse under their own gravity to form planetesimals, objects hundreds of kilometres across.",
+   "file": "seg_05_03_a382a6e97f.wav"
+  },
+  {
+   "start": 268.079375,
+   "end": 271.679875,
+   "text": "The disc was hotter near the Sun than far away.",
+   "file": "seg_06_00_e61fb96f7f.wav"
+  },
+  {
+   "start": 273.279875,
+   "end": 277.1070833333333,
+   "text": "Close in, only rock and metal could stay solid.",
+   "file": "seg_06_01_e7a06c53d7.wav"
+  },
+  {
+   "start": 278.70708333333334,
+   "end": 289.8154166666667,
+   "text": "Beyond a distance called the frost line, at about three times the Earth–Sun distance, water could freeze, so there was much more solid material.",
+   "file": "seg_06_02_8b0b9a0e37.wav"
+  },
+  {
+   "start": 291.41541666666666,
+   "end": 300.265,
+   "text": "This is one reason the inner planets are small and rocky, while the outer planets are large and rich in gas and ice.",
+   "file": "seg_06_03_8d4a4f9770.wav"
+  },
+  {
+   "start": 301.865,
+   "end": 306.3138333333333,
+   "text": "The same pattern is seen in many planetary systems.",
+   "file": "seg_06_04_b3cb7c29d4.wav"
+  },
+  {
+   "start": 310.47383333333335,
+   "end": 313.705,
+   "text": "Direct observations support the picture.",
+   "file": "seg_07_00_c549c9dbba.wav"
+  },
+  {
+   "start": 315.305,
+   "end": 329.14545833333335,
+   "text": "In two thousand and eighteen, the SPHERE instrument on the Very Large Telescope captured an image of a young planet, PDS 70 b, still embedded in the gap of its disc.",
+   "file": "seg_07_01_f0734ef4ac.wav"
+  },
+  {
+   "start": 330.7454583333333,
+   "end": 335.79375,
+   "text": "Webb and ALMA have since seen more discs with gaps and spiral arms.",
+   "file": "seg_07_02_2227d9eb8b.wav"
+  },
+  {
+   "start": 337.39375,
+   "end": 349.03179166666666,
+   "text": "The study of such discs is one of the most active areas of modern astronomy, because it provides a direct view of the process that formed our own planets.",
+   "file": "seg_07_03_e7e49025c2.wav"
+  },
+  {
+   "start": 353.1917916666667,
+   "end": 362.73670833333335,
+   "text": "Within a few million years, the Sun had formed, and the disc had become a swirling collection of dust, planetesimals and gas.",
+   "file": "seg_08_00_1f8f7be536.wav"
+  },
+  {
+   "start": 364.3367083333333,
+   "end": 366.12279166666667,
+   "text": "The stage was set.",
+   "file": "seg_08_01_187a355eab.wav"
+  },
+  {
+   "start": 367.7227916666667,
+   "end": 377.97245833333335,
+   "text": "In the next chapter, we watch these building blocks assemble into planets, and find out how the Solar System came to have the form we know.",
+   "file": "seg_08_02_e8f55841e8.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 8.312833333333334,
+   "end": 55.802625,
+   "vis": [
+    "solar nebula illustration",
+    "young sun protoplanetary disc",
+    "solar system formation diagram"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 55.802625,
+   "end": 98.80520833333334,
+   "vis": [
+    "protostar disc",
+    "young star disc alma",
+    "hl tau protoplanetary disc"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 98.80520833333334,
+   "end": 137.0905,
+   "vis": [
+    "sun photo",
+    "sun solar dynamics observatory",
+    "sun surface nasa"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 137.0905,
+   "end": 182.57554166666668,
+   "vis": [
+    "meteorite calcium aluminium inclusion",
+    "allende meteorite",
+    "cai meteorite"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 182.57554166666668,
+   "end": 224.46366666666665,
+   "vis": [
+    "chondrules meteorite",
+    "chondrite thin section",
+    "primitive meteorite"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 224.46366666666665,
+   "end": 268.079375,
+   "vis": [
+    "dust grains growing",
+    "planetesimal formation",
+    "dust coagulation disc"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 268.079375,
+   "end": 310.47383333333335,
+   "vis": [
+    "frost line diagram",
+    "snow line solar nebula",
+    "solar system composition inner outer"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 310.47383333333335,
+   "end": 353.1917916666667,
+   "vis": [
+    "protoplanetary disc planet forming gap",
+    "pds 70 planet forming",
+    "webb protoplanetary disc"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 353.1917916666667,
+   "end": 377.97245833333335,
+   "vis": [
+    "night sky nebula calm",
+    "stars forming nebula quiet",
+    "nebula stars calm"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  8.312833333333334
+ ],
+ "duration": 380.6,
+ "frames": 11418,
+ "pause_scale": 1.6,
+ "speech_seconds": 291.579625,
+ "words": 650,
+ "wpm_effective": 105.50246054055809
+}

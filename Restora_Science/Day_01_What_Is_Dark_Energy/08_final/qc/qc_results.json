@@ -1,0 +1,187 @@
+{
+ "format": {
+  "duration_s": 55.0,
+  "size_bytes": 32660947,
+  "video_codec": "h264",
+  "profile": "High",
+  "width": 1080,
+  "height": 1920,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "pix_fmt": "yuv420p",
+  "frames": 1650,
+  "video_kbps": 4552,
+  "colour_space": "bt709",
+  "audio_codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "audio_kbps": 189,
+  "audio_duration_s": 55.0
+ },
+ "detectors": {
+  "black": [
+   [
+    0.0,
+    0.0666667
+   ],
+   [
+    54.866667,
+    54.966667
+   ]
+  ],
+  "freeze": [],
+  "silence": []
+ },
+ "loudness": {
+  "integrated_lufs": -14.0,
+  "lra_lu": 2.2,
+  "true_peak_dbtp": -4.4,
+  "samples_at_full_scale": 0
+ },
+ "captions": {
+  "cues": 26,
+  "bbox": [
+   135,
+   1191,
+   948,
+   1386
+  ]
+ },
+ "checks": [
+  {
+   "check": "Resolution 1080x1920",
+   "pass": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "30 fps constant",
+   "pass": true,
+   "detail": "r=30/1 avg=30/1 frames=1650"
+  },
+  {
+   "check": "Duration 53-57 s",
+   "pass": true,
+   "detail": "55.000 s"
+  },
+  {
+   "check": "H.264 High yuv420p",
+   "pass": true,
+   "detail": "h264 High yuv420p"
+  },
+  {
+   "check": "AAC 48 kHz stereo",
+   "pass": true,
+   "detail": "aac 48000 Hz 2 ch 189 kb/s (encoder target 192)"
+  },
+  {
+   "check": "Fast start (index before media)",
+   "pass": true,
+   "detail": "moov atom precedes mdat"
+  },
+  {
+   "check": "Full decode without errors",
+   "pass": true,
+   "detail": "no errors"
+  },
+  {
+   "check": "No unintended black frames",
+   "pass": true,
+   "detail": "black intervals (intended fades only): [(0.0, 0.0666667), (54.866667, 54.966667)]"
+  },
+  {
+   "check": "No frozen picture",
+   "pass": true,
+   "detail": "freeze detections (>=0.5 s): []"
+  },
+  {
+   "check": "No audio dropouts",
+   "pass": true,
+   "detail": "silences below -50 dB for >=1 s: []"
+  },
+  {
+   "check": "Loudness about -14 LUFS",
+   "pass": true,
+   "detail": "-14.0 LUFS, LRA 2.2 LU"
+  },
+  {
+   "check": "True peak <= -1.0 dBTP, no clipping",
+   "pass": true,
+   "detail": "-4.4 dBTP, 0 full-scale samples"
+  },
+  {
+   "check": "Caption words identical to clean script",
+   "pass": true,
+   "detail": "100 script words"
+  },
+  {
+   "check": "3-5 words per caption",
+   "pass": true,
+   "detail": "26 cues, 3-5 words"
+  },
+  {
+   "check": "Cues ordered, no overlap",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "Script length 95-105 words",
+   "pass": true,
+   "detail": "100 words"
+  },
+  {
+   "check": "Every caption renders",
+   "pass": true,
+   "detail": "26/26"
+  },
+  {
+   "check": "Side margins at least 100 px",
+   "pass": true,
+   "detail": "text spans x=135..948 of 1080"
+  },
+  {
+   "check": "Captions within lower-middle zone (about 62-72%)",
+   "pass": true,
+   "detail": "text spans y=1191..1386 = 62.0%..72.2%"
+  },
+  {
+   "check": "14-16 distinct images, none repeated",
+   "pass": true,
+   "detail": "15 shots"
+  },
+  {
+   "check": "New visual every 3-4 s",
+   "pass": true,
+   "detail": "shot lengths 3.03-3.97 s, mean 3.67 s"
+  },
+  {
+   "check": "Media deliverables exist",
+   "pass": true,
+   "detail": "11 files"
+  },
+  {
+   "check": "Thumbnail 1280x720 under 2 MB",
+   "pass": true,
+   "detail": "(1280, 720), 1.13 MB"
+  },
+  {
+   "check": "Shorts cover 1080x1920",
+   "pass": true,
+   "detail": "(1080, 1920), 2.02 MB"
+  },
+  {
+   "check": "Narration about 110 words a minute",
+   "pass": true,
+   "detail": "113.9 wpm including pauses"
+  },
+  {
+   "check": "Pauses 0.4-0.8 s",
+   "pass": true,
+   "detail": "0.527-0.8 s"
+  },
+  {
+   "check": "Ambient bed 28-32 dB below voice",
+   "pass": true,
+   "detail": "-29.0 dB (loudness difference)"
+  }
+ ]
+}

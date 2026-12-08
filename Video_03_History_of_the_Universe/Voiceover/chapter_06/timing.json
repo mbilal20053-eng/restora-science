@@ -1,0 +1,406 @@
+{
+ "chapter": 6,
+ "title": "The First Three Minutes",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.040208333333333,
+   "text": "Chapter Six. The First Three Minutes.",
+   "file": "title"
+  },
+  {
+   "start": 7.840208333333333,
+   "end": 14.592708333333333,
+   "text": "When the universe was about one second old, its temperature was around ten billion degrees.",
+   "file": "seg_00_00_59f70fe6cd.wav"
+  },
+  {
+   "start": 16.192708333333332,
+   "end": 27.916166666666665,
+   "text": "Protons and neutrons were present in a hot plasma, and neutrons could change into protons and back through interactions with neutrinos and electrons.",
+   "file": "seg_00_01_0761d0105a.wav"
+  },
+  {
+   "start": 29.516166666666667,
+   "end": 38.95483333333333,
+   "text": "Because neutrons are slightly heavier than protons, the balance tilted gradually toward protons as the temperature fell.",
+   "file": "seg_00_02_17a731fef1.wav"
+  },
+  {
+   "start": 40.554833333333335,
+   "end": 48.37266666666667,
+   "text": "By the time the interactions switched off, there was roughly one neutron for every six or seven protons.",
+   "file": "seg_00_03_8111893832.wav"
+  },
+  {
+   "start": 52.532666666666664,
+   "end": 55.062916666666666,
+   "text": "Free neutrons are unstable.",
+   "file": "seg_01_00_6219c39d00.wav"
+  },
+  {
+   "start": 56.66291666666667,
+   "end": 65.87891666666667,
+   "text": "Left alone, a neutron decays into a proton, an electron and a neutrino with a lifetime of about fifteen minutes.",
+   "file": "seg_01_01_9ae7f18beb.wav"
+  },
+  {
+   "start": 67.47891666666666,
+   "end": 70.65541666666667,
+   "text": "This gave the early universe a deadline.",
+   "file": "seg_01_02_ef3e62455a.wav"
+  },
+  {
+   "start": 72.25541666666666,
+   "end": 81.40820833333333,
+   "text": "If neutrons were to find a home inside atomic nuclei, where they are stable, they needed to do so within a few minutes.",
+   "file": "seg_01_03_c606744b8f.wav"
+  },
+  {
+   "start": 83.00820833333333,
+   "end": 89.83220833333333,
+   "text": "Between about one and three minutes after the Big Bang, the universe cooled enough for that to happen.",
+   "file": "seg_01_04_ad3789a156.wav"
+  },
+  {
+   "start": 93.99220833333334,
+   "end": 101.62954166666667,
+   "text": "The first step was the formation of deuterium, a nucleus made of one proton and one neutron.",
+   "file": "seg_02_00_a683eb24b8.wav"
+  },
+  {
+   "start": 103.22954166666666,
+   "end": 111.56645833333333,
+   "text": "At earlier times, the radiation was so energetic that it broke deuterium apart as soon as it formed.",
+   "file": "seg_02_01_97a5fa7b00.wav"
+  },
+  {
+   "start": 113.16645833333334,
+   "end": 120.0245,
+   "text": "Only when the temperature fell below roughly a billion degrees could deuterium survive.",
+   "file": "seg_02_02_7b85534560.wav"
+  },
+  {
+   "start": 121.6245,
+   "end": 125.28216666666667,
+   "text": "This is sometimes called the deuterium bottleneck.",
+   "file": "seg_02_03_68fd374b06.wav"
+  },
+  {
+   "start": 126.88216666666666,
+   "end": 132.91916666666665,
+   "text": "Once deuterium was stable, a rapid series of nuclear reactions followed.",
+   "file": "seg_02_04_ec28f23a9f.wav"
+  },
+  {
+   "start": 137.07916666666668,
+   "end": 143.376625,
+   "text": "These reactions built helium, with a nucleus of two protons and two neutrons.",
+   "file": "seg_03_00_73b6e4bdd6.wav"
+  },
+  {
+   "start": 144.976625,
+   "end": 152.067125,
+   "text": "Helium-four is especially stable, so almost all of the available neutrons ended up in it.",
+   "file": "seg_03_01_8b614cbeb7.wav"
+  },
+  {
+   "start": 153.667125,
+   "end": 165.79183333333333,
+   "text": "The result was that about a quarter of the mass of ordinary matter became helium, and almost all the rest stayed as lone protons, which are hydrogen nuclei.",
+   "file": "seg_03_02_2132af5dd5.wav"
+  },
+  {
+   "start": 167.39183333333332,
+   "end": 173.06016666666667,
+   "text": "Tiny traces of deuterium, helium-three and lithium were also made.",
+   "file": "seg_03_03_4439c5bcfe.wav"
+  },
+  {
+   "start": 174.66016666666667,
+   "end": 181.92025,
+   "text": "By about twenty minutes, the universe had cooled too much for further fusion, and the process stopped.",
+   "file": "seg_03_04_3594386b72.wav"
+  },
+  {
+   "start": 186.08025,
+   "end": 189.75141666666667,
+   "text": "This calculation has an interesting history.",
+   "file": "seg_04_00_c57c52be5f.wav"
+  },
+  {
+   "start": 191.35141666666667,
+   "end": 203.587125,
+   "text": "In nineteen forty-eight, Ralph Alpher and George Gamow, along with Hans Bethe, published a paper on how the elements might have been made in a hot early universe.",
+   "file": "seg_04_01_32c601c50a.wav"
+  },
+  {
+   "start": 205.187125,
+   "end": 210.75995833333334,
+   "text": "Their picture was incomplete, since heavy elements do not form this way.",
+   "file": "seg_04_02_b602a12687.wav"
+  },
+  {
+   "start": 212.35995833333334,
+   "end": 227.73825,
+   "text": "But Alpher and his collaborator Robert Herman also made another prediction, that the universe should be filled with a leftover glow of radiation with a temperature of a few degrees above absolute zero.",
+   "file": "seg_04_03_dacd050ae4.wav"
+  },
+  {
+   "start": 229.33825,
+   "end": 234.65025,
+   "text": "This was the radiation later discovered in nineteen sixty-five.",
+   "file": "seg_04_04_8392985a3a.wav"
+  },
+  {
+   "start": 238.81025,
+   "end": 242.45704166666667,
+   "text": "The predictions can be compared with observations.",
+   "file": "seg_05_00_740c3e80ac.wav"
+  },
+  {
+   "start": 244.05704166666666,
+   "end": 257.85325,
+   "text": "Astronomers measure the helium abundance in gas clouds that have experienced very little stellar processing, such as ionised regions in small, metal-poor galaxies.",
+   "file": "seg_05_01_e142fb2f3b.wav"
+  },
+  {
+   "start": 259.45325,
+   "end": 267.67975,
+   "text": "The result is that helium makes up about twenty-four to twenty-five percent of the mass, as the theory predicts.",
+   "file": "seg_05_02_38f619c1c1.wav"
+  },
+  {
+   "start": 269.27975,
+   "end": 286.02641666666665,
+   "text": "Deuterium, measured in the absorption of light from distant quasars by clouds of primordial gas, also agrees well with the model, and its abundance provides a precise estimate of the density of ordinary matter.",
+   "file": "seg_05_03_375813ff41.wav"
+  },
+  {
+   "start": 290.1864166666667,
+   "end": 293.15483333333333,
+   "text": "There is one notable discrepancy.",
+   "file": "seg_06_00_5b8c62a14f.wav"
+  },
+  {
+   "start": 294.75483333333335,
+   "end": 302.5536666666667,
+   "text": "The standard model predicts about three times more lithium-seven than is observed in the oldest stars.",
+   "file": "seg_06_01_a69c1551f9.wav"
+  },
+  {
+   "start": 304.15366666666665,
+   "end": 308.16433333333333,
+   "text": "This is called the cosmological lithium problem.",
+   "file": "seg_06_02_d3bdd57348.wav"
+  },
+  {
+   "start": 309.76433333333335,
+   "end": 321.261625,
+   "text": "Proposed explanations include errors in nuclear reaction rates, stellar processes that destroy lithium in the stars we measure, and new physics.",
+   "file": "seg_06_03_b7cd514a8d.wav"
+  },
+  {
+   "start": 322.861625,
+   "end": 325.15766666666667,
+   "text": "It remains unresolved.",
+   "file": "seg_06_04_2a3f2f390b.wav"
+  },
+  {
+   "start": 326.7576666666667,
+   "end": 334.9730416666667,
+   "text": "It is a good example of a small tension in a very successful picture, and scientists continue to study it.",
+   "file": "seg_06_05_fa705bcce2.wav"
+  },
+  {
+   "start": 339.13304166666666,
+   "end": 345.87233333333336,
+   "text": "The agreement of the light element abundances is a major pillar of the Big Bang model.",
+   "file": "seg_07_00_ecec8fb7b4.wav"
+  },
+  {
+   "start": 347.4723333333333,
+   "end": 361.10433333333333,
+   "text": "The same density of ordinary matter that explains the helium and deuterium also fits the pattern of the cosmic microwave background, measured entirely independently.",
+   "file": "seg_07_01_32ab8620b7.wav"
+  },
+  {
+   "start": 362.70433333333335,
+   "end": 370.389125,
+   "text": "When two completely different methods agree on one number, confidence in the underlying theory grows.",
+   "file": "seg_07_02_a6f7777dec.wav"
+  },
+  {
+   "start": 371.989125,
+   "end": 380.03933333333333,
+   "text": "These results also show that ordinary matter is only a small part of the total cosmic content.",
+   "file": "seg_07_03_f762b7966d.wav"
+  },
+  {
+   "start": 384.19933333333336,
+   "end": 399.973125,
+   "text": "After the first few minutes, the universe was a hot plasma of about three quarters hydrogen nuclei and one quarter helium nuclei by mass, with free electrons, photons and neutrinos, and dark matter.",
+   "file": "seg_08_00_829eb248ae.wav"
+  },
+  {
+   "start": 401.573125,
+   "end": 407.0192916666667,
+   "text": "It was still opaque, because light scattered constantly off free electrons.",
+   "file": "seg_08_01_684e2a6830.wav"
+  },
+  {
+   "start": 408.61929166666664,
+   "end": 410.865625,
+   "text": "Nothing could be seen through it.",
+   "file": "seg_08_02_c5e9223d86.wav"
+  },
+  {
+   "start": 412.465625,
+   "end": 418.46570833333334,
+   "text": "For a long time, the universe simply expanded and cooled in a glowing fog.",
+   "file": "seg_08_03_3d7d03b0b5.wav"
+  },
+  {
+   "start": 422.6257083333333,
+   "end": 426.68870833333335,
+   "text": "That fog would last for several hundred thousand years.",
+   "file": "seg_09_00_1fbb22ab87.wav"
+  },
+  {
+   "start": 428.2887083333333,
+   "end": 431.26395833333333,
+   "text": "Nothing dramatic happened in that time.",
+   "file": "seg_09_01_3529b10aab.wav"
+  },
+  {
+   "start": 432.86395833333336,
+   "end": 439.6624166666667,
+   "text": "Gravity slowly drew the denser regions together, while pressure from radiation pushed back.",
+   "file": "seg_09_02_b055d9e352.wav"
+  },
+  {
+   "start": 441.26241666666664,
+   "end": 444.2490833333333,
+   "text": "Sound waves rippled through the plasma.",
+   "file": "seg_09_03_4dd760a62e.wav"
+  },
+  {
+   "start": 445.84908333333334,
+   "end": 453.680375,
+   "text": "The next chapter follows the moment when this changed, and the universe became transparent for the first time.",
+   "file": "seg_09_04_4c9046c19d.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.840208333333333,
+   "end": 52.532666666666664,
+   "vis": [
+    "big bang nucleosynthesis diagram",
+    "light element abundance",
+    "nucleosynthesis timeline"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 52.532666666666664,
+   "end": 93.99220833333334,
+   "vis": [
+    "neutron decay diagram",
+    "free neutron decay",
+    "neutron half life"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 93.99220833333334,
+   "end": 137.07916666666668,
+   "vis": [
+    "deuterium formation diagram",
+    "deuterium nucleus",
+    "nuclear fusion early universe"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 137.07916666666668,
+   "end": 186.08025,
+   "vis": [
+    "helium nucleus formation",
+    "helium 4 diagram",
+    "nuclear fusion chain"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 186.08025,
+   "end": 238.81025,
+   "vis": [
+    "george gamow",
+    "alpher bethe gamow paper",
+    "ralph alpher"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 238.81025,
+   "end": 290.1864166666667,
+   "vis": [
+    "helium abundance measurement",
+    "primordial helium observation",
+    "hii region spectrum"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 290.1864166666667,
+   "end": 339.13304166666666,
+   "vis": [
+    "lithium problem diagram",
+    "metal poor stars lithium",
+    "spite plateau"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 339.13304166666666,
+   "end": 384.19933333333336,
+   "vis": [
+    "baryon density planck",
+    "ordinary matter fraction",
+    "cosmic baryon density"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 384.19933333333336,
+   "end": 422.6257083333333,
+   "vis": [
+    "universe expanding hot plasma",
+    "early universe glow",
+    "hot plasma universe"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 422.6257083333333,
+   "end": 453.680375,
+   "vis": [
+    "night sky quiet stars",
+    "stars calm night",
+    "stars drifting"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.840208333333333
+ ],
+ "duration": 456.3,
+ "frames": 13689,
+ "pause_scale": 1.6,
+ "speech_seconds": 349.2001666666667,
+ "words": 725,
+ "wpm_effective": 97.56859801401174
+}

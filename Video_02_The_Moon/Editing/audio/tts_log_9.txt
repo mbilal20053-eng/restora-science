@@ -1,0 +1,57 @@
+ch09 scene 1/13
+ch09 scene 2/13
+ch09 scene 3/13
+ch09 scene 4/13
+ch09 scene 5/13
+ch09 scene 6/13
+ch09 scene 7/13
+ch09 scene 8/13
+ch09 scene 9/13
+ch09 scene 10/13
+ch09 scene 11/13
+ch09 scene 12/13
+ch09 scene 13/13
+DONE ch09 duration=589.5s words=1037 wpm=107 pause_scale=1.35 peak=0.89
+ch10 scene 1/13
+ch10 scene 2/13
+ch10 scene 3/13
+ch10 scene 4/13
+ch10 scene 5/13
+ch10 scene 6/13
+ch10 scene 7/13
+ch10 scene 8/13
+ch10 scene 9/13
+ch10 scene 10/13
+ch10 scene 11/13
+ch10 scene 12/13
+ch10 scene 13/13
+DONE ch10 duration=543.7s words=1004 wpm=113 pause_scale=1.35 peak=0.89
+ch11 scene 1/13
+ch11 scene 2/13
+ch11 scene 3/13
+ch11 scene 4/13
+ch11 scene 5/13
+ch11 scene 6/13
+ch11 scene 7/13
+ch11 scene 8/13
+ch11 scene 9/13
+ch11 scene 10/13
+ch11 scene 11/13
+ch11 scene 12/13
+ch11 scene 13/13
+DONE ch11 duration=537.7s words=1018 wpm=116 pause_scale=1.35 peak=0.89
+ch12 scene 1/14
+ch12 scene 2/14
+ch12 scene 3/14
+ch12 scene 4/14
+ch12 scene 5/14
+ch12 scene 6/14
+ch12 scene 7/14
+ch12 scene 8/14
+ch12 scene 9/14
+ch12 scene 10/14
+ch12 scene 11/14
+ch12 scene 12/14
+ch12 scene 13/14
+ch12 scene 14/14
+DONE ch12 duration=612.0s words=1050 wpm=109 pause_scale=1.35 peak=0.89

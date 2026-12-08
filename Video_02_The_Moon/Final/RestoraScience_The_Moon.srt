@@ -1,0 +1,5879 @@
+1
+00:00:04,000 --> 00:00:06,792
+This is RestoraScience.
+
+2
+00:00:07,342 --> 00:00:12,140
+Tonight, we take a slow journey across
+the surface of the Moon, from its
+
+3
+00:00:12,180 --> 00:00:18,677
+bright highlands and dark seas to the
+quiet places where people once walked.
+
+4
+00:00:19,227 --> 00:00:23,469
+Settle in, and let the
+Moon rise slowly into view.
+
+5
+00:00:28,719 --> 00:00:31,348
+Chapter One. Moonrise.
+
+6
+00:00:33,698 --> 00:00:38,635
+Low in the east, a pale light
+gathers above the horizon.
+
+7
+00:00:40,063 --> 00:00:44,465
+The Moon rises slowly, larger
+than it seems it should be,
+
+8
+00:00:44,505 --> 00:00:48,697
+coloured amber by the
+thick air near the ground.
+
+9
+00:00:50,125 --> 00:00:53,080
+Within an hour it climbs higher, whitens,
+
+10
+00:00:53,120 --> 00:00:57,691
+and seems to shrink, although
+nothing about it has changed.
+
+11
+00:00:59,118 --> 00:01:05,799
+The large Moon near the horizon is an
+illusion of the mind, not of the sky.
+
+12
+00:01:07,226 --> 00:01:13,147
+Measured carefully, the rising Moon
+is no wider than the Moon overhead.
+
+13
+00:01:14,574 --> 00:01:20,030
+Tonight we will follow that light,
+slowly, all the way to the surface.
+
+14
+00:01:24,461 --> 00:01:30,420
+The Moon is about 3474 kilometres across,
+
+15
+00:01:30,460 --> 00:01:34,401
+a little more than a quarter
+of the width of the Earth.
+
+16
+00:01:35,828 --> 00:01:42,939
+On average it travels about
+384,000 kilometres away from us.
+
+17
+00:01:44,367 --> 00:01:47,300
+Light reflected from its surface takes about
+
+18
+00:01:47,340 --> 00:01:51,442
+one and a quarter seconds to reach our eyes.
+
+19
+00:01:52,869 --> 00:01:56,220
+About 30 planets the size of the Earth could
+
+20
+00:01:56,260 --> 00:01:59,443
+fit in the gap between the two worlds.
+
+21
+00:02:00,871 --> 00:02:04,971
+Even so, among the large
+moons of the solar system,
+
+22
+00:02:05,011 --> 00:02:10,431
+ours is unusually big compared
+with the planet it circles.
+
+23
+00:02:14,862 --> 00:02:19,297
+The Moon's path around us
+is not a perfect circle.
+
+24
+00:02:20,725 --> 00:02:23,880
+Its distance changes through each orbit,
+
+25
+00:02:23,920 --> 00:02:28,580
+from about 363,000 kilometres at
+
+26
+00:02:28,620 --> 00:02:33,899
+its closest to about
+405,000 at its farthest.
+
+27
+00:02:35,327 --> 00:02:39,630
+A full Moon near the closest
+point appears more than a tenth
+
+28
+00:02:39,670 --> 00:02:44,914
+wider than one near the farthest,
+and noticeably brighter.
+
+29
+00:02:46,342 --> 00:02:50,079
+Newspapers sometimes call it a supermoon.
+
+30
+00:02:51,506 --> 00:02:55,030
+Yet without two photographs side by side,
+
+31
+00:02:55,070 --> 00:02:58,834
+the difference is
+surprisingly hard to notice.
+
+32
+00:03:00,262 --> 00:03:05,307
+The Moon's slow changes are
+easier to measure than to see.
+
+33
+00:03:09,738 --> 00:03:12,459
+Each night it changes shape.
+
+34
+00:03:13,886 --> 00:03:17,290
+Half of the Moon is always lit by the Sun,
+
+35
+00:03:17,330 --> 00:03:23,084
+but as it travels around the Earth we
+see different portions of that lit half.
+
+36
+00:03:24,511 --> 00:03:28,870
+A thin crescent appears in the
+evening sky after the new Moon,
+
+37
+00:03:28,910 --> 00:03:36,111
+grows to a half-lit first quarter, swells
+into a full Moon, then wanes again.
+
+38
+00:03:37,538 --> 00:03:43,383
+One complete cycle of phases
+takes about 29 and a half days.
+
+39
+00:03:44,810 --> 00:03:47,310
+The word month comes from the Moon,
+
+40
+00:03:47,350 --> 00:03:53,783
+and for much of human history this slow
+rhythm was a calendar hung in the sky.
+
+41
+00:03:58,214 --> 00:04:01,790
+Look closely at a young crescent
+and you may see the rest
+
+42
+00:04:01,830 --> 00:04:08,055
+of the disc glowing faintly, a grey
+ghost held in the bright curve.
+
+43
+00:04:09,482 --> 00:04:11,716
+This is earthshine.
+
+44
+00:04:13,143 --> 00:04:18,750
+Sunlight strikes the Earth, reflects
+from clouds, oceans and ice,
+
+45
+00:04:18,790 --> 00:04:22,854
+travels out to the Moon,
+and returns to us once more.
+
+46
+00:04:24,281 --> 00:04:26,930
+In the early fifteen hundreds,
+
+47
+00:04:26,970 --> 00:04:32,369
+Leonardo da Vinci wrote down this
+explanation in one of his notebooks.
+
+48
+00:04:33,796 --> 00:04:37,070
+On the Moon, standing in that ashen light,
+
+49
+00:04:37,110 --> 00:04:41,372
+you would see the Earth hanging
+nearly full in a black sky.
+
+50
+00:04:45,803 --> 00:04:49,813
+There is something curious
+about the face we see.
+
+51
+00:04:51,241 --> 00:04:56,290
+The same features always look
+back at us: the dark patches,
+
+52
+00:04:56,330 --> 00:05:01,921
+the bright southern highlands, the rayed
+crater near the bottom of the disc.
+
+53
+00:05:03,348 --> 00:05:08,590
+The Moon does turn, but it turns
+once for every trip around the Earth,
+
+54
+00:05:08,630 --> 00:05:12,518
+so the same hemisphere
+stays pointed our way.
+
+55
+00:05:13,946 --> 00:05:17,130
+This is called synchronous rotation,
+
+56
+00:05:17,170 --> 00:05:22,332
+the result of tidal forces
+acting over a very long time.
+
+57
+00:05:23,760 --> 00:05:28,610
+Because the orbit is slightly
+elliptical and tilted, the Moon seems
+
+58
+00:05:28,650 --> 00:05:35,605
+to rock gently, and over time we
+glimpse about 59 percent of its surface.
+
+59
+00:05:40,037 --> 00:05:44,988
+The dark shapes on the Moon's
+face have been read in many ways.
+
+60
+00:05:46,415 --> 00:05:50,110
+Some cultures saw a face, others a rabbit,
+
+61
+00:05:50,150 --> 00:05:55,117
+a woman carrying wood, or a
+figure with a bundle on its back.
+
+62
+00:05:56,544 --> 00:06:01,070
+To astronomers, the dark
+regions are called maria,
+
+63
+00:06:01,110 --> 00:06:03,550
+from the Latin word for seas,
+
+64
+00:06:03,590 --> 00:06:07,783
+because early observers
+thought they might hold water.
+
+65
+00:06:09,210 --> 00:06:11,147
+They hold none.
+
+66
+00:06:12,574 --> 00:06:16,530
+They are vast plains of
+ancient volcanic rock,
+
+67
+00:06:16,570 --> 00:06:20,255
+darker than the brighter
+highlands around them.
+
+68
+00:06:21,682 --> 00:06:24,530
+The patterns that inspired so many stories
+
+69
+00:06:24,570 --> 00:06:28,686
+are a map of the Moon's own deep history.
+
+70
+00:06:33,117 --> 00:06:38,510
+In the summer of 1609, the
+English astronomer Thomas Harriot
+
+71
+00:06:38,550 --> 00:06:43,988
+turned a small telescope toward
+the Moon and drew what he saw.
+
+72
+00:06:45,416 --> 00:06:52,062
+A few months later, in Italy, Galileo
+Galilei made his own observations.
+
+73
+00:06:53,490 --> 00:06:59,530
+In March 1610 he published sketches
+showing a rough terminator,
+
+74
+00:06:59,570 --> 00:07:06,029
+the line between day and night, broken
+by bright peaks standing in darkness.
+
+75
+00:07:07,456 --> 00:07:10,350
+He reasoned that these were mountains,
+
+76
+00:07:10,390 --> 00:07:14,576
+catching the morning sun
+before the valleys around them.
+
+77
+00:07:16,003 --> 00:07:19,146
+The Moon was not a perfect sphere.
+
+78
+00:07:20,574 --> 00:07:23,510
+It was a world with a landscape.
+
+79
+00:07:27,941 --> 00:07:33,276
+That line between light and shadow
+is still the best place to look.
+
+80
+00:07:34,703 --> 00:07:39,210
+Near the terminator, the Sun
+stands low in the lunar sky,
+
+81
+00:07:39,250 --> 00:07:43,471
+and every rise and hollow
+throws a long shadow.
+
+82
+00:07:44,899 --> 00:07:50,930
+Craters appear as deep bowls, mountain
+ranges cast pointed silhouettes,
+
+83
+00:07:50,970 --> 00:07:54,190
+and the plains reveal faint wrinkles.
+
+84
+00:07:55,618 --> 00:08:00,350
+Under a full Moon, by contrast,
+the Sun shines straight down,
+
+85
+00:08:00,390 --> 00:08:04,993
+the shadows vanish, and the
+surface looks flat and bright.
+
+86
+00:08:06,421 --> 00:08:12,348
+Many observers find a half-lit Moon
+far more beautiful than a full one.
+
+87
+00:08:16,779 --> 00:08:21,268
+Moonlight is simply sunlight,
+borrowed and returned.
+
+88
+00:08:22,696 --> 00:08:24,690
+Even at its brightest,
+
+89
+00:08:24,730 --> 00:08:30,218
+the full Moon is roughly 400,000
+times fainter than the Sun.
+
+90
+00:08:31,645 --> 00:08:35,650
+Under its light, our eyes
+change how they work.
+
+91
+00:08:37,077 --> 00:08:41,970
+The cells that see colour fade into
+the background, and the cells that see
+
+92
+00:08:42,010 --> 00:08:44,230
+in dim light take over,
+
+93
+00:08:44,270 --> 00:08:49,461
+so a moonlit garden turns to
+silver, grey and deep blue.
+
+94
+00:08:50,888 --> 00:08:55,275
+Moonlit landscapes feel
+calm partly for this reason.
+
+95
+00:08:56,702 --> 00:09:00,633
+The world becomes simpler,
+softer, and quiet.
+
+96
+00:09:05,064 --> 00:09:09,592
+Today the Moon has been
+mapped in astonishing detail.
+
+97
+00:09:11,020 --> 00:09:17,290
+Since 2009, NASA's Lunar
+Reconnaissance Orbiter has circled it,
+
+98
+00:09:17,330 --> 00:09:21,750
+photographing the surface with
+cameras that can show objects a metre
+
+99
+00:09:21,790 --> 00:09:27,448
+or two across, and measuring its
+shape with a laser altimeter.
+
+100
+00:09:28,876 --> 00:09:32,950
+Its global maps have revealed
+the heights of mountains,
+
+101
+00:09:32,990 --> 00:09:37,799
+the depths of craters, and the
+coldest places on the Moon.
+
+102
+00:09:39,226 --> 00:09:44,370
+Many of the views you will see tonight
+are built from that patient survey,
+
+103
+00:09:44,410 --> 00:09:47,207
+assembled orbit after orbit.
+
+104
+00:09:51,638 --> 00:09:53,800
+So let us set out.
+
+105
+00:09:55,227 --> 00:10:01,310
+We will begin with the Moon's birth,
+cross its bright highlands and dark seas,
+
+106
+00:10:01,350 --> 00:10:05,450
+descend into craters and
+along ancient lava channels,
+
+107
+00:10:05,490 --> 00:10:09,617
+and visit the quiet valleys
+where people once walked.
+
+108
+00:10:11,044 --> 00:10:15,290
+We will travel to the far side,
+which never faces the Earth,
+
+109
+00:10:15,330 --> 00:10:19,302
+and into the shadowed
+craters near the poles.
+
+110
+00:10:20,730 --> 00:10:22,927
+There is no hurry.
+
+111
+00:10:24,354 --> 00:10:28,554
+The Moon has waited more
+than four billion years.
+
+112
+00:10:29,981 --> 00:10:33,850
+It can wait a little longer
+while we drift toward it.
+
+113
+00:10:38,200 --> 00:10:41,850
+Chapter Two. A World Born from Fire.
+
+114
+00:10:44,200 --> 00:10:46,680
+Four and a half billion years ago,
+
+115
+00:10:46,720 --> 00:10:52,851
+the young Sun was surrounded by a
+crowded disc of rock, dust and gas.
+
+116
+00:10:54,301 --> 00:10:59,560
+Within it, grains stuck together
+into pebbles, pebbles into boulders,
+
+117
+00:10:59,600 --> 00:11:04,281
+and boulders into bodies
+hundreds of kilometres wide.
+
+118
+00:11:05,731 --> 00:11:09,185
+These growing worlds collided often.
+
+119
+00:11:10,635 --> 00:11:16,420
+Some impacts shattered them; others
+merged them into something larger.
+
+120
+00:11:17,870 --> 00:11:21,812
+The early Earth formed
+in this violent nursery.
+
+121
+00:11:23,262 --> 00:11:25,640
+For centuries, the question of where its
+
+122
+00:11:25,680 --> 00:11:29,973
+companion came from had no clear answer.
+
+123
+00:11:34,463 --> 00:11:38,867
+Before the space age, there
+were three main ideas.
+
+124
+00:11:40,317 --> 00:11:45,269
+Perhaps the Moon had spun off
+from a rapidly rotating Earth.
+
+125
+00:11:46,719 --> 00:11:52,485
+Perhaps it had formed alongside the
+Earth from the same cloud of material.
+
+126
+00:11:53,935 --> 00:11:59,764
+Or perhaps it had been a wandering
+body, captured by Earth's gravity.
+
+127
+00:12:01,214 --> 00:12:04,329
+Each idea had difficulties.
+
+128
+00:12:05,779 --> 00:12:11,460
+The answer began to change only when the
+Apollo missions returned rock and soil
+
+129
+00:12:11,500 --> 00:12:17,830
+from the Moon itself, and scientists
+could hold the evidence in their hands.
+
+130
+00:12:22,320 --> 00:12:24,900
+In the middle of the 1970s,
+
+131
+00:12:24,940 --> 00:12:30,140
+two groups of researchers
+proposed a dramatic alternative.
+
+132
+00:12:31,590 --> 00:12:35,040
+Late in Earth's formation, they suggested,
+
+133
+00:12:35,080 --> 00:12:41,517
+a body perhaps about the size of Mars
+struck the young planet a glancing blow.
+
+134
+00:12:42,967 --> 00:12:47,880
+The collision melted and vaporised
+enormous amounts of rock,
+
+135
+00:12:47,920 --> 00:12:51,732
+throwing a hot disc of debris into orbit.
+
+136
+00:12:53,182 --> 00:12:58,787
+From that disc, the Moon gathered
+itself together, perhaps very quickly.
+
+137
+00:13:00,237 --> 00:13:03,500
+The impacting body is often called Theia,
+
+138
+00:13:03,540 --> 00:13:10,136
+after a figure in Greek myth who was
+the mother of the Moon goddess Selene.
+
+139
+00:13:14,626 --> 00:13:19,687
+The giant impact idea
+explains several puzzles well.
+
+140
+00:13:21,137 --> 00:13:26,000
+The Moon has only a small iron
+core, which fits a body built
+
+141
+00:13:26,040 --> 00:13:30,760
+mostly from the rocky outer
+layers of the colliding worlds.
+
+142
+00:13:32,210 --> 00:13:36,460
+Its rocks are poor in water and
+other easily evaporated substances,
+
+143
+00:13:36,500 --> 00:13:41,051
+as if they had been heated intensely.
+
+144
+00:13:42,501 --> 00:13:45,400
+And the large spin of
+the Earth and Moon system
+
+145
+00:13:45,440 --> 00:13:50,262
+matches the push such
+an impact would deliver.
+
+146
+00:13:51,712 --> 00:13:58,036
+It is now the leading explanation,
+although the details are still debated.
+
+147
+00:14:02,526 --> 00:14:05,963
+How long did it take for the Moon to form?
+
+148
+00:14:07,413 --> 00:14:11,022
+For a long time, models
+suggested that the debris
+
+149
+00:14:11,062 --> 00:14:15,854
+disc gathered into a moon
+over months or many years.
+
+150
+00:14:17,304 --> 00:14:21,100
+In 2022, researchers using
+
+151
+00:14:21,140 --> 00:14:24,520
+detailed supercomputer simulations at NASA's
+
+152
+00:14:24,560 --> 00:14:29,200
+Ames Research Center reported
+that a moon could have been placed
+
+153
+00:14:29,240 --> 00:14:35,415
+in orbit within just a few hours
+of the impact, in a single stage.
+
+154
+00:14:36,865 --> 00:14:40,701
+It is one possible history among several.
+
+155
+00:14:42,151 --> 00:14:48,427
+Each new simulation is tested against
+the chemistry of the lunar rocks.
+
+156
+00:14:52,917 --> 00:14:56,968
+One stubborn detail concerns the chemistry.
+
+157
+00:14:58,418 --> 00:15:03,620
+Many elements come in slightly
+different forms called isotopes,
+
+158
+00:15:03,660 --> 00:15:07,134
+and their proportions
+act like a fingerprint.
+
+159
+00:15:08,584 --> 00:15:11,240
+Meteorites from different parts of the solar
+
+160
+00:15:11,280 --> 00:15:14,921
+system carry different fingerprints.
+
+161
+00:15:16,371 --> 00:15:20,040
+Yet the Moon's oxygen, and
+several other elements,
+
+162
+00:15:20,080 --> 00:15:23,709
+match the Earth's almost exactly.
+
+163
+00:15:25,159 --> 00:15:30,607
+If the Moon were made mostly of the
+impactor, it should look different.
+
+164
+00:15:32,057 --> 00:15:36,840
+Researchers have proposed more
+energetic collisions, thorough mixing
+
+165
+00:15:36,880 --> 00:15:43,280
+in a shared cloud of vapour, or an
+impactor that formed close to Earth.
+
+166
+00:15:44,730 --> 00:15:47,609
+The question remains open.
+
+167
+00:15:52,099 --> 00:15:56,422
+Whatever the details, the
+young Moon was very hot.
+
+168
+00:15:57,872 --> 00:16:02,320
+Its outer layers, perhaps
+several hundred kilometres deep,
+
+169
+00:16:02,360 --> 00:16:08,860
+may have been entirely molten: an ocean
+of magma covering the whole world.
+
+170
+00:16:10,310 --> 00:16:15,380
+The idea came from small fragments
+in the first Apollo samples,
+
+171
+00:16:15,420 --> 00:16:19,554
+pieces of a pale rock called anorthosite.
+
+172
+00:16:21,004 --> 00:16:26,680
+As the magma ocean cooled, dense
+minerals crystallised and sank,
+
+173
+00:16:26,720 --> 00:16:32,220
+while lighter minerals rich in calcium
+and aluminium floated to the top,
+
+174
+00:16:32,260 --> 00:16:35,066
+like ice forming on a pond.
+
+175
+00:16:39,556 --> 00:16:43,872
+Those floating crystals
+built the Moon's first crust.
+
+176
+00:16:45,322 --> 00:16:48,728
+That is why the lunar highlands are pale.
+
+177
+00:16:50,178 --> 00:16:56,366
+They are made largely of anorthosite,
+a rock that reflects light well.
+
+178
+00:16:57,816 --> 00:17:04,480
+In 1971, the crew of Apollo fifteen
+found a fragment made almost entirely
+
+179
+00:17:04,520 --> 00:17:11,573
+of this pale mineral, lying on a slope
+at the edge of the Apennine mountains.
+
+180
+00:17:13,023 --> 00:17:15,720
+It was quickly nicknamed the Genesis Rock,
+
+181
+00:17:15,760 --> 00:17:20,408
+because it seemed to be a
+piece of that early crust.
+
+182
+00:17:21,858 --> 00:17:26,000
+Analysis showed it to be
+about four billion years old,
+
+183
+00:17:26,040 --> 00:17:29,610
+among the oldest rocks ever brought back.
+
+184
+00:17:34,100 --> 00:17:36,518
+How old is the Moon?
+
+185
+00:17:37,968 --> 00:17:42,580
+Tiny crystals of the mineral
+zircon, found in rock fragments
+
+186
+00:17:42,620 --> 00:17:48,451
+collected by Apollo seventeen,
+offer one of the best clues.
+
+187
+00:17:49,901 --> 00:17:53,240
+Zircon is tough, and it traps uranium,
+
+188
+00:17:53,280 --> 00:17:59,397
+which slowly decays into lead at a
+known rate, acting as a natural clock.
+
+189
+00:18:00,847 --> 00:18:05,300
+In 2023, researchers reported that these
+
+190
+00:18:05,340 --> 00:18:10,977
+crystals formed at least
+4.46 billion years ago.
+
+191
+00:18:12,427 --> 00:18:15,620
+The Moon's crust had already
+begun to harden within
+
+192
+00:18:15,660 --> 00:18:20,984
+the first hundred million years
+or so of the solar system.
+
+193
+00:18:25,474 --> 00:18:31,742
+Beneath the crust lies a thick mantle,
+and at the centre a small, dense core.
+
+194
+00:18:33,192 --> 00:18:35,820
+Seismometers left by Apollo crews,
+
+195
+00:18:35,860 --> 00:18:39,900
+and later measurements of the
+Moon's gravity and rotation,
+
+196
+00:18:39,940 --> 00:18:43,840
+suggest an inner core of solid metal
+
+197
+00:18:43,880 --> 00:18:47,835
+surrounded by a partly molten layer.
+
+198
+00:18:49,285 --> 00:18:54,772
+The whole core is small, only
+about a fifth of the Moon's radius.
+
+199
+00:18:56,222 --> 00:19:01,700
+For a time, early in its history, the
+Moon seems to have had a magnetic field,
+
+200
+00:19:01,740 --> 00:19:06,252
+generated by moving metal deep inside.
+
+201
+00:19:07,702 --> 00:19:12,826
+Traces of that field are still
+recorded in some lunar rocks.
+
+202
+00:19:17,316 --> 00:19:22,600
+In 2012, a pair of NASA
+spacecraft named GRAIL
+
+203
+00:19:22,640 --> 00:19:26,018
+flew one behind the other around the Moon.
+
+204
+00:19:27,468 --> 00:19:32,640
+As they passed over denser or
+lighter regions, the distance between
+
+205
+00:19:32,680 --> 00:19:38,736
+them changed by tiny amounts, which
+they measured with great precision.
+
+206
+00:19:40,186 --> 00:19:46,000
+The result was the most detailed
+map of the Moon's gravity ever made.
+
+207
+00:19:47,450 --> 00:19:53,200
+It showed that the lunar crust is more
+porous and fractured than expected,
+
+208
+00:19:53,240 --> 00:19:56,380
+shattered by billions of years of impacts,
+
+209
+00:19:56,420 --> 00:20:01,087
+and that it is much thinner on
+the side that faces the Earth.
+
+210
+00:20:05,577 --> 00:20:11,614
+In its earliest days, the Moon formed
+much closer to the Earth than it is now.
+
+211
+00:20:13,064 --> 00:20:18,247
+From the young Earth it would have
+looked several times larger in the sky.
+
+212
+00:20:19,697 --> 00:20:25,320
+Since then it has been slowly moving
+away, a few centimetres each year,
+
+213
+00:20:25,360 --> 00:20:29,172
+a story we will return
+to later in our journey.
+
+214
+00:20:30,622 --> 00:20:35,720
+For now, picture the newly
+formed Moon: glowing, cooling,
+
+215
+00:20:35,760 --> 00:20:38,800
+its surface hardening into
+a crust that would soon be
+
+216
+00:20:38,840 --> 00:20:44,494
+battered by countless impacts,
+and then flooded by dark lava.
+
+217
+00:20:48,867 --> 00:20:52,452
+Chapter Three. Highlands and Dark Seas.
+
+218
+00:20:54,802 --> 00:21:00,995
+Seen from orbit, the near side of the
+Moon is a patchwork of two kinds of land.
+
+219
+00:21:02,412 --> 00:21:08,112
+There are the bright, rugged highlands,
+crowded with overlapping craters.
+
+220
+00:21:09,529 --> 00:21:13,467
+And there are the smooth,
+dark plains of the maria,
+
+221
+00:21:13,507 --> 00:21:16,931
+spreading across the face like spilled ink.
+
+222
+00:21:18,348 --> 00:21:23,027
+Together the maria cover about
+a sixth of the Moon's surface,
+
+223
+00:21:23,067 --> 00:21:28,242
+yet almost all of them lie on
+the side that faces the Earth.
+
+224
+00:21:29,659 --> 00:21:33,894
+They are what give the full
+Moon its familiar expression.
+
+225
+00:21:38,299 --> 00:21:42,532
+The names on the Moon's
+face are old and poetic.
+
+226
+00:21:43,950 --> 00:21:47,807
+In 1651, the Jesuit astronomer
+
+227
+00:21:47,847 --> 00:21:52,427
+Giovanni Battista Riccioli published a map,
+
+228
+00:21:52,467 --> 00:21:59,127
+drawn with his colleague Francesco Maria
+Grimaldi, that named the craters after
+
+229
+00:21:59,167 --> 00:22:05,541
+scholars and philosophers and the dark
+plains after weather and states of mind.
+
+230
+00:22:06,959 --> 00:22:10,867
+So we have the Sea of
+Tranquillity, the Sea of Serenity,
+
+231
+00:22:10,907 --> 00:22:16,408
+the Sea of Crises, the Bay of
+Rainbows, and the Ocean of Storms.
+
+232
+00:22:17,826 --> 00:22:21,531
+Many of these names are still in use today.
+
+233
+00:22:25,936 --> 00:22:30,157
+Let us drift across the
+Sea of Tranquillity first.
+
+234
+00:22:31,574 --> 00:22:36,027
+From above, it is a broad, smooth
+plain with a faint bluish tint
+
+235
+00:22:36,067 --> 00:22:42,250
+in enhanced colour images, a
+sign of rock rich in titanium.
+
+236
+00:22:43,667 --> 00:22:48,367
+Its surface is scattered with
+small craters and gentle ridges,
+
+237
+00:22:48,407 --> 00:22:52,766
+but compared with the
+highlands it is quiet and open.
+
+238
+00:22:54,184 --> 00:22:59,498
+It was this smoothness that made it
+attractive for the first crewed landing.
+
+239
+00:23:00,915 --> 00:23:06,867
+Somewhere on its south western edge
+lies a small patch of disturbed soil,
+
+240
+00:23:06,907 --> 00:23:09,624
+the site of Tranquility Base.
+
+241
+00:23:14,029 --> 00:23:16,907
+The rock of the maria is basalt,
+
+242
+00:23:16,947 --> 00:23:22,623
+the same kind of dark volcanic
+rock found in Hawaii and Iceland.
+
+243
+00:23:24,041 --> 00:23:27,327
+Some lunar basalts are full of small holes,
+
+244
+00:23:27,367 --> 00:23:31,126
+left by gas bubbles in the cooling lava.
+
+245
+00:23:32,543 --> 00:23:38,707
+Unlike most volcanic rock on Earth,
+these lavas were extremely fluid,
+
+246
+00:23:38,747 --> 00:23:45,284
+flowing great distances before they set,
+more like warm oil than thick honey.
+
+247
+00:23:46,702 --> 00:23:49,968
+They did not build tall volcanoes.
+
+248
+00:23:51,385 --> 00:23:54,827
+Instead they poured out through
+cracks and spread into wide,
+
+249
+00:23:54,867 --> 00:23:59,945
+level sheets, filling the
+lowest ground they could find.
+
+250
+00:24:04,350 --> 00:24:09,286
+The lowest ground lay inside
+enormous impact basins.
+
+251
+00:24:10,703 --> 00:24:15,107
+Long before the lava came,
+giant collisions had gouged
+
+252
+00:24:15,147 --> 00:24:20,092
+out circular depressions
+hundreds of kilometres across.
+
+253
+00:24:21,509 --> 00:24:28,307
+The Sea of Rains, Mare Imbrium, fills
+one of the largest on the near side,
+
+254
+00:24:28,347 --> 00:24:31,547
+more than a thousand kilometres wide,
+
+255
+00:24:31,587 --> 00:24:35,730
+ringed by mountains that
+are the remains of its rim.
+
+256
+00:24:37,147 --> 00:24:39,698
+The impacts came first.
+
+257
+00:24:41,115 --> 00:24:45,967
+Then, over hundreds of millions of
+years, heat from deep within the Moon
+
+258
+00:24:46,007 --> 00:24:48,567
+melted rock in the mantle,
+
+259
+00:24:48,607 --> 00:24:53,713
+and lava rose to fill the
+basins, flow after flow.
+
+260
+00:24:58,118 --> 00:25:04,447
+On the eastern edge of the near side
+lies the Sea of Crises, a dark oval about
+
+261
+00:25:04,487 --> 00:25:08,147
+550 kilometres across,
+
+262
+00:25:08,187 --> 00:25:12,276
+set apart from the other
+seas like a separate pool.
+
+263
+00:25:13,694 --> 00:25:19,447
+In 1976, the Soviet Luna
+24 spacecraft landed
+
+264
+00:25:19,487 --> 00:25:23,957
+there and returned a core
+of lunar soil to Earth.
+
+265
+00:25:25,374 --> 00:25:30,327
+Nearly half a century later, in 2025,
+
+266
+00:25:30,367 --> 00:25:35,168
+a commercial American lander
+set down on the same plain.
+
+267
+00:25:36,585 --> 00:25:38,667
+Through a small telescope,
+
+268
+00:25:38,707 --> 00:25:43,820
+the Sea of Crises is one of
+the easiest seas to recognise.
+
+269
+00:25:48,225 --> 00:25:51,859
+Why are the seas mostly on the near side?
+
+270
+00:25:53,277 --> 00:25:56,447
+Part of the answer lies in the crust.
+
+271
+00:25:57,864 --> 00:26:03,267
+Gravity measurements show that the
+near side crust is, on average,
+
+272
+00:26:03,307 --> 00:26:09,616
+thinner than the far side crust, so magma
+could reach the surface more easily.
+
+273
+00:26:11,034 --> 00:26:14,487
+The near side also
+contains a region unusually
+
+274
+00:26:14,527 --> 00:26:18,047
+rich in heat producing elements,
+
+275
+00:26:18,087 --> 00:26:22,033
+which may have kept its
+interior warmer for longer.
+
+276
+00:26:23,450 --> 00:26:26,827
+Exactly how this lopsided
+arrangement came about,
+
+277
+00:26:26,867 --> 00:26:33,093
+early in the Moon's history, is
+still an area of active research.
+
+278
+00:26:37,498 --> 00:26:40,834
+The seas hide something beneath them.
+
+279
+00:26:42,251 --> 00:26:48,907
+In 1968, engineers tracking spacecraft
+in orbit around the Moon noticed
+
+280
+00:26:48,947 --> 00:26:54,334
+that the craft sped up slightly
+as they passed over certain maria.
+
+281
+00:26:55,751 --> 00:27:01,807
+Beneath these seas lay concentrations
+of extra mass, nicknamed mascons,
+
+282
+00:27:01,847 --> 00:27:08,330
+from dense lava and from the rebound
+of the crust after the great impacts.
+
+283
+00:27:09,748 --> 00:27:12,067
+Mascons make lunar orbits uneven,
+
+284
+00:27:12,107 --> 00:27:17,354
+and most low orbits around
+the Moon slowly decay.
+
+285
+00:27:18,771 --> 00:27:23,432
+Mission planners still have to
+take them into account today.
+
+286
+00:27:27,838 --> 00:27:32,571
+The largest of the dark plains
+is not called a sea at all.
+
+287
+00:27:33,988 --> 00:27:40,507
+Oceanus Procellarum, the Ocean of
+Storms, sprawls across the western
+
+288
+00:27:40,547 --> 00:27:46,112
+side of the near face for more than
+two and a half thousand kilometres.
+
+289
+00:27:47,529 --> 00:27:51,922
+Its lavas include some of
+the youngest on the Moon.
+
+290
+00:27:53,339 --> 00:27:58,247
+Most mare basalts are three to
+nearly four billion years old,
+
+291
+00:27:58,287 --> 00:28:01,765
+but some flows here appear far younger.
+
+292
+00:28:03,182 --> 00:28:09,187
+In 2020, China's Chang'e five
+mission returned samples from
+
+293
+00:28:09,227 --> 00:28:13,267
+this region that were about
+two billion years old,
+
+294
+00:28:13,307 --> 00:28:19,691
+showing that volcanic activity
+continued later than many had expected.
+
+295
+00:28:24,096 --> 00:28:26,787
+Look closely at the seas
+and you will see long,
+
+296
+00:28:26,827 --> 00:28:32,549
+low ridges winding across
+them, like folds in a blanket.
+
+297
+00:28:33,967 --> 00:28:36,742
+These are wrinkle ridges.
+
+298
+00:28:38,160 --> 00:28:42,467
+As the thick lava layers cooled and
+their weight pressed down on the crust
+
+299
+00:28:42,507 --> 00:28:49,094
+beneath, the surface was squeezed,
+and buckled into gentle rises.
+
+300
+00:28:50,511 --> 00:28:53,998
+Some run for hundreds of kilometres.
+
+301
+00:28:55,415 --> 00:29:00,707
+Under a low Sun they appear as
+delicate lines of light and shadow,
+
+302
+00:29:00,747 --> 00:29:04,873
+one of the subtlest beauties
+of the lunar landscape.
+
+303
+00:29:09,278 --> 00:29:13,331
+Now rise out of the seas
+and into the highlands.
+
+304
+00:29:14,748 --> 00:29:20,127
+Here the ground is older, often
+more than four billion years,
+
+305
+00:29:20,167 --> 00:29:24,965
+and almost every square kilometre
+has been struck many times.
+
+306
+00:29:26,382 --> 00:29:31,347
+Craters overlap craters, their
+rims softened by later impacts,
+
+307
+00:29:31,387 --> 00:29:37,462
+until the surface becomes a rolling
+terrain of hills and hollows.
+
+308
+00:29:38,879 --> 00:29:45,521
+The bright highland rock, rich in
+anorthosite, gives this land its pale colour.
+
+309
+00:29:46,938 --> 00:29:49,167
+The southern part of the near side,
+
+310
+00:29:49,207 --> 00:29:54,872
+around the great crater Tycho,
+is almost entirely highland.
+
+311
+00:29:59,277 --> 00:30:05,037
+In carefully enhanced colour images,
+these differences come alive.
+
+312
+00:30:06,455 --> 00:30:10,567
+The maria appear in
+shades of blue and orange,
+
+313
+00:30:10,607 --> 00:30:15,447
+separating lavas rich in
+titanium from those with less.
+
+314
+00:30:16,864 --> 00:30:20,215
+The highlands glow in paler tones.
+
+315
+00:30:21,632 --> 00:30:27,367
+The colours are exaggerated so that
+the human eye can see the variation,
+
+316
+00:30:27,407 --> 00:30:32,189
+but each tint corresponds to
+real differences in the rock.
+
+317
+00:30:33,606 --> 00:30:39,670
+A map of colour becomes a map of
+chemistry, and through it, a map of time.
+
+318
+00:30:44,075 --> 00:30:48,730
+So the bright and dark faces
+of the Moon tell a sequence.
+
+319
+00:30:50,147 --> 00:30:54,327
+First, a pale crust
+floating on a magma ocean.
+
+320
+00:30:55,744 --> 00:30:59,279
+Then giant impacts carving basins.
+
+321
+00:31:00,696 --> 00:31:06,429
+Then, over a long time, dark
+lava rising quietly to fill them.
+
+322
+00:31:07,847 --> 00:31:11,791
+When you look at the full Moon tonight,
+you are seeing that history from
+
+323
+00:31:11,831 --> 00:31:16,107
+380,000 kilometres away,
+
+324
+00:31:16,147 --> 00:31:20,516
+written in the only two
+colours the Moon really has.
+
+325
+00:31:24,867 --> 00:31:28,563
+Chapter Four. A Landscape of Craters.
+
+326
+00:31:30,913 --> 00:31:34,826
+Everywhere we travel on the
+Moon, there are craters.
+
+327
+00:31:36,252 --> 00:31:41,687
+They range from pits smaller than
+a coin, left by specks of dust,
+
+328
+00:31:41,727 --> 00:31:45,850
+to basins large enough to
+swallow whole countries.
+
+329
+00:31:47,275 --> 00:31:52,567
+For a long time, many people
+thought lunar craters were volcanic,
+
+330
+00:31:52,607 --> 00:31:56,115
+like the craters on top
+of Earth's mountains.
+
+331
+00:31:57,540 --> 00:32:01,187
+During the twentieth century,
+careful study of their shapes,
+
+332
+00:32:01,227 --> 00:32:06,107
+and of the craters left by
+explosions and meteorites on Earth,
+
+333
+00:32:06,147 --> 00:32:11,219
+showed that almost all of
+them were made by impacts.
+
+334
+00:32:15,644 --> 00:32:20,170
+An impact on the Moon is
+not a gentle collision.
+
+335
+00:32:21,595 --> 00:32:26,487
+A rock from space typically arrives
+at many kilometres per second,
+
+336
+00:32:26,527 --> 00:32:30,101
+far faster than a rifle bullet.
+
+337
+00:32:31,526 --> 00:32:37,969
+When it strikes, its energy is released
+almost instantly, like an explosion.
+
+338
+00:32:39,394 --> 00:32:45,267
+A shock wave races into the ground,
+rock is melted and vaporised,
+
+339
+00:32:45,307 --> 00:32:48,873
+and material is thrown outward in a curtain.
+
+340
+00:32:50,298 --> 00:32:53,687
+Because the energy
+spreads in all directions,
+
+341
+00:32:53,727 --> 00:33:00,719
+the result is usually a round crater,
+even when the impactor arrived at a slant.
+
+342
+00:33:05,144 --> 00:33:08,256
+Small craters are simple bowls.
+
+343
+00:33:09,681 --> 00:33:15,227
+A fresh one a few kilometres wide,
+such as Linné in the Sea of Serenity,
+
+344
+00:33:15,267 --> 00:33:22,234
+has smooth walls, a raised rim, and a
+blanket of ejected material around it.
+
+345
+00:33:23,659 --> 00:33:27,707
+Fresh craters are bright,
+because they expose rock that
+
+346
+00:33:27,747 --> 00:33:32,301
+has not yet been darkened
+by long exposure to space.
+
+347
+00:33:33,726 --> 00:33:38,707
+Over time, the solar wind and tiny
+meteorites slowly weather the surface,
+
+348
+00:33:38,747 --> 00:33:41,776
+and the brightness fades.
+
+349
+00:33:43,201 --> 00:33:46,854
+A crisp, bright crater is a young crater.
+
+350
+00:33:51,280 --> 00:33:54,599
+Larger craters behave differently.
+
+351
+00:33:56,024 --> 00:34:00,807
+Above a certain size, the ground
+cannot hold the steep walls,
+
+352
+00:34:00,847 --> 00:34:04,449
+and they collapse inward in great terraces.
+
+353
+00:34:05,874 --> 00:34:12,185
+The centre of the crater rebounds upward,
+forming a cluster of central peaks.
+
+354
+00:34:13,610 --> 00:34:17,107
+Copernicus, 93 kilometres wide in the
+
+355
+00:34:17,147 --> 00:34:21,142
+Ocean of Storms, is a classic example.
+
+356
+00:34:22,568 --> 00:34:25,827
+Its terraced walls step
+down nearly four kilometres
+
+357
+00:34:25,867 --> 00:34:30,350
+to a floor where mountains
+rise from the middle.
+
+358
+00:34:31,775 --> 00:34:38,226
+It is thought to be about 800 million
+years old, young by lunar standards.
+
+359
+00:34:42,652 --> 00:34:46,747
+Near the bottom of the full
+Moon's face lies Tycho,
+
+360
+00:34:46,787 --> 00:34:50,187
+about 85 kilometres wide.
+
+361
+00:34:51,613 --> 00:34:56,727
+Brilliant streaks of light radiate
+from it across much of the near side,
+
+362
+00:34:56,767 --> 00:35:01,151
+some stretching more than 1500 kilometres.
+
+363
+00:35:02,576 --> 00:35:07,653
+These are rays, made of material
+thrown out by the impact.
+
+364
+00:35:09,078 --> 00:35:14,967
+Samples gathered by Apollo
+seventeen, far from Tycho itself,
+
+365
+00:35:15,007 --> 00:35:18,387
+are thought to include
+debris from this impact,
+
+366
+00:35:18,427 --> 00:35:23,928
+suggesting that Tycho formed
+around a hundred million years ago.
+
+367
+00:35:25,353 --> 00:35:29,313
+When it was made, dinosaurs
+still walked on Earth.
+
+368
+00:35:33,738 --> 00:35:38,150
+Not every crater was made
+by something from space.
+
+369
+00:35:39,575 --> 00:35:43,787
+When a large impact throws
+out debris, some of the larger
+
+370
+00:35:43,827 --> 00:35:48,939
+blocks fall back to the surface
+and make craters of their own.
+
+371
+00:35:50,364 --> 00:35:54,127
+These secondary craters often
+appear in chains or clusters,
+
+372
+00:35:54,167 --> 00:35:58,603
+lined up along the direction of the throw.
+
+373
+00:36:00,028 --> 00:36:06,107
+Around big young craters, they can
+scatter across hundreds of kilometres.
+
+374
+00:36:07,532 --> 00:36:11,887
+Telling them apart from craters made
+directly by space rocks matters,
+
+375
+00:36:11,927 --> 00:36:18,089
+because secondaries can make a
+surface look older than it really is.
+
+376
+00:36:22,514 --> 00:36:27,859
+Within Tycho stands a central
+peak about two kilometres high.
+
+377
+00:36:29,284 --> 00:36:34,647
+Images from the Lunar Reconnaissance
+Orbiter, taken when the Sun was low,
+
+378
+00:36:34,687 --> 00:36:38,047
+show its summit in remarkable detail,
+
+379
+00:36:38,087 --> 00:36:44,621
+with a large boulder resting near the
+top, more than a hundred metres across.
+
+380
+00:36:46,046 --> 00:36:48,967
+Around it the ground is fractured and ridged
+
+381
+00:36:49,007 --> 00:36:52,273
+where melted rock flowed and cooled.
+
+382
+00:36:53,698 --> 00:36:57,587
+To stand on that summit would be
+to look out across a crater floor
+
+383
+00:36:57,627 --> 00:37:03,656
+wider than many cities, with the
+walls rising in the distance.
+
+384
+00:37:08,082 --> 00:37:14,209
+The largest impacts produce something
+grander: multi-ringed basins.
+
+385
+00:37:15,634 --> 00:37:22,307
+On the western edge of the Moon, partly
+hidden from Earth, lies Orientale,
+
+386
+00:37:22,347 --> 00:37:29,288
+a bullseye of concentric mountain
+rings about 930 kilometres across.
+
+387
+00:37:30,713 --> 00:37:35,167
+It is one of the youngest and best
+preserved of the great basins,
+
+388
+00:37:35,207 --> 00:37:39,851
+formed perhaps 3.8 billion years ago.
+
+389
+00:37:41,276 --> 00:37:46,327
+GRAIL's gravity measurements traced
+the structure of the crust beneath it,
+
+390
+00:37:46,367 --> 00:37:50,527
+helping to explain how such rings
+form when the ground behaves
+
+391
+00:37:50,567 --> 00:37:55,657
+almost like a fluid in the
+first minutes after impact.
+
+392
+00:38:00,082 --> 00:38:03,667
+In the southern highlands lies Clavius,
+
+393
+00:38:03,707 --> 00:38:10,427
+one of the largest craters on the near
+side, more than 200 kilometres across.
+
+394
+00:38:11,852 --> 00:38:17,667
+Its rim is worn, its floor fairly flat,
+and an arc of smaller craters crosses
+
+395
+00:38:17,707 --> 00:38:21,727
+the floor in a curve of decreasing sizes,
+
+396
+00:38:21,767 --> 00:38:25,379
+a lovely sight in a small telescope.
+
+397
+00:38:26,804 --> 00:38:33,719
+Clavius is old, older than Copernicus
+and Tycho by billions of years.
+
+398
+00:38:35,144 --> 00:38:39,287
+Its gentle, battered outline
+shows how even a giant crater
+
+399
+00:38:39,327 --> 00:38:44,043
+is slowly softened by the
+impacts that come after it.
+
+400
+00:38:48,468 --> 00:38:51,291
+Craters are also clocks.
+
+401
+00:38:52,716 --> 00:38:55,787
+A surface that has existed for a long time
+
+402
+00:38:55,827 --> 00:38:59,820
+has collected more craters than a young one.
+
+403
+00:39:01,245 --> 00:39:05,327
+By counting craters of
+different sizes in an area,
+
+404
+00:39:05,367 --> 00:39:10,902
+scientists can estimate how long
+that surface has been exposed.
+
+405
+00:39:12,327 --> 00:39:16,167
+On the Moon, this method was
+calibrated using the ages
+
+406
+00:39:16,207 --> 00:39:22,287
+of rock samples returned by Apollo
+and the Soviet Luna missions,
+
+407
+00:39:22,327 --> 00:39:26,557
+from places where crater
+counts were also known.
+
+408
+00:39:27,982 --> 00:39:31,827
+That calibration is now used
+to estimate surface ages
+
+409
+00:39:31,867 --> 00:39:38,063
+across the solar system, on
+Mars, Mercury and beyond.
+
+410
+00:39:42,489 --> 00:39:44,870
+Impacts still happen.
+
+411
+00:39:46,295 --> 00:39:50,867
+In 2013, astronomers watching the Moon from
+
+412
+00:39:50,907 --> 00:39:54,777
+Earth saw a bright flash
+in the Sea of Rains.
+
+413
+00:39:56,202 --> 00:39:59,647
+The Lunar Reconnaissance Orbiter
+later found the new crater,
+
+414
+00:39:59,687 --> 00:40:05,183
+about eighteen metres wide,
+where none had been before.
+
+415
+00:40:06,608 --> 00:40:09,967
+By comparing images taken years apart,
+
+416
+00:40:10,007 --> 00:40:14,967
+scientists have now found many fresh
+craters formed during the orbiter's
+
+417
+00:40:15,007 --> 00:40:20,268
+mission, along with faint
+changes in the surrounding soil.
+
+418
+00:40:21,693 --> 00:40:25,085
+The surface we see is not frozen.
+
+419
+00:40:26,510 --> 00:40:30,196
+It is being gently stirred, all the time.
+
+420
+00:40:34,622 --> 00:40:39,547
+That constant rain of impacts,
+large and very small,
+
+421
+00:40:39,587 --> 00:40:45,712
+has ground the surface into a layer of
+loose rock and dust called regolith.
+
+422
+00:40:47,137 --> 00:40:50,508
+In the seas it is typically
+a few metres deep,
+
+423
+00:40:50,548 --> 00:40:53,611
+and in the older highlands deeper.
+
+424
+00:40:55,036 --> 00:41:00,967
+It is made of broken rock, tiny
+beads of glass formed by impacts,
+
+425
+00:41:01,007 --> 00:41:05,027
+and fragments welded
+together by impact melt.
+
+426
+00:41:06,452 --> 00:41:10,760
+Footprints made in it
+decades ago are still there.
+
+427
+00:41:12,185 --> 00:41:14,987
+With no wind and no rain,
+
+428
+00:41:15,027 --> 00:41:20,666
+only the slow patter of micrometeorites
+will eventually erase them.
+
+429
+00:41:25,091 --> 00:41:29,047
+As the lunar morning creeps
+across these crater fields,
+
+430
+00:41:29,087 --> 00:41:35,930
+rims catch the light first, and their
+interiors stay dark for hours, then days.
+
+431
+00:41:37,355 --> 00:41:40,500
+Each crater is an event, preserved.
+
+432
+00:41:41,925 --> 00:41:45,427
+Together they form a record of
+everything that has struck the Moon
+
+433
+00:41:45,467 --> 00:41:50,827
+since its crust hardened, a record
+that Earth, with its oceans,
+
+434
+00:41:50,867 --> 00:41:56,516
+weather, and moving plates, erased
+long ago from its own surface.
+
+435
+00:42:00,867 --> 00:42:05,450
+Chapter Five. Mountains,
+Valleys and Hidden Caves.
+
+436
+00:42:07,800 --> 00:42:11,827
+Along the south eastern edge
+of the Sea of Rains rises
+
+437
+00:42:11,867 --> 00:42:16,467
+the longest mountain range
+on the near side of the Moon,
+
+438
+00:42:16,507 --> 00:42:22,202
+the Montes Apenninus, named
+after the Apennines of Italy.
+
+439
+00:42:23,652 --> 00:42:26,827
+It curves for about 600 kilometres,
+
+440
+00:42:26,867 --> 00:42:32,181
+and some of its peaks stand around
+five kilometres above the plain.
+
+441
+00:42:33,631 --> 00:42:36,307
+Unlike most mountains on Earth,
+
+442
+00:42:36,347 --> 00:42:40,247
+these were not pushed up
+slowly by moving plates.
+
+443
+00:42:41,697 --> 00:42:44,327
+They are the shattered
+rim of the Imbrium basin,
+
+444
+00:42:44,367 --> 00:42:49,960
+raised in a matter of minutes
+by the impact that carved it.
+
+445
+00:42:54,450 --> 00:42:56,727
+Seen from the plains below,
+
+446
+00:42:56,767 --> 00:43:00,953
+the lunar mountains look
+softer than you might expect.
+
+447
+00:43:02,403 --> 00:43:08,280
+There is no ice to carve sharp
+ridges and no rain to cut gullies.
+
+448
+00:43:09,730 --> 00:43:13,847
+Instead, billions of years
+of small impacts have rounded
+
+449
+00:43:13,887 --> 00:43:19,332
+the slopes into smooth domes
+and long, gentle shoulders.
+
+450
+00:43:20,782 --> 00:43:28,188
+Astronauts who drove among them in
+1971 found it hard to judge their size.
+
+451
+00:43:29,638 --> 00:43:32,627
+With no haze in the airless sky,
+
+452
+00:43:32,667 --> 00:43:38,018
+a mountain twenty kilometres away
+looked almost close enough to touch.
+
+453
+00:43:42,508 --> 00:43:45,847
+In the Sea of Clouds runs one
+of the most famous features
+
+454
+00:43:45,887 --> 00:43:52,699
+for amateur astronomers: the
+Straight Wall, or Rupes Recta.
+
+455
+00:43:54,149 --> 00:43:58,187
+It is a fault more than a
+hundred kilometres long,
+
+456
+00:43:58,227 --> 00:44:03,241
+where the ground on one side has
+dropped by a few hundred metres.
+
+457
+00:44:04,691 --> 00:44:10,067
+In the lunar morning, it casts a
+dark line of shadow across the plain,
+
+458
+00:44:10,107 --> 00:44:14,857
+and later in the lunar day it
+shows as a thin bright line.
+
+459
+00:44:16,307 --> 00:44:19,832
+Despite its name, it is not a cliff.
+
+460
+00:44:21,282 --> 00:44:24,010
+Its slope is quite gentle.
+
+461
+00:44:28,500 --> 00:44:34,352
+At the foot of the Apennines runs one
+of the most famous valleys on the Moon.
+
+462
+00:44:35,802 --> 00:44:41,427
+Hadley Rille is a winding channel more
+than a kilometre wide and in places
+
+463
+00:44:41,467 --> 00:44:48,817
+around 300 metres deep, snaking across
+the plain for many tens of kilometres.
+
+464
+00:44:50,267 --> 00:44:53,807
+Its shape, with gentle curves
+and a source near a depression,
+
+465
+00:44:53,847 --> 00:45:00,127
+suggests it was made by flowing
+lava, perhaps as an open channel,
+
+466
+00:45:00,167 --> 00:45:04,335
+or as a lava tube whose
+roof later collapsed.
+
+467
+00:45:05,785 --> 00:45:09,383
+Apollo fifteen landed near its edge.
+
+468
+00:45:13,873 --> 00:45:18,647
+Further west, on a raised block of
+land called the Aristarchus Plateau,
+
+469
+00:45:18,687 --> 00:45:25,160
+lies the largest valley of its kind
+on the Moon, Schröter's Valley.
+
+470
+00:45:26,610 --> 00:45:30,827
+It begins at a wide hollow
+known as the Cobra Head
+
+471
+00:45:30,867 --> 00:45:37,332
+and wanders for about 160
+kilometres, narrowing as it goes.
+
+472
+00:45:38,782 --> 00:45:44,127
+The plateau around it is covered
+in dark volcanic ash, the remains
+
+473
+00:45:44,167 --> 00:45:51,096
+of eruptions that sprayed fine droplets
+of molten rock high above the ground.
+
+474
+00:45:52,546 --> 00:45:56,407
+Beside it lies the brilliant
+crater Aristarchus,
+
+475
+00:45:56,447 --> 00:45:59,933
+one of the brightest spots on the Moon.
+
+476
+00:46:04,423 --> 00:46:10,608
+Aristarchus is about 40 kilometres
+wide and relatively young.
+
+477
+00:46:12,058 --> 00:46:16,867
+Its walls and floor are so bright that
+the crater can be seen with the naked
+
+478
+00:46:16,907 --> 00:46:23,407
+eye even when it lies in earthshine,
+on the unlit part of the Moon.
+
+479
+00:46:24,857 --> 00:46:28,647
+It has long attracted the
+attention of observers,
+
+480
+00:46:28,687 --> 00:46:34,191
+some of whom reported faint glows
+or colour changes in this region.
+
+481
+00:46:35,641 --> 00:46:39,921
+Most of those reports
+have never been confirmed.
+
+482
+00:46:41,371 --> 00:46:45,207
+But the rocks exposed by
+the impact are varied,
+
+483
+00:46:45,247 --> 00:46:49,473
+a natural window into the
+layers beneath the plateau.
+
+484
+00:46:53,963 --> 00:46:58,447
+In a few places, the Moon's
+lavas were thicker and slower,
+
+485
+00:46:58,487 --> 00:47:03,085
+and built low, rounded domes
+rather than flat plains.
+
+486
+00:47:04,535 --> 00:47:07,227
+The Marius Hills, in the Ocean of Storms,
+
+487
+00:47:07,267 --> 00:47:13,047
+form one of the largest fields
+of such domes and cones.
+
+488
+00:47:14,497 --> 00:47:17,367
+Some rise only a few hundred metres,
+
+489
+00:47:17,407 --> 00:47:22,619
+with gentle slopes you could walk
+up without noticing the climb.
+
+490
+00:47:24,069 --> 00:47:28,427
+They are the closest the Moon
+comes to the volcanoes of Earth,
+
+491
+00:47:28,467 --> 00:47:33,784
+small and worn, but still
+recognisably volcanic.
+
+492
+00:47:38,274 --> 00:47:42,267
+In the northern Ocean of
+Storms rises Mons Rümker,
+
+493
+00:47:42,307 --> 00:47:45,887
+a broad volcanic plateau about 70 kilometres
+
+494
+00:47:45,927 --> 00:47:50,369
+across, scattered with low domes.
+
+495
+00:47:51,819 --> 00:47:58,647
+China's Chang'e five lander set down
+not far from it in December 2020,
+
+496
+00:47:58,687 --> 00:48:04,209
+drilled into the ground, and launched
+its samples back toward Earth.
+
+497
+00:48:05,659 --> 00:48:11,387
+Those were the first lunar samples
+returned since the Soviet Luna 24 mission
+
+498
+00:48:11,427 --> 00:48:15,127
+in 1976, and they came from
+
+499
+00:48:15,167 --> 00:48:19,271
+one of the youngest
+volcanic plains on the Moon.
+
+500
+00:48:23,761 --> 00:48:27,647
+In 2009, Japan's Kaguya orbiter
+
+501
+00:48:27,687 --> 00:48:31,807
+found something unexpected
+in the Marius Hills:
+
+502
+00:48:31,847 --> 00:48:36,307
+a dark, round hole, about 65 metres wide,
+
+503
+00:48:36,347 --> 00:48:40,260
+with steep walls dropping into shadow.
+
+504
+00:48:41,710 --> 00:48:46,747
+The Lunar Reconnaissance Orbiter
+later photographed it in detail,
+
+505
+00:48:46,787 --> 00:48:52,858
+along with other pits in the Sea of
+Tranquillity and the Sea of Ingenuity.
+
+506
+00:48:54,308 --> 00:48:58,447
+Some of these pits may be
+skylights, places where the roof
+
+507
+00:48:58,487 --> 00:49:04,866
+of an empty lava tube has fallen in,
+opening a doorway into the dark.
+
+508
+00:49:09,356 --> 00:49:16,167
+In 2024, scientists reanalysed
+old radar data from the Lunar
+
+509
+00:49:16,207 --> 00:49:22,206
+Reconnaissance Orbiter, taken over
+the pit in the Sea of Tranquillity.
+
+510
+00:49:23,656 --> 00:49:28,807
+They found evidence that a cave
+extends beneath one side of the pit,
+
+511
+00:49:28,847 --> 00:49:32,686
+a conduit tens of metres long, at least.
+
+512
+00:49:34,136 --> 00:49:38,447
+Such caves would be sheltered
+from the harsh temperature swings,
+
+513
+00:49:38,487 --> 00:49:43,098
+radiation and small
+meteorites at the surface.
+
+514
+00:49:44,548 --> 00:49:48,687
+Future explorers may one day look
+into them as possible shelters,
+
+515
+00:49:48,727 --> 00:49:55,105
+or as places to study rock
+untouched by space weathering.
+
+516
+00:49:59,595 --> 00:50:03,661
+Not every lunar feature is easy to explain.
+
+517
+00:50:05,111 --> 00:50:08,667
+In the Lake of Happiness, a
+small region on the near side,
+
+518
+00:50:08,707 --> 00:50:13,567
+lies a strange D shaped
+depression called Ina,
+
+519
+00:50:13,607 --> 00:50:16,127
+about three kilometres across,
+
+520
+00:50:16,167 --> 00:50:21,315
+where smooth rounded mounds
+rise from rough, blocky ground.
+
+521
+00:50:22,765 --> 00:50:25,745
+Few craters mark its surface.
+
+522
+00:50:27,195 --> 00:50:32,887
+Some researchers have suggested that
+it, and similar patches elsewhere,
+
+523
+00:50:32,927 --> 00:50:39,735
+could be the result of volcanic activity
+far younger than most mare lavas.
+
+524
+00:50:41,185 --> 00:50:46,797
+Others think the surfaces only look
+young because of how they formed.
+
+525
+00:50:48,247 --> 00:50:50,776
+The debate continues.
+
+526
+00:50:55,266 --> 00:50:57,785
+And then there are the swirls.
+
+527
+00:50:59,235 --> 00:51:04,767
+Reiner Gamma, in the Ocean of Storms,
+is a bright, sinuous pattern painted
+
+528
+00:51:04,807 --> 00:51:11,067
+across the dark plain, with no
+visible height and no obvious source.
+
+529
+00:51:12,517 --> 00:51:16,036
+It sits where the crust is magnetised.
+
+530
+00:51:17,486 --> 00:51:23,147
+Many scientists think the local magnetic
+field shields the surface from part of
+
+531
+00:51:23,187 --> 00:51:30,441
+the solar wind, so the soil there is
+darkened more slowly than its surroundings.
+
+532
+00:51:31,891 --> 00:51:37,066
+Others have suggested dust
+movement or a recent impact.
+
+533
+00:51:38,516 --> 00:51:43,918
+Whatever the cause, it looks less
+like geology than like brushwork.
+
+534
+00:51:48,408 --> 00:51:53,487
+As the sunlight slants across the
+plateau and catches the mountains,
+
+535
+00:51:53,527 --> 00:51:57,778
+the Moon reveals that it is
+not just a cratered ball.
+
+536
+00:51:59,228 --> 00:52:06,107
+It has mountain ranges, valleys carved
+by lava, fields of domes, caves we
+
+537
+00:52:06,147 --> 00:52:11,862
+have only glimpsed, and puzzles that
+still divide the people who study them.
+
+538
+00:52:13,312 --> 00:52:17,967
+And in one of those valleys, beside
+one of those mountain ranges,
+
+539
+00:52:18,007 --> 00:52:21,211
+people would one day park a car.
+
+540
+00:52:25,567 --> 00:52:28,752
+Chapter Six. The First Footsteps.
+
+541
+00:52:31,102 --> 00:52:33,947
+Before people could land on the Moon,
+
+542
+00:52:33,987 --> 00:52:37,725
+machines had to find out
+what the ground was like.
+
+543
+00:52:39,175 --> 00:52:45,127
+In the early 1960s, nobody knew for
+certain whether the surface was firm rock,
+
+544
+00:52:45,167 --> 00:52:51,668
+or a deep layer of fine dust that
+might swallow a landing craft.
+
+545
+00:52:53,118 --> 00:52:57,667
+NASA's Ranger probes were built
+to fly straight into the Moon,
+
+546
+00:52:57,707 --> 00:53:02,321
+sending back pictures
+until the moment of impact.
+
+547
+00:53:03,771 --> 00:53:07,847
+In 1964, Ranger seven succeeded,
+
+548
+00:53:07,887 --> 00:53:12,849
+returning thousands of images,
+each closer than the last.
+
+549
+00:53:17,339 --> 00:53:19,618
+Then came landings.
+
+550
+00:53:21,068 --> 00:53:27,047
+The Soviet Union's Luna nine
+touched down softly in early 1966,
+
+551
+00:53:27,087 --> 00:53:32,321
+and a few months later
+NASA's Surveyor one followed.
+
+552
+00:53:33,771 --> 00:53:38,909
+Surveyor's footpads pressed only
+a few centimetres into the soil.
+
+553
+00:53:40,359 --> 00:53:45,226
+The ground would hold a spacecraft,
+and it would hold a person.
+
+554
+00:53:46,676 --> 00:53:51,927
+Lunar Orbiter spacecraft, meanwhile,
+mapped the Moon from above,
+
+555
+00:53:51,967 --> 00:53:57,027
+photographing possible landing sites
+in detail, so that planners could
+
+556
+00:53:57,067 --> 00:54:02,699
+choose places that were smooth,
+safe, and scientifically interesting.
+
+557
+00:54:07,189 --> 00:54:13,147
+In December 1968, Apollo
+eight carried Frank Borman,
+
+558
+00:54:13,187 --> 00:54:17,427
+Jim Lovell and Bill Anders
+into orbit around the Moon,
+
+559
+00:54:17,467 --> 00:54:21,344
+the first people ever to leave
+the Earth's neighbourhood.
+
+560
+00:54:22,794 --> 00:54:28,247
+On their fourth orbit, as the spacecraft
+came around from the far side,
+
+561
+00:54:28,287 --> 00:54:31,812
+the Earth rose over the lunar horizon.
+
+562
+00:54:33,262 --> 00:54:39,432
+Anders took a photograph of a blue and
+white world above a grey landscape.
+
+563
+00:54:40,882 --> 00:54:43,367
+It became known as Earthrise,
+
+564
+00:54:43,407 --> 00:54:48,303
+and it is still one of the most
+recognised images ever made.
+
+565
+00:54:52,793 --> 00:54:58,007
+Seven months later, on the
+sixteenth of July 1969,
+
+566
+00:54:58,047 --> 00:55:01,850
+Apollo eleven lifted off from Florida.
+
+567
+00:55:03,300 --> 00:55:08,788
+On board were Neil Armstrong,
+Buzz Aldrin and Michael Collins.
+
+568
+00:55:10,238 --> 00:55:13,387
+Four days later, while Collins orbited alone
+
+569
+00:55:13,427 --> 00:55:17,447
+in the command module Columbia,
+
+570
+00:55:17,487 --> 00:55:19,427
+Armstrong and Aldrin descended in the lunar
+
+571
+00:55:19,467 --> 00:55:23,684
+module Eagle toward the Sea of Tranquillity.
+
+572
+00:55:25,134 --> 00:55:30,121
+Near the end, the planned landing area
+turned out to be strewn with boulders,
+
+573
+00:55:30,161 --> 00:55:34,187
+and Armstrong flew on,
+searching for a clear patch,
+
+574
+00:55:34,227 --> 00:55:37,956
+with very little fuel left to spare.
+
+575
+00:55:42,446 --> 00:55:47,281
+On the twentieth of July,
+Eagle settled onto the plain.
+
+576
+00:55:48,731 --> 00:55:54,565
+Hours later, Armstrong climbed down the
+ladder and stepped onto the surface.
+
+577
+00:55:56,015 --> 00:56:00,047
+He and Aldrin spent about
+two and a half hours outside,
+
+578
+00:56:00,087 --> 00:56:06,008
+collecting rock and soil, setting
+up experiments, and planting a flag.
+
+579
+00:56:07,458 --> 00:56:10,687
+Their footprints, pressed
+into the fine grey soil,
+
+580
+00:56:10,727 --> 00:56:15,450
+became one of the defining
+images of the century.
+
+581
+00:56:16,900 --> 00:56:20,247
+Back on Earth, hundreds
+of millions of people had
+
+582
+00:56:20,287 --> 00:56:24,686
+watched the first steps
+on grainy live television.
+
+583
+00:56:29,176 --> 00:56:35,564
+Armstrong and Aldrin brought back
+about 21 kilograms of rock and soil.
+
+584
+00:56:37,014 --> 00:56:40,387
+At the time, no one could be
+completely sure that lunar
+
+585
+00:56:40,427 --> 00:56:44,247
+material was free of harmful microbes,
+
+586
+00:56:44,287 --> 00:56:49,595
+so the crew spent around three weeks
+in quarantine after splashdown.
+
+587
+00:56:51,045 --> 00:56:54,887
+Tests found no sign of
+life in the lunar samples,
+
+588
+00:56:54,927 --> 00:56:59,368
+and the quarantine was dropped
+after the early missions.
+
+589
+00:57:00,818 --> 00:57:03,427
+The rocks themselves were
+rushed to laboratories,
+
+590
+00:57:03,467 --> 00:57:09,907
+where scientists began reading the
+history of the Sea of Tranquillity.
+
+591
+00:57:14,397 --> 00:57:17,178
+They left more than footprints.
+
+592
+00:57:18,628 --> 00:57:23,007
+Among their equipment was a
+seismometer to listen for moonquakes,
+
+593
+00:57:23,047 --> 00:57:28,273
+and a panel of small mirrors
+called a retroreflector.
+
+594
+00:57:29,723 --> 00:57:35,089
+Each mirror sends light straight
+back in the direction it came from.
+
+595
+00:57:36,538 --> 00:57:42,047
+Observatories on Earth still aim lasers
+at that panel and time the return
+
+596
+00:57:42,087 --> 00:57:48,714
+of the light, measuring the distance to
+the Moon with extraordinary precision.
+
+597
+00:57:50,164 --> 00:57:55,161
+More than half a century later,
+the experiment is still running.
+
+598
+00:57:59,651 --> 00:58:06,045
+From orbit, the Lunar Reconnaissance
+Orbiter has photographed Tranquility Base.
+
+599
+00:58:07,495 --> 00:58:10,547
+The descent stage of Eagle is still there,
+
+600
+00:58:10,587 --> 00:58:14,492
+a small bright square casting a long shadow.
+
+601
+00:58:15,942 --> 00:58:21,067
+Faint dark paths in the soil show
+where the two astronauts walked,
+
+602
+00:58:21,107 --> 00:58:25,550
+to the experiments and to
+the rim of a nearby crater.
+
+603
+00:58:27,000 --> 00:58:31,699
+The tracks have barely changed since 1969.
+
+604
+00:58:33,149 --> 00:58:36,747
+In such stillness, a single afternoon's walk
+
+605
+00:58:36,787 --> 00:58:40,390
+becomes a permanent mark on another world.
+
+606
+00:58:44,880 --> 00:58:49,887
+Four months later, Apollo twelve
+landed in the Ocean of Storms,
+
+607
+00:58:49,927 --> 00:58:54,851
+demonstrating something
+difficult: a precise landing.
+
+608
+00:58:56,301 --> 00:59:02,667
+Pete Conrad and Alan Bean set down within
+walking distance of Surveyor three,
+
+609
+00:59:02,707 --> 00:59:08,531
+a robotic lander that had
+been sitting there since 1967.
+
+610
+00:59:09,981 --> 00:59:13,607
+They walked over, examined
+it, and cut off pieces,
+
+611
+00:59:13,647 --> 00:59:17,207
+including its camera, to bring home,
+
+612
+00:59:17,247 --> 00:59:23,445
+so that engineers could study how
+materials changed after years on the Moon.
+
+613
+00:59:27,935 --> 00:59:30,867
+Apollo thirteen, in April 1970,
+
+614
+00:59:30,907 --> 00:59:35,647
+was meant to land in the hills of Fra Mauro.
+
+615
+00:59:37,097 --> 00:59:43,087
+On the way to the Moon, an oxygen
+tank in the service module exploded,
+
+616
+00:59:43,127 --> 00:59:45,580
+and the landing was abandoned.
+
+617
+00:59:47,030 --> 00:59:51,347
+Jim Lovell, Jack Swigert and
+Fred Haise swung around the Moon
+
+618
+00:59:51,387 --> 00:59:56,817
+and returned to Earth, using
+the lunar module as a lifeboat.
+
+619
+00:59:58,267 --> 01:00:04,082
+They saw the far side pass beneath
+them, but never touched the surface.
+
+620
+01:00:05,532 --> 01:00:10,685
+Their safe return was a triumph
+of calm problem solving.
+
+621
+01:00:15,175 --> 01:00:20,194
+That same year, the Soviet Union
+achieved something different.
+
+622
+01:00:21,644 --> 01:00:27,047
+In September 1970, the robotic
+lander Luna sixteen set
+
+623
+01:00:27,087 --> 01:00:31,487
+down in the Sea of Fertility,
+drilled into the ground,
+
+624
+01:00:31,527 --> 01:00:36,279
+and sent a small capsule of
+lunar soil back to Earth.
+
+625
+01:00:37,729 --> 01:00:42,584
+It was the first robotic sample
+return from another world.
+
+626
+01:00:44,034 --> 01:00:48,927
+Two more Luna missions would follow,
+and the Soviets also sent two
+
+627
+01:00:48,967 --> 01:00:53,027
+remote-controlled rovers, the Lunokhods,
+
+628
+01:00:53,067 --> 01:00:57,149
+which drove for kilometres
+across the lunar plains.
+
+629
+01:01:01,639 --> 01:01:05,173
+The next crew went to Fra Mauro instead.
+
+630
+01:01:06,623 --> 01:01:12,407
+In February 1971, Apollo
+fourteen's Alan Shepard and Edgar
+
+631
+01:01:12,447 --> 01:01:17,427
+Mitchell landed in rolling
+highland terrain thought to be
+
+632
+01:01:17,467 --> 01:01:22,561
+covered with material blasted
+out by the Imbrium impact.
+
+633
+01:01:24,011 --> 01:01:29,207
+They pulled a small cart of tools
+up toward the rim of Cone Crater,
+
+634
+01:01:29,247 --> 01:01:34,281
+though the undulating ground made
+it hard to see how close they were.
+
+635
+01:01:35,731 --> 01:01:41,662
+Later analysis showed they had come
+within a few tens of metres of the rim.
+
+636
+01:01:46,152 --> 01:01:50,700
+In just over a year and a
+half, three crews had landed.
+
+637
+01:01:52,150 --> 01:01:56,407
+Each mission had built on the
+last, from proving a landing was
+
+638
+01:01:56,447 --> 01:02:02,623
+possible to landing precisely, and
+then to exploring rougher ground.
+
+639
+01:02:04,073 --> 01:02:07,807
+But the greatest scientific
+journeys were still to come,
+
+640
+01:02:07,847 --> 01:02:11,487
+with longer stays, and
+a vehicle that would let
+
+641
+01:02:11,527 --> 01:02:16,563
+the explorers range for kilometres
+across the lunar surface.
+
+642
+01:02:20,933 --> 01:02:25,328
+Chapter Seven. Valleys
+of the Last Explorers.
+
+643
+01:02:27,678 --> 01:02:33,813
+In late July 1971, Apollo
+fifteen landed on a plain between
+
+644
+01:02:33,853 --> 01:02:39,371
+the Apennine mountains and the
+winding channel of Hadley Rille.
+
+645
+01:02:40,821 --> 01:02:46,953
+Dave Scott and Jim Irwin brought
+something new: the Lunar Roving Vehicle,
+
+646
+01:02:46,993 --> 01:02:52,576
+an electric car that had been folded
+into the side of the lunar module.
+
+647
+01:02:54,026 --> 01:03:00,533
+Over three days on the surface, they
+drove a total of almost 28 kilometres,
+
+648
+01:03:00,573 --> 01:03:04,818
+reaching the foot of the mountains
+and the edge of the rille.
+
+649
+01:03:09,308 --> 01:03:12,253
+The crew had trained for
+months with geologists,
+
+650
+01:03:12,293 --> 01:03:17,537
+learning to read landscapes
+and recognise rocks.
+
+651
+01:03:18,987 --> 01:03:22,013
+On the Moon, they described
+what they saw in careful
+
+652
+01:03:22,053 --> 01:03:27,016
+detail for the scientists
+listening back on Earth.
+
+653
+01:03:28,466 --> 01:03:33,913
+Looking across Hadley Rille, they
+could see layers in the far wall,
+
+654
+01:03:33,953 --> 01:03:38,437
+evidence of separate lava flows
+stacked one above another.
+
+655
+01:03:39,887 --> 01:03:44,133
+On the slopes of the mountains, they
+searched for fragments of the ancient
+
+656
+01:03:44,173 --> 01:03:48,013
+crust, and found the pale anorthosite that
+
+657
+01:03:48,053 --> 01:03:51,447
+would become known as the Genesis Rock.
+
+658
+01:03:55,937 --> 01:03:59,093
+Before leaving, Dave
+Scott performed a simple
+
+659
+01:03:59,133 --> 01:04:02,976
+experiment in front of
+the television camera.
+
+660
+01:04:04,426 --> 01:04:10,073
+He held a geologist's hammer in one
+hand and a falcon feather in the other,
+
+661
+01:04:10,113 --> 01:04:13,142
+and let them go at the same moment.
+
+662
+01:04:14,592 --> 01:04:20,053
+With no air to slow the feather, both
+fell side by side and struck the ground
+
+663
+01:04:20,093 --> 01:04:26,993
+together, just as Galileo had predicted
+for a world without air resistance.
+
+664
+01:04:28,442 --> 01:04:31,253
+Few demonstrations of physics have ever
+
+665
+01:04:31,293 --> 01:04:34,978
+been performed in a more appropriate place.
+
+666
+01:04:39,468 --> 01:04:44,393
+While Scott and Irwin explored the
+surface, Al Worden orbited above
+
+667
+01:04:44,433 --> 01:04:49,773
+in the command module Endeavour,
+using cameras and instruments mounted
+
+668
+01:04:49,813 --> 01:04:55,352
+in a bay on the side of the
+spacecraft to map the Moon from orbit.
+
+669
+01:04:56,802 --> 01:05:02,915
+On the way home, Worden stepped outside,
+far from Earth, to retrieve the film.
+
+670
+01:05:04,365 --> 01:05:08,606
+It was the first spacewalk
+ever made in deep space.
+
+671
+01:05:10,056 --> 01:05:14,253
+Looking back, he could see both
+the Earth and the Moon at once,
+
+672
+01:05:14,293 --> 01:05:17,468
+two whole worlds in a single view.
+
+673
+01:05:21,958 --> 01:05:27,633
+In April 1972, Apollo sixteen
+went to the central highlands,
+
+674
+01:05:27,673 --> 01:05:30,788
+near the crater Descartes.
+
+675
+01:05:32,238 --> 01:05:38,409
+John Young and Charlie Duke were the
+first to explore the highlands in depth.
+
+676
+01:05:39,859 --> 01:05:45,313
+Before the mission, many geologists
+expected to find volcanic rocks there,
+
+677
+01:05:45,353 --> 01:05:49,684
+because of the shape of
+the land seen from orbit.
+
+678
+01:05:51,134 --> 01:05:55,573
+Instead, almost everything
+they picked up was breccia,
+
+679
+01:05:55,613 --> 01:06:00,343
+rock broken apart by impacts
+and welded back together.
+
+680
+01:06:01,793 --> 01:06:07,232
+The highlands had been shaped
+by bombardment, not volcanoes.
+
+681
+01:06:08,682 --> 01:06:13,165
+Expectations had been wrong,
+and that was valuable.
+
+682
+01:06:17,655 --> 01:06:20,313
+At the rim of North Ray crater,
+
+683
+01:06:20,353 --> 01:06:26,252
+the crew drove to a boulder so large
+that they nicknamed it House Rock.
+
+684
+01:06:27,702 --> 01:06:30,648
+Standing beside it, they looked tiny.
+
+685
+01:06:32,098 --> 01:06:37,373
+They hammered off samples from a rock
+that had been thrown out of the crater,
+
+686
+01:06:37,413 --> 01:06:41,921
+a piece of the deeper highlands
+brought up for them to collect.
+
+687
+01:06:43,371 --> 01:06:49,173
+Throughout their journey, the rover's
+camera sent television back to Earth,
+
+688
+01:06:49,213 --> 01:06:54,094
+while the crew described the
+landscape in voices full of delight.
+
+689
+01:06:58,584 --> 01:07:03,659
+The last crewed landing
+came in December 1972.
+
+690
+01:07:05,109 --> 01:07:10,733
+Apollo seventeen descended into a
+narrow valley called Taurus-Littrow,
+
+691
+01:07:10,773 --> 01:07:14,253
+on the eastern edge of the Sea of Serenity,
+
+692
+01:07:14,293 --> 01:07:19,063
+surrounded by steep massifs
+more than two kilometres high.
+
+693
+01:07:20,513 --> 01:07:23,605
+Gene Cernan was the commander.
+
+694
+01:07:25,055 --> 01:07:29,653
+Beside him was Harrison
+Schmitt, a geologist,
+
+695
+01:07:29,693 --> 01:07:35,643
+the only professional scientist to walk
+on the Moon during the Apollo programme.
+
+696
+01:07:40,133 --> 01:07:42,313
+Near a small crater called Shorty,
+
+697
+01:07:42,353 --> 01:07:49,122
+Schmitt noticed something unexpected
+in the grey soil: a patch of orange.
+
+698
+01:07:50,572 --> 01:07:54,375
+Excited, he called it out over the radio.
+
+699
+01:07:55,825 --> 01:08:01,393
+Later analysis showed it to be made
+of tiny beads of volcanic glass,
+
+700
+01:08:01,433 --> 01:08:07,093
+sprayed out in a fire fountain
+eruption billions of years earlier,
+
+701
+01:08:07,133 --> 01:08:12,794
+then buried, and finally exposed
+by the impact that made the crater.
+
+702
+01:08:14,244 --> 01:08:19,146
+It was one of the most memorable
+finds of the entire programme.
+
+703
+01:08:23,636 --> 01:08:28,003
+Apollo seventeen was the
+longest stay on the Moon.
+
+704
+01:08:29,453 --> 01:08:35,413
+Cernan and Schmitt spent just over three
+days on the surface, and about 22 hours
+
+705
+01:08:35,453 --> 01:08:42,236
+outside on three moonwalks, driving more
+than 30 kilometres through the valley.
+
+706
+01:08:43,686 --> 01:08:48,259
+They collected the largest
+haul of samples of any mission.
+
+707
+01:08:49,709 --> 01:08:56,073
+Each evening they returned to the lunar
+module, Challenger, tired and dusty,
+
+708
+01:08:56,113 --> 01:08:58,693
+while the scientists on Earth prepared their
+
+709
+01:08:58,733 --> 01:09:02,160
+questions for the next day's traverse.
+
+710
+01:09:06,650 --> 01:09:09,813
+In the valley lay a great split boulder that
+
+711
+01:09:09,853 --> 01:09:12,919
+had rolled down from the mountain above.
+
+712
+01:09:14,369 --> 01:09:19,733
+Schmitt sampled it and photographed it,
+and the image of a lone figure beside
+
+713
+01:09:19,773 --> 01:09:27,024
+the massive broken rock became one of the
+classic pictures of lunar exploration.
+
+714
+01:09:28,474 --> 01:09:32,553
+Before leaving, Cernan wrote in
+the dust, and said a few words
+
+715
+01:09:32,593 --> 01:09:38,329
+about returning someday, with
+peace and hope for all mankind.
+
+716
+01:09:39,779 --> 01:09:46,318
+On the fourteenth of December
+1972, the ascent stage lifted off.
+
+717
+01:09:50,808 --> 01:09:54,933
+On their way to the Moon, the
+crew of Apollo seventeen had taken
+
+718
+01:09:54,973 --> 01:09:59,953
+another of the most famous photographs
+ever made: the whole Earth,
+
+719
+01:09:59,993 --> 01:10:07,075
+fully lit, with Africa, Arabia and
+the swirling clouds over Antarctica.
+
+720
+01:10:08,525 --> 01:10:11,736
+It is often called the Blue Marble.
+
+721
+01:10:13,186 --> 01:10:19,654
+It came from the last human journey
+beyond Earth orbit for more than 50 years.
+
+722
+01:10:24,144 --> 01:10:29,011
+Across six landings, twelve
+astronauts walked on the Moon.
+
+723
+01:10:30,461 --> 01:10:37,527
+They brought home about 382 kilograms
+of lunar rock, core and soil.
+
+724
+01:10:38,977 --> 01:10:42,793
+Much of it is kept in a clean
+laboratory at NASA's Johnson
+
+725
+01:10:42,833 --> 01:10:47,413
+Space Center in Houston,
+some of it still sealed,
+
+726
+01:10:47,453 --> 01:10:52,160
+set aside for future scientists
+with better instruments.
+
+727
+01:10:53,610 --> 01:10:56,973
+Studies of these samples continue today,
+
+728
+01:10:57,013 --> 01:11:01,079
+and many of the facts in this
+journey were learned from them.
+
+729
+01:11:05,569 --> 01:11:11,537
+Today, the Lunar Reconnaissance
+Orbiter can see all six landing sites.
+
+730
+01:11:12,987 --> 01:11:18,793
+At Taurus-Littrow, the rover tracks
+still wind across the valley floor,
+
+731
+01:11:18,833 --> 01:11:22,913
+ending where the crew parked
+the car for the last time.
+
+732
+01:11:24,363 --> 01:11:28,433
+The descent stages stand where
+they landed, and the experiments,
+
+733
+01:11:28,473 --> 01:11:33,473
+though long silent, still
+sit where they were set down.
+
+734
+01:11:34,923 --> 01:11:41,663
+In the valleys of the last explorers,
+everything waits exactly as it was left.
+
+735
+01:11:46,033 --> 01:11:48,889
+Chapter Eight. The Far Side.
+
+736
+01:11:51,239 --> 01:11:55,124
+Now we travel where no one on Earth can see.
+
+737
+01:11:56,574 --> 01:12:02,679
+The far side of the Moon is the
+hemisphere that always faces away from us.
+
+738
+01:12:04,129 --> 01:12:09,126
+It is sometimes called the
+dark side, but it is not dark.
+
+739
+01:12:10,576 --> 01:12:14,811
+It receives just as much
+sunlight as the near side.
+
+740
+01:12:16,261 --> 01:12:20,859
+When we see a new Moon, the
+far side is in full daylight.
+
+741
+01:12:22,309 --> 01:12:28,453
+It is hidden, not unlit, and for all
+of human history until the space age,
+
+742
+01:12:28,493 --> 01:12:31,531
+its face was a complete mystery.
+
+743
+01:12:36,021 --> 01:12:42,133
+In October 1959, the Soviet
+spacecraft Luna three swung behind
+
+744
+01:12:42,173 --> 01:12:47,228
+the Moon and photographed the
+far side for the first time.
+
+745
+01:12:48,678 --> 01:12:54,253
+The pictures were faint and grainy,
+but they showed something surprising:
+
+746
+01:12:54,293 --> 01:12:59,026
+very few of the dark seas
+that dominate the near side.
+
+747
+01:13:00,476 --> 01:13:03,115
+Later missions confirmed it.
+
+748
+01:13:04,565 --> 01:13:09,313
+The far side is almost entirely
+bright, rugged highland,
+
+749
+01:13:09,353 --> 01:13:15,343
+crowded with craters, with only
+a few small patches of dark lava.
+
+750
+01:13:16,793 --> 01:13:21,195
+The two faces of the Moon
+are strikingly different.
+
+751
+01:13:25,685 --> 01:13:28,953
+The first human eyes to
+see the far side belonged
+
+752
+01:13:28,993 --> 01:13:34,857
+to the crew of Apollo
+eight, in December 1968.
+
+753
+01:13:36,307 --> 01:13:42,113
+Later Apollo crews photographed it from
+orbit, and for long stretches of each
+
+754
+01:13:42,153 --> 01:13:48,436
+orbit they were out of radio contact
+with Earth, alone behind the Moon.
+
+755
+01:13:49,886 --> 01:13:54,353
+Michael Collins, circling alone
+while Armstrong and Aldrin
+
+756
+01:13:54,393 --> 01:13:59,771
+walked on the surface, later
+wrote that he did not feel lonely.
+
+757
+01:14:01,221 --> 01:14:07,117
+He felt aware, he said, and content,
+and something close to exultation.
+
+758
+01:14:11,607 --> 01:14:14,762
+Why are the two sides so different?
+
+759
+01:14:16,212 --> 01:14:20,393
+One major reason seems to be
+the thickness of the crust,
+
+760
+01:14:20,433 --> 01:14:23,353
+which is greater on the far side,
+
+761
+01:14:23,393 --> 01:14:29,490
+so that rising magma had farther to
+travel and rarely reached the surface.
+
+762
+01:14:30,940 --> 01:14:34,716
+How the asymmetry arose is still debated.
+
+763
+01:14:36,166 --> 01:14:42,153
+Ideas include uneven heating of the
+young Moon by the glowing Earth nearby,
+
+764
+01:14:42,193 --> 01:14:48,153
+the effects of the giant South
+Pole–Aitken impact, and perhaps a second,
+
+765
+01:14:48,193 --> 01:14:55,265
+smaller moon that once merged with ours
+and piled extra crust onto one side.
+
+766
+01:14:59,755 --> 01:15:03,993
+On the far side lies the largest
+clearly recognised impact
+
+767
+01:15:04,033 --> 01:15:09,610
+structure on the Moon: the
+South Pole–Aitken basin.
+
+768
+01:15:11,060 --> 01:15:13,833
+It stretches about two and
+a half thousand kilometres,
+
+769
+01:15:13,873 --> 01:15:18,033
+from near the south pole
+toward the crater Aitken,
+
+770
+01:15:18,073 --> 01:15:23,710
+and its floor lies several
+kilometres below its surroundings.
+
+771
+01:15:25,160 --> 01:15:29,813
+On a colour coded map of
+elevation, it appears as a vast,
+
+772
+01:15:29,853 --> 01:15:33,662
+deep bruise across the southern far side.
+
+773
+01:15:35,112 --> 01:15:38,633
+It is among the oldest basins on the Moon,
+
+774
+01:15:38,673 --> 01:15:44,059
+and the impact that formed it may
+have dug deep into the lunar interior.
+
+775
+01:15:48,549 --> 01:15:52,713
+The far side's landscape is crowded
+with names that honour scientists
+
+776
+01:15:52,753 --> 01:15:57,093
+and explorers: Korolev, Hertzsprung,
+
+777
+01:15:57,133 --> 01:16:01,411
+Gagarin, Tsiolkovskiy, Mendeleev.
+
+778
+01:16:02,861 --> 01:16:07,573
+Tsiolkovskiy is one of the few
+far side craters whose floor is
+
+779
+01:16:07,613 --> 01:16:13,980
+flooded with dark lava, a striking
+dark oval among bright hills.
+
+780
+01:16:15,430 --> 01:16:20,253
+And near the centre of the far
+side lies the crater Daedalus,
+
+781
+01:16:20,293 --> 01:16:23,272
+about 90 kilometres wide.
+
+782
+01:16:24,722 --> 01:16:30,113
+Shielded from the radio noise of
+Earth by the entire body of the Moon,
+
+783
+01:16:30,153 --> 01:16:36,048
+places like this have long been
+considered for future radio telescopes.
+
+784
+01:16:40,538 --> 01:16:46,053
+One of the few dark seas on the
+far side is Mare Moscoviense,
+
+785
+01:16:46,093 --> 01:16:52,519
+the Sea of Moscow, named after it was
+seen in the Luna three photographs.
+
+786
+01:16:53,969 --> 01:16:59,033
+It is a small, nearly round patch
+of lava within an older basin,
+
+787
+01:16:59,073 --> 01:17:02,739
+about 300 kilometres across.
+
+788
+01:17:04,189 --> 01:17:08,313
+Surrounded by bright
+highland crust on every side,
+
+789
+01:17:08,353 --> 01:17:11,613
+it looks almost like an island of darkness,
+
+790
+01:17:11,653 --> 01:17:18,743
+a reminder that even on the far side,
+lava sometimes found a way to the surface.
+
+791
+01:17:23,233 --> 01:17:27,793
+For a long time, no spacecraft
+landed on the far side,
+
+792
+01:17:27,833 --> 01:17:32,169
+because a lander there cannot
+speak directly to Earth.
+
+793
+01:17:33,619 --> 01:17:39,833
+In January 2019, China's
+Chang'e four mission solved that
+
+794
+01:17:39,873 --> 01:17:44,473
+problem with a relay satellite
+placed beyond the Moon.
+
+795
+01:17:45,923 --> 01:17:49,073
+Chang'e four set down in
+the crater Von Kármán,
+
+796
+01:17:49,113 --> 01:17:52,633
+inside the South Pole–Aitken basin,
+
+797
+01:17:52,673 --> 01:17:57,031
+and released a small rover, Yutu two.
+
+798
+01:17:58,481 --> 01:18:03,133
+It was the first soft landing
+ever made on the far side.
+
+799
+01:18:07,623 --> 01:18:10,753
+Chang'e four carried several experiments,
+
+800
+01:18:10,793 --> 01:18:16,445
+including a small sealed container
+with seeds and other living things.
+
+801
+01:18:17,895 --> 01:18:24,237
+Inside it, cotton seeds sprouted, the
+first plants to germinate on the Moon.
+
+802
+01:18:25,687 --> 01:18:28,653
+The experiment ended after a short time as
+
+803
+01:18:28,693 --> 01:18:32,976
+the lunar night set in
+and the temperature fell.
+
+804
+01:18:34,426 --> 01:18:39,239
+The small rover, Yutu two,
+continued to work for years,
+
+805
+01:18:39,279 --> 01:18:43,453
+travelling slowly across the
+crater floor and studying
+
+806
+01:18:43,493 --> 01:18:48,572
+the layers of soil and rock
+beneath its wheels with radar.
+
+807
+01:18:53,062 --> 01:18:56,273
+Then, in June 2024,
+
+808
+01:18:56,313 --> 01:19:00,773
+China's Chang'e six landed
+in the Apollo crater,
+
+809
+01:19:00,813 --> 01:19:03,882
+also within the great southern basin.
+
+810
+01:19:05,332 --> 01:19:11,473
+It gathered nearly two kilograms of soil
+and rock and returned them to Earth,
+
+811
+01:19:11,513 --> 01:19:15,824
+the first samples ever brought
+back from the far side.
+
+812
+01:19:17,274 --> 01:19:23,593
+Early studies of those samples found
+volcanic rock about 2.8 billion years old,
+
+813
+01:19:23,633 --> 01:19:28,613
+and older fragments too,
+showing that the far side,
+
+814
+01:19:28,653 --> 01:19:34,649
+though thinly covered in lava,
+also had a long volcanic history.
+
+815
+01:19:39,139 --> 01:19:44,413
+In April 2026, people saw the far side again
+
+816
+01:19:44,453 --> 01:19:48,158
+for the first time in
+more than half a century.
+
+817
+01:19:49,608 --> 01:19:56,120
+The four astronauts of Artemis two,
+Reid Wiseman, Victor Glover, Christina
+
+818
+01:19:56,160 --> 01:20:02,354
+Koch and Jeremy Hansen, swung around
+the Moon in their Orion spacecraft.
+
+819
+01:20:03,804 --> 01:20:08,893
+They looked down on regions that
+no human eye had seen directly,
+
+820
+01:20:08,933 --> 01:20:11,813
+including parts of the Hertzsprung basin,
+
+821
+01:20:11,853 --> 01:20:16,800
+and photographed the Earth
+setting behind the lunar horizon.
+
+822
+01:20:21,290 --> 01:20:27,033
+During the flyby, the Sun passed behind
+the Moon from the crew's point of view,
+
+823
+01:20:27,073 --> 01:20:30,893
+and they watched a solar
+eclipse from beyond the Moon,
+
+824
+01:20:30,933 --> 01:20:36,796
+the faint glow of the Sun's outer
+atmosphere surrounding a black disc.
+
+825
+01:20:38,246 --> 01:20:43,193
+Their photographs, taken through the
+spacecraft's windows, joined the long
+
+826
+01:20:43,233 --> 01:20:49,233
+line of images that began with Luna
+three and Apollo eight: pictures
+
+827
+01:20:49,273 --> 01:20:55,193
+of a hidden hemisphere, made by travellers
+who went around the corner to look.
+
+828
+01:20:59,683 --> 01:21:03,313
+So the far side keeps its quiet difference.
+
+829
+01:21:04,763 --> 01:21:10,473
+It is a land of high, battered
+crust, ancient basins and few seas,
+
+830
+01:21:10,513 --> 01:21:14,349
+turned forever away from
+the planet it circles.
+
+831
+01:21:15,799 --> 01:21:19,513
+If you could stand there, near
+the middle of the far side,
+
+832
+01:21:19,553 --> 01:21:22,310
+you would never see the Earth at all.
+
+833
+01:21:23,760 --> 01:21:29,763
+Only stars, the Sun, and the slow
+procession of lunar days and nights.
+
+834
+01:21:34,133 --> 01:21:37,215
+Chapter Nine. The Shadowed Poles.
+
+835
+01:21:39,565 --> 01:21:43,457
+Now we travel south, to
+the bottom of the Moon.
+
+836
+01:21:44,907 --> 01:21:47,416
+Here the light changes.
+
+837
+01:21:48,866 --> 01:21:54,013
+The Moon's spin axis is tilted
+only about one and a half degrees,
+
+838
+01:21:54,053 --> 01:21:59,070
+so near the poles the Sun
+never climbs high in the sky.
+
+839
+01:22:00,520 --> 01:22:06,819
+It skims along the horizon, circling
+slowly over the course of a lunar day.
+
+840
+01:22:08,269 --> 01:22:11,213
+Long shadows stretch across
+the ground for kilometres,
+
+841
+01:22:11,253 --> 01:22:16,957
+and they move, but in some
+places they never lift at all.
+
+842
+01:22:21,447 --> 01:22:25,413
+On the floors of certain
+deep craters near the poles,
+
+843
+01:22:25,453 --> 01:22:28,453
+sunlight never reaches the ground.
+
+844
+01:22:29,903 --> 01:22:33,681
+These are called permanently
+shadowed regions.
+
+845
+01:22:35,131 --> 01:22:39,093
+Their rims may catch the light,
+and in a few cases a nearby
+
+846
+01:22:39,133 --> 01:22:43,593
+peak is lit for most of the
+year, but the floors have stayed
+
+847
+01:22:43,633 --> 01:22:49,594
+in darkness for a very long
+time, perhaps billions of years.
+
+848
+01:22:51,044 --> 01:22:55,153
+NASA's Diviner instrument on
+the Lunar Reconnaissance Orbiter
+
+849
+01:22:55,193 --> 01:22:58,873
+has measured temperatures
+in some of them below minus
+
+850
+01:22:58,913 --> 01:23:02,473
+240 degrees Celsius,
+
+851
+01:23:02,513 --> 01:23:06,763
+among the coldest places
+known in the solar system.
+
+852
+01:23:11,253 --> 01:23:15,333
+At the south pole itself
+lies Shackleton crater,
+
+853
+01:23:15,373 --> 01:23:21,211
+about 21 kilometres across and
+more than four kilometres deep.
+
+854
+01:23:22,661 --> 01:23:26,512
+Its rim sits almost exactly on the pole.
+
+855
+01:23:27,962 --> 01:23:34,625
+From the rim, the Sun would appear to
+roll around the horizon, never rising far.
+
+856
+01:23:36,075 --> 01:23:39,272
+Its floor is in permanent shadow.
+
+857
+01:23:40,722 --> 01:23:46,533
+In such a place, molecules that wander
+in, such as water, may freeze onto
+
+858
+01:23:46,573 --> 01:23:52,467
+the ground and stay there, because
+nothing ever warms them enough to escape.
+
+859
+01:23:56,957 --> 01:24:03,371
+The idea that ice might be hiding
+in these cold traps is decades old.
+
+860
+01:24:04,821 --> 01:24:10,335
+In October 2009, NASA tested it directly.
+
+861
+01:24:11,785 --> 01:24:15,533
+The upper stage of the rocket that
+had launched the Lunar Reconnaissance
+
+862
+01:24:15,573 --> 01:24:22,494
+Orbiter was sent crashing into
+Cabeus crater, near the south pole.
+
+863
+01:24:23,944 --> 01:24:29,653
+A small spacecraft called LCROSS
+followed it through the plume of debris,
+
+864
+01:24:29,693 --> 01:24:34,926
+measuring what was thrown up,
+before striking the surface itself.
+
+865
+01:24:36,376 --> 01:24:40,873
+The instruments detected water,
+mixed with other frozen compounds,
+
+866
+01:24:40,913 --> 01:24:44,972
+in the dust thrown up from the shadows.
+
+867
+01:24:49,462 --> 01:24:52,832
+Other measurements have
+built up the picture.
+
+868
+01:24:54,282 --> 01:25:00,193
+Instruments in orbit have found
+hydrogen concentrated near both poles,
+
+869
+01:25:00,233 --> 01:25:05,753
+and a NASA instrument aboard
+India's Chandrayaan one orbiter
+
+870
+01:25:05,793 --> 01:25:10,992
+detected the signature of water
+and hydroxyl on the surface.
+
+871
+01:25:12,442 --> 01:25:18,913
+In 2018, scientists using its
+data reported direct evidence
+
+872
+01:25:18,953 --> 01:25:24,502
+of exposed water ice in some
+permanently shadowed areas.
+
+873
+01:25:25,952 --> 01:25:29,773
+Even in sunlight, there is a trace of water:
+
+874
+01:25:29,813 --> 01:25:33,633
+in 2020, an airborne observatory
+
+875
+01:25:33,673 --> 01:25:40,366
+called SOFIA detected water molecules
+in the sunlit crater Clavius.
+
+876
+01:25:44,856 --> 01:25:48,190
+Where could the polar water have come from?
+
+877
+01:25:49,640 --> 01:25:52,696
+Several sources are possible.
+
+878
+01:25:54,146 --> 01:25:58,553
+Comets and water-rich asteroids that
+struck the Moon would have released
+
+879
+01:25:58,593 --> 01:26:04,277
+water vapour, some of which could
+have drifted into the cold traps.
+
+880
+01:26:05,727 --> 01:26:09,893
+The solar wind, a stream
+of particles from the Sun,
+
+881
+01:26:09,933 --> 01:26:16,652
+delivers hydrogen to the surface, which
+may combine with oxygen in the soil.
+
+882
+01:26:18,102 --> 01:26:24,169
+And ancient volcanic eruptions may
+have released water from the interior.
+
+883
+01:26:25,619 --> 01:26:30,485
+Studying the ice could reveal which
+of these sources mattered most.
+
+884
+01:26:34,975 --> 01:26:38,436
+How much ice is there, and in what form?
+
+885
+01:26:39,886 --> 01:26:44,398
+Is it spread thinly through
+the soil, or packed in layers?
+
+886
+01:26:45,848 --> 01:26:48,953
+Those questions are still open.
+
+887
+01:26:50,403 --> 01:26:56,193
+Since 2023, a NASA camera called ShadowCam,
+
+888
+01:26:56,233 --> 01:26:59,633
+aboard South Korea's Danuri orbiter,
+
+889
+01:26:59,673 --> 01:27:04,613
+has been photographing the insides
+of permanently shadowed craters,
+
+890
+01:27:04,653 --> 01:27:09,900
+using faint light reflected
+from nearby sunlit slopes.
+
+891
+01:27:11,350 --> 01:27:15,593
+Its images reveal boulders,
+small craters and slopes
+
+892
+01:27:15,633 --> 01:27:20,691
+inside places that had never
+been seen clearly before.
+
+893
+01:27:25,181 --> 01:27:31,673
+In August 2023, India's
+Chandrayaan three mission landed at
+
+894
+01:27:31,713 --> 01:27:36,673
+a high southern latitude,
+about 70 degrees south,
+
+895
+01:27:36,713 --> 01:27:41,610
+further toward the pole than any
+spacecraft had touched down before.
+
+896
+01:27:43,060 --> 01:27:49,673
+Its lander, Vikram, and its small rover,
+Pragyan, worked through one lunar day,
+
+897
+01:27:49,713 --> 01:27:53,846
+measuring the temperature of
+the soil and the elements in it.
+
+898
+01:27:55,296 --> 01:28:00,693
+The Lunar Reconnaissance Orbiter later
+photographed the lander from above,
+
+899
+01:28:00,733 --> 01:28:05,756
+a bright speck surrounded
+by a halo of disturbed soil.
+
+900
+01:28:10,246 --> 01:28:13,033
+The south polar region has become one
+
+901
+01:28:13,073 --> 01:28:16,579
+of the most sought after places on the Moon.
+
+902
+01:28:18,029 --> 01:28:23,353
+Some ridges and crater rims there
+receive sunlight for much of the year,
+
+903
+01:28:23,393 --> 01:28:28,185
+useful for solar power and
+for gentler temperatures.
+
+904
+01:28:29,635 --> 01:28:34,993
+Nearby shadows may hold ice,
+which could one day supply water,
+
+905
+01:28:35,033 --> 01:28:38,572
+oxygen, and even rocket propellant.
+
+906
+01:28:40,022 --> 01:28:46,233
+NASA has identified candidate landing
+regions near the south pole for future
+
+907
+01:28:46,273 --> 01:28:52,792
+Artemis missions, and several robotic
+landers have aimed for the region.
+
+908
+01:28:57,282 --> 01:29:03,413
+In February 2024, the
+commercial lander Odysseus,
+
+909
+01:29:03,453 --> 01:29:09,213
+built by Intuitive Machines, touched
+down near the crater Malapert A,
+
+910
+01:29:09,253 --> 01:29:13,614
+about 300 kilometres from the south pole.
+
+911
+01:29:15,064 --> 01:29:18,373
+It was the first American
+spacecraft to land softly
+
+912
+01:29:18,413 --> 01:29:22,674
+on the Moon since 1972.
+
+913
+01:29:24,124 --> 01:29:28,813
+Odysseus came down too fast
+and tipped onto its side,
+
+914
+01:29:28,853 --> 01:29:33,813
+but it continued to work for several
+days, returning data and images
+
+915
+01:29:33,853 --> 01:29:38,485
+from one of the most southerly
+landing sites yet reached.
+
+916
+01:29:42,975 --> 01:29:48,120
+At the north pole, the scene is
+similar, though less often visited.
+
+917
+01:29:49,570 --> 01:29:54,373
+The crater Peary lies near the
+pole, its rim catching long rays
+
+918
+01:29:54,413 --> 01:29:59,459
+of sunlight while the floors
+of smaller craters stay dark.
+
+919
+01:30:00,909 --> 01:30:05,173
+Both poles are places of
+perpetual dawn and dusk,
+
+920
+01:30:05,213 --> 01:30:11,129
+where the ground is either lit at
+a grazing angle or not lit at all.
+
+921
+01:30:12,579 --> 01:30:18,225
+Our idea of day and night, sunrise
+and sunset, barely applies.
+
+922
+01:30:22,715 --> 01:30:27,559
+The pattern of polar
+hydrogen also holds a puzzle.
+
+923
+01:30:29,009 --> 01:30:32,973
+In 2016, researchers reported
+
+924
+01:30:33,013 --> 01:30:36,273
+that concentrations of hydrogen near
+
+925
+01:30:36,313 --> 01:30:41,771
+both poles appear offset from
+the poles in matching directions.
+
+926
+01:30:43,221 --> 01:30:48,593
+One explanation is that the Moon's spin
+axis has shifted slightly over billions
+
+927
+01:30:48,633 --> 01:30:52,453
+of years, as changes deep inside
+
+928
+01:30:52,493 --> 01:30:56,353
+altered how its mass was distributed.
+
+929
+01:30:57,803 --> 01:31:02,713
+If so, the ice may preserve a record
+of where the poles used to be,
+
+930
+01:31:02,753 --> 01:31:06,438
+a map of the Moon's own slow wobble.
+
+931
+01:31:10,928 --> 01:31:14,193
+Standing on a crater
+rim near the south pole,
+
+932
+01:31:14,233 --> 01:31:20,533
+you would see the Sun low on the horizon,
+a blinding point in a black sky,
+
+933
+01:31:20,573 --> 01:31:24,840
+and before you, a basin
+of absolute darkness.
+
+934
+01:31:26,290 --> 01:31:32,393
+Inside it, at a few dozen degrees above
+absolute zero, the record of water
+
+935
+01:31:32,433 --> 01:31:38,654
+and other volatile substances may
+have been building quietly for ages.
+
+936
+01:31:40,104 --> 01:31:43,219
+Some of that ice may be very old.
+
+937
+01:31:44,669 --> 01:31:49,553
+It may hold traces of the comets
+and asteroids that carried it,
+
+938
+01:31:49,593 --> 01:31:54,036
+or of gases that leaked from
+the Moon's own interior.
+
+939
+01:31:55,486 --> 01:32:00,614
+To read it, someone, or something,
+will have to go into the dark.
+
+940
+01:32:04,967 --> 01:32:08,602
+Chapter Ten. A Day and a Night on the Moon.
+
+941
+01:32:10,952 --> 01:32:16,558
+Imagine standing on a plain near
+the Moon's equator just before dawn.
+
+942
+01:32:18,008 --> 01:32:21,507
+The sky is black, and
+the stars do not twinkle,
+
+943
+01:32:21,547 --> 01:32:25,591
+because there is no air
+to disturb their light.
+
+944
+01:32:27,041 --> 01:32:31,791
+Then, at the horizon, a hard
+point of sunlight appears.
+
+945
+01:32:33,241 --> 01:32:38,696
+There is no colour in the sky,
+no slow brightening, no birdsong.
+
+946
+01:32:40,146 --> 01:32:44,467
+The Sun simply clears the edge of
+the world, and the ground in front
+
+947
+01:32:44,507 --> 01:32:50,958
+of you is suddenly lit, while every
+pebble throws a long, sharp shadow.
+
+948
+01:32:55,448 --> 01:32:58,423
+That morning lasts a long time.
+
+949
+01:32:59,873 --> 01:33:03,267
+Because the Moon turns once for every orbit,
+
+950
+01:33:03,307 --> 01:33:09,383
+one full cycle of day and night
+takes about 29 and a half Earth days.
+
+951
+01:33:10,833 --> 01:33:16,127
+The Sun rises, crawls slowly
+up the sky for about a week,
+
+952
+01:33:16,167 --> 01:33:20,235
+reaches its highest point,
+and takes another week to set.
+
+953
+01:33:21,685 --> 01:33:24,902
+Then comes a night of about two weeks.
+
+954
+01:33:26,352 --> 01:33:29,927
+The line between day and
+night, the terminator,
+
+955
+01:33:29,967 --> 01:33:34,187
+sweeps across the lunar surface
+at about fifteen kilometres per
+
+956
+01:33:34,227 --> 01:33:40,274
+hour at the equator, roughly the
+pace of a gentle bicycle ride.
+
+957
+01:33:44,764 --> 01:33:51,487
+Without air or oceans to spread the heat
+around, temperatures swing to extremes.
+
+958
+01:33:52,937 --> 01:33:57,407
+Measurements by the Diviner instrument
+show that the equator can reach about
+
+959
+01:33:57,447 --> 01:34:01,027
+120 degrees Celsius in the middle
+
+960
+01:34:01,067 --> 01:34:05,304
+of the lunar day, hotter than boiling water.
+
+961
+01:34:06,754 --> 01:34:13,726
+During the long night, the same ground
+falls to around minus 130 degrees.
+
+962
+01:34:15,176 --> 01:34:18,667
+The loose soil is an excellent insulator,
+
+963
+01:34:18,707 --> 01:34:24,286
+so just below the surface, the
+temperature barely changes at all.
+
+964
+01:34:28,776 --> 01:34:32,762
+The sky above remains black even at noon.
+
+965
+01:34:34,212 --> 01:34:39,170
+On Earth, air scatters sunlight
+and fills the sky with blue.
+
+966
+01:34:40,620 --> 01:34:46,724
+On the Moon, the Sun shines like a
+searing white disc set against darkness.
+
+967
+01:34:48,174 --> 01:34:54,347
+Astronauts' photographs show few stars
+in the sky, not because the stars were
+
+968
+01:34:54,387 --> 01:34:59,963
+missing, but because their cameras
+were set for the brightly lit ground.
+
+969
+01:35:01,413 --> 01:35:06,586
+To see stars, you would have to shade
+your eyes from the glare and wait.
+
+970
+01:35:11,076 --> 01:35:14,728
+The Moon is not entirely without gas.
+
+971
+01:35:16,178 --> 01:35:18,867
+Around it hangs an exosphere,
+
+972
+01:35:18,907 --> 01:35:23,796
+so thin that its atoms almost
+never collide with one another.
+
+973
+01:35:25,246 --> 01:35:31,627
+Helium, argon, sodium and other atoms are
+released from the surface by sunlight,
+
+974
+01:35:31,667 --> 01:35:35,038
+the solar wind and small impacts.
+
+975
+01:35:36,488 --> 01:35:41,095
+Between 2013 and 2014,
+
+976
+01:35:41,135 --> 01:35:44,587
+NASA's LADEE spacecraft orbited low over
+
+977
+01:35:44,627 --> 01:35:50,487
+the Moon to study this tenuous envelope
+and the dust above the surface.
+
+978
+01:35:54,977 --> 01:35:58,617
+The lunar surface also collects the Sun.
+
+979
+01:36:00,067 --> 01:36:03,787
+Particles from the solar
+wind strike the bare ground
+
+980
+01:36:03,827 --> 01:36:08,462
+and lodge in the outermost
+layers of the soil grains.
+
+981
+01:36:09,912 --> 01:36:15,667
+Apollo eleven carried a simple experiment
+to catch them: a sheet of aluminium
+
+982
+01:36:15,707 --> 01:36:22,646
+foil, hung on a pole and facing the
+Sun, then rolled up and brought home.
+
+983
+01:36:24,096 --> 01:36:28,179
+Swiss scientists measured
+the gases trapped in it.
+
+984
+01:36:29,629 --> 01:36:32,927
+Later crews repeated the experiment,
+
+985
+01:36:32,967 --> 01:36:38,171
+and lunar soil itself turned out to
+be an archive of the Sun's history.
+
+986
+01:36:42,661 --> 01:36:46,331
+Lunar dust is unlike dust on Earth.
+
+987
+01:36:47,781 --> 01:36:51,527
+With no wind or water
+to round off the grains,
+
+988
+01:36:51,567 --> 01:36:57,931
+they remain sharp and jagged, many
+fragments of glass and broken rock.
+
+989
+01:36:59,381 --> 01:37:05,207
+They clung to everything the Apollo
+crews touched, scratched visors,
+
+990
+01:37:05,247 --> 01:37:09,067
+clogged equipment, and
+drifted into the lunar module,
+
+991
+01:37:09,107 --> 01:37:13,576
+where astronauts said it smelled
+a little like spent gunpowder.
+
+992
+01:37:15,026 --> 01:37:18,527
+Handling this dust is one
+of the practical challenges
+
+993
+01:37:18,567 --> 01:37:22,851
+for anyone planning to
+stay longer on the Moon.
+
+994
+01:37:27,341 --> 01:37:33,007
+Without a thick atmosphere or a
+global magnetic field, the surface is
+
+995
+01:37:33,047 --> 01:37:39,453
+exposed to radiation from the Sun
+and from distant cosmic sources.
+
+996
+01:37:40,903 --> 01:37:46,627
+In 2019, an instrument on the
+Chang'e four lander measured
+
+997
+01:37:46,667 --> 01:37:50,927
+the dose on the far side, and
+found it to be roughly two
+
+998
+01:37:50,967 --> 01:37:56,393
+to three times the dose inside
+the International Space Station.
+
+999
+01:37:57,843 --> 01:38:02,987
+For future explorers, longer
+stays will mean thicker shelters,
+
+1000
+01:38:03,027 --> 01:38:06,648
+perhaps built under the lunar soil itself.
+
+1001
+01:38:11,138 --> 01:38:14,776
+The Moon is also not completely still.
+
+1002
+01:38:16,226 --> 01:38:20,667
+Seismometers left by Apollo
+crews recorded moonquakes
+
+1003
+01:38:20,707 --> 01:38:25,970
+from 1969 until 1977.
+
+1004
+01:38:27,420 --> 01:38:31,147
+Most were weak and came
+from deep inside the Moon,
+
+1005
+01:38:31,187 --> 01:38:35,379
+often in step with the
+tides raised by the Earth.
+
+1006
+01:38:36,829 --> 01:38:40,187
+Others came from meteorite impacts or from
+
+1007
+01:38:40,227 --> 01:38:43,636
+the daily heating and cooling of the crust.
+
+1008
+01:38:45,086 --> 01:38:49,227
+A few were shallow and
+stronger, and because the dry,
+
+1009
+01:38:49,267 --> 01:38:55,024
+cold Moon rings almost like a bell,
+some lasted for many minutes.
+
+1010
+01:38:59,514 --> 01:39:04,961
+Some of those quakes may be linked
+to a slow change in the Moon itself.
+
+1011
+01:39:06,411 --> 01:39:11,807
+As the interior has cooled over billions
+of years, the Moon has contracted,
+
+1012
+01:39:11,847 --> 01:39:16,727
+its diameter shrinking by
+about 50 metres over the last
+
+1013
+01:39:16,767 --> 01:39:21,858
+several hundred million years,
+according to one estimate.
+
+1014
+01:39:23,308 --> 01:39:28,937
+Like the skin of a drying grape, the crust
+has wrinkled into small cliffs called
+
+1015
+01:39:28,977 --> 01:39:35,760
+lobate scarps, found by the Lunar
+Reconnaissance Orbiter all over the Moon.
+
+1016
+01:39:37,210 --> 01:39:41,557
+Some appear very young, and
+some may still be active.
+
+1017
+01:39:46,047 --> 01:39:50,919
+Few spacecraft have watched a
+lunar sunset from the surface.
+
+1018
+01:39:52,369 --> 01:39:56,707
+In March 2025, the commercial lander
+
+1019
+01:39:56,747 --> 01:40:01,007
+Blue Ghost, built by Firefly Aerospace,
+
+1020
+01:40:01,047 --> 01:40:06,559
+touched down in the Sea of Crises and
+operated through a full lunar day.
+
+1021
+01:40:08,009 --> 01:40:12,847
+As its day ended, it photographed
+the Sun sinking toward the horizon,
+
+1022
+01:40:12,887 --> 01:40:17,753
+and kept working for a few
+hours into the lunar night.
+
+1023
+01:40:19,203 --> 01:40:23,327
+Blue Ghost also watched
+the Earth eclipse the Sun,
+
+1024
+01:40:23,367 --> 01:40:28,947
+a lunar view of what we on Earth
+saw as a total eclipse of the Moon.
+
+1025
+01:40:33,437 --> 01:40:36,216
+Then the lunar night begins.
+
+1026
+01:40:37,666 --> 01:40:42,328
+For two weeks, the ground
+slowly loses its heat to space.
+
+1027
+01:40:43,778 --> 01:40:48,527
+If you stood on the near side, the
+Earth would hang in the black sky,
+
+1028
+01:40:48,567 --> 01:40:51,427
+moving very little from night to night,
+
+1029
+01:40:51,467 --> 01:40:55,854
+going through its own phases
+opposite to the Moon's.
+
+1030
+01:40:57,304 --> 01:41:00,907
+At midnight on the Moon,
+the Earth would be full,
+
+1031
+01:41:00,947 --> 01:41:05,327
+nearly four times wider than
+the full Moon appears to us,
+
+1032
+01:41:05,367 --> 01:41:10,397
+and its blue light would fall
+softly across the grey plains.
+
+1033
+01:41:14,887 --> 01:41:19,047
+In that earthlight, the craters
+and boulders would show faintly,
+
+1034
+01:41:19,087 --> 01:41:21,843
+the shadows soft and pale.
+
+1035
+01:41:23,293 --> 01:41:27,487
+Nothing would move, apart from
+the slow turning of the stars
+
+1036
+01:41:27,527 --> 01:41:32,570
+and the clouds sliding across
+the face of the Earth above.
+
+1037
+01:41:34,020 --> 01:41:37,564
+This is the night we are travelling through.
+
+1038
+01:41:39,014 --> 01:41:45,115
+Long, cold, and very quiet, waiting
+for the next sunrise, two weeks away.
+
+1039
+01:41:49,467 --> 01:41:53,154
+Chapter Eleven. Earth and Moon Together.
+
+1040
+01:41:55,504 --> 01:41:59,786
+From far away, the Earth and
+the Moon look like a pair.
+
+1041
+01:42:01,236 --> 01:42:04,587
+Seen from the spacecraft
+that have looked back at us,
+
+1042
+01:42:04,627 --> 01:42:10,337
+the Moon is a dim grey companion
+beside a bright blue world.
+
+1043
+01:42:11,787 --> 01:42:16,887
+The Moon reflects only about an eighth
+of the sunlight that falls on it,
+
+1044
+01:42:16,927 --> 01:42:19,842
+about as much as old asphalt.
+
+1045
+01:42:21,292 --> 01:42:27,471
+It seems brilliant in our night sky
+only because it is set against darkness.
+
+1046
+01:42:28,921 --> 01:42:33,247
+The two have travelled together
+for more than four billion years,
+
+1047
+01:42:33,287 --> 01:42:35,741
+and each has shaped the other.
+
+1048
+01:42:40,231 --> 01:42:44,301
+The most familiar effect
+of the Moon is the tide.
+
+1049
+01:42:45,751 --> 01:42:50,027
+The Moon's gravity pulls on the
+whole Earth, but slightly more
+
+1050
+01:42:50,067 --> 01:42:56,099
+strongly on the side facing it,
+and slightly less on the far side.
+
+1051
+01:42:57,549 --> 01:43:02,147
+The difference stretches the Earth
+and its oceans into two bulges,
+
+1052
+01:43:02,187 --> 01:43:05,589
+one toward the Moon and one away from it.
+
+1053
+01:43:07,039 --> 01:43:10,067
+As the Earth turns beneath these bulges,
+
+1054
+01:43:10,107 --> 01:43:15,631
+most coastlines see two high
+tides and two low tides a day.
+
+1055
+01:43:17,081 --> 01:43:22,774
+The Sun raises tides too, a little
+under half as strong as the Moon's.
+
+1056
+01:43:27,264 --> 01:43:31,007
+When the Sun and Moon line up,
+at new Moon and full Moon,
+
+1057
+01:43:31,047 --> 01:43:37,566
+their tides add together, producing
+larger tides known as spring tides.
+
+1058
+01:43:39,016 --> 01:43:42,698
+The name has nothing to do with the season.
+
+1059
+01:43:44,148 --> 01:43:47,427
+When they pull at right
+angles, at the quarter Moons,
+
+1060
+01:43:47,467 --> 01:43:51,113
+the tides are smaller, called neap tides.
+
+1061
+01:43:52,563 --> 01:43:57,307
+Along some coastlines, the shape
+of the seabed amplifies the effect,
+
+1062
+01:43:57,347 --> 01:44:03,964
+and the water rises and falls by
+more than ten metres twice a day.
+
+1063
+01:44:08,454 --> 01:44:12,099
+The Moon's path also shapes the evenings.
+
+1064
+01:44:13,549 --> 01:44:18,739
+Normally the Moon rises about
+50 minutes later each night.
+
+1065
+01:44:20,189 --> 01:44:25,207
+But near the autumn equinox, the angle
+of its path makes that delay much
+
+1066
+01:44:25,247 --> 01:44:31,685
+shorter, and for several nights the
+full Moon rises soon after sunset.
+
+1067
+01:44:33,135 --> 01:44:37,387
+Farmers once worked late into
+the evening by its light,
+
+1068
+01:44:37,427 --> 01:44:42,897
+and the full Moon nearest the equinox
+became known as the Harvest Moon.
+
+1069
+01:44:44,347 --> 01:44:48,031
+It looks no different
+from any other full Moon.
+
+1070
+01:44:49,481 --> 01:44:53,091
+It simply arrives at a gentler time.
+
+1071
+01:44:57,581 --> 01:45:00,928
+The tides also do something slower.
+
+1072
+01:45:02,378 --> 01:45:07,407
+Friction from the moving water acts
+as a brake on the Earth's spin,
+
+1073
+01:45:07,447 --> 01:45:14,084
+so our days are growing longer, by a
+tiny fraction of a second over a century.
+
+1074
+01:45:15,534 --> 01:45:22,259
+At the same time, the Moon gains
+orbital energy and slowly moves outward.
+
+1075
+01:45:23,709 --> 01:45:28,487
+Laser measurements, bounced off
+the reflectors left by Apollo crews
+
+1076
+01:45:28,527 --> 01:45:34,960
+and by two Soviet rovers, show the
+Moon drifting away by about 3.8
+
+1077
+01:45:35,000 --> 01:45:40,586
+centimetres each year, about as
+fast as your fingernails grow.
+
+1078
+01:45:45,076 --> 01:45:48,214
+Over long ages, this adds up.
+
+1079
+01:45:49,664 --> 01:45:55,587
+Geologists have found layered
+sediments, laid down by ancient tides,
+
+1080
+01:45:55,627 --> 01:45:59,999
+that record more days in each
+year in the distant past.
+
+1081
+01:46:01,449 --> 01:46:05,547
+Hundreds of millions of years
+ago, a day on Earth was a few
+
+1082
+01:46:05,587 --> 01:46:10,474
+hours shorter than today, and
+the Moon was a little closer.
+
+1083
+01:46:11,924 --> 01:46:16,423
+Billions of years ago, the
+difference was greater still.
+
+1084
+01:46:17,873 --> 01:46:20,347
+The Earth and the Moon have been slowly
+
+1085
+01:46:20,387 --> 01:46:23,876
+adjusting to each other since the beginning.
+
+1086
+01:46:28,366 --> 01:46:34,063
+That steady retreat also gives
+us a remarkable coincidence.
+
+1087
+01:46:35,513 --> 01:46:42,127
+The Sun is about 400 times wider than
+the Moon, and also about 400 times
+
+1088
+01:46:42,167 --> 01:46:48,874
+farther away, so the two appear almost
+exactly the same size in our sky.
+
+1089
+01:46:50,324 --> 01:46:54,367
+That is why the Moon can just
+cover the Sun's bright disc during
+
+1090
+01:46:54,407 --> 01:47:00,073
+a total solar eclipse, revealing
+the pale corona around it.
+
+1091
+01:47:01,523 --> 01:47:06,067
+Far in the future, as the
+Moon continues to recede,
+
+1092
+01:47:06,107 --> 01:47:10,395
+total solar eclipses will
+no longer be possible.
+
+1093
+01:47:11,845 --> 01:47:15,492
+For now, we live in the
+time when they happen.
+
+1094
+01:47:19,982 --> 01:47:24,092
+At other times, the Earth's
+shadow falls on the Moon.
+
+1095
+01:47:25,542 --> 01:47:30,354
+During a total lunar eclipse,
+the Moon does not disappear.
+
+1096
+01:47:31,804 --> 01:47:34,639
+It turns a deep copper red.
+
+1097
+01:47:36,089 --> 01:47:41,067
+Sunlight passing through the Earth's
+atmosphere is bent and filtered,
+
+1098
+01:47:41,107 --> 01:47:46,564
+the blue scattered away, and the
+remaining red light reaches the Moon.
+
+1099
+01:47:48,014 --> 01:47:52,847
+If you stood on the Moon then, you would
+see the Earth as a black disc ringed
+
+1100
+01:47:52,887 --> 01:48:00,057
+by a thin red line, the glow of every
+sunrise and sunset on Earth at once.
+
+1101
+01:48:04,547 --> 01:48:07,967
+From lunar orbit, the
+Earth seems to rise above
+
+1102
+01:48:08,007 --> 01:48:12,741
+the Moon's horizon because
+the spacecraft is moving.
+
+1103
+01:48:14,191 --> 01:48:17,884
+From the surface, though,
+the Earth barely moves.
+
+1104
+01:48:19,334 --> 01:48:24,487
+On the near side, it hangs almost
+fixed in one part of the sky,
+
+1105
+01:48:24,527 --> 01:48:28,507
+swaying slightly with the
+Moon's rocking motion,
+
+1106
+01:48:28,547 --> 01:48:32,990
+as the Moon itself appears to
+sway from our point of view.
+
+1107
+01:48:34,440 --> 01:48:38,213
+From the far side, it is never seen at all.
+
+1108
+01:48:42,703 --> 01:48:48,425
+Earthshine has turned out to be useful
+to science as well as beautiful.
+
+1109
+01:48:49,875 --> 01:48:54,287
+By measuring how brightly the
+dark part of the Moon glows,
+
+1110
+01:48:54,327 --> 01:48:59,838
+astronomers can estimate how much
+sunlight the whole Earth reflects.
+
+1111
+01:49:01,288 --> 01:49:04,207
+Observers at the Big Bear Solar Observatory
+
+1112
+01:49:04,247 --> 01:49:08,735
+in California have done this for decades.
+
+1113
+01:49:10,185 --> 01:49:15,107
+In 2021, they reported that
+the Earth had become slightly
+
+1114
+01:49:15,147 --> 01:49:20,660
+dimmer over twenty years,
+reflecting a little less sunlight.
+
+1115
+01:49:22,110 --> 01:49:27,303
+The Moon has become a mirror for
+watching our own planet's climate.
+
+1116
+01:49:31,793 --> 01:49:35,487
+Some scientists have argued
+that the Moon has another,
+
+1117
+01:49:35,527 --> 01:49:41,067
+quieter influence: steadying
+the tilt of the Earth's axis.
+
+1118
+01:49:42,517 --> 01:49:47,327
+Without a large moon, calculations
+suggest that the tilt could wander
+
+1119
+01:49:47,367 --> 01:49:53,676
+widely over millions of years,
+changing the pattern of the seasons.
+
+1120
+01:49:55,126 --> 01:49:57,367
+Other studies suggest the wandering might
+
+1121
+01:49:57,407 --> 01:50:01,243
+be slower or smaller than first thought.
+
+1122
+01:50:02,693 --> 01:50:07,687
+Either way, the Moon is woven into
+many of the rhythms of our planet,
+
+1123
+01:50:07,727 --> 01:50:10,925
+from the tides to the length of the day.
+
+1124
+01:50:15,415 --> 01:50:19,123
+Life on Earth has learned these rhythms too.
+
+1125
+01:50:20,573 --> 01:50:24,507
+Many corals release their
+eggs on particular nights,
+
+1126
+01:50:24,547 --> 01:50:27,558
+timed to the phase of the Moon.
+
+1127
+01:50:29,008 --> 01:50:34,895
+Some animals hunt or hide according
+to how much moonlight there is.
+
+1128
+01:50:36,345 --> 01:50:42,336
+Our own calendars, festivals and
+stories are shaped by the Moon's cycle.
+
+1129
+01:50:43,786 --> 01:50:46,847
+For as long as there have
+been eyes to look up,
+
+1130
+01:50:46,887 --> 01:50:51,004
+the Moon has been the brightest
+thing in the night sky.
+
+1131
+01:50:55,494 --> 01:51:01,170
+So the Moon is not just a
+destination, far away across space.
+
+1132
+01:51:02,620 --> 01:51:07,147
+It is part of the system we
+live in, pulling at the oceans,
+
+1133
+01:51:07,187 --> 01:51:12,945
+lengthening the days, casting the shadows
+of eclipses, and lighting the night.
+
+1134
+01:51:14,395 --> 01:51:19,467
+Tonight, wherever you are, its
+gravity is moving the seas a little,
+
+1135
+01:51:19,507 --> 01:51:25,831
+and its light, if the sky is clear, is
+falling quietly on the ground outside.
+
+1136
+01:51:30,200 --> 01:51:33,496
+Chapter Twelve. Returning to the Moon.
+
+1137
+01:51:35,846 --> 01:51:41,646
+After Apollo, people did not return
+to the Moon for a very long time.
+
+1138
+01:51:42,847 --> 01:51:48,000
+Robotic missions continued to
+visit, mapping and measuring,
+
+1139
+01:51:48,040 --> 01:51:53,202
+but for more than five decades no
+one went back beyond Earth orbit.
+
+1140
+01:51:54,403 --> 01:51:56,960
+Then, in November 2022,
+
+1141
+01:51:57,000 --> 01:52:01,940
+NASA's Space Launch System
+rocket carried an uncrewed
+
+1142
+01:52:01,980 --> 01:52:09,062
+Orion spacecraft around the Moon and back,
+on a test flight called Artemis one.
+
+1143
+01:52:10,263 --> 01:52:14,320
+Its cameras looked back at the
+Earth from farther away than
+
+1144
+01:52:14,360 --> 01:52:19,177
+any spacecraft built to carry
+people had ever travelled.
+
+1145
+01:52:23,018 --> 01:52:28,820
+Orion swung low over the lunar
+surface, then out into a wide orbit,
+
+1146
+01:52:28,860 --> 01:52:32,440
+before returning home
+and splashing down in the
+
+1147
+01:52:32,480 --> 01:52:36,925
+Pacific Ocean in December 2022.
+
+1148
+01:52:38,126 --> 01:52:43,020
+The mission tested the heat
+shield, the life support systems,
+
+1149
+01:52:43,060 --> 01:52:46,383
+and the long journey between the two worlds.
+
+1150
+01:52:47,584 --> 01:52:52,404
+It was a rehearsal for the next
+flight, which would carry a crew.
+
+1151
+01:52:56,245 --> 01:53:00,080
+On the first of April 2026,
+
+1152
+01:53:00,120 --> 01:53:05,365
+Artemis two lifted off from
+Kennedy Space Center in Florida.
+
+1153
+01:53:06,566 --> 01:53:12,300
+Its crew, Reid Wiseman, Victor Glover,
+Christina Koch and Jeremy Hansen,
+
+1154
+01:53:12,340 --> 01:53:18,610
+became the first people to
+travel to the Moon since 1972.
+
+1155
+01:53:19,810 --> 01:53:26,000
+Victor Glover was the first person of
+colour, Christina Koch the first woman,
+
+1156
+01:53:26,040 --> 01:53:30,636
+and Jeremy Hansen the first
+Canadian to make the journey.
+
+1157
+01:53:31,837 --> 01:53:34,500
+They flew around the Moon
+and travelled farther
+
+1158
+01:53:34,540 --> 01:53:38,414
+from the Earth than any humans before them.
+
+1159
+01:53:42,255 --> 01:53:47,520
+On their journey around the Moon, the
+crew described craters and basins,
+
+1160
+01:53:47,560 --> 01:53:53,347
+photographed the far side and the
+setting Earth, and reflected on the view.
+
+1161
+01:53:54,548 --> 01:54:01,366
+On the tenth of April, Orion splashed
+down in the Pacific Ocean off California.
+
+1162
+01:54:02,566 --> 01:54:05,096
+The mission did not land.
+
+1163
+01:54:06,296 --> 01:54:10,180
+It was a test of the
+spacecraft with people aboard,
+
+1164
+01:54:10,220 --> 01:54:14,083
+and a step toward the next
+stage of the programme.
+
+1165
+01:54:17,924 --> 01:54:22,000
+The plans for that next
+stage have changed over time,
+
+1166
+01:54:22,040 --> 01:54:26,255
+as plans for space exploration often do.
+
+1167
+01:54:27,456 --> 01:54:33,480
+In 2026, NASA announced that
+Artemis three would become a test
+
+1168
+01:54:33,520 --> 01:54:38,520
+flight in Earth orbit, practising
+the meeting of Orion with
+
+1169
+01:54:38,560 --> 01:54:44,329
+commercial lunar landers being
+built by SpaceX and Blue Origin.
+
+1170
+01:54:45,530 --> 01:54:51,640
+As of late 2026, the first crewed
+landing of the programme was planned
+
+1171
+01:54:51,680 --> 01:54:57,741
+for a later mission, aiming for the
+region near the Moon's south pole.
+
+1172
+01:55:01,582 --> 01:55:04,020
+Alongside these crewed flights,
+
+1173
+01:55:04,060 --> 01:55:10,126
+smaller robotic landers have been
+sent by companies and by nations.
+
+1174
+01:55:11,327 --> 01:55:14,759
+Some have succeeded and some have not.
+
+1175
+01:55:15,959 --> 01:55:21,140
+Landing on the Moon remains difficult:
+there is no air to slow a falling
+
+1176
+01:55:21,180 --> 01:55:27,941
+spacecraft, the ground is uneven,
+and the shadows can confuse cameras.
+
+1177
+01:55:29,142 --> 01:55:31,948
+Each attempt teaches something.
+
+1178
+01:55:33,148 --> 01:55:36,922
+Firefly's Blue Ghost landed
+upright in the Sea of
+
+1179
+01:55:36,962 --> 01:55:40,920
+Crises in March 2025,
+
+1180
+01:55:40,960 --> 01:55:43,673
+and completed its planned mission.
+
+1181
+01:55:47,515 --> 01:55:51,010
+Other nations have reached the surface too.
+
+1182
+01:55:52,211 --> 01:55:57,300
+Japan's SLIM lander, in January 2024,
+
+1183
+01:55:57,340 --> 01:56:01,720
+touched down within about a
+hundred metres of its target,
+
+1184
+01:56:01,760 --> 01:56:08,170
+a demonstration of precise landing,
+even though it came to rest on its nose.
+
+1185
+01:56:09,371 --> 01:56:13,160
+India's Chandrayaan three
+landed near the south
+
+1186
+01:56:13,200 --> 01:56:17,397
+polar region in 2023.
+
+1187
+01:56:18,598 --> 01:56:23,360
+China has landed several times,
+including the first landing on
+
+1188
+01:56:23,400 --> 01:56:28,651
+the far side and two missions
+that returned samples to Earth.
+
+1189
+01:56:32,493 --> 01:56:37,861
+Through all of this, the Lunar
+Reconnaissance Orbiter has kept circling.
+
+1190
+01:56:39,061 --> 01:56:45,720
+Launched in 2009, it has spent well
+over a decade mapping the surface,
+
+1191
+01:56:45,760 --> 01:56:49,360
+photographing landing sites old and new,
+
+1192
+01:56:49,400 --> 01:56:53,115
+and measuring the temperature
+and shape of the Moon.
+
+1193
+01:56:54,316 --> 01:56:58,787
+Many of the pictures in this
+journey came from its cameras.
+
+1194
+01:56:59,987 --> 01:57:04,180
+It has photographed the debris of
+failed landings and the shadows
+
+1195
+01:57:04,220 --> 01:57:10,859
+of successful ones, a quiet witness
+to a new era of exploration.
+
+1196
+01:57:14,700 --> 01:57:18,562
+Its images have also helped solve mysteries.
+
+1197
+01:57:19,762 --> 01:57:24,700
+In 2019, India's Chandrayaan two lander,
+
+1198
+01:57:24,740 --> 01:57:27,977
+Vikram, crashed during its descent.
+
+1199
+01:57:29,177 --> 01:57:35,220
+An engineer in India, studying the
+orbiter's publicly released images,
+
+1200
+01:57:35,260 --> 01:57:40,818
+spotted a small patch of debris
+and sent his finding to NASA.
+
+1201
+01:57:42,018 --> 01:57:44,895
+The orbiter's team confirmed it.
+
+1202
+01:57:46,096 --> 01:57:51,740
+The images were freely available to
+anyone, and a careful amateur, comparing
+
+1203
+01:57:51,780 --> 01:57:59,138
+pictures taken before and after, helped
+find a lost spacecraft on another world.
+
+1204
+01:58:02,979 --> 01:58:05,186
+What might come next?
+
+1205
+01:58:06,387 --> 01:58:11,260
+NASA and its partners have
+described plans for repeated visits,
+
+1206
+01:58:11,300 --> 01:58:17,881
+longer stays, and equipment that could
+one day draw water from polar ice.
+
+1207
+01:58:19,082 --> 01:58:24,640
+Scientists hope to study the ice in
+the shadowed craters, gather rocks from
+
+1208
+01:58:24,680 --> 01:58:30,560
+the far side's ancient basins, place
+radio telescopes where Earth's noise
+
+1209
+01:58:30,600 --> 01:58:37,323
+cannot reach, and set up seismometers
+to listen to the Moon's interior again.
+
+1210
+01:58:38,523 --> 01:58:41,656
+These are plans, not promises.
+
+1211
+01:58:42,857 --> 01:58:45,063
+Timelines shift.
+
+1212
+01:58:46,263 --> 01:58:48,840
+But the reasons for going
+are the same as they
+
+1213
+01:58:48,880 --> 01:58:53,677
+were in the age of Apollo:
+to learn, and to see.
+
+1214
+01:58:57,518 --> 01:58:59,777
+Who owns the Moon?
+
+1215
+01:59:00,977 --> 01:59:05,060
+Since the Outer Space Treaty of 1967,
+
+1216
+01:59:05,100 --> 01:59:10,297
+nations have agreed that no
+country can claim it as its own.
+
+1217
+01:59:11,498 --> 01:59:17,256
+The Moon and other bodies are meant
+to be explored for the benefit of all.
+
+1218
+01:59:18,456 --> 01:59:24,180
+More recently, dozens of countries have
+signed the Artemis Accords, a set of
+
+1219
+01:59:24,220 --> 01:59:27,460
+principles for peaceful cooperation,
+
+1220
+01:59:27,500 --> 01:59:31,767
+transparency, and sharing scientific data.
+
+1221
+01:59:32,968 --> 01:59:37,600
+As more missions head to the
+same few places near the poles,
+
+1222
+01:59:37,640 --> 01:59:41,067
+such agreements matter more, not less.
+
+1223
+01:59:44,909 --> 01:59:51,115
+The footprints from Apollo are still there,
+sharp at the edges in the grey soil.
+
+1224
+01:59:52,315 --> 01:59:57,816
+With no wind to erase them, they
+could last for a very long time.
+
+1225
+01:59:59,016 --> 02:00:04,420
+Somewhere on the plains of the Moon,
+the flags have bleached in the sunlight,
+
+1226
+02:00:04,460 --> 02:00:10,240
+and the instruments sit silent beside
+the lunar module descent stages.
+
+1227
+02:00:11,440 --> 02:00:15,160
+One day, perhaps, people
+will walk past them again,
+
+1228
+02:00:15,200 --> 02:00:21,526
+careful not to disturb the oldest
+footprints made by anyone on another world.
+
+1229
+02:00:25,367 --> 02:00:28,522
+And so our journey comes to its end.
+
+1230
+02:00:29,723 --> 02:00:35,160
+We have crossed the bright highlands and
+the dark seas, followed lava channels
+
+1231
+02:00:35,200 --> 02:00:41,200
+and mountain ranges, stood in the
+valleys of the last explorers, travelled
+
+1232
+02:00:41,240 --> 02:00:47,148
+around to the hidden far side, and
+into the shadowed craters at the pole.
+
+1233
+02:00:48,349 --> 02:00:53,058
+We have watched a lunar day, and
+waited through a lunar night.
+
+1234
+02:00:54,259 --> 02:00:59,680
+The Moon is still where it has always
+been, turning its familiar face toward us,
+
+1235
+02:00:59,720 --> 02:01:04,116
+moving a few centimetres
+farther away each year.
+
+1236
+02:01:07,957 --> 02:01:13,320
+Tonight, it may be rising over a
+quiet street, or setting behind hills,
+
+1237
+02:01:13,360 --> 02:01:19,209
+or hidden behind clouds, its
+light still finding its way down.
+
+1238
+02:01:20,409 --> 02:01:24,800
+Whatever its phase, it is the same
+world we have travelled across:
+
+1239
+02:01:24,840 --> 02:01:30,664
+old, silent, patient, and full
+of stories written in stone.
+
+1240
+02:01:31,864 --> 02:01:34,648
+Thank you for travelling with us.
+
+1241
+02:01:35,848 --> 02:01:38,450
+Rest well, and goodnight.
+

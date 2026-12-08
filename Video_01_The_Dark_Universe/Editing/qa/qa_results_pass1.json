@@ -1,0 +1,1634 @@
+{
+ "format": {
+  "duration_s": 7427.3,
+  "size_bytes": 3262780328,
+  "video": "h264",
+  "profile": "High",
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "pix_fmt": "yuv420p",
+  "frames": 222819,
+  "video_duration_s": 7427.3,
+  "audio": "aac",
+  "sample_rate": "48000",
+  "channels": 2,
+  "audio_duration_s": 7427.3,
+  "chapters": [
+   "Chapter 1: The Night Sky and What We Cannot See",
+   "Chapter 2: The Expanding Universe",
+   "Chapter 3: Galaxies That Spin Too Fast",
+   "Chapter 4: Evidence for Dark Matter",
+   "Chapter 5: Gravitational Lensing",
+   "Chapter 6: What Dark Matter Might Be",
+   "Chapter 7: Supernovae as Cosmic Rulers",
+   "Chapter 8: The Discovery of Accelerating Expansion",
+   "Chapter 9: What Dark Energy Might Be",
+   "Chapter 10: The Cosmic Web",
+   "Chapter 11: The Roman Space Telescope",
+   "Chapter 12: Open Questions and Possible Futures"
+  ]
+ },
+ "decode_video": {
+  "exit_code": 0,
+  "error_lines": []
+ },
+ "black_segments": [
+  {
+   "start": 602.766667,
+   "end": 603.366667,
+   "near_chapter_boundary": true,
+   "shot": "ch1 image 14"
+  },
+  {
+   "start": 1227.0,
+   "end": 1227.666667,
+   "near_chapter_boundary": true,
+   "shot": "ch2 image 256"
+  },
+  {
+   "start": 1852.133333,
+   "end": 1852.766667,
+   "near_chapter_boundary": true,
+   "shot": "ch3 image 1352"
+  },
+  {
+   "start": 2489.0,
+   "end": 2489.633333,
+   "near_chapter_boundary": true,
+   "shot": "ch4 image 518"
+  },
+  {
+   "start": 3123.4,
+   "end": 3123.966667,
+   "near_chapter_boundary": true,
+   "shot": "ch5 image 508"
+  },
+  {
+   "start": 3776.4,
+   "end": 3777.033333,
+   "near_chapter_boundary": true,
+   "shot": "ch6 image 1131"
+  },
+  {
+   "start": 4379.466667,
+   "end": 4380.066667,
+   "near_chapter_boundary": true,
+   "shot": "ch7 image 762"
+  },
+  {
+   "start": 4982.466667,
+   "end": 4983.033333,
+   "near_chapter_boundary": true,
+   "shot": "ch8 image 925"
+  },
+  {
+   "start": 5614.9,
+   "end": 5615.533333,
+   "near_chapter_boundary": true,
+   "shot": "ch9 image 920"
+  },
+  {
+   "start": 6217.933333,
+   "end": 6218.5,
+   "near_chapter_boundary": true,
+   "shot": "ch10 image 964"
+  },
+  {
+   "start": 6837.666667,
+   "end": 6838.233333,
+   "near_chapter_boundary": true,
+   "shot": "ch11 image 1023"
+  },
+  {
+   "start": 7426.633333,
+   "end": 7427.266667,
+   "near_chapter_boundary": true,
+   "shot": "ch12 outro "
+  }
+ ],
+ "frozen_segments": [
+  {
+   "start": 276.666667,
+   "duration": 2.533333,
+   "shot": "ch1 diagram em_spectrum"
+  },
+  {
+   "start": 279.2,
+   "duration": 2.3,
+   "shot": "ch1 diagram em_spectrum"
+  },
+  {
+   "start": 281.5,
+   "duration": 2.266667,
+   "shot": "ch1 diagram em_spectrum"
+  },
+  {
+   "start": 308.0,
+   "duration": 2.0,
+   "shot": "ch1 image 105"
+  },
+  {
+   "start": 310.0,
+   "duration": 2.0,
+   "shot": "ch1 image 105"
+  },
+  {
+   "start": 312.0,
+   "duration": 2.0,
+   "shot": "ch1 image 105"
+  },
+  {
+   "start": 314.0,
+   "duration": 2.0,
+   "shot": "ch1 image 105"
+  },
+  {
+   "start": 456.666667,
+   "duration": 3.333333,
+   "shot": "ch1 diagram composition"
+  },
+  {
+   "start": 460.0,
+   "duration": 4.0,
+   "shot": "ch1 diagram composition"
+  },
+  {
+   "start": 464.0,
+   "duration": 4.0,
+   "shot": "ch1 diagram composition"
+  },
+  {
+   "start": 468.0,
+   "duration": 4.0,
+   "shot": "ch1 diagram composition"
+  },
+  {
+   "start": 472.0,
+   "duration": 4.266667,
+   "shot": "ch1 diagram composition"
+  },
+  {
+   "start": 549.766667,
+   "duration": 2.233333,
+   "shot": "ch1 image 168"
+  },
+  {
+   "start": 552.0,
+   "duration": 2.866667,
+   "shot": "ch1 image 168"
+  },
+  {
+   "start": 554.866667,
+   "duration": 3.133333,
+   "shot": "ch1 image 168"
+  },
+  {
+   "start": 558.0,
+   "duration": 2.466667,
+   "shot": "ch1 image 168"
+  },
+  {
+   "start": 564.0,
+   "duration": 2.0,
+   "shot": "ch1 image 168"
+  },
+  {
+   "start": 859.0,
+   "duration": 2.0,
+   "shot": "ch2 image 33"
+  },
+  {
+   "start": 861.0,
+   "duration": 2.0,
+   "shot": "ch2 image 33"
+  },
+  {
+   "start": 875.0,
+   "duration": 2.0,
+   "shot": "ch2 image 33"
+  },
+  {
+   "start": 917.0,
+   "duration": 2.0,
+   "shot": "ch2 image 302"
+  },
+  {
+   "start": 919.0,
+   "duration": 2.0,
+   "shot": "ch2 image 302"
+  },
+  {
+   "start": 921.0,
+   "duration": 2.0,
+   "shot": "ch2 image 302"
+  },
+  {
+   "start": 1169.0,
+   "duration": 2.0,
+   "shot": "ch2 diagram hubble_tension"
+  },
+  {
+   "start": 1213.0,
+   "duration": 4.833333,
+   "shot": "ch2 video 1185"
+  },
+  {
+   "start": 1521.266667,
+   "duration": 2.0,
+   "shot": "ch3 image 426"
+  },
+  {
+   "start": 1523.266667,
+   "duration": 2.0,
+   "shot": "ch3 image 426"
+  },
+  {
+   "start": 1525.266667,
+   "duration": 2.0,
+   "shot": "ch3 image 426"
+  },
+  {
+   "start": 1886.3,
+   "duration": 2.0,
+   "shot": "ch4 image 444"
+  },
+  {
+   "start": 1888.3,
+   "duration": 2.0,
+   "shot": "ch4 image 444"
+  },
+  {
+   "start": 1890.3,
+   "duration": 2.0,
+   "shot": "ch4 image 444"
+  },
+  {
+   "start": 1892.3,
+   "duration": 2.0,
+   "shot": "ch4 image 444"
+  },
+  {
+   "start": 1894.3,
+   "duration": 2.0,
+   "shot": "ch4 image 444"
+  },
+  {
+   "start": 1896.3,
+   "duration": 2.0,
+   "shot": "ch4 image 444"
+  },
+  {
+   "start": 1898.3,
+   "duration": 2.0,
+   "shot": "ch4 image 444"
+  },
+  {
+   "start": 1931.5,
+   "duration": 2.1,
+   "shot": "ch4 image 466"
+  },
+  {
+   "start": 1933.6,
+   "duration": 2.1,
+   "shot": "ch4 image 466"
+  },
+  {
+   "start": 2230.3,
+   "duration": 2.0,
+   "shot": "ch4 diagram acoustic"
+  },
+  {
+   "start": 2232.3,
+   "duration": 2.0,
+   "shot": "ch4 diagram acoustic"
+  },
+  {
+   "start": 2234.3,
+   "duration": 2.0,
+   "shot": "ch4 diagram acoustic"
+  },
+  {
+   "start": 2236.3,
+   "duration": 2.0,
+   "shot": "ch4 diagram acoustic"
+  },
+  {
+   "start": 2238.3,
+   "duration": 2.0,
+   "shot": "ch4 diagram acoustic"
+  },
+  {
+   "start": 2240.3,
+   "duration": 2.0,
+   "shot": "ch4 diagram acoustic"
+  },
+  {
+   "start": 2242.3,
+   "duration": 2.0,
+   "shot": "ch4 diagram acoustic"
+  },
+  {
+   "start": 2244.3,
+   "duration": 2.0,
+   "shot": "ch4 diagram acoustic"
+  },
+  {
+   "start": 2246.3,
+   "duration": 2.0,
+   "shot": "ch4 diagram acoustic"
+  },
+  {
+   "start": 2248.3,
+   "duration": 2.0,
+   "shot": "ch4 diagram acoustic"
+  },
+  {
+   "start": 2250.3,
+   "duration": 2.0,
+   "shot": "ch4 diagram acoustic"
+  },
+  {
+   "start": 2252.3,
+   "duration": 2.0,
+   "shot": "ch4 diagram acoustic"
+  },
+  {
+   "start": 2254.3,
+   "duration": 2.0,
+   "shot": "ch4 diagram acoustic"
+  },
+  {
+   "start": 2265.133333,
+   "duration": 2.0,
+   "shot": "ch4 diagram light_elements"
+  },
+  {
+   "start": 2267.133333,
+   "duration": 2.133333,
+   "shot": "ch4 diagram light_elements"
+  },
+  {
+   "start": 2269.266667,
+   "duration": 2.2,
+   "shot": "ch4 diagram light_elements"
+  },
+  {
+   "start": 2271.466667,
+   "duration": 2.2,
+   "shot": "ch4 diagram light_elements"
+  },
+  {
+   "start": 2273.666667,
+   "duration": 2.2,
+   "shot": "ch4 diagram light_elements"
+  },
+  {
+   "start": 2275.866667,
+   "duration": 2.066667,
+   "shot": "ch4 diagram light_elements"
+  },
+  {
+   "start": 2277.933333,
+   "duration": 2.0,
+   "shot": "ch4 diagram light_elements"
+  },
+  {
+   "start": 2887.266667,
+   "duration": 2.0,
+   "shot": "ch5 diagram weak_shear"
+  },
+  {
+   "start": 2897.266667,
+   "duration": 2.0,
+   "shot": "ch5 diagram weak_shear"
+  },
+  {
+   "start": 2899.266667,
+   "duration": 2.0,
+   "shot": "ch5 diagram weak_shear"
+  },
+  {
+   "start": 2901.266667,
+   "duration": 2.0,
+   "shot": "ch5 diagram weak_shear"
+  },
+  {
+   "start": 2929.266667,
+   "duration": 2.433333,
+   "shot": "ch5 image 537"
+  },
+  {
+   "start": 2931.7,
+   "duration": 2.066667,
+   "shot": "ch5 image 537"
+  },
+  {
+   "start": 2937.633333,
+   "duration": 2.0,
+   "shot": "ch5 image 537"
+  },
+  {
+   "start": 2939.633333,
+   "duration": 2.2,
+   "shot": "ch5 image 537"
+  },
+  {
+   "start": 3385.6,
+   "duration": 2.033333,
+   "shot": "ch6 diagram neutrino_fog"
+  },
+  {
+   "start": 3389.6,
+   "duration": 2.0,
+   "shot": "ch6 diagram neutrino_fog"
+  },
+  {
+   "start": 3391.6,
+   "duration": 2.0,
+   "shot": "ch6 diagram neutrino_fog"
+  },
+  {
+   "start": 3393.6,
+   "duration": 2.0,
+   "shot": "ch6 diagram neutrino_fog"
+  },
+  {
+   "start": 3591.8,
+   "duration": 2.0,
+   "shot": "ch6 diagram xray_line"
+  },
+  {
+   "start": 3597.6,
+   "duration": 2.0,
+   "shot": "ch6 image 42"
+  },
+  {
+   "start": 3599.6,
+   "duration": 2.0,
+   "shot": "ch6 image 42"
+  },
+  {
+   "start": 3601.6,
+   "duration": 2.0,
+   "shot": "ch6 image 42"
+  },
+  {
+   "start": 3603.6,
+   "duration": 2.0,
+   "shot": "ch6 image 42"
+  },
+  {
+   "start": 3605.6,
+   "duration": 2.0,
+   "shot": "ch6 image 42"
+  },
+  {
+   "start": 3607.6,
+   "duration": 2.0,
+   "shot": "ch6 image 42"
+  },
+  {
+   "start": 3609.6,
+   "duration": 2.0,
+   "shot": "ch6 image 42"
+  },
+  {
+   "start": 3611.6,
+   "duration": 2.0,
+   "shot": "ch6 image 42"
+  },
+  {
+   "start": 3613.6,
+   "duration": 2.0,
+   "shot": "ch6 image 42"
+  },
+  {
+   "start": 3751.6,
+   "duration": 2.0,
+   "shot": "ch6 diagram candidate_masses"
+  },
+  {
+   "start": 3753.6,
+   "duration": 2.0,
+   "shot": "ch6 diagram candidate_masses"
+  },
+  {
+   "start": 3755.6,
+   "duration": 2.0,
+   "shot": "ch6 diagram candidate_masses"
+  },
+  {
+   "start": 3757.6,
+   "duration": 2.0,
+   "shot": "ch6 diagram candidate_masses"
+  },
+  {
+   "start": 3759.6,
+   "duration": 2.0,
+   "shot": "ch6 diagram candidate_masses"
+  },
+  {
+   "start": 3970.6,
+   "duration": 2.0,
+   "shot": "ch7 image 721"
+  },
+  {
+   "start": 3972.6,
+   "duration": 2.0,
+   "shot": "ch7 image 721"
+  },
+  {
+   "start": 3980.6,
+   "duration": 2.0,
+   "shot": "ch7 image 721"
+  },
+  {
+   "start": 3982.6,
+   "duration": 2.0,
+   "shot": "ch7 image 721"
+  },
+  {
+   "start": 3992.6,
+   "duration": 2.033333,
+   "shot": "ch7 diagram inverse_square"
+  },
+  {
+   "start": 3996.6,
+   "duration": 2.0,
+   "shot": "ch7 diagram inverse_square"
+  },
+  {
+   "start": 3998.6,
+   "duration": 2.0,
+   "shot": "ch7 diagram inverse_square"
+  },
+  {
+   "start": 4000.6,
+   "duration": 2.0,
+   "shot": "ch7 diagram inverse_square"
+  },
+  {
+   "start": 4171.433333,
+   "duration": 6.333333,
+   "shot": "ch7 diagram distance_ladder"
+  },
+  {
+   "start": 4204.1,
+   "duration": 2.2,
+   "shot": "ch7 image 785"
+  },
+  {
+   "start": 4206.3,
+   "duration": 2.3,
+   "shot": "ch7 image 785"
+  },
+  {
+   "start": 4208.6,
+   "duration": 2.533333,
+   "shot": "ch7 image 785"
+  },
+  {
+   "start": 4211.133333,
+   "duration": 2.6,
+   "shot": "ch7 image 785"
+  },
+  {
+   "start": 4399.633333,
+   "duration": 2.0,
+   "shot": "ch8 diagram expansion_histories"
+  },
+  {
+   "start": 4401.633333,
+   "duration": 2.0,
+   "shot": "ch8 diagram expansion_histories"
+  },
+  {
+   "start": 4403.633333,
+   "duration": 2.0,
+   "shot": "ch8 diagram expansion_histories"
+  },
+  {
+   "start": 4405.633333,
+   "duration": 2.0,
+   "shot": "ch8 diagram expansion_histories"
+  },
+  {
+   "start": 4407.633333,
+   "duration": 2.0,
+   "shot": "ch8 diagram expansion_histories"
+  },
+  {
+   "start": 4409.633333,
+   "duration": 2.0,
+   "shot": "ch8 diagram expansion_histories"
+  },
+  {
+   "start": 4525.633333,
+   "duration": 2.0,
+   "shot": "ch8 diagram faint_sn"
+  },
+  {
+   "start": 4527.633333,
+   "duration": 2.0,
+   "shot": "ch8 diagram faint_sn"
+  },
+  {
+   "start": 4595.433333,
+   "duration": 2.066667,
+   "shot": "ch8 diagram accel_timeline"
+  },
+  {
+   "start": 4598.9,
+   "duration": 2.0,
+   "shot": "ch8 diagram accel_timeline"
+  },
+  {
+   "start": 4623.633333,
+   "duration": 3.166667,
+   "shot": "ch8 image 780"
+  },
+  {
+   "start": 4626.8,
+   "duration": 2.466667,
+   "shot": "ch8 image 780"
+  },
+  {
+   "start": 4629.266667,
+   "duration": 2.366667,
+   "shot": "ch8 image 780"
+  },
+  {
+   "start": 4631.633333,
+   "duration": 2.466667,
+   "shot": "ch8 image 780"
+  },
+  {
+   "start": 4634.1,
+   "duration": 2.2,
+   "shot": "ch8 image 780"
+  },
+  {
+   "start": 4636.3,
+   "duration": 2.266667,
+   "shot": "ch8 image 780"
+  },
+  {
+   "start": 4638.566667,
+   "duration": 2.433333,
+   "shot": "ch8 image 780"
+  },
+  {
+   "start": 4641.0,
+   "duration": 2.633333,
+   "shot": "ch8 image 780"
+  },
+  {
+   "start": 4711.633333,
+   "duration": 2.0,
+   "shot": "ch8 diagram turnaround"
+  },
+  {
+   "start": 4713.633333,
+   "duration": 2.0,
+   "shot": "ch8 diagram turnaround"
+  },
+  {
+   "start": 4749.633333,
+   "duration": 2.0,
+   "shot": "ch8 diagram flatness"
+  },
+  {
+   "start": 4751.633333,
+   "duration": 2.0,
+   "shot": "ch8 diagram flatness"
+  },
+  {
+   "start": 4753.633333,
+   "duration": 2.0,
+   "shot": "ch8 diagram flatness"
+  },
+  {
+   "start": 4755.633333,
+   "duration": 2.0,
+   "shot": "ch8 diagram flatness"
+  },
+  {
+   "start": 4857.633333,
+   "duration": 2.0,
+   "shot": "ch8 image 786"
+  },
+  {
+   "start": 4899.033333,
+   "duration": 6.6,
+   "shot": "ch8 diagram lcdm_budget"
+  },
+  {
+   "start": 4905.633333,
+   "duration": 3.066667,
+   "shot": "ch8 diagram lcdm_budget"
+  },
+  {
+   "start": 5028.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram lambda_eq"
+  },
+  {
+   "start": 5030.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram lambda_eq"
+  },
+  {
+   "start": 5032.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram lambda_eq"
+  },
+  {
+   "start": 5034.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram lambda_eq"
+  },
+  {
+   "start": 5036.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram lambda_eq"
+  },
+  {
+   "start": 5038.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram lambda_eq"
+  },
+  {
+   "start": 5040.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram lambda_eq"
+  },
+  {
+   "start": 5042.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram lambda_eq"
+  },
+  {
+   "start": 5044.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram lambda_eq"
+  },
+  {
+   "start": 5086.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram density_evolution"
+  },
+  {
+   "start": 5151.733333,
+   "duration": 2.5,
+   "shot": "ch9 diagram w_values"
+  },
+  {
+   "start": 5154.233333,
+   "duration": 2.4,
+   "shot": "ch9 diagram w_values"
+  },
+  {
+   "start": 5156.633333,
+   "duration": 2.033333,
+   "shot": "ch9 diagram w_values"
+  },
+  {
+   "start": 5158.666667,
+   "duration": 2.266667,
+   "shot": "ch9 diagram w_values"
+  },
+  {
+   "start": 5160.933333,
+   "duration": 2.433333,
+   "shot": "ch9 diagram w_values"
+  },
+  {
+   "start": 5163.366667,
+   "duration": 2.4,
+   "shot": "ch9 diagram w_values"
+  },
+  {
+   "start": 5165.766667,
+   "duration": 2.4,
+   "shot": "ch9 diagram w_values"
+  },
+  {
+   "start": 5168.166667,
+   "duration": 2.033333,
+   "shot": "ch9 diagram w_values"
+  },
+  {
+   "start": 5202.166667,
+   "duration": 2.366667,
+   "shot": "ch9 diagram vacuum_gap"
+  },
+  {
+   "start": 5204.533333,
+   "duration": 2.133333,
+   "shot": "ch9 diagram vacuum_gap"
+  },
+  {
+   "start": 5206.666667,
+   "duration": 2.333333,
+   "shot": "ch9 diagram vacuum_gap"
+  },
+  {
+   "start": 5209.0,
+   "duration": 2.6,
+   "shot": "ch9 diagram vacuum_gap"
+  },
+  {
+   "start": 5211.6,
+   "duration": 2.566667,
+   "shot": "ch9 diagram vacuum_gap"
+  },
+  {
+   "start": 5214.166667,
+   "duration": 2.5,
+   "shot": "ch9 diagram vacuum_gap"
+  },
+  {
+   "start": 5216.666667,
+   "duration": 2.333333,
+   "shot": "ch9 diagram vacuum_gap"
+  },
+  {
+   "start": 5222.666667,
+   "duration": 2.0,
+   "shot": "ch9 image 880"
+  },
+  {
+   "start": 5224.666667,
+   "duration": 2.0,
+   "shot": "ch9 image 880"
+  },
+  {
+   "start": 5226.666667,
+   "duration": 2.0,
+   "shot": "ch9 image 880"
+  },
+  {
+   "start": 5228.666667,
+   "duration": 2.0,
+   "shot": "ch9 image 880"
+  },
+  {
+   "start": 5230.666667,
+   "duration": 2.0,
+   "shot": "ch9 image 880"
+  },
+  {
+   "start": 5232.666667,
+   "duration": 2.0,
+   "shot": "ch9 image 880"
+  },
+  {
+   "start": 5234.666667,
+   "duration": 2.0,
+   "shot": "ch9 image 880"
+  },
+  {
+   "start": 5236.666667,
+   "duration": 2.0,
+   "shot": "ch9 image 880"
+  },
+  {
+   "start": 5332.366667,
+   "duration": 2.133333,
+   "shot": "ch9 diagram quintessence"
+  },
+  {
+   "start": 5334.5,
+   "duration": 2.0,
+   "shot": "ch9 diagram quintessence"
+  },
+  {
+   "start": 5336.5,
+   "duration": 2.033333,
+   "shot": "ch9 diagram quintessence"
+  },
+  {
+   "start": 5500.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram sigma_scale"
+  },
+  {
+   "start": 5502.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram sigma_scale"
+  },
+  {
+   "start": 5504.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram sigma_scale"
+  },
+  {
+   "start": 5506.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram sigma_scale"
+  },
+  {
+   "start": 5508.666667,
+   "duration": 2.066667,
+   "shot": "ch9 diagram sigma_scale"
+  },
+  {
+   "start": 5592.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram fates"
+  },
+  {
+   "start": 5594.666667,
+   "duration": 2.0,
+   "shot": "ch9 diagram fates"
+  },
+  {
+   "start": 5901.133333,
+   "duration": 2.0,
+   "shot": "ch10 diagram seeds"
+  },
+  {
+   "start": 5903.133333,
+   "duration": 2.033333,
+   "shot": "ch10 diagram seeds"
+  },
+  {
+   "start": 5907.133333,
+   "duration": 2.0,
+   "shot": "ch10 diagram seeds"
+  },
+  {
+   "start": 5909.133333,
+   "duration": 2.0,
+   "shot": "ch10 diagram seeds"
+  },
+  {
+   "start": 5911.133333,
+   "duration": 2.0,
+   "shot": "ch10 diagram seeds"
+  },
+  {
+   "start": 5913.133333,
+   "duration": 2.066667,
+   "shot": "ch10 diagram seeds"
+  },
+  {
+   "start": 5915.2,
+   "duration": 2.033333,
+   "shot": "ch10 diagram seeds"
+  },
+  {
+   "start": 6335.333333,
+   "duration": 2.8,
+   "shot": "ch11 diagram roman_fov"
+  },
+  {
+   "start": 6338.133333,
+   "duration": 3.566667,
+   "shot": "ch11 diagram roman_fov"
+  },
+  {
+   "start": 6341.7,
+   "duration": 2.433333,
+   "shot": "ch11 diagram roman_fov"
+  },
+  {
+   "start": 6354.066667,
+   "duration": 2.066667,
+   "shot": "ch11 diagram roman_wfi"
+  },
+  {
+   "start": 6356.133333,
+   "duration": 2.433333,
+   "shot": "ch11 diagram roman_wfi"
+  },
+  {
+   "start": 6358.566667,
+   "duration": 2.866667,
+   "shot": "ch11 diagram roman_wfi"
+  },
+  {
+   "start": 6361.433333,
+   "duration": 2.7,
+   "shot": "ch11 diagram roman_wfi"
+  },
+  {
+   "start": 6426.133333,
+   "duration": 2.0,
+   "shot": "ch11 diagram roman_timeline"
+  },
+  {
+   "start": 6428.133333,
+   "duration": 2.0,
+   "shot": "ch11 diagram roman_timeline"
+  },
+  {
+   "start": 6473.966667,
+   "duration": 5.0,
+   "shot": "ch11 diagram roman_surveys"
+  },
+  {
+   "start": 6504.5,
+   "duration": 2.2,
+   "shot": "ch11 diagram roman_wide"
+  },
+  {
+   "start": 6506.7,
+   "duration": 3.2,
+   "shot": "ch11 diagram roman_wide"
+  },
+  {
+   "start": 6509.9,
+   "duration": 2.233333,
+   "shot": "ch11 diagram roman_wide"
+  },
+  {
+   "start": 6512.133333,
+   "duration": 2.766667,
+   "shot": "ch11 diagram roman_wide"
+  },
+  {
+   "start": 6514.9,
+   "duration": 2.233333,
+   "shot": "ch11 diagram roman_wide"
+  },
+  {
+   "start": 6517.133333,
+   "duration": 2.766667,
+   "shot": "ch11 diagram roman_wide"
+  },
+  {
+   "start": 6627.366667,
+   "duration": 2.066667,
+   "shot": "ch11 diagram roman_bulge"
+  },
+  {
+   "start": 6965.866667,
+   "duration": 13.866667,
+   "shot": "ch12 diagram next_detectors"
+  },
+  {
+   "start": 6981.866667,
+   "duration": 2.0,
+   "shot": "ch12 image 380"
+  },
+  {
+   "start": 6998.433333,
+   "duration": 2.4,
+   "shot": "ch12 diagram de_status"
+  },
+  {
+   "start": 7000.833333,
+   "duration": 18.166667,
+   "shot": "ch12 diagram de_status"
+  },
+  {
+   "start": 7067.866667,
+   "duration": 10.733333,
+   "shot": "ch12 diagram tensions"
+  },
+  {
+   "start": 7170.433333,
+   "duration": 3.4,
+   "shot": "ch12 diagram possibilities"
+  },
+  {
+   "start": 7173.833333,
+   "duration": 4.033333,
+   "shot": "ch12 diagram possibilities"
+  },
+  {
+   "start": 7177.866667,
+   "duration": 3.033333,
+   "shot": "ch12 diagram possibilities"
+  },
+  {
+   "start": 7422.9,
+   "duration": 2.1,
+   "shot": "ch12 outro "
+  }
+ ],
+ "audio": {
+  "exit_code": 0,
+  "integrated_lufs": -16.9,
+  "loudness_range_lu": 3.5,
+  "true_peak_dbfs": -2.9,
+  "silences_over_2s": []
+ },
+ "subtitles": {
+  "cues": 1552,
+  "overlaps": 0,
+  "non_positive": 0,
+  "past_end": 0,
+  "over_two_lines": 0,
+  "longest_line": 45,
+  "median_chars_per_second": 12.6,
+  "cues_over_21_cps": 7,
+  "vtt_cues": 1552
+ },
+ "subtitle_timing": {
+  "windows": [
+   {
+    "at_s": 149,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.133
+   },
+   {
+    "at_s": 619,
+    "cue_starts_checked": 8,
+    "median_abs_offset_s": 0.116
+   },
+   {
+    "at_s": 1089,
+    "cue_starts_checked": 8,
+    "median_abs_offset_s": 0.11
+   },
+   {
+    "at_s": 1560,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.146
+   },
+   {
+    "at_s": 2030,
+    "cue_starts_checked": 8,
+    "median_abs_offset_s": 0.069
+   },
+   {
+    "at_s": 2501,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.056
+   },
+   {
+    "at_s": 2971,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.052
+   },
+   {
+    "at_s": 3441,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.004
+   },
+   {
+    "at_s": 3912,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.057
+   },
+   {
+    "at_s": 4382,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.214
+   },
+   {
+    "at_s": 4853,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.041
+   },
+   {
+    "at_s": 5323,
+    "cue_starts_checked": 6,
+    "median_abs_offset_s": 0.016
+   },
+   {
+    "at_s": 5793,
+    "cue_starts_checked": 8,
+    "median_abs_offset_s": 0.163
+   },
+   {
+    "at_s": 6264,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.057
+   },
+   {
+    "at_s": 6734,
+    "cue_starts_checked": 8,
+    "median_abs_offset_s": 0.029
+   },
+   {
+    "at_s": 7204,
+    "cue_starts_checked": 8,
+    "median_abs_offset_s": 0.11
+   }
+  ],
+  "cue_starts_checked": 117,
+  "median_abs_offset_s": 0.082,
+  "p95_abs_offset_s": 0.602
+ },
+ "visuals": {
+  "shots": 510,
+  "unique": 510,
+  "repeated_ids": [],
+  "images": 402,
+  "videos": 51,
+  "diagrams": 57,
+  "near_duplicate_pairs": [
+   {
+    "a": 1163,
+    "b": 1191,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     1,
+     4
+    ]
+   },
+   {
+    "a": 1163,
+    "b": 1278,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     1,
+     9
+    ]
+   },
+   {
+    "a": 1163,
+    "b": 1445,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     1,
+     10
+    ]
+   },
+   {
+    "a": 1163,
+    "b": 1292,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     1,
+     10
+    ]
+   },
+   {
+    "a": 1157,
+    "b": 1168,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   {
+    "a": 1157,
+    "b": 1183,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     1,
+     4
+    ]
+   },
+   {
+    "a": 1157,
+    "b": 1431,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     1,
+     10
+    ]
+   },
+   {
+    "a": 1157,
+    "b": 1441,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     1,
+     10
+    ]
+   },
+   {
+    "a": 1168,
+    "b": 1183,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     1,
+     4
+    ]
+   },
+   {
+    "a": 1168,
+    "b": 1431,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     1,
+     10
+    ]
+   },
+   {
+    "a": 1168,
+    "b": 1441,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     1,
+     10
+    ]
+   },
+   {
+    "a": 140,
+    "b": 568,
+    "hash_bits_differing": 5,
+    "correlation": 1.0,
+    "chapters": [
+     1,
+     5
+    ]
+   },
+   {
+    "a": 127,
+    "b": 355,
+    "hash_bits_differing": 45,
+    "correlation": 0.931,
+    "chapters": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": 127,
+    "b": 369,
+    "hash_bits_differing": 16,
+    "correlation": 0.953,
+    "chapters": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": 127,
+    "b": 394,
+    "hash_bits_differing": 47,
+    "correlation": 0.938,
+    "chapters": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": 127,
+    "b": 357,
+    "hash_bits_differing": 27,
+    "correlation": 0.954,
+    "chapters": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": 127,
+    "b": 437,
+    "hash_bits_differing": 20,
+    "correlation": 0.919,
+    "chapters": [
+     2,
+     6
+    ]
+   },
+   {
+    "a": 127,
+    "b": 999,
+    "hash_bits_differing": 24,
+    "correlation": 0.883,
+    "chapters": [
+     2,
+     11
+    ]
+   },
+   {
+    "a": 1176,
+    "b": 1159,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     2,
+     3
+    ]
+   },
+   {
+    "a": 1176,
+    "b": 1214,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     2,
+     5
+    ]
+   },
+   {
+    "a": 1176,
+    "b": 1212,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     2,
+     5
+    ]
+   },
+   {
+    "a": 355,
+    "b": 369,
+    "hash_bits_differing": 41,
+    "correlation": 0.934,
+    "chapters": [
+     3,
+     3
+    ]
+   },
+   {
+    "a": 369,
+    "b": 918,
+    "hash_bits_differing": 23,
+    "correlation": 0.807,
+    "chapters": [
+     3,
+     9
+    ]
+   },
+   {
+    "a": 423,
+    "b": 426,
+    "hash_bits_differing": 51,
+    "correlation": 0.968,
+    "chapters": [
+     3,
+     3
+    ]
+   },
+   {
+    "a": 1159,
+    "b": 1214,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     3,
+     5
+    ]
+   },
+   {
+    "a": 1159,
+    "b": 1212,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     3,
+     5
+    ]
+   },
+   {
+    "a": 1191,
+    "b": 1278,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     4,
+     9
+    ]
+   },
+   {
+    "a": 1191,
+    "b": 1445,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     4,
+     10
+    ]
+   },
+   {
+    "a": 1191,
+    "b": 1292,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     4,
+     10
+    ]
+   },
+   {
+    "a": 1183,
+    "b": 1431,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     4,
+     10
+    ]
+   },
+   {
+    "a": 1183,
+    "b": 1441,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     4,
+     10
+    ]
+   },
+   {
+    "a": 506,
+    "b": 513,
+    "hash_bits_differing": 9,
+    "correlation": 0.988,
+    "chapters": [
+     4,
+     12
+    ]
+   },
+   {
+    "a": 1214,
+    "b": 1212,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     5,
+     5
+    ]
+   },
+   {
+    "a": 623,
+    "b": 624,
+    "hash_bits_differing": 2,
+    "correlation": 1.0,
+    "chapters": [
+     5,
+     5
+    ]
+   },
+   {
+    "a": 1213,
+    "b": 1209,
+    "hash_bits_differing": 14,
+    "correlation": 0.997,
+    "chapters": [
+     5,
+     5
+    ]
+   },
+   {
+    "a": 1278,
+    "b": 1445,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     9,
+     10
+    ]
+   },
+   {
+    "a": 1278,
+    "b": 1292,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     9,
+     10
+    ]
+   },
+   {
+    "a": 956,
+    "b": 957,
+    "hash_bits_differing": 6,
+    "correlation": 0.977,
+    "chapters": [
+     10,
+     10
+    ]
+   },
+   {
+    "a": 1431,
+    "b": 1441,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     10,
+     10
+    ]
+   },
+   {
+    "a": 1445,
+    "b": 1292,
+    "hash_bits_differing": 0,
+    "correlation": 1.0,
+    "chapters": [
+     10,
+     10
+    ]
+   }
+  ],
+  "mean_seconds": 14.3,
+  "min_seconds": 5.3,
+  "max_seconds": 43.0
+ },
+ "inspection": {
+  "frames_sampled": 536,
+  "sheets": 22
+ }
+}

@@ -1,0 +1,457 @@
+# Image and Video Attribution
+
+Licences: ESA/Hubble, ESA/Webb, ESO and NOIRLab material is used under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). NASA material is used under NASA's media usage guidelines; its use does not imply NASA endorsement.
+Changes made to all items: cropped or letterboxed to 16:9, slow pan and zoom, cross-dissolves, small title and credit overlay; video clips trimmed and their original sound removed.
+
+- `0:00:00` Pan of galaxy cluster MACS J1423 — NASA, ESA, CSA, STScI, C. Willott (NRC-Canada), L. Mowla (Wellesley College), K. Iyer et al. · CC BY 4.0 — https://esawebb.org/videos/weic2429a/
+- `0:00:29` Observing the Milky Way from the VLT — ESO/José Francisco Salgado ( josefrancisco.org ) · CC BY 4.0 — https://www.eso.org/public/videos/ut3and4timelapse/
+- `0:00:43` Radiance of Milky Way over La Silla — ESO/B. Tafreshi ( twanight.org ) · CC BY 4.0 — https://www.eso.org/public/images/uhd_img4255pc_bt_cc/
+- `0:00:54` The Milky Way over the ESO 3.6-metre telescope — ESO/A. Santerne · CC BY 4.0 — https://www.eso.org/public/images/eso-3m60_milky-way-cc/
+- `0:01:06` The Milky Way — ESA/Hubble and M. Kornmesser · CC BY 4.0 — https://esahubble.org/videos/hubblecast70b/
+- `0:01:20` The Milky Way panorama — ESO/S. Brunier · CC BY 4.0 — https://www.eso.org/public/images/eso0932a/
+- `0:01:32` Milky Way over McMath — KPNO/NOIRLab/NSF/AURA/R. T. Sparks · CC BY 4.0 — https://noirlab.edu/public/images/iotw2013a/
+- `0:01:44` Globular cluster 47 Tucanae — NASA, ESA, and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration Acknowledgment: J. et al. · CC BY 4.0 — https://esahubble.org/images/heic1510a/
+- `0:01:57` Hubble Investigates an Enigmatic Globular Cluster — ESA/Hubble & NASA, A. Dotter · CC BY 4.0 — https://esahubble.org/images/potw2223a/
+- `0:02:09` Hubble Spies a Scintillating Globular Cluster — ESA/Hubble & NASA, R. Cohen · CC BY 4.0 — https://esahubble.org/images/potw2233a/
+- `0:02:22` M31 (Andromeda Galaxy) — KPNO/NOIRLab/NSF/AURA/Adam Block · CC BY 4.0 — https://noirlab.edu/public/images/noao-m31fsqblock/
+- `0:02:33` The Andromeda Galaxy — T.A.Rector and B.A.Wolpa/NOIRLab/ NSF /AURA/ · CC BY 4.0 — https://noirlab.edu/public/images/noao-m31/
+- `0:02:45` The Infrared Face of the Andromeda Galaxy — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA26276
+- `0:02:56` Zoom on Hubble Ultra Deep Field — NASA, ESA and G. Bacon and M. Estacion (STScI) · CC BY 4.0 — https://esahubble.org/videos/heic0916a/
+- `0:03:09` Hubble Ultra Deep Field — NASA , ESA , and S. Beckwith ( STScI ) and the HUDF Team · CC BY 4.0 — https://esahubble.org/images/heic0611b/
+- `0:03:20` The Hubble Ultra Deep Field 2012 — NASA, ESA, R. Ellis (Caltech), and the HUDF 2012 Team · CC BY 4.0 — https://esahubble.org/images/heic1219b/
+- `0:03:30` Galaxy cluster SPT-CL J0615−5746 (cropped) — ESA/Webb, NASA & CSA, L. Bradley (STScI), A. Adamo (Stockholm University) and the Cosmic et al. · CC BY 4.0 — https://esawebb.org/images/weic2418a/
+- `0:03:44` Webb spotlights gravitational arcs in ‘El Gordo’ galaxy cluster — NASA, ESA, CSA, J. Diego (Instituto de Física de Cantabria), B. Frye (University of et al. · CC BY 4.0 — https://esawebb.org/images/elgordo1/
+- `0:03:58` Galaxy cluster RCS2 J2327 — ESO & ESA/Hubble & NASA · CC BY 4.0 — https://esahubble.org/images/potw1752b/
+- `0:04:12` The Pillars of Creation — visible and infrared comparison — NASA , ESA/Hubble and the Hubble Heritage Team · CC BY 4.0 — https://esahubble.org/images/heic1501c/
+- `0:04:45` Visible and infrared views of the Horsehead Nebula — NASA, ESA, and the Hubble Heritage Team ( AURA / STScI ); ESO · CC BY 4.0 — https://esahubble.org/images/heic1307b/
+- `0:04:58` NASA Great Observatories Witness a Galactic Spectacle — NASA/CXC/SAO/JPL-Caltech/STScI — https://images.nasa.gov/details/PIA13316
+- `0:05:17` A galaxy seen across several kinds of light — NASA/MSFC — https://images.nasa.gov/details/0202374
+- `0:05:36` Milky Way over ALMA — ESO/B. Tafreshi ( twanight.org ) · CC BY 4.0 — https://www.eso.org/public/images/uhd_babak_3119_cc/
+- `0:05:47` Milky Way Over Nicholas U. Mayall 4-meter Telescope 360 Panorama — KPNO/ NOIRLab/NSF/AURA/P. Horálek · CC BY 4.0 — https://noirlab.edu/public/images/Kitt_Peak_Pano_35mm_4m_Zodiak_EQ-CCex/
+- `0:05:57` Zodiacal Arc and the Milky Way over Kitt Peak 360 Panorama — KPNO/NOIRLab/NSF/AURA/ T. Slovinský · CC BY 4.0 — https://noirlab.edu/public/images/360-pano-UArizona-Bok-2-3m-Telescope-007-CC/
+- `0:06:07` Portrait of a galaxy cluster — ESA/Hubble & NASA, M. Postman, P. Kelly · CC BY 4.0 — https://esahubble.org/images/potw2527a/
+- `0:06:20` Largest ever galaxy portrait - stunning HD image of Pinwheel Galaxy — Image: European Space Agency & NASA Acknowledgements: Project Investigators for the et al. · ESA/Hubble · CC BY 4.0 — https://esahubble.org/images/heic0602a/
+- `0:06:32` Dark Matter Core Defies Explanation — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e001774
+- `0:06:44` Dark Energy and Gravity: Yin and Yang of the Universe — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA14094
+- `0:07:06` Galaxy cluster MACS0416 (Hubble and Webb composite image) — NASA, ESA, CSA, STScI, J. Diego (Instituto de Física de Cantabria, Spain), J. D’Silva (U. et al. · CC BY 4.0 — https://esahubble.org/images/heic2310a/
+- `0:07:57` ALMA and MUSE Detect Galactic Fountain — ALMA (ESO/NAOJ/NRAO), Tremblay et al.; NRAO/AUI/NSF, B. Saxton; NASA/Chandra; ESO/VLT · CC BY 4.0 — https://www.eso.org/public/images/eso1836a/
+- `0:08:18` Milky Way over Pachón — NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA/H. Stockebrand · CC BY 4.0 — https://noirlab.edu/public/images/rubin-PachonSkyJune23-1/
+- `0:08:33` Milky Way over La Residencia — John Colosimo ( colosimophotography.com )/ESO · CC BY 4.0 — https://www.eso.org/public/images/colosimo-130704-009/
+- `0:08:48` Nancy Grace Roman Space Telescope Launch — NASA/Joel Kowsky — https://images.nasa.gov/details/NHQ202608300017
+- `0:09:07` Nancy Grace Roman Space Telescope Launch — NASA/Joel Kowsky — https://images.nasa.gov/details/NHQ202608300001
+- `0:09:26` Journey to the centre of a galaxy cluster — ESA/Hubble & NASA, D. Thilker and the MAUVE-HST Team · CC BY 4.0 — https://esahubble.org/images/potm2605a/
+- `0:09:38` Hubble revisits a grand spiral — ESA/Hubble & NASA, A. Riess, D. Thilker, D. De Martin (ESA/Hubble), M. Zamani (ESA/Hubble) · CC BY 4.0 — https://esahubble.org/images/potw2450a/
+- `0:09:50` Milky Way above the Armazones crater — ESO/P. Horálek · CC BY 4.0 — https://www.eso.org/public/images/2019_07_05_Armazones_Crater_Pano_24mm_Marc-CC/
+- `0:10:10` Birds of a Feather — ESA/Hubble & NASA, J. Lee and the PHANGS-HST Team Acknowledgement: Judy Schmidt (Geckzilla) · CC BY 4.0 — https://esahubble.org/images/potw2026a/
+- `0:10:25` The eponymous NGC 3783 — ESA/Hubble & NASA, M. C. Bentz, D. J. V. Rosario · CC BY 4.0 — https://esahubble.org/images/potw2416a/
+- `0:10:39` The Andromeda Galaxy — Bill Schoening, Vanessa Harvey/REU program/NOIRLab/ NSF /AURA/ · CC BY 4.0 — https://noirlab.edu/public/images/noao0001a/
+- `0:10:54` Small Magellanic Cloud — ESA/ Hubble and Digitized Sky Survey 2 . Acknowledgements: Davide De Martin · CC BY 4.0 — https://esahubble.org/images/heic0603d/
+- `0:11:13` Zooming in on the Large Magellanic Cloud — ESO/Digitized Sky Survey 2/NOAO/S. Brunier · CC BY 4.0 — https://www.eso.org/public/videos/eso1021a/
+- `0:11:36` Hubble image of variable star RS Puppis — NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-Hubble/Europe Collaboration et al. · CC BY 4.0 — https://esahubble.org/images/heic1323a/
+- `0:11:53` The location of RS Puppis within the Milky Way — ESA/Hubble & ESO · CC BY 4.0 — https://esahubble.org/images/heic1323b/
+- `0:12:00` Hubble’s cepheid in the Andromeda Galaxy — NASA, ESA and the Hubble Heritage Team (STScI/AURA) · CC BY 4.0 — https://esahubble.org/images/ann1110a/
+- `0:12:12` Light curve of Cepheid variable star V1 — Illustration Credit: NASA , ESA and Z. Levay ( STScI ) . Science Credit: NASA , ESA , the et al. · CC BY 4.0 — https://esahubble.org/images/opo1115e/
+- `0:12:23` Compass and scale image of cepheid variable V1 in M31 — NASA , ESA and the Hubble Heritage Team ( STScI / AURA ) · CC BY 4.0 — https://esahubble.org/images/opo1115c/
+- `0:12:34` Exhibit about Edwin Hubble at NASA Kennedy — NASA or National Aeronautics and Space Administration — https://images.nasa.gov/details/05pd0200
+- `0:12:46` The light of knowledge — ESA/Hubble & NASA, F. Belfiore, W. Yuan, J. Lee and the PHANGS-HST Team, A. Riess, K. et al. · CC BY 4.0 — https://esahubble.org/images/potw2438a/
+- `0:13:00` Up and Over — ESA/Hubble & NASA, L. Ho · CC BY 4.0 — https://esahubble.org/images/potw1929a/
+- `0:13:15` Pan: NGC 3430 — ESA/Hubble & NASA, C. Kilpatrick, N. Bartmann (ESA/Hubble) · CC BY 4.0 — https://esahubble.org/videos/potw2430a/
+- `0:13:32` JADES-GS-z13-1 spectrum graphic — ESA/Webb, NASA, CSA, STScI, J. Olmsted (STScI), S. Carniani (Scuola Normale Superiore), P. et al. · CC BY 4.0 — https://esawebb.org/images/weic2505c/
+- `0:13:45` Viewing a flaky disc — ESA/Hubble & NASA, D. Thilker · CC BY 4.0 — https://esawebb.org/images/potm2411b/
+- `0:13:51` Expanding Universe — ESA / Hubble (M. Kornmesser & L. L. Christensen) · CC BY 4.0 — https://esahubble.org/videos/hst15_expanding_universe/
+- `0:14:17` Andromeda Galaxy — NASA/JPL/California Institute of Technology — https://images.nasa.gov/details/PIA04921
+- `0:14:38` Clusters within clusters — NASA, ESA, J. Mack, and J. Madrid et al · CC BY 4.0 — https://esahubble.org/images/potw1849a/
+- `0:14:54` Galaxies Used to Refine the Hubble Constant — NASA, ESA, W. Freedman (University of Chicago), ESO, and the Digitized Sky Survey · CC BY 4.0 — https://esahubble.org/images/opo1928a/
+- `0:15:09` All lined up — ESA/Hubble & NASA, J. Dalcanton, Dark Energy Survey/DOE/FNAL/NOIRLab/NSF/AURA et al. · CC BY 4.0 — https://esahubble.org/images/potw2350a/
+- `0:15:37` The expanding Universe — Martin Kornmesser, Luis Calcada, NASA , ESA/Hubble · CC BY 4.0 — https://esahubble.org/videos/hubblecast79d/
+- `0:15:47` Between Local and Laniakea — ESA/Hubble & NASA · CC BY 4.0 — https://esahubble.org/images/potw1821a/
+- `0:15:55` A zoom into Abell 1689 and galaxy distance record contender — ESA / Hubble (M. Kornmesser & L. L. Christensen) · CC BY 4.0 — https://esahubble.org/videos/heic0805a/
+- `0:16:05` Milky Way and Andromeda encounters — NASA, ESA, STScI, Till Sawala (University of Helsinki), DSS, J. DePasquale (STScI) · CC BY 4.0 — https://esahubble.org/images/heic2508a/
+- `0:16:16` A Snapshot of Interacting Galaxies — ESA/Hubble & NASA, Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA , J. Dalcanton · CC BY 4.0 — https://esahubble.org/images/potw2240a/
+- `0:16:27` Hickson Compact Group 31: interacting galaxies glow with millions of… — NASA, ESA, S. Gallagher (The University of Western Ontario) and J. English (University of et al. · CC BY 4.0 — https://esahubble.org/images/opo1008a/
+- `0:16:38` Webb finds most distant known galaxy (JADES-GS-z14-0 annotated pullout… — NASA, ESA, CSA, STScI, B. Robertson (UC Santa Cruz), B. Johnson (CfA), S. Tacchella et al. · CC BY 4.0 — https://esawebb.org/images/jades4/
+- `0:16:58` JADES-GS-z13-1 in the GOODS-S field — ESA/Webb, NASA, STScI, CSA, JADES Collaboration, Brant Robertson (UC Santa Cruz), Ben et al. · CC BY 4.0 — https://esawebb.org/images/weic2505a/
+- `0:17:18` Cepheid Variable Star in Galaxy M100 — Dr. Wendy L. Freedman, Observatories of the Carnegie Institution of Washington, and NASA  et al. · ESA/Hubble · CC BY 4.0 — https://esahubble.org/images/opo9449d/
+- `0:17:29` Cepheid variables in IC 4182 — NASA / ESA · CC BY 4.0 — https://esahubble.org/images/opo9220a/
+- `0:17:41` HST key project observation of M81 Cepheids — NASA / ESA , STScI · CC BY 4.0 — https://esahubble.org/images/opo9331a/
+- `0:17:52` STS-31 pre-deployment checkout of the Hubble Space Telescope (HST) on… — NASA/JSC — https://images.nasa.gov/details/s31-10-017
+- `0:18:01` STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard… — NASA/JSC — https://images.nasa.gov/details/s31-76-023
+- `0:18:09` Cepheid variable stars in spiral galaxy NGC 3021 — NASA, ESA and A. Riess (STScI/JHU) · CC BY 4.0 — https://esahubble.org/images/opo0908a/
+- `0:18:18` NGC 3972 and NGC 1015 — NASA, ESA, A. Riess (STScI/JHU) · CC BY 4.0 — https://esahubble.org/images/opo1812b/
+- `0:18:26` COBE all-sky view of the microwave background — NASA / COBE Science Team — https://science.nasa.gov/mission/cobe/
+- `0:18:51` The COBE satellite — NASA — https://science.nasa.gov/mission/cobe/
+- `0:19:31` Three steps to the Hubble constant — NASA, ESA, A. Feild (STScI), and A. Riess (STScI/JHU) · CC BY 4.0 — https://esahubble.org/images/opo1812a/
+- `0:19:41` Hubble and Gaia measure Cepheid variable stars — NASA, ESA, and A. Feild (STScI) · CC BY 4.0 — https://esahubble.org/images/opo1834a/
+- `0:19:52` NGC 5468 — Cepheid host galaxy — NASA, ESA, CSA, STScI, A. Riess (JHU/STScI) · CC BY 4.0 — https://esawebb.org/images/weic2408a/
+- `0:20:03` A Dazzling Hubble Collection of Supernova Host Galaxies — NASA, ESA · CC BY 4.0 — https://esahubble.org/images/heic2208a/
+- `0:20:10` Zoom on galaxy cluster MACS J0647.7+7015 — NASA, ESA, G. Bacon · CC BY 4.0 — https://esahubble.org/videos/heic1217b/
+- `0:20:19` Area of study in GOODS-S field: JADES — ESA/Webb, NASA, ESA, CSA, B. Robertson (UC Santa Cruz), B. Johnson (Center for et al. · CC BY 4.0 — https://esawebb.org/images/weic2317a-h1dd3n/
+- `0:20:35` Our Solar System Features Eight Planets — NASA/JPL — https://images.nasa.gov/details/PIA11800
+- `0:20:49` Solar system montage from spacecraft images — NASA/JPL/ASU — https://images.nasa.gov/details/PIA02973
+- `0:21:03` Neptune - Great Dark Spot and Scooter — NASA/JPL — https://images.nasa.gov/details/PIA00048
+- `0:21:27` Neptune, seen by Voyager 2 — NASA/JPL — https://images.nasa.gov/details/PIA01492
+- `0:21:33` Post-encounter View of Neptune South Pole — NASA/JPL — https://images.nasa.gov/details/PIA01539
+- `0:21:40` Spiral galaxy Messier 83 — ESO · CC BY 4.0 — https://www.eso.org/public/images/eso0825a/
+- `0:21:53` Out of this whirl: The Whirlpool Galaxy (M51) and companion galaxy — NASA , ESA , S. Beckwith ( STScI ), and The Hubble Heritage Team ( STScI / AURA ) · CC BY 4.0 — https://esahubble.org/images/heic0506a/
+- `0:22:05` Spiral galaxy NGC 1232 — ESO · CC BY 4.0 — https://www.eso.org/public/images/eso9845d/
+- `0:22:33` Hubble mosaic of the majestic Sombrero Galaxy — NASA / ESA and The Hubble Heritage Team ( STScI / AURA ) · CC BY 4.0 — https://esahubble.org/images/opo0328a/
+- `0:22:43` Hubble and Webb’s views of the Sombrero Galaxy — NASA, ESA, CSA, STScI, Hubble Heritage Team (STScI/AURA) · CC BY 4.0 — https://esahubble.org/images/sci24007a/
+- `0:22:54` Evening sky over Paranal Observatory — ESO/ Y. Beletsky · CC BY 4.0 — https://www.eso.org/public/images/ats/
+- `0:23:10` Sharpest ever view of the Andromeda Galaxy — NASA , ESA , J. Dalcanton (University of Washington, USA), B. F. Williams (University of et al. · CC BY 4.0 — https://esahubble.org/images/heic1502a/
+- `0:23:27` Amazing Andromeda Galaxy — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA08787
+- `0:23:44` Vera Rubin — Carnegie Institution for Science · NOIRLab · CC BY 4.0 — https://noirlab.edu/public/images/VeraRubin-6-enlarged-CC/
+- `0:23:57` Vera Rubin at Work — Carnegie Institution for Science · NOIRLab · CC BY 4.0 — https://noirlab.edu/public/images/noirlab2003a/
+- `0:24:10` Vera Rubin at Kitt Peak — NOIRLab/NSF/AURA · CC BY 4.0 — https://noirlab.edu/public/images/Rubin-on-84-in-catwalk-CC/
+- `0:24:23` Diedre Hunter (left), Hunter Johnson (center), and Vera Rubin (right) at… — NOIRLab/NSF/AURA · CC BY 4.0 — https://noirlab.edu/public/images/F1_Hunter_Johnson_Rubin_1-4-16-09-willmarth-CC/
+- `0:24:34` ISAAC spectrum of the centre of Centaurus A — ESO · CC BY 4.0 — https://www.eso.org/public/images/eso0109b/
+- `0:24:44` Vera Rubin with Catherine Wolfe Bruce Gold Medal — NOIRLab · CC BY 4.0 — https://noirlab.edu/public/images/Vera_Bob_Rubin_2003ASPGoldMedal_0065x-CC/
+- `0:24:55` Our Neighbor Andromeda — NASA/JPL-Caltech/UCLA — https://images.nasa.gov/details/PIA12832
+- `0:25:06` Fade to Red — NASA/JPL-Caltech/Harvard-Smithsonian CfA/NOAO — https://images.nasa.gov/details/PIA08506
+- `0:25:17` The Dirt on Andromeda — NASA/JPL-Caltech/UCLA — https://images.nasa.gov/details/PIA12834
+- `0:25:28` The APEX Telescope — ESO/H.H.Heyer · CC BY 4.0 — https://www.eso.org/public/images/eso0624a/
+- `0:25:45` Six Deep Space Network Antennas in Madrid Arrayed For the First Time — NASA / MDSCC/INTA, Francisco "Paco" Moreno — https://images.nasa.gov/details/PIA26147
+- `0:26:02` APEX stands sentry on Chajnantor — ESO/B. Tafreshi ( twanight.org ) · CC BY 4.0 — https://www.eso.org/public/images/potw1216a/
+- `0:26:20` A poster-size image of the beautiful barred spiral galaxy NGC 1300 — NASA , ESA , and The Hubble Heritage Team ( STScI / AURA ) · CC BY 4.0 — https://esahubble.org/images/opo0501a/
+- `0:26:27` Hubble Spies a Stately Spiral Galaxy — ESA/Hubble & NASA, J. Greene Acknowledgement: R. Colombari · CC BY 4.0 — https://esahubble.org/images/potw2239a/
+- `0:26:35` Spiral Galaxy Messier 106 — KPNO/NOIRLab/NSF/AURA Acknowledgment: PI: M.T. Patterson (New Mexico State University) et al. · CC BY 4.0 — https://noirlab.edu/public/images/noirlab2112a/
+- `0:26:43` Hubble view of barred spiral galaxy Messier 83 — NASA, ESA, and the Hubble Heritage Team (STScI/AURA) Acknowledgement: William Blair (Johns et al. · CC BY 4.0 — https://esahubble.org/images/heic1403a/
+- `0:27:04` VST snaps a very detailed view of the Triangulum Galaxy — ESO · CC BY 4.0 — https://www.eso.org/public/images/eso1424a/
+- `0:27:13` Spiral galaxy NGC 300 — ESO · CC BY 4.0 — https://www.eso.org/public/images/eso0221a/
+- `0:27:22` LMC passing through Milky Way halo — NASA, ESA, R. Crawford (STScI) · CC BY 4.0 — https://esahubble.org/images/heic2415a/
+- `0:27:38` Stray Stars Scattered in Space — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA18852
+- `0:27:53` Star Map of the Milky Way's Outer Halo — NASA/ESA/JPL-Caltech/Conroy et. al. 2021 — https://images.nasa.gov/details/PIA24571
+- `0:28:08` Great Observatories Unique Views of the Milky Way — NASA/JPL-Caltech/ESA/CXC/STScI — https://images.nasa.gov/details/PIA12348
+- `0:28:37` 3D animation of the Milky Way from Hubble — ESA / Hubble (M. Kornmesser & L. L. Christensen) · CC BY 4.0 — https://esahubble.org/videos/hst15_milky_way/
+- `0:28:58` Low brightness, high interest — ESA/Hubble & NASA, D. Calzetti, R. Chandar Acknowledgement: M. H. Özsaraç · CC BY 4.0 — https://esahubble.org/images/potw2532a/
+- `0:29:16` Spiral galaxy NGC 7793 — ESO · CC BY 4.0 — https://www.eso.org/public/images/eso0914b/
+- `0:29:33` A spiral galaxy’s brights and darks — ESA/Hubble & NASA and S. Smartt (Queen's University Belfast) Acknowledgement: Robert Gendler · CC BY 4.0 — https://esahubble.org/images/potw1539a/
+- `0:29:51` Dwarf galaxy DDO 68 — NASA , ESA Acknowledgement: A. Aloisi (Space Telescope Science Institute) · CC BY 4.0 — https://esahubble.org/images/heic1421a/
+- `0:29:58` Hubble’s view of the Sculptor Dwarf Galaxy (pointing 1) — ESA/Hubble & NASA · CC BY 4.0 — https://esahubble.org/images/heic1719a/
+- `0:30:05` Barred Spiral Galaxy, NGC 1313 — T.A. Rector/University of Alaska Anchorage, T. Abbott and NOIRLab/ NSF /AURA · CC BY 4.0 — https://noirlab.edu/public/images/noao-ngc1313/
+- `0:30:11` Vera Rubin, photograph imaged by LSST Camera sensors — Carnegie Institution for Science/LSST Camera Team/SLAC National Accelerator et al. · NOIRLab · CC BY 4.0 — https://noirlab.edu/public/images/ann20013a/
+- `0:30:21` Rubin’s 8.4-meter Mirror Moves Into the Observatory — Rubin ObservatoryNSF/AURA/O. Rivera · NOIRLab · CC BY 4.0 — https://noirlab.edu/public/images/ann24008a/
+- `0:30:31` Vera C. Rubin Observatory Timelapse — NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA / R. Canestrari · CC BY 4.0 — https://noirlab.edu/public/videos/rubin-Evening-on-Cerro-Pachon-Timelapse/
+- `0:30:42` Vera C. Rubin Observatory — NOIRLab/NSF/AURA · CC BY 4.0 — https://noirlab.edu/public/images/rubin-20210422_182500-cc/
+- `0:31:00` The Coma Galaxy Cluster as seen by Hubble — NASA, ESA, and the Hubble Heritage Team (STScI/AURA). Acknowledgment: D. Carter (Liverpool et al. · CC BY 4.0 — https://esahubble.org/images/heic0813a/
+- `0:31:21` Hubble close-up on the Coma Cluster — ESA/Hubble & NASA; D. Carter (LJMU) Acknowledgement: Nick Rose · CC BY 4.0 — https://esahubble.org/images/potw1402a/
+- `0:31:41` Spiral galaxy NGC 4911 in the Coma cluster — NASA , ESA , and the Hubble Heritage Team ( STScI / AURA ) . Acknowledgment: K. Cook et al. · CC BY 4.0 — https://esahubble.org/images/opo1024a/
+- `0:31:55` Knots and bursts — ESA/Hubble & NASA · CC BY 4.0 — https://esahubble.org/images/potw1838a/
+- `0:32:09` IC 3506 in the Virgo cluster of galaxies — ESA, NASA and E. Peng (Peking University, Beijing) · CC BY 4.0 — https://esahubble.org/images/heic0815d/
+- `0:32:23` Hot gas in the Perseus cluster (processed Chandra X-ray data) — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e000078
+- `0:32:37` Galaxy cluster MACS J0717 — NASA, ESA, CXC, C. Ma, H. Ebeling and E. Barrett (University of Hawaii/IfA), et al. and et al. · CC BY 4.0 — https://esahubble.org/images/opo0917a/
+- `0:32:52` Merging hot gas in galaxy cluster Abell 2125, seen by Chandra — NASA/MSFC — https://images.nasa.gov/details/0401555
+- `0:33:06` Galaxy Cluster IDCS J1426 — NASA/CXC/Univ of Missouri/M.Brodwin et al; NASA/STScI; JPL/CalTech — https://images.nasa.gov/details/PIA20063
+- `0:33:20` Distribution of light and mass in Abell 1689 — NASA, ESA, E. Jullo (JPL/LAM), P. Natarajan (Yale) and J-P. Kneib (LAM) · CC BY 4.0 — https://esahubble.org/images/heic1014b/
+- `0:33:33` New Hubble view of galaxy cluster Abell 1689 — NASA, ESA, the Hubble Heritage Team (STScI/AURA), J. Blakeslee (NRC Herzberg Astrophysics et al. · CC BY 4.0 — https://esahubble.org/images/heic1317a/
+- `0:33:47` Galaxy cluster Abell 370 with dark matter map — NASA, ESA, D. Harvey (École Polytechnique Fédérale de Lausanne, Switzerland), R. Massey et al. · CC BY 4.0 — https://esahubble.org/images/heic1506b/
+- `0:33:57` Galaxy Cluster Abell 2218 - a Cosmic Magnifying Glass — NASA , ESA , Andrew Fruchter ( STScI ), and the ERO team (STScI + ST-ECF ) · CC BY 4.0 — https://esahubble.org/images/heic9910b/
+- `0:34:06` Gravitational lensing in the galaxy cluster Abell 370 — NASA, ESA, the Hubble SM4 ERO Team and ST-ECF · CC BY 4.0 — https://esahubble.org/images/heic0910b/
+- `0:34:16` Bullet Cluster: hot gas in pink, lensing mass in blue — X-ray: NASA /CXC/M.Markevitch et al. Optical: NASA / STScI ; Magellan/U.Arizona/D.Clowe et et al. · ESA/Hubble · CC BY 4.0 — https://esahubble.org/images/opo0639a/
+- `0:34:34` Bullet Cluster — NASA, ESA, CSA, STScI, J. Jee (Yonsei University, UC Davis), S. Cha (Yonsei University), K. et al. · CC BY 4.0 — https://esawebb.org/images/bullet-cluster/
+- `0:34:53` Collage of six cluster collisions with dark matter maps — NASA, ESA, D. Harvey (École Polytechnique Fédérale de Lausanne, Switzerland), R. Massey et al. · CC BY 4.0 — https://esahubble.org/images/heic1506a/
+- `0:35:10` A massive cluster weighed by lensing (mass shown in blue) — NASA , ESA , J. Jee (University of California, Riverside, USA) · CC BY 4.0 — https://esahubble.org/images/potw1414a/
+- `0:35:27` Galaxy cluster Abell 2744 with dark matter map — NASA, ESA, D. Harvey (École Polytechnique Fédérale de Lausanne, Switzerland), R. Massey et al. · CC BY 4.0 — https://esahubble.org/images/heic1506c/
+- `0:36:02` NASA’s Cosmic Background Explorer, COBE — NASA — https://science.nasa.gov/mission/cobe/
+- `0:36:15` The Universe Comes into Sharper Focus — NASA/JPL-Caltech/ESA — https://images.nasa.gov/details/PIA16874
+- `0:36:34` COBE in the clean room — NASA — https://science.nasa.gov/mission/cobe/
+- `0:37:59` Star Formation in Henize 206 — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA05517
+- `0:38:15` A galactic nursery — NASA/GSFC — https://images.nasa.gov/details/hubble-looks-in-on-a-galactic-nursery_19965195932_o
+- `0:38:31` The era of reionisation — ESO/L. Calçada · CC BY 4.0 — https://www.eso.org/public/videos/eso1041e/
+- `0:38:38` Festive nebulae — NASA, ESA, STScI, K. Sandstrom (University of California, San Diego), and the SMIDGE team · CC BY 4.0 — https://esahubble.org/images/heic1623a/
+- `0:38:45` A distinctly disorganised dwarf — NASA/GSFC — https://images.nasa.gov/details/hubble-peers-at-a-distinctly-disorganized-dwarf-galaxy_25568403123_o
+- `0:38:51` Only dark energy with dark matter fits with COSMOS results — J. Hartlap (University of Bonn). Acknowledgment: The simulations were created with Gadget-2 et al. · ESA/Hubble · CC BY 4.0 — https://esahubble.org/videos/heic1005a/
+- `0:39:06` Webb reveals early-Universe prequel to huge galaxy cluster — NASA, ESA, CSA, T. Morishita (IPAC), A. Pagan (STScI) · CC BY 4.0 — https://esawebb.org/images/protocluster-1/
+- `0:39:22` Comparison between Frontier Fields and BUFFALO — NASA, ESA, A. Koekemoer, M. Jauzac, C. Steinhardt, the BUFFALO team and HST Frontier Fields · CC BY 4.0 — https://esahubble.org/images/heic1816c/
+- `0:39:38` A ghostly galaxy lacking dark matter — NASA, ESA, and P. van Dokkum (Yale University) · CC BY 4.0 — https://esahubble.org/images/heic1806a/
+- `0:39:48` NGC1052-DF2 with pull-out of red giant stars — NASA, ESA, STScI, Zili Shen (Yale), Pieter van Dokkum (Yale), Shany Danieli (IAS), Alyssa et al. · CC BY 4.0 — https://esahubble.org/images/opo2125a/
+- `0:39:59` Ground-based view of the sky around the galaxies NGC 1052-DF4 NGC &… — ESA/Hubble, NASA, Digitized Sky Survey 2 Acknowledgement: Davide de Martin · CC BY 4.0 — https://esahubble.org/images/heic1806b/
+- `0:40:09` Pandora’s Cluster — The merging galaxy cluster Abell 2744 — NASA, ESA, ESO and D. Coe (STScI)/J. Merten (Heidelberg/Bologna) · CC BY 4.0 — https://esahubble.org/images/heic1111b/
+- `0:40:21` Hubble Frontier Fields view of Abell 2744 — N ASA , ESA , and J. Lotz, M. Mountain, A. Koekemoer, and the HFF Team (STScI) · CC BY 4.0 — https://esahubble.org/images/heic1401a/
+- `0:40:33` Abell S1063 galaxy cluster — NASA, ESA, CSA, V. Kokorev (University of Texas at Austin), A. Pagan (STScI) · CC BY 4.0 — https://esawebb.org/images/weic2610c/
+- `0:40:45` Hubble maps dark matter web in a large galaxy cluster — Credit for the Hubble images: NASA, ESA, C. Heymans (University of British Columbia et al. · CC BY 4.0 — https://esahubble.org/images/heic0802b/
+- `0:40:56` Galaxy cluster MACS J0152.5-2852 with dark matter map — NASA, ESA, D. Harvey (École Polytechnique Fédérale de Lausanne, Switzerland)and R. Massey et al. · CC BY 4.0 — https://esahubble.org/images/heic1506d/
+- `0:41:07` Galaxy cluster MACS J0416.1–2403 with dark matter map — NASA, ESA, D. Harvey (École Polytechnique Fédérale de Lausanne, Switzerland), R. Massey et al. · CC BY 4.0 — https://esahubble.org/images/heic1506e/
+- `0:41:18` Galaxy cluster MACS J0717.5+3745 with dark matter map — NASA, ESA, D. Harvey (École Polytechnique Fédérale de Lausanne, Switzerland), R. Massey et al. · CC BY 4.0 — https://esahubble.org/images/heic1506f/
+- `0:41:37` Gravitational lensing of distant star-forming galaxies (schematic) — ALMA (NRAO/ESO/NAOJ)/Luis Calçada (ESO) · CC BY 4.0 — https://www.eso.org/public/videos/eso1522b/
+- `0:41:54` A gravitational lensing effect — NASA, ESA, and Johan Richard (Caltech, USA) Acknowledgement: Davide de Martin & James Long et al. · CC BY 4.0 — https://esahubble.org/images/heic0814f/
+- `0:42:08` Gravitational Lens and the Einstein Ring — ESA / Hubble (M. Kornmesser & L. L. Christensen) · CC BY 4.0 — https://esahubble.org/videos/sfx_e/
+- `0:42:13` Highest resolution image of the 1919 solar eclipse — ESO/Landessternwarte Heidelberg-Königstuhl/F. W. Dyson, A. S. Eddington, & C. Davidson · CC BY 4.0 — https://www.eso.org/public/images/potw1926a/
+- `0:42:29` The total solar eclipse of 21 August 2017 — ESO/ P. Horálek / Solar Wind Sherpas project · CC BY 4.0 — https://www.eso.org/public/images/eso1822l/
+- `0:42:45` Total solar eclipse, La Silla Observatory, 2019 — ESO/ M. Zamani · CC BY 4.0 — https://www.eso.org/public/images/eso1912q/
+- `0:43:18` Strong Gravitational lensing — ESA/Hubble, NASA · CC BY 4.0 — https://esahubble.org/videos/heic1702a/
+- `0:43:32` Showing gravitational lensing producing four supernova images — NASA & ESA · CC BY 4.0 — https://esahubble.org/images/heic1505d/
+- `0:43:44` The Gravitational Lens G2237 + 0305 — NASA & ESA · CC BY 4.0 — https://esahubble.org/images/opo9020a/
+- `0:43:58` Quasars' Multiple Images Shed Light on Tiny Dark Matter Clumps — NASA, ESA, A. Nierenberg, T. Treu — https://images.nasa.gov/details/PIA23410
+- `0:44:11` Lensed quasar and its surroundings — ESA/Hubble, NASA, Suyu et al · CC BY 4.0 — https://esahubble.org/images/heic1702a/
+- `0:44:24` Asteroids in Hubble Frontier Field Abell 370 — NASA, ESA, and B. Sunnquist and J. Mack (STScI) Acknowledgment: NASA, ESA, and J. Lotz et al. · CC BY 4.0 — https://esahubble.org/images/opo1733b/
+- `0:44:37` 4-panel Abell 370 — NASA, ESA, the Hubble SM4 ERO Team and ST-ECF · CC BY 4.0 — https://esahubble.org/images/heic0910c/
+- `0:44:50` Abell 370 (seen in 2009) — ESA/Hubble · CC BY 4.0 — https://esahubble.org/images/heic1711d/
+- `0:45:02` A gallery of Einstein rings — NASA , ESA , and the SLACS Survey team: A. Bolton (Harvard/ Smithsonian), S. Burles (MIT) et al. · CC BY 4.0 — https://esahubble.org/images/opo0532a/
+- `0:45:14` Hubble sees double Einstein ring — NASA, ESA, and R. Gavazzi and T. Treu (University of California, Santa Barbara) · CC BY 4.0 — https://esahubble.org/images/heic0803a/
+- `0:45:26` Pan of GAL-CLUS-022058s — ESA/Hubble, NASA, Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA, Digitized Sky et al. · CC BY 4.0 — https://esahubble.org/videos/heic2109b/
+- `0:45:40` Rings of Relativity — ESA/Hubble & NASA, S. Jha Acknowledgement: L. Shatz · CC BY 4.0 — https://esahubble.org/images/potw2050a/
+- `0:45:56` Cosmic cloning — ESA/Hubble & NASA Acknowledgement: Judy Schmidt · CC BY 4.0 — https://esahubble.org/images/potw1814a/
+- `0:46:11` A zoom into the gravitational lens 0038+4133 — ESA / Hubble (M. Kornmesser & L. L. Christensen) · CC BY 4.0 — https://esahubble.org/videos/heic0806a/
+- `0:46:30` Webb’s First Deep Field — NASA, ESA, CSA, and STScI · CC BY 4.0 — https://esawebb.org/images/weic2209a/
+- `0:46:42` Galaxies in a cosmic house of mirrors — ESA/Webb, NASA & CSA, L. Furtak, S. Fujimoto · CC BY 4.0 — https://esawebb.org/images/potm2609a/
+- `0:46:54` Pan of cosmic seahorse — ESA/Webb, NASA & CSA, J. Rigby · CC BY 4.0 — https://esawebb.org/videos/potm2303a/
+- `0:47:09` Star clusters in the Cosmic Gems arc — ESA/Webb, NASA & CSA, L. Bradley (STScI), A. Adamo (Stockholm University) and the Cosmic et al. · CC BY 4.0 — https://esawebb.org/images/weic2418b/
+- `0:47:21` Third appearance of the Refsdal supernova — NASA & ESA and P. Kelly (University of California, Berkeley) · CC BY 4.0 — https://esahubble.org/images/heic1525a/
+- `0:47:36` Galaxy cluster MACS j1149.5+223 and a supernova four times over — NASA , ESA , S. Rodney (John Hopkins University, USA) and the FrontierSN team; T. Treu et al. · CC BY 4.0 — https://esahubble.org/images/heic1505a/
+- `0:47:50` Multiple Light Paths of Single, Lensed Supernova — NASA, ESA, A. Pagan (STScI) · CC BY 4.0 — https://esahubble.org/images/heic2214c/
+- `0:48:24` Weak gravitational lensing — ESA / Hubble (M. Kornmesser & L. L. Christensen) · CC BY 4.0 — https://esahubble.org/videos/heic0701j/
+- `0:48:32` Lensed Question Mark Galaxy — NASA, ESA, CSA, STScI, V. Estrada-Carpenter (Saint Mary’s University) · CC BY 4.0 — https://esawebb.org/images/questionmark1/
+- `0:48:46` The New Gravitational Lenses from the COSMOS project — NASA, ESA, C. Faure (Zentrum für Astronomie, University of Heidelberg) and J.P. Kneib et al. · CC BY 4.0 — https://esahubble.org/images/heic0806b/
+- `0:49:03` A galactic gathering — ESA/Hubble & NASA Acknowledgement: Judy Schmidt (Geckzilla) · CC BY 4.0 — https://esahubble.org/images/potw1621a/
+- `0:49:20` Hubble captures a “lucky” galaxy alignment — ESA/Hubble & NASA · CC BY 4.0 — https://esahubble.org/images/potw1151a/
+- `0:49:36` Mass map of Abell 1689 — NASA, ESA, E. Jullo (JPL/LAM), P. Natarajan (Yale) and J-P. Kneib (LAM) · CC BY 4.0 — https://esahubble.org/images/heic1014a/
+- `0:49:53` Hubble helps astronomers map dark matter in Abell 1689 — NASA , ESA , D. Coe ( NASA Jet Propulsion Laboratory/California Institute of Technology et al. · CC BY 4.0 — https://esahubble.org/images/opo1037a/
+- `0:50:09` Dark Matter Revealed in Webb, Hubble Observations — NASA/STScI/A. Pagan — https://images.nasa.gov/details/PIA26703
+- `0:50:21` Webb Data Reveals Dark Matter — NASA/STScI/J. DePasquale/A. Pagan — https://images.nasa.gov/details/PIA26702
+- `0:50:32` A visual feast of galaxies, from infrared to X-ray — ESA/Webb, NASA & CSA, G. Gozaliasl, A. Koekemoer, M. Franco, and the COSMOS-Web team · CC BY 4.0 — https://esawebb.org/images/potm2504b/
+- `0:50:43` Digitized Sky Survey 2 wide-angle image of Abell 2218 — European Space Agency , J.-P. Kneib (Observatoire Midi-Pyrénées) and DSS2 · ESA/Hubble · CC BY 4.0 — https://esahubble.org/images/heic0404d/
+- `0:50:57` Dark Energy Camera's 1 millionth exposure — Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA Acknowledgments: T.A. Rector et al. · CC BY 4.0 — https://noirlab.edu/public/images/ann21023a/
+- `0:51:11` Dark Energy Survey (DES), Dark Energy Camera imager and CCDs at SiDet — DOE/FNAL/DECam/R. Hahn/CTIO/NOIRLab/NSF/AURA · CC BY 4.0 — https://noirlab.edu/public/images/11-0199-23Dhr-CC/
+- `0:51:25` A celebrity cluster in the spotlight — ESA/Webb, NASA & CSA, C. Willott (National Research Council Canada), R. Tripodi (INAF - et al. · CC BY 4.0 — https://esawebb.org/images/potm2601a/
+- `0:51:37` Pan of MACS0416 — NASA, ESA, CSA, STScI, J. Diego (Instituto de Física de Cantabria, Spain), J. D’Silva (U. et al. · CC BY 4.0 — https://esawebb.org/videos/weic2327a/
+- `0:51:51` The last of the Frontier Fields — Abell 370 — NASA, ESA/Hubble, HST Frontier Fields · CC BY 4.0 — https://esahubble.org/images/heic1711a/
+- `0:52:11` Faint intracluster starlight in Abell 2744 — NASA , ESA , M. Montes (IAC), and J. Lotz, M. Mountain, A. Koekemoer, and the HFF Team et al. · CC BY 4.0 — https://esahubble.org/images/opo1443a/
+- `0:52:23` Intracluster light in Abell S1063 — NASA, ESA, and M. Montes (University of New South Wales, Sydney, Australia) · CC BY 4.0 — https://esahubble.org/images/heic1820a/
+- `0:52:34` Galaxy cluster ZwCl 1358+62 with dark matter map — NASA, ESA, D. Harvey (École Polytechnique Fédérale de Lausanne, Switzerland), R. Massey et al. · CC BY 4.0 — https://esahubble.org/images/heic1506g/
+- `0:52:46` Supernova 1987A region in the Large Magellanic Cloud — Hubble Heritage Team ( AURA / STScI / NASA / ESA ) · CC BY 4.0 — https://esahubble.org/images/opo9904a/
+- `0:53:01` SDO Spots Extra Energy in the Sun's Corona — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e001831
+- `0:53:16` SDO Transit, September 2015 — NASA/GSFC/Solar Dynamics Observatory — https://images.nasa.gov/details/PIA19949
+- `0:53:56` Stars in the Andromeda Galaxy’s halo with background galaxies (2) — NASA, ESA and T.M. Brown (STScI) · CC BY 4.0 — https://esahubble.org/images/heic1112d/
+- `0:55:25` Stars in the Andromeda Galaxy’s halo with background galaxies (1) — NASA, ESA and T.M. Brown (STScI) · CC BY 4.0 — https://esahubble.org/images/heic1112c/
+- `0:55:46` Two Coronal Holes on the Sun Viewed by SDO — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e000759
+- `0:56:00` Double Lunar Transit — NASA/GSFC/Solar Dynamics Observatory — https://images.nasa.gov/details/PIA22723
+- `0:57:02` Fermi Sees the Gamma Ray Sky — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e002215
+- `0:57:21` NASA's Fermi Telescope Resolves Radio Galaxy Centaurus A — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e002087
+- `0:57:33` Fermi Bubble Graphic — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e001990
+- `0:58:24` Hubble Finds a Black Hole Igniting Star Formation in a Dwarf Galaxy — NASA, ESA, Z. Schutte (XGI), A. Reines (XGI), A. Pagan (STScI) · CC BY 4.0 — https://esahubble.org/images/opo2202a/
+- `0:59:04` Stars and Nebulae in dwarf galaxy NGC 6822 — ESO · CC BY 4.0 — https://www.eso.org/public/images/eso9920b/
+- `0:59:55` Chandra’s first X-ray image of the centre of Andromeda — NASA/MSFC — https://images.nasa.gov/details/0002272
+- `1:00:17` Behemoth Black Hole Found in an Unlikely Place — NASA/GSFC — https://images.nasa.gov/details/behemoth-black-hole-found-in-an-unlikely-place_26209716511_o
+- `1:00:54` Zooming on the Large Magellanic Cloud — ESO, N. Rinsinger ( skysurvey.org ) · CC BY 4.0 — https://www.eso.org/public/videos/eso1914b/
+- `1:01:12` Brown Dwarf Microlensing Diagram — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA21077
+- `1:01:28` Infographic: Finding Planets With Microlensing — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA19332
+- `1:01:44` Sculptor dwarf galaxy — ESO · CC BY 4.0 — https://www.eso.org/public/images/eso1536a/
+- `1:01:56` The Fornax dwarf galaxy — ESO/Digitized Sky Survey 2 · CC BY 4.0 — https://www.eso.org/public/images/eso1007a/
+- `1:02:08` The dwarf galaxy IC 1613 — ESO Acknowledgement: VST/Omegacam Local Group Survey · CC BY 4.0 — https://www.eso.org/public/images/eso1603a/
+- `1:02:42` Night view from the International Space Station — NASA/JSC — https://images.nasa.gov/details/iss063e054340
+- `1:03:05` Supernova 1994D — NASA / ESA , The Hubble Key Project Team and The High-Z Supernova Search Team · CC BY 4.0 — https://esahubble.org/images/opo9919i/
+- `1:03:15` Hubble views new supernova in Messier 82 — New supernova image: NASA , ESA , A. Goobar (Stockholm University), and Hubble Heritage et al. · CC BY 4.0 — https://esahubble.org/images/potw1409a/
+- `1:03:25` Supernova explosion — ESA / Hubble (L. Calçada) · CC BY 4.0 — https://esahubble.org/videos/hubblecast64b/
+- `1:03:36` Hubble Sees Stars and a Stripe in Celestial Fireworks — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e002166
+- `1:03:46` Tycho's Star Shines in Gamma Rays — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e001801
+- `1:03:56` Kepler Supernova Remnant: A View from Chandra X-Ray Observatory — NASA / Chandra X-Ray Observatory — https://images.nasa.gov/details/PIA06908
+- `1:04:06` Kepler Supernova Remnant: A View from Hubble Space Telescope — NASA/ESA/Johns Hopkins University — https://images.nasa.gov/details/PIA06909
+- `1:04:16` Kepler Beyond Planets: Finding Exploding Stars (Type Ia Supernova from a… — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA22352
+- `1:04:28` A binary with a white dwarf — ESO/M. Kornmesser · CC BY 4.0 — https://www.eso.org/public/videos/eso2207c/
+- `1:04:42` Kepler Beyond Planets: Finding Exploding Stars (Type Ia Supernova from a… — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA22353
+- `1:04:53` A double-detonation supernova — ESO/M. Kornmesser · CC BY 4.0 — https://www.eso.org/public/images/eso2511c/
+- `1:05:10` VLT image of a double-detonation supernova — ESO/P. Das et al. Background stars (Hubble): K. Noll et al · CC BY 4.0 — https://www.eso.org/public/images/eso2511a/
+- `1:05:26` Location of the supernova remnant SNR 0509-67.5 — ESO/Inset: P. Das et al., background stars (Hubble): K. Noll et al · CC BY 4.0 — https://www.eso.org/public/images/eso2511d/
+- `1:05:43` Supernova with Expanding Shell — NASA/GSFC / Michael McClare, Dana Berry — https://images.nasa.gov/details/GSFC_20100126_Nova_m10547_SuperNova
+- `1:05:49` Hubble Supernova Bubble Resembles Holiday Ornament — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e001934
+- `1:06:07` Distribution of calcium around the supernova remnant SNR 0509-67.5 — ESO/P. Das et al · CC BY 4.0 — https://www.eso.org/public/images/eso2511b/
+- `1:06:43` How to Measure the Universe — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA14095
+- `1:07:17` The rise and fall of a Supernova — ESO/IRAP-CNRS-UPS/A.Klotz · CC BY 4.0 — https://www.eso.org/public/images/potw1323a/
+- `1:07:32` Evolution of SN 2006X spectrum — ESO · CC BY 4.0 — https://www.eso.org/public/images/eso0731a/
+- `1:07:46` Milky Way Above Blanco Telescope at CTIO — CTIO/NOIRLab/NSF/AURA/D. Munizaga · CC BY 4.0 — https://noirlab.edu/public/images/CTIO_4m_MilkyWay_20220409_DMunizaga-CC/
+- `1:07:57` Blanco Telescope at CTIO — CTIO/NOIRLab/NSF/AURA/ T. Slovinský · CC BY 4.0 — https://noirlab.edu/public/images/6V8A9861-CC/
+- `1:08:08` Víctor M. Blanco Telescope Maintenance — CTIO/NOIRLab/NSF/AURA/D. Munizaga · CC BY 4.0 — https://noirlab.edu/public/images/ann20021a/
+- `1:08:19` VST snaps Gaia en route to a billion stars — ESO · CC BY 4.0 — https://www.eso.org/public/images/potw1407a/
+- `1:08:38` Gaia's Orbit — ESO/L. Calçada · CC BY 4.0 — https://www.eso.org/public/videos/eso1908b/
+- `1:09:02` Cosmic distance ladder — NASA , ESA , A. Feild ( STScI ), and A. Riess ( STScI /JHU) · CC BY 4.0 — https://esahubble.org/images/heic1611a/
+- `1:09:12` Hubble views the star that changed the Universe — NASA , ESA and the Hubble Heritage Team ( STScI / AURA ) · CC BY 4.0 — https://esahubble.org/images/opo1115a/
+- `1:09:37` Edge-on galaxy hosts supernova explosion — ESA/Hubble & NASA · CC BY 4.0 — https://esahubble.org/images/potw1129a/
+- `1:09:50` Light Echo around SN 2014J in M82 — NASA, ESA, and Y. Yang (Texas A&M University and Weizmann Institute of Science, Israel) et al. · CC BY 4.0 — https://esahubble.org/images/opo1742a/
+- `1:10:02` Supernova 1998bu in the nearby spiral galaxy — CTIO/NOIRLab/NSF/AURA/N. Suntzeff · CC BY 4.0 — https://noirlab.edu/public/images/noao9810a/
+- `1:10:14` Cosmic lens MACS J1720+35 helps Hubble to find a distant supernova — NASA , ESA , S. Perlmutter (UC Berkeley, LBNL), A. Koekemoer (STScI), M. Postman (STScI) et al. · CC BY 4.0 — https://esahubble.org/images/heic1409b/
+- `1:10:29` Cosmic lens Abell 383 helps Hubble to find a distant supernova — NASA , ESA , C. McCully (Rutgers University), A. Koekemoer (STScI), M. Postman (STScI), A. et al. · CC BY 4.0 — https://esahubble.org/images/heic1409c/
+- `1:10:44` Far-Flung Supernova Sheds Light on Dark Universe — NASA / ESA and J. Blakeslee (JHU) · CC BY 4.0 — https://esahubble.org/images/opo0312a/
+- `1:10:59` Host galaxies of distant Supernovae — NASA , ESA , and A. Riess ( STScI ) · CC BY 4.0 — https://esahubble.org/images/opo0652a/
+- `1:11:10` Three JADES galaxies with supernovae (2023 vs. 2022) — NASA, ESA, CSA, STScI · CC BY 4.0 — https://esawebb.org/images/JADES8/
+- `1:11:38` Hubble snap a beautiful supernova explosion some 160,000 light-years from… — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e000107
+- `1:11:52` A Distant Spiral in Virgo — ESA/Hubble & NASA, D. Rosario Acknowledgement: L. Shatz · CC BY 4.0 — https://esahubble.org/images/potw2121a/
+- `1:12:07` Hubble views a spectacular supernova with interstellar material over… — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e000259
+- `1:12:21` Vera C. Rubin Observatory and transient objects — NOIRLab/AURA/NSF/J. da Silva · CC BY 4.0 — https://noirlab.edu/public/images/objects_vera_fixed/
+- `1:12:34` Vera C. Rubin Observatory telescope mount — Rubin Observatory/NSF/AURA/A. Alexov · NOIRLab · CC BY 4.0 — https://noirlab.edu/public/images/rubin-TMA-1-CC/
+- `1:12:47` Inside the Vera C. Rubin Observatory — Olivier Bonin/SLAC National Accelerator Laboratory · NOIRLab · CC BY 4.0 — https://noirlab.edu/public/images/rubin-53782842094_c8fb304179_o-CC/
+- `1:13:32` CANDELS galaxies reveal the Hubble Sequence throughout the Universe's… — NASA, ESA, M. Kornmesser; the CANDELS team (H. Ferguson) · CC BY 4.0 — https://esahubble.org/images/heic1315e/
+- `1:13:49` Dust and Dark Energy above CTIO — CTIO/NOIRLab/NSF/AURA/P. Horálek (Institute of Physics in Opava) · CC BY 4.0 — https://noirlab.edu/public/images/iotw2504a/
+- `1:14:04` Sunset Over Cerro Tololo Timelapse — CTIO/NOIRLab/NSF/AURA/D. Munizaga · CC BY 4.0 — https://noirlab.edu/public/videos/CTIO-All-Telescopes-TL-Sunset-DMunizaga-004-CC/
+- `1:14:15` Sunset at Kitt Peak — KPNO/NOIRLab/AURA/NSF/P. Marenfeld · CC BY 4.0 — https://noirlab.edu/public/images/iotw2237a/
+- `1:14:31` Keck Interferometer — NASA/JPL — https://images.nasa.gov/details/PIA04494
+- `1:14:45` Milky Way revealed above La Silla night sky — ESO/B. Tafreshi ( twanight.org ) · CC BY 4.0 — https://www.eso.org/public/images/uhd_img_4329_cc/
+- `1:14:58` Cosmic lens RXJ1532.9+3021 helps Hubble to find a distant supernova — NASA , ESA , C. McCully (Rutgers University), A. Koekemoer (STScI), M. Postman (STScI), A. et al. · CC BY 4.0 — https://esahubble.org/images/heic1409d/
+- `1:15:31` Distant Supernovae — Peter Garnavich, Harvard-Smithsonian Center for Astrophysics, the High-z Supernova Search et al. · ESA/Hubble · CC BY 4.0 — https://esahubble.org/images/opo9802a/
+- `1:15:44` Farthest Supernova Ever - SN 1997ff (Overview) — NASA / ESA , Adam Riess ( Space Telescope Science Institute , Baltimore, MD) · CC BY 4.0 — https://esahubble.org/images/opo0109a/
+- `1:15:58` Spirals Are In This Season — ESA/Hubble & NASA, A. Riess et al. Acknowledgement: Mahdi Zamani · CC BY 4.0 — https://esahubble.org/images/potw2039a/
+- `1:16:11` Cosmological Curiosity — ESA/Hubble & NASA, A. Riess et al · CC BY 4.0 — https://esahubble.org/images/potw2145a/
+- `1:16:46` Record-breaking supernova in the CANDELS Ultra Deep Survey (compass and… — NASA , ESA , and Z. Levay ( STScI ) · CC BY 4.0 — https://esahubble.org/images/heic1306b/
+- `1:17:00` Bumps in the heavens — ESO/ VST ATLAS team . Acknowledgement: Durham University/CASU/WFAU · CC BY 4.0 — https://www.eso.org/public/images/potw2148a/
+- `1:17:25` VLT image of the spiral galaxy NGC 1187 — ESO · CC BY 4.0 — https://www.eso.org/public/images/eso1231a/
+- `1:17:49` Hubble snags one of the farthest exploding stars — NASA , ESA , A. Riess ( Space Telescope Science Institute and The Johns Hopkins et al. · CC BY 4.0 — https://esahubble.org/images/opo1202a/
+- `1:18:02` Farthest Supernova Ever - SN 1997ff — NASA / ESA , Adam Riess ( Space Telescope Science Institute , Baltimore, MD) · CC BY 4.0 — https://esahubble.org/images/opo0109b/
+- `1:18:36` Balloons on Ice: Launch # 2 takes flight in Antarctica — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e000153
+- `1:18:48` Balloons on Ice: NASA Launches Antarctica Scientific Balloon Campaign — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e000157
+- `1:19:18` Starry chandelier — ESA/Hubble & NASA, A. Sarajedini, G. Piotto · CC BY 4.0 — https://esahubble.org/images/potm2606a/
+- `1:19:27` An aging beauty — ESA/Hubble & NASA · CC BY 4.0 — https://esahubble.org/images/potw1826a/
+- `1:19:37` Universal Clocks — NASA / ESA and NOAO/AURA/NSF · CC BY 4.0 — https://esahubble.org/images/opo0210a/
+- `1:19:47` DESI Year-3 Data Slice — DESI Collaboration/DOE/KPNO/NOIRLab/NSF/AURA/R. Proctor · CC BY 4.0 — https://noirlab.edu/public/images/noirlab2512b/
+- `1:20:23` A spectacle over La Silla — P. Horálek /ESO · CC BY 4.0 — https://www.eso.org/public/images/potw2018a/
+- `1:20:42` The Milky Way above an ESO observatory in Chile — ESO/ P. Horálek · CC BY 4.0 — https://www.eso.org/public/images/potw2125a/
+- `1:21:02` GOODS/ERS2 Field — NASA, ESA, R. Windhorst, S. Cohen, M. Mechtley, and M. Rutkowski (Arizona State University et al. · CC BY 4.0 — https://esahubble.org/images/opo1001a/
+- `1:21:15` GOODS-South Hubble Deep UV Legacy Field — ESA/Hubble & NASA · CC BY 4.0 — https://esahubble.org/images/potw1835a/
+- `1:21:48` After the Explosion: Investigating Supernova Sites — NASA / SDSS — https://images.nasa.gov/details/PIA18929
+- `1:22:05` Hubble spots three images of a distant supernova — NASA, ESA, Steve A. Rodney (University of South Carolina), Gabriel Brammer (Cosmic Dawn et al. · CC BY 4.0 — https://esahubble.org/images/opo2130a/
+- `1:22:21` Centaurus over La Silla timelapse — Alexandre Santerne (Instituto de Astrofísica e Ciências do Espaço, Universidade do Porto)  et al. · ESO · CC BY 4.0 — https://www.eso.org/public/videos/santerne_2016-01-11/
+- `1:22:28` Hubble contributes to painting a picture of the evolving Universe — ESA/Hubble & NASA · CC BY 4.0 — https://esahubble.org/images/potw1834a/
+- `1:22:45` A fresh look at a classic deep field — ESA/Webb, NASA & CSA, G. Östlin, P. G. Perez-Gonzalez, J. Melinder, the JADES et al. · CC BY 4.0 — https://esawebb.org/images/potm2507a/
+- `1:23:10` Expansion of the Universe clip — ESO/L. Calçada · CC BY 4.0 — https://www.eso.org/public/videos/expansionuniverse1/
+- `1:23:26` Dark Energy Camera Captures Galaxies in Lopsided Tug of War, a Prelude to… — CTIO/NOIRLab/DOE/NSF/AURA Image processing: R. Colombari, M. Rodriguez, M. Zamani & D. de et al. · CC BY 4.0 — https://noirlab.edu/public/images/noirlab2321d/
+- `1:24:06` A Grand Design of Imperfections — Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA Image processing: R. Colombari and et al. · CC BY 4.0 — https://noirlab.edu/public/images/iotw2347a/
+- `1:24:49` Dark Energy Camera Deep Image with Quasar (no annotations) — DES Collaboration/NOIRLab/NSF/AURA/M. Zamani · CC BY 4.0 — https://noirlab.edu/public/images/noirlab2401a/
+- `1:25:05` Webb observes the Hubble Ultra Deep Field — NASA, ESA, CSA, J. DePasquale (STScI) · CC BY 4.0 — https://esawebb.org/images/udf-a/
+- `1:25:21` Time-lapse of distant supernovae — ESO/L. Calçada · CC BY 4.0 — https://www.eso.org/public/videos/distantsupernovae/
+- `1:26:10` Webb observes the Hubble Ultra Deep Field — NASA, ESA, CSA, J. DePasquale (STScI) · CC BY 4.0 — https://esawebb.org/images/udf-b/
+- `1:26:59` Dark Energy Spectroscopic Instrument’s Lenses See First Light — DESI Collaboration · NOIRLab · CC BY 4.0 — https://noirlab.edu/public/images/noaoann19007a/
+- `1:27:19` Portion of the Hubble eXtreme Deep Field — NASA, ESA, G. Illingworth, D. Magee, and P. Oesch (University of California, Santa Cruz) et al. · CC BY 4.0 — https://esawebb.org/images/potm2507b/
+- `1:27:49` Image of Abell 3158, Part of the DESI Legacy Imaging Survey — LoVoCCS/DESI Legacy Imaging Survey/KPNO/NOIRLab/NSF/AURA; Image processing: T.A. Rector et al. · CC BY 4.0 — https://noirlab.edu/public/images/noirlab2306a/
+- `1:28:11` A Menagerie of Intertwined Galaxies — DESI Legacy Imaging Surveys/LBNL/DOE & KPNO/CTIO/NOIRLab/NSF/AURA Image processing: T.A. et al. · CC BY 4.0 — https://noirlab.edu/public/images/iotw2421a/
+- `1:28:59` Centaurus A captured by the Dark Energy Camera — CTIO/NOIRLab/DOE/NSF/AURA Acknowledgments: PI: M. Soraisam (University of Illinois at et al. · CC BY 4.0 — https://noirlab.edu/public/images/noirlab2125a/
+- `1:29:17` Two neutron stars merging — ESO/L. Calçada/M. Kornmesser · ESA/Hubble · CC BY 4.0 — https://esahubble.org/images/heic1717b/
+- `1:29:29` Neutron star merger animation ending with kilonova explosion — ESO/L. Calçada · CC BY 4.0 — https://www.eso.org/public/videos/eso1733b/
+- `1:29:42` Composite of images of NGC 4993 and kilonova — ESO/N.R. Tanvir, A.J. Levan and the VIN-ROUGE collaboration · CC BY 4.0 — https://www.eso.org/public/images/eso1733r/
+- `1:29:53` Spectra of kilonova in NGC 4993 — ESO/E. Pian et al./S. Smartt & ePESSTO/L. Calçada · CC BY 4.0 — https://www.eso.org/public/videos/eso1733d/
+- `1:30:07` The Dark Energy Spectroscopic Instrument (DESI) installed on the Nicholas… — KPNO/NOIRLab/ NSF /AURA/P. Marenfeld · CC BY 4.0 — https://noirlab.edu/public/images/oirab-mayall-desi-2/
+- `1:30:15` The Dark Energy Spectroscopic Instrument (DESI) installed on the Nicholas… — KPNO/NOIRLab/ NSF /AURA/P. Marenfeld · CC BY 4.0 — https://noirlab.edu/public/images/noirlab-mayall-desi-4/
+- `1:30:23` Kitt Peak Timelapse — KPNO/NOIRLab/ NSF /AURA/R.T. Sparks · CC BY 4.0 — https://noirlab.edu/public/videos/tl_kitt_peak2015_09_24/
+- `1:30:33` Parker Fagrelius with ProtoDESI — Paul Mueller/Lawrence Berkeley National Lab/KPNO/NOIRLab/NSF/AURA · CC BY 4.0 — https://noirlab.edu/public/images/xBD201606-00198-09_CC/
+- `1:30:41` Artistic Composition of DESI Year-One Data Slice Above the Nicholas U.… — DESI Collaboration/KPNO/NOIRLab/NSF/AURA/P. Horálek/R. Proctor · CC BY 4.0 — https://noirlab.edu/public/images/noirlab2408a/
+- `1:30:55` DESI Year-3 Fan Plot (wide) — DESI Collaboration/DOE/KPNO/NOIRLab/NSF/AURA/R. Proctor · CC BY 4.0 — https://noirlab.edu/public/images/noirlab2512x/
+- `1:31:08` DESI five-year map rotation — DESI Collaboration and DESI Member Institutions/DOE/KPNO/NOIRLab/NSF/AURA/R. Proctor Image et al. · CC BY 4.0 — https://noirlab.edu/public/videos/noirlab2610c/
+- `1:31:51` The Dark Energy Spectroscopic Instrument Installed on the Nicholas U.… — KPNO/NOIRLab/NSF/AURA/P. Marenfeld · CC BY 4.0 — https://noirlab.edu/public/images/noirlab-mayall-desi-1/
+- `1:32:10` Geminids Over Kitt Peak National Observatory — KPNO/NOIRLab/NSF/AURA/R. Sparks (NSF NOIRLab) · CC BY 4.0 — https://noirlab.edu/public/images/iotw2352a/
+- `1:32:30` Milky Way over the Mayall Telescope — NOIRLab/AURA/NSF/R. Sparks · CC BY 4.0 — https://noirlab.edu/public/images/IMG-1254-CC/
+- `1:33:16` Dark Energy Camera Captures Circinus West Molecular Cloud — CTIO/NOIRLab/DOE/NSF/AURA Image Processing: T.A. Rector (University of Alaska Anchorage/NSF et al. · CC BY 4.0 — https://noirlab.edu/public/images/noirlab2515a/
+- `1:33:42` Flight through a simulated cosmic web — Volker Springel (Max Planck Institute for Astrophysics) et al · ESA/Hubble · CC BY 4.0 — https://esahubble.org/videos/heic2003a/
+- `1:34:00` Zoomed-in portion of DESI’s year-five map — DESI Collaboration and DESI Member Institutions/DOE/KPNO/NOIRLab/NSF/AURA/R. Proctor Image et al. · CC BY 4.0 — https://noirlab.edu/public/images/noirlab2610a/
+- `1:34:15` Map of the positions of thousands of galaxies in the VIPERS survey — ESO/L. Guzzo/VIPERS survey · CC BY 4.0 — https://www.eso.org/public/images/ann13022b/
+- `1:34:30` Map of the positions of thousands of galaxies in the VIPERS survey — ESO/L. Guzzo/VIPERS survey · CC BY 4.0 — https://www.eso.org/public/images/ann13022a/
+- `1:34:45` Galaxy structure seven billion light-years away — ESO/L. Calçada/Subaru/National Astronomical Observatory of Japan/M. Tanaka · CC BY 4.0 — https://www.eso.org/public/images/eso0941a/
+- `1:35:00` The Hyperion Proto-Supercluster — ESO/L. Calçada & Olga Cucciati et al · CC BY 4.0 — https://www.eso.org/public/images/eso1833a/
+- `1:35:11` Gigantic structure of galaxies — ESO/Subaru/National Astronomical Observatory of Japan/M. Tanaka · CC BY 4.0 — https://www.eso.org/public/images/eso0941b/
+- `1:35:22` Gigantic structure of galaxies — ESO/Subaru/National Astronomical Observatory of Japan/M. Tanaka · CC BY 4.0 — https://www.eso.org/public/images/eso0941c/
+- `1:35:33` The loneliest of galaxies — ESA/Hubble & NASA and N. Grogin (STScI) Acknowledgement: Judy Schmidt · CC BY 4.0 — https://esahubble.org/images/potw1545a/
+- `1:35:59` Lonely Galaxy Lost in Space — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e000710
+- `1:36:10` DESI map flythrough — DESI Collaboration and DESI Member Institutions/DOE/KPNO/NOIRLab/NSF/AURA/R. Proctor Image et al. · CC BY 4.0 — https://noirlab.edu/public/videos/noirlab2610d/
+- `1:36:24` DESI Year-3 Fan Plot — DESI Collaboration/DOE/KPNO/NOIRLab/NSF/AURA/R. Proctor · CC BY 4.0 — https://noirlab.edu/public/images/noirlab2512a/
+- `1:36:35` Gargantuan Super Spiral Galaxies Loom Large in the Cosmos — NASA / SDSS — https://images.nasa.gov/details/PIA20064
+- `1:36:47` Labelled wide-field view of the Andromeda Galaxy — ESA/Hubble & Digitized Sky Survey 2. Acknowledgment: Davide De Martin (ESA/Hubble) · CC BY 4.0 — https://esahubble.org/images/heic1112e/
+- `1:37:08` Survey of Andromeda's satellite galaxies — NASA, ESA, A. Savino (UC Berkeley), J. DePasquale (STScI), A. Fujii DSS2 · CC BY 4.0 — https://esahubble.org/images/opo2509/
+- `1:37:29` WMAP nine-year map of the cosmic microwave background — NASA / WMAP Science Team — https://science.nasa.gov/mission/wmap/wmap-overview/
+- `1:38:37` The cosmic web, in an artist’s rendering of a simulation — ESO/M. Kornmesser · CC BY 4.0 — https://www.eso.org/public/videos/eso1438a/
+- `1:38:47` Formation of galaxy cluster simulation — Klaus Dolag (MPA, Garching) · ESA/Hubble · CC BY 4.0 — https://esahubble.org/videos/heic0804d/
+- `1:39:11` A NASA supercomputer used for scientific simulations — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e002034
+- `1:39:32` Simulation of an early galaxy forming (MACS1149-JD1) — ALMA (ESO/NAOJ/NRAO) · CC BY 4.0 — https://www.eso.org/public/videos/eso1815c/
+- `1:39:44` An intergalactic heavyweight — ESO · CC BY 4.0 — https://www.eso.org/public/images/potw1304a/
+- `1:39:54` Merging galaxies and hydrogen emission — S. Martin-Alvarez · ESA/Webb · CC BY 4.0 — https://esawebb.org/videos/weic2402a/
+- `1:40:05` The expected dark matter distribution around the… — ESO/L. Calçada · CC BY 4.0 — https://www.eso.org/public/videos/eso1217a/
+- `1:40:15` Draco dwarf galaxy — NASA, ESA, Digitized Sky Survey, Roeland van der Marel (STScI) · CC BY 4.0 — https://esahubble.org/images/opo2417a/
+- `1:40:23` Big stellar cluster in the blue dwarf galaxy NGC 5253 — ESO · CC BY 4.0 — https://www.eso.org/public/images/eso0434a/
+- `1:40:31` Dwarf galaxy Antlia — ESO · CC BY 4.0 — https://www.eso.org/public/images/eso9920a/
+- `1:40:39` Hiding in plain sight — the elusive Carina dwarf galaxy — ESO/G. Bono & CTIO · CC BY 4.0 — https://www.eso.org/public/images/potw1126a/
+- `1:40:51` Hubble’s view of the Sculptor Dwarf Galaxy (pointing 2) — ESA/Hubble & NASA · CC BY 4.0 — https://esahubble.org/images/heic1719b/
+- `1:41:03` Blue dwarf galaxy NGC 5233 — ESO · CC BY 4.0 — https://www.eso.org/public/images/eso0434c/
+- `1:41:15` Revealing a filament from the cosmic web — ESO/D. Tornotti et al./Hubble: M. Revalski, P. Francis et al · CC BY 4.0 — https://www.eso.org/public/images/potw2504a/
+- `1:41:29` A revolutionary muse — Zdeněk Bardon /ESO · CC BY 4.0 — https://www.eso.org/public/images/potw2238a/
+- `1:41:42` A record-breaking fast radio burst — ESO/M. Kornmesser · CC BY 4.0 — https://www.eso.org/public/images/eso2317a/
+- `1:42:14` DESI map rotation — DESI Collaboration and DESI Member Institutions/DOE/KPNO/NOIRLab/NSF/AURA/R. Proctor Image et al. · CC BY 4.0 — https://noirlab.edu/public/videos/noirlab2610b/
+- `1:42:29` Galaxy structure seven billion light-years away — ESO/L. Calçada/Subaru/National Astronomical Observatory of Japan/M. Tanaka · CC BY 4.0 — https://www.eso.org/public/videos/eso0941b/
+- `1:42:40` Gravitational lensing of distant galaxies — Illustration Credit: NASA, ESA and A. Feild (STScI) Science Credit: NASA, ESA, S. Wyithe et al. · CC BY 4.0 — https://esahubble.org/images/opo1104a/
+- `1:42:57` Ordinary and dark matter in MACS J0025.4-1222 — ESA / Hubble (M. Kornmesser & L. L. Christensen) · CC BY 4.0 — https://esahubble.org/videos/heic0818b/
+- `1:43:08` Assembling the largest galaxies — ESA/Hubble & NASA, F. Annibali · CC BY 4.0 — https://esahubble.org/images/potw2429a/
+- `1:43:23` Droplets of star formation and two merging galaxies in SDSS J1531+3414 — NASA , ESA/Hubble and Grant Tremblay (European Southern Observatory) Acknowledgement: M. et al. · CC BY 4.0 — https://esahubble.org/images/heic1414a/
+- `1:43:46` Nancy Grace Roman visiting the Webb telescope at NASA Goddard — NASA/GSFC/Bill Hrybyk — https://images.nasa.gov/details/GSFC_20170331_2017-11028_037
+- `1:44:01` Nancy Grace Roman visiting the Webb telescope at NASA Goddard — NASA/GSFC/Bill Hrybyk — https://images.nasa.gov/details/GSFC_20170331_2017-11028_015
+- `1:44:16` Nancy Grace Roman visiting the Webb telescope at NASA Goddard — NASA/GSFC/Bill Hrybyk — https://images.nasa.gov/details/GSFC_20170331_2017-11028_039
+- `1:44:31` Roman observatory in a clean room at NASA Goddard — NASA / Michael Guinto — https://images.nasa.gov/details/GSFC_20250702_RST_037546
+- `1:44:42` Coronagraph Test Chamber — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA20584
+- `1:44:52` Roman observatory in a clean room at NASA Goddard — NASA / Michael Guinto — https://images.nasa.gov/details/GSFC_20250612_RST_034435
+- `1:45:03` Engineers with Roman at NASA Goddard — NASA/Jolearra Tshiteya — https://images.nasa.gov/details/KSC-20260708-PH-JMT02_0001
+- `1:45:13` Roman (then called WFIRST), concept rendering — NASA/Goddard Space Flight Center/Conceptual Image Lab — https://images.nasa.gov/details/PIA20060
+- `1:46:04` WFIRST's Wide Field Instrument — NASA/GSFC / Scott Wiessinger, Claire Saravia, Krystofer Kim, Ashley Balzer — https://images.nasa.gov/details/GSFC_20190626_WFIRST_m13235_WideField
+- `1:46:22` Nancy Grace Roman Space Telescope Prelaunch — NASA/Joel Kowsky — https://images.nasa.gov/details/NHQ202608290005
+- `1:46:30` Nancy Grace Roman Space Telescope Launch — NASA/John Kraus — https://images.nasa.gov/details/NHQ20260830_admin_0002
+- `1:46:37` Nancy Grace Roman Space Telescope Launch — NASA/John Kraus — https://images.nasa.gov/details/NHQ20260830_admin_0007
+- `1:46:45` Roman during launch preparations — NASA/KSC / NASA/Frank Michaux — https://images.nasa.gov/details/KSC-20260731-MH-FMX01-0001-Roman_Space_Telescope_PHSF_Broll-M26246
+- `1:47:10` Roman Space Telescope Encapsulation — NASA/Sydney Rohde (Rocz) — https://images.nasa.gov/details/KSC-20260821-PH-SER01_0004
+- `1:47:20` Roman Space Telescope Encapsulation — NASA/Sydney Rohde (Rocz) — https://images.nasa.gov/details/KSC-20260824-PH-SER02_0001
+- `1:47:58` Roman Space Telescope Encapsulation — NASA/Sydney Rohde (Rocz) — https://images.nasa.gov/details/KSC-20260821-PH-SER01_0001
+- `1:48:08` Roman Space Telescope Encapsulation — NASA/Sydney Rohde (Rocz) — https://images.nasa.gov/details/KSC-20260821-PH-SER01_0005
+- `1:48:41` Roman Space Telescope Solar Array Cleaning — NASA/Sydney Rohde (Rocz) — https://images.nasa.gov/details/KSC-20260714-PH-SER01_0006
+- `1:49:12` Roman Space Telescope Solar Array Cleaning — NASA/Jolearra Tshiteya — https://images.nasa.gov/details/KSC-20260708-PH-JMT01_0001
+- `1:49:22` Roman arriving for launch processing at NASA Kennedy — NASA/KSC / NASA/Scott Wiessinger — https://images.nasa.gov/details/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913
+- `1:49:34` Roman Space Telescope Solar Array Cleaning — NASA/Jolearra Tshiteya — https://images.nasa.gov/details/KSC-20260709-PH-JMT01_0001
+- `1:49:46` Roman Space Telescope Encapsulation — NASA/KSC / NASA/Ben Smegelsky — https://images.nasa.gov/details/KSC-20260821-MH-JBS01-0002-Roman_Space_Telescope_Encapsulation_PHSF-M26888
+- `1:50:00` Roman Space Telescope Encapsulation — NASA/Sydney Rohde (Rocz) — https://images.nasa.gov/details/KSC-20260821-PH-SER01_0002
+- `1:50:31` Distances of known microlensing planets across the Milky Way — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA19333
+- `1:50:43` Hubble Finds Planet Orbiting Pair of Stars — NASA/GSFC — https://images.nasa.gov/details/GSFC_20171208_Archive_e000211
+- `1:50:56` Roman Coronagraph Digging the Dark Hole — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA26279
+- `1:51:05` Roman Coronagraph Focal Plane Mask — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA25438
+- `1:51:15` Roman Coronagraph Instrument Color Filter Assembly — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA25436
+- `1:51:24` Roman Coronagraph on View in a JPL Clean Room — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA26272
+- `1:51:34` JWST Spacecraft Deploy Animation — NASA/GSFC / Michael McClare, Northrop Grumman — https://images.nasa.gov/details/GSFC_20101028_JWST_m10660_Webb%20Deploy_Short
+- `1:51:46` Stephan’s Quintet — NASA, ESA, CSA, and STScI · CC BY 4.0 — https://esawebb.org/images/weic2208a/
+- `1:51:56` Webb Explores a Pair of Merging Galaxies — ESA/Webb, NASA & CSA, L. Armus & A. Evans Acknowledgement: R. Colombari · CC BY 4.0 — https://esawebb.org/images/potm2210a/
+- `1:52:06` Vera C. Rubin Observatory LSST Camera Focal Plane Build 094 — Jacqueline Orrell/SLAC National Accelerator Laboratory · NOIRLab · CC BY 4.0 — https://noirlab.edu/public/images/slac-50213088046_8fdb13dcf7_o-CC/
+- `1:52:20` Vera C. Rubin Observatory LSST Camera Focal Plane Build 098 — Jacqueline Orrell/SLAC National Accelerator Laboratory · NOIRLab · CC BY 4.0 — https://noirlab.edu/public/images/slac-50213144486_de83b8af82_o/
+- `1:52:33` Rubin Observatory Telescope Mount Assembly — NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA · CC BY 4.0 — https://noirlab.edu/public/images/rubin-MaEugeniaOrtiz-2-0WeekFeb7-13Feb-3/
+- `1:52:47` Roman Space Telescope Encapsulation — NASA/Sydney Rohde (Rocz) — https://images.nasa.gov/details/KSC-20260821-PH-SER01_0006
+- `1:52:57` Roman Space Telescope Plaque Install — NASA/Jolearra Tshiteya — https://images.nasa.gov/details/KSC-20260727-PH-JMT01_0002
+- `1:53:08` Roman Space Telescope SD Card Abrading and Bonding — NASA/Jolearra Tshiteya — https://images.nasa.gov/details/KSC-20260717-PH-JMT01_0006
+- `1:53:18` Nancy Grace Roman Space Telescope Launch — NASA/John Kraus — https://images.nasa.gov/details/NHQ20260830_admin_0003
+- `1:53:31` Nancy Grace Roman Space Telescope Launch — NASA/John Kraus — https://images.nasa.gov/details/NHQ20260830_admin_0006
+- `1:53:44` Nancy Grace Roman Space Telescope Prelaunch — NASA/Joel Kowsky — https://images.nasa.gov/details/NHQ202608290007
+- `1:54:06` The night sky from the International Space Station — NASA/JSC — https://images.nasa.gov/details/iss074e0521637
+- `1:54:20` The night sky from the International Space Station — NASA/JSC — https://images.nasa.gov/details/iss073e0516005
+- `1:54:33` Hubble Frontier Fields view of MACSJ0416.1–2403 — NASA, ESA and the HST Frontier Fields team (STScI) · CC BY 4.0 — https://esahubble.org/images/heic1523a/
+- `1:54:54` Hubble Frontier Fields view of MACSJ0717.5+3745 — NASA, ESA and the HST Frontier Fields team (STScI) · CC BY 4.0 — https://esahubble.org/images/heic1523b/
+- `1:55:15` Alpha Magnetic Spectrometer particle detector on the Space Station — NASA/JSC — https://images.nasa.gov/details/iss050e028864_AMS-02%20Closeup
+- `1:55:37` Alpha Magnetic Spectrometer being prepared at NASA Kennedy — NASA/KSC — https://images.nasa.gov/details/KSC-2010-4934
+- `1:56:19` The Whirlpool Galaxy, M51 — ESA/ Hubble and Digitized Sky Survey 2 . Acknowledgements: Mahdi Zamani ( ESA / Hubble ) · CC BY 4.0 — https://esahubble.org/images/heic0506c/
+- `1:56:58` A Spiral Amongst Thousands — ESA/Webb, NASA & CSA, A. Martel · CC BY 4.0 — https://esawebb.org/images/potm2301a/
+- `1:57:16` Galaxies in a Webb survey field (CEERS) — NASA, ESA, CSA, Steve Finkelstein (UT Austin) · CC BY 4.0 — https://esawebb.org/images/CEERS11/
+- `1:57:28` GN-z11 in the GOODS-North field — NASA, ESA, CSA, B. Robertson (UC Santa Cruz), B. Johnson (CfA), S. Tacchella (Cambridge) et al. · CC BY 4.0 — https://esawebb.org/images/weic2406a/
+- `1:57:58` SPHEREx Spacecraft Nears Completion — NASA/JPL-Caltech/BAE Systems — https://images.nasa.gov/details/PIA26537
+- `1:58:09` SPHEREx in Orbit — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA26531
+- `1:58:20` SPHEREx Vela Molecular Ridge — NASA/JPL-Caltech — https://images.nasa.gov/details/PIA26354
+- `1:58:32` Inside the dome of ESO’s Extremely Large Telescope — ESO/A. Russell · CC BY 4.0 — https://www.eso.org/public/images/2606_Z8_9275-cc/
+- `1:58:43` Roman Space Telescope Solar Array Cleaning — NASA/Jolearra Tshiteya — https://images.nasa.gov/details/KSC-20260708-PH-JMT01_0003
+- `1:59:02` Roman Space Telescope Encapsulation — NASA/Sydney Rohde (Rocz) — https://images.nasa.gov/details/KSC-20260819-PH-SER01_0001
+- `1:59:40` Close look at a local galaxy — ESA/Webb, NASA & CSA, A. Leroy · CC BY 4.0 — https://esawebb.org/images/potm2412a/
+- `1:59:54` A starburst shines in infrared — ESA/Webb, NASA & CSA, A. Bolatto · CC BY 4.0 — https://esawebb.org/images/potm2506a/
+- `2:00:07` The Extremely Large Telescope — ESO/L. Calçada/ACe Consortium · CC BY 4.0 — https://www.eso.org/public/images/eso1617e/
+- `2:00:27` The Extremely Large Telescope deploying lasers for… — ESO/L. Calçada/N. Risinger ( skysurvey.org ) · CC BY 4.0 — https://www.eso.org/public/images/ann14012a/
+- `2:00:47` A possible Milky Way–Andromeda encounter, 3.75 billion years ahead — NASA , ESA , Z. Levay and R. van der Marel ( STScI ), T. Hallas, and A. Mellinger · CC BY 4.0 — https://esahubble.org/images/opo1220e/
+- `2:00:58` A possible Milky Way–Andromeda encounter, 4 billion years ahead — NASA , ESA , Z. Levay and R. van der Marel ( STScI ), T. Hallas, and A. Mellinger · CC BY 4.0 — https://esahubble.org/images/opo1220h/
+- `2:01:10` A possible merged galaxy, 7 billion years ahead — NASA , ESA , Z. Levay and R. van der Marel ( STScI ), T. Hallas, and A. Mellinger · CC BY 4.0 — https://esahubble.org/images/opo1220j/
+- `2:01:21` Flaring Red Dwarf Star — NASA/ESA/STScI/G. Bacon — https://images.nasa.gov/details/PIA21473
+- `2:01:32` Glimpse into the life of two astronomers — parallax raumprojektion/ESO · CC BY 4.0 — https://www.eso.org/public/images/evajochen/
+- `2:01:45` Visitors enjoying the 2019 total solar eclipse — ESO/Romain Lucchesi · CC BY 4.0 — https://www.eso.org/public/images/eso1912i/
+- `2:01:58` The future Extremely Large Telescope — Swinburne Astronomy Productions/ESO · CC BY 4.0 — https://www.eso.org/public/images/eelt_night_3d/
+- `2:02:11` The stellar lifecycle in a nearby spiral — ESA/Webb, NASA & CSA, A. Leroy · CC BY 4.0 — https://esawebb.org/images/potm2602a/
+- `2:02:21` Webb visits a star-forming spiral — ESA/Webb, NASA & CSA, A. Leroy · CC BY 4.0 — https://esawebb.org/images/potm2502a/
+- `2:02:31` Webb Inspects the Heart of the Phantom Galaxy — ESA/Webb, NASA & CSA, J. Lee and the PHANGS-JWST Team. Acknowledgement: J. Schmidt · CC BY 4.0 — https://esawebb.org/images/potm2208a/
+- `2:02:41` The Large Magellanic Cloud and the Small Magellanic Cloud — NASA/JSC — https://images.nasa.gov/details/iss071e418742
+- `2:02:55` Night view from the International Space Station — NASA/JSC — https://images.nasa.gov/details/iss063e058447
+- `2:03:09` Night view from the International Space Station — NASA/JSC — https://images.nasa.gov/details/iss067e099531
+- `2:03:22` Night view from the International Space Station — NASA/JSC — https://images.nasa.gov/details/iss071e414590_stk
+
+## Original material
+
+- Explanatory diagrams, logo, title cards and ambient music: RestoraScience.
+- Narration: synthetic voice generated with Kokoro-82M (Apache 2.0).

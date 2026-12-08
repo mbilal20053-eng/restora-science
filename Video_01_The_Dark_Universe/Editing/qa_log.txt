@@ -1,0 +1,151 @@
+1/7 container and streams
+2/7 full decode, black and frozen frame detection (reads every frame)
+3/7 audio decode, loudness, true peak, silences
+4/7 subtitle files
+5/7 independent subtitle timing check on the final audio
+6/7 visual reuse and near-duplicates
+7/7 inspection contact sheets from the final file
+{
+ "format": {
+  "duration_s": 7427.3,
+  "size_bytes": 3256557351,
+  "video": "h264",
+  "profile": "High",
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "pix_fmt": "yuv420p",
+  "frames": 222819,
+  "video_duration_s": 7427.3,
+  "audio": "aac",
+  "sample_rate": "48000",
+  "channels": 2,
+  "audio_duration_s": 7427.3,
+  "chapters": [
+   "Chapter 1: The Night Sky and What We Cannot See",
+   "Chapter 2: The Expanding Universe",
+   "Chapter 3: Galaxies That Spin Too Fast",
+   "Chapter 4: Evidence for Dark Matter",
+   "Chapter 5: Gravitational Lensing",
+   "Chapter 6: What Dark Matter Might Be",
+   "Chapter 7: Supernovae as Cosmic Rulers",
+   "Chapter 8: The Discovery of Accelerating Expansion",
+   "Chapter 9: What Dark Energy Might Be",
+   "Chapter 10: The Cosmic Web",
+   "Chapter 11: The Roman Space Telescope",
+   "Chapter 12: Open Questions and Possible Futures"
+  ]
+ },
+ "decode_video": {
+  "exit_code": 0,
+  "error_lines": []
+ },
+ "audio": {
+  "exit_code": 0,
+  "integrated_lufs": -16.9,
+  "loudness_range_lu": 3.5,
+  "true_peak_dbfs": -2.9,
+  "silences_over_2s": []
+ },
+ "subtitles": {
+  "cues": 1552,
+  "overlaps": 0,
+  "non_positive": 0,
+  "past_end": 0,
+  "over_two_lines": 0,
+  "longest_line": 45,
+  "median_chars_per_second": 12.6,
+  "cues_over_21_cps": 7,
+  "vtt_cues": 1552
+ },
+ "subtitle_timing": {
+  "windows": [
+   {
+    "at_s": 149,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.133
+   },
+   {
+    "at_s": 619,
+    "cue_starts_checked": 8,
+    "median_abs_offset_s": 0.116
+   },
+   {
+    "at_s": 1089,
+    "cue_starts_checked": 8,
+    "median_abs_offset_s": 0.11
+   },
+   {
+    "at_s": 1560,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.146
+   },
+   {
+    "at_s": 2030,
+    "cue_starts_checked": 8,
+    "median_abs_offset_s": 0.069
+   },
+   {
+    "at_s": 2501,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.056
+   },
+   {
+    "at_s": 2971,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.052
+   },
+   {
+    "at_s": 3441,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.004
+   },
+   {
+    "at_s": 3912,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.057
+   },
+   {
+    "at_s": 4382,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.214
+   },
+   {
+    "at_s": 4853,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.041
+   },
+   {
+    "at_s": 5323,
+    "cue_starts_checked": 6,
+    "median_abs_offset_s": 0.016
+   },
+   {
+    "at_s": 5793,
+    "cue_starts_checked": 8,
+    "median_abs_offset_s": 0.163
+   },
+   {
+    "at_s": 6264,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.057
+   },
+   {
+    "at_s": 6734,
+    "cue_starts_checked": 8,
+    "median_abs_offset_s": 0.029
+   },
+   {
+    "at_s": 7204,
+    "cue_starts_checked": 8,
+    "median_abs_offset_s": 0.11
+   }
+  ],
+  "cue_starts_checked": 117,
+  "median_abs_offset_s": 0.082,
+  "p95_abs_offset_s": 0.602
+ }
+}
+black: 12 off-boundary: []
+frozen: 207 [{'start': 276.666667, 'duration': 2.533333, 'shot': 'ch1 diagram em_spectrum'}, {'start': 279.2, 'duration': 2.3, 'shot': 'ch1 diagram em_spectrum'}, {'start': 281.5, 'duration': 2.266667, 'shot': 'ch1 diagram em_spectrum'}, {'start': 308.0, 'duration': 2.0, 'shot': 'ch1 image 105'}, {'start': 310.0, 'duration': 2.0, 'shot': 'ch1 image 105'}, {'start': 312.0, 'duration': 2.0, 'shot': 'ch1 image 105'}, {'start': 314.0, 'duration': 2.0, 'shot': 'ch1 image 105'}, {'start': 456.666667, 'duration': 3.333333, 'shot': 'ch1 diagram composition'}, {'start': 460.0, 'duration': 4.0, 'shot': 'ch1 diagram composition'}, {'start': 464.0, 'duration': 4.0, 'shot': 'ch1 diagram composition'}, {'start': 468.0, 'duration': 4.0, 'shot': 'ch1 diagram composition'}, {'start': 472.0, 'duration': 4.266667, 'shot': 'ch1 diagram composition'}, {'start': 480.0, 'duration': 2.0, 'shot': 'ch1 image 970'}, {'start': 482.0, 'duration': 2.0, 'shot': 'ch1 image 970'}, {'start': 484.0, 'duration': 2.0, 'shot': 'ch1 image 970'}, {'start': 486.0, 'duration': 2.0, 'shot': 'ch1 image 970'}, {'start': 488.0, 'duration': 2.0, 'shot': 'ch1 image 970'}, {'start': 490.0, 'duration': 2.0, 'shot': 'ch1 image 970'}, {'start': 492.0, 'duration': 2.0, 'shot': 'ch1 image 970'}, {'start': 494.0, 'duration': 2.0, 'shot': 'ch1 image 970'}, {'start': 549.766667, 'duration': 2.233333, 'shot': 'ch1 image 168'}, {'start': 552.0, 'duration': 2.866667, 'shot': 'ch1 image 168'}, {'start': 554.866667, 'duration': 3.133333, 'shot': 'ch1 image 168'}, {'start': 558.0, 'duration': 2.466667, 'shot': 'ch1 image 168'}, {'start': 564.0, 'duration': 2.0, 'shot': 'ch1 image 168'}, {'start': 859.0, 'duration': 2.0, 'shot': 'ch2 image 33'}, {'start': 861.0, 'duration': 2.0, 'shot': 'ch2 image 33'}, {'start': 875.0, 'duration': 2.0, 'shot': 'ch2 image 33'}, {'start': 917.0, 'duration': 2.0, 'shot': 'ch2 image 302'}, {'start': 919.0, 'duration': 2.0, 'shot': 'ch2 image 302'}]
+visuals: {"shots": 505, "unique": 505, "repeated_ids": [], "images": 397, "videos": 49, "diagrams": 59, "near_duplicate_pairs": [{"a": 1163, "b": 1191, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [1, 4]}, {"a": 1163, "b": 1278, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [1, 9]}, {"a": 1163, "b": 1445, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [1, 10]}, {"a": 1163, "b": 1292, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [1, 10]}, {"a": 1157, "b": 1168, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [1, 1]}, {"a": 1157, "b": 1183, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [1, 4]}, {"a": 1157, "b": 1431, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [1, 10]}, {"a": 1157, "b": 1441, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [1, 10]}, {"a": 1168, "b": 1183, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [1, 4]}, {"a": 1168, "b": 1431, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [1, 10]}, {"a": 1168, "b": 1441, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [1, 10]}, {"a": 127, "b": 355, "hash_bits_differing": 45, "correlation": 0.931, "chapters": [2, 3]}, {"a": 127, "b": 369, "hash_bits_differing": 16, "correlation": 0.953, "chapters": [2, 3]}, {"a": 127, "b": 394, "hash_bits_differing": 47, "correlation": 0.938, "chapters": [2, 3]}, {"a": 127, "b": 357, "hash_bits_differing": 27, "correlation": 0.954, "chapters": [2, 3]}, {"a": 127, "b": 437, "hash_bits_differing": 20, "correlation": 0.919, "chapters": [2, 6]}, {"a": 127, "b": 999, "hash_bits_differing": 24, "correlation": 0.883, "chapters": [2, 11]}, {"a": 1176, "b": 1159, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [2, 3]}, {"a": 1176, "b": 1214, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [2, 5]}, {"a": 1176, "b": 1212, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [2, 5]}, {"a": 355, "b": 369, "hash_bits_differing": 41, "correlation": 0.934, "chapters": [3, 3]}, {"a": 369, "b": 918, "hash_bits_differing": 23, "correlation": 0.807, "chapters": [3, 9]}, {"a": 423, "b": 426, "hash_bits_differing": 51, "correlation": 0.968, "chapters": [3, 3]}, {"a": 1159, "b": 1214, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [3, 5]}, {"a": 1159, "b": 1212, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [3, 5]}, {"a": 1191, "b": 1278, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [4, 9]}, {"a": 1191, "b": 1445, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [4, 10]}, {"a": 1191, "b": 1292, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [4, 10]}, {"a": 1183, "b": 1431, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [4, 10]}, {"a": 1183, "b": 1441, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [4, 10]}, {"a": 1214, "b": 1212, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [5, 5]}, {"a": 1278, "b": 1445, "hash_bits_differing": 0, "correlation": 1.0, "

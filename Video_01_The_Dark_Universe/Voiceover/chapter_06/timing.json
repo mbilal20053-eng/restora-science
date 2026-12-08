@@ -1,0 +1,624 @@
+{
+ "chapter": 6,
+ "title": "What Dark Matter Might Be",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.1414583333333335,
+   "text": "Chapter Six. What Dark Matter Might Be.",
+   "file": "title"
+  },
+  {
+   "start": 7.941458333333333,
+   "end": 11.153708333333332,
+   "text": "Suppose dark matter is a real substance.",
+   "file": "seg_00_00_774d5d8134.wav"
+  },
+  {
+   "start": 11.748708333333333,
+   "end": 17.472,
+   "text": "The astronomical evidence already tells us a good deal about how it must behave.",
+   "file": "seg_00_01_14de8575a3.wav"
+  },
+  {
+   "start": 18.067,
+   "end": 19.82825,
+   "text": "It exerts gravity.",
+   "file": "seg_00_02_26483df8dc.wav"
+  },
+  {
+   "start": 20.42325,
+   "end": 23.757916666666667,
+   "text": "It interacts very weakly, if at all, with light.",
+   "file": "seg_00_03_87ba7b6378.wav"
+  },
+  {
+   "start": 24.352916666666665,
+   "end": 31.218416666666666,
+   "text": "It has survived for the whole history of the universe, so it must be stable, or very nearly so.",
+   "file": "seg_00_04_8e91cef2c4.wav"
+  },
+  {
+   "start": 31.813416666666665,
+   "end": 41.10366666666667,
+   "text": "And most of it was moving slowly while galaxies were beginning to form, which is why cosmologists often describe it as cold.",
+   "file": "seg_00_05_9adee5113b.wav"
+  },
+  {
+   "start": 42.63366666666667,
+   "end": 46.06529166666667,
+   "text": "One known particle meets some of these conditions.",
+   "file": "seg_01_00_a302a88f33.wav"
+  },
+  {
+   "start": 46.660291666666666,
+   "end": 57.63545833333333,
+   "text": "Neutrinos are produced in vast numbers by the Sun, by reactors, and in the early universe, and they pass through ordinary matter with hardly a trace.",
+   "file": "seg_01_01_2c73280793.wav"
+  },
+  {
+   "start": 58.23045833333333,
+   "end": 67.30004166666667,
+   "text": "But they are extremely light, and primordial neutrinos moved so fast that they smoothed out small structures instead of building them.",
+   "file": "seg_01_02_3381415dc5.wav"
+  },
+  {
+   "start": 67.89504166666667,
+   "end": 72.17508333333333,
+   "text": "Cosmological measurements limit their total mass tightly.",
+   "file": "seg_01_03_2c0c18fc9a.wav"
+  },
+  {
+   "start": 72.77008333333333,
+   "end": 80.12241666666667,
+   "text": "Neutrinos are a genuine, if tiny, part of the unseen universe, yet they cannot be the bulk of it.",
+   "file": "seg_01_04_364639c350.wav"
+  },
+  {
+   "start": 80.71741666666667,
+   "end": 86.76016666666666,
+   "text": "Something not found in the standard model of particle physics appears to be required.",
+   "file": "seg_01_05_8673680e7e.wav"
+  },
+  {
+   "start": 88.29016666666666,
+   "end": 96.5035,
+   "text": "For several decades, the leading candidate has been a family known as weakly interacting massive particles, or WIMPs.",
+   "file": "seg_02_00_2dbe20c41f.wav"
+  },
+  {
+   "start": 97.0985,
+   "end": 101.73020833333334,
+   "text": "The idea is appealing because of a numerical coincidence.",
+   "file": "seg_02_01_37841db106.wav"
+  },
+  {
+   "start": 102.32520833333334,
+   "end": 119.34525,
+   "text": "A heavy particle with interactions comparable in strength to the weak nuclear force would have been produced in the hot early universe, then partly annihilated as everything cooled, leaving behind an amount roughly matching the observed dark matter.",
+   "file": "seg_02_02_c42084cda8.wav"
+  },
+  {
+   "start": 119.94025,
+   "end": 128.15304166666667,
+   "text": "Theories such as supersymmetry, proposed for independent reasons, naturally contained particles of this kind.",
+   "file": "seg_02_03_2704736486.wav"
+  },
+  {
+   "start": 129.68304166666667,
+   "end": 139.722125,
+   "text": "If such particles fill the Milky Way's halo, huge numbers are drifting through Earth, and occasionally one should strike an atomic nucleus.",
+   "file": "seg_03_00_b340cb047d.wav"
+  },
+  {
+   "start": 140.317125,
+   "end": 144.83179166666667,
+   "text": "Detecting that faint recoil requires extraordinary quiet.",
+   "file": "seg_03_01_5b837c3ec5.wav"
+  },
+  {
+   "start": 145.42679166666667,
+   "end": 157.39479166666666,
+   "text": "The LUX-ZEPLIN experiment, known as LZ, sits about a mile underground in a former gold mine in South Dakota, shielded from cosmic rays by the rock above.",
+   "file": "seg_03_02_67ddbd4c7e.wav"
+  },
+  {
+   "start": 157.98979166666666,
+   "end": 161.96325,
+   "text": "At its heart is a tank of ultra-pure liquid xenon.",
+   "file": "seg_03_03_ea8387644d.wav"
+  },
+  {
+   "start": 162.55825,
+   "end": 171.138625,
+   "text": "A collision would produce a tiny flash of light and release electrons, recorded by sensitive detectors above and below.",
+   "file": "seg_03_04_4d6e1e56c6.wav"
+  },
+  {
+   "start": 172.668625,
+   "end": 182.75879166666667,
+   "text": "Similar instruments include XENONnT, beneath the Gran Sasso mountain in Italy, and PandaX, in a deep laboratory in China.",
+   "file": "seg_04_00_8d7c2ff3a0.wav"
+  },
+  {
+   "start": 183.35379166666667,
+   "end": 195.25254166666667,
+   "text": "Their central challenge is rejecting everything that is not dark matter, from traces of radioactivity in their own materials to stray particles from the surroundings.",
+   "file": "seg_04_01_0df70a1a81.wav"
+  },
+  {
+   "start": 195.84754166666667,
+   "end": 202.01245833333334,
+   "text": "Over successive generations, they have become many thousands of times more sensitive.",
+   "file": "seg_04_02_6d9931ee4f.wav"
+  },
+  {
+   "start": 202.60745833333334,
+   "end": 206.30845833333333,
+   "text": "So far, they have found no convincing sign of WIMPs.",
+   "file": "seg_04_03_3d8b481a6e.wav"
+  },
+  {
+   "start": 206.90345833333333,
+   "end": 220.96754166666668,
+   "text": "In December two thousand and twenty-five, the LZ team reported results from four hundred and seventeen days of data, with no signal, and some of the tightest limits yet placed on these interactions.",
+   "file": "seg_04_04_e5fe7c91b8.wav"
+  },
+  {
+   "start": 222.49754166666668,
+   "end": 225.637125,
+   "text": "That same analysis reported something else.",
+   "file": "seg_05_00_b6f990af15.wav"
+  },
+  {
+   "start": 226.232125,
+   "end": 236.27970833333333,
+   "text": "LZ registered nuclear recoils attributable to neutrinos from the Sun, produced by reactions involving boron in the solar core.",
+   "file": "seg_05_01_ad26d40e82.wav"
+  },
+  {
+   "start": 236.87470833333333,
+   "end": 240.53575,
+   "text": "It is an impressive measurement, and also a warning.",
+   "file": "seg_05_02_f7fbc14a40.wav"
+  },
+  {
+   "start": 241.13075,
+   "end": 247.22704166666668,
+   "text": "Neutrinos cannot be shielded, and their collisions can imitate the signal being sought.",
+   "file": "seg_05_03_90038ba70b.wav"
+  },
+  {
+   "start": 247.82204166666668,
+   "end": 252.08954166666666,
+   "text": "Physicists call this approaching background the neutrino fog.",
+   "file": "seg_05_04_967e8c4e9b.wav"
+  },
+  {
+   "start": 252.68454166666666,
+   "end": 258.3401666666667,
+   "text": "Detectors can still make progress within it, but each further step becomes harder.",
+   "file": "seg_05_05_0ad707b15e.wav"
+  },
+  {
+   "start": 258.93516666666665,
+   "end": 261.4872916666667,
+   "text": "A null result is not a failure.",
+   "file": "seg_05_06_1a98b97821.wav"
+  },
+  {
+   "start": 262.08229166666666,
+   "end": 270.47954166666665,
+   "text": "It removes possibilities, and many once popular versions of the WIMP idea have been ruled out, while others remain.",
+   "file": "seg_05_07_443dfe63d8.wav"
+  },
+  {
+   "start": 272.0095416666667,
+   "end": 275.460125,
+   "text": "Particle accelerators offer another approach.",
+   "file": "seg_06_00_9461c93ea6.wav"
+  },
+  {
+   "start": 276.055125,
+   "end": 286.33779166666665,
+   "text": "If dark matter can be created in energetic collisions, it would escape the detectors unseen, and its absence would show up as missing momentum.",
+   "file": "seg_06_01_3c4fe7b7f3.wav"
+  },
+  {
+   "start": 286.9327916666667,
+   "end": 293.23404166666666,
+   "text": "Experiments at the Large Hadron Collider have searched for such events and have not found them.",
+   "file": "seg_06_02_8277abc607.wav"
+  },
+  {
+   "start": 293.8290416666667,
+   "end": 301.28433333333334,
+   "text": "Astronomers, meanwhile, look for the debris of dark matter particles annihilating or decaying in space.",
+   "file": "seg_06_03_4c8ce821ef.wav"
+  },
+  {
+   "start": 301.8793333333333,
+   "end": 316.4051666666667,
+   "text": "An excess of gamma rays from the center of the Milky Way, seen by NASA's Fermi telescope, has been debated for over a decade, with unresolved dim stars offering an alternative explanation.",
+   "file": "seg_06_04_5ae7a53f84.wav"
+  },
+  {
+   "start": 317.93516666666665,
+   "end": 335.44983333333334,
+   "text": "In late two thousand and twenty-five, an astronomer at the University of Tokyo reported a different feature in Fermi data, a faint halo of gamma rays around our galaxy, and suggested it might be a sign of annihilating particles.",
+   "file": "seg_07_00_5664fb4edc.wav"
+  },
+  {
+   "start": 336.0448333333333,
+   "end": 343.469,
+   "text": "It is an interesting claim that other researchers still need to test, and it should not be treated as a detection.",
+   "file": "seg_07_01_9dd008fc1a.wav"
+  },
+  {
+   "start": 344.064,
+   "end": 358.42354166666667,
+   "text": "Elsewhere, a long-running experiment in Italy called DAMA has reported a signal that rises and falls with the seasons, but independent experiments using similar materials have not reproduced it.",
+   "file": "seg_07_02_da0c07daea.wav"
+  },
+  {
+   "start": 359.9535416666667,
+   "end": 363.071625,
+   "text": "A very different candidate is the axion.",
+   "file": "seg_08_00_0c71e97d38.wav"
+  },
+  {
+   "start": 363.666625,
+   "end": 379.82708333333335,
+   "text": "It was proposed in the late nineteen seventies, growing out of work by Roberto Peccei and Helen Quinn, to solve a puzzle about the strong nuclear force, and was identified as a particle by Steven Weinberg and Frank Wilczek.",
+   "file": "seg_08_01_56dd2ea3e3.wav"
+  },
+  {
+   "start": 380.447125,
+   "end": 393.02225,
+   "text": "Axions, if they exist, would be extraordinarily light, yet could have been created in enormous numbers with very little motion, behaving collectively as cold dark matter.",
+   "file": "seg_08_02_33c20b2f3d.wav"
+  },
+  {
+   "start": 394.55225,
+   "end": 401.85679166666665,
+   "text": "In a strong magnetic field, an axion should occasionally convert into a faint microwave signal.",
+   "file": "seg_09_00_f372a4d7b6.wav"
+  },
+  {
+   "start": 402.4517916666667,
+   "end": 422.94825,
+   "text": "The Axion Dark Matter Experiment, at the University of Washington, places a hollow metal cavity inside a powerful superconducting magnet, cools it to a fraction of a degree above absolute zero, and slowly tunes it, rather like searching for a distant radio station.",
+   "file": "seg_09_01_7562454157.wav"
+  },
+  {
+   "start": 423.54325,
+   "end": 430.10308333333336,
+   "text": "It has ruled out some well-motivated axion models within narrow ranges of mass.",
+   "file": "seg_09_02_8a4ff1285b.wav"
+  },
+  {
+   "start": 430.69808333333333,
+   "end": 437.86041666666665,
+   "text": "A far wider span of possibilities remains to be explored, using this and other new designs.",
+   "file": "seg_09_03_75c63dc10d.wav"
+  },
+  {
+   "start": 439.3904166666667,
+   "end": 449.2497916666667,
+   "text": "Another idea involves sterile neutrinos, hypothetical relatives of ordinary neutrinos that would not feel the weak force directly.",
+   "file": "seg_10_00_1b3cdfce5a.wav"
+  },
+  {
+   "start": 449.84479166666665,
+   "end": 459.16745833333334,
+   "text": "Versions with masses of a few thousand electron volts could act as dark matter, and might occasionally decay, emitting X-rays.",
+   "file": "seg_10_01_c7f42e94bd.wav"
+  },
+  {
+   "start": 459.7624583333333,
+   "end": 469.14870833333333,
+   "text": "In two thousand and fourteen, researchers reported an unexplained X-ray line near three and a half thousand electron volts.",
+   "file": "seg_10_02_36ae7e7613.wav"
+  },
+  {
+   "start": 469.74370833333336,
+   "end": 478.520375,
+   "text": "Later studies, including observations by the XRISM satellite published in two thousand and twenty-five, found no such line.",
+   "file": "seg_10_03_869cd35ff7.wav"
+  },
+  {
+   "start": 479.115375,
+   "end": 488.203375,
+   "text": "Separately, experiments called KATRIN and MicroBooNE reported strong evidence against certain much lighter sterile neutrinos.",
+   "file": "seg_10_04_d9622c8e30.wav"
+  },
+  {
+   "start": 488.798375,
+   "end": 492.1505,
+   "text": "Heavier possibilities have not been eliminated.",
+   "file": "seg_10_05_2f7975f82c.wav"
+  },
+  {
+   "start": 493.6805,
+   "end": 497.2223333333333,
+   "text": "Perhaps dark matter is not a new particle at all.",
+   "file": "seg_11_00_74c62667ab.wav"
+  },
+  {
+   "start": 497.81733333333335,
+   "end": 510.1053333333333,
+   "text": "In the nineteen seventies, Stephen Hawking and Bernard Carr explored the possibility that dense regions in the very early universe collapsed into primordial black holes.",
+   "file": "seg_11_01_4e4d212f19.wav"
+  },
+  {
+   "start": 510.70033333333333,
+   "end": 519.9294166666666,
+   "text": "Interest revived after gravitational wave observatories began detecting mergers of surprisingly massive black holes.",
+   "file": "seg_11_02_70280589ad.wav"
+  },
+  {
+   "start": 520.5244166666666,
+   "end": 529.080875,
+   "text": "There is no confirmed example of a primordial black hole, and several kinds of observation limit how common they could be.",
+   "file": "seg_11_03_65f82f17bf.wav"
+  },
+  {
+   "start": 530.610875,
+   "end": 534.221,
+   "text": "One of the strongest tests uses microlensing.",
+   "file": "seg_12_00_33e89eba69.wav"
+  },
+  {
+   "start": 534.816,
+   "end": 541.4762083333334,
+   "text": "If a compact dark object passes in front of a distant star, the star briefly brightens.",
+   "file": "seg_12_01_12b60a8a7d.wav"
+  },
+  {
+   "start": 542.0712083333333,
+   "end": 547.937875,
+   "text": "Surveys monitored millions of stars in neighbouring galaxies to catch these events.",
+   "file": "seg_12_02_fcd14292d9.wav"
+  },
+  {
+   "start": 548.532875,
+   "end": 568.5155416666666,
+   "text": "An analysis of about twenty years of data from the OGLE project in Poland and Chile, published in two thousand and twenty-four, concluded that black holes across a wide range of masses, around those of ordinary stars, can make up only a very small fraction of dark matter.",
+   "file": "seg_12_03_1b6ea99877.wav"
+  },
+  {
+   "start": 569.1105416666667,
+   "end": 572.032375,
+   "text": "Some researchers dispute the assumptions.",
+   "file": "seg_12_04_173ac25726.wav"
+  },
+  {
+   "start": 572.627375,
+   "end": 578.8824166666667,
+   "text": "A range of much smaller masses, comparable to asteroids, remains largely open.",
+   "file": "seg_12_05_95ee510e93.wav"
+  },
+  {
+   "start": 580.4124166666667,
+   "end": 583.81775,
+   "text": "Theorists have proposed many other possibilities.",
+   "file": "seg_13_00_02ade821d8.wav"
+  },
+  {
+   "start": 584.41275,
+   "end": 591.2559583333333,
+   "text": "Extremely light, wavelike particles could smooth out structure on the scale of small galaxies.",
+   "file": "seg_13_01_dafb626c65.wav"
+  },
+  {
+   "start": 591.8509583333333,
+   "end": 598.1529583333333,
+   "text": "Self-interacting dark matter would collide with itself, reshaping the centers of halos.",
+   "file": "seg_13_02_72a8a04c15.wav"
+  },
+  {
+   "start": 598.7479583333334,
+   "end": 605.8793333333333,
+   "text": "There may even be a hidden sector with its own particles and forces, touching ours only through gravity.",
+   "file": "seg_13_03_1510aed105.wav"
+  },
+  {
+   "start": 606.4743333333333,
+   "end": 616.1962916666666,
+   "text": "Each idea predicts slightly different behavior for the smallest cosmic structures, which gives astronomy a role alongside the laboratory.",
+   "file": "seg_13_04_fa6648c87e.wav"
+  },
+  {
+   "start": 617.7262916666666,
+   "end": 620.970125,
+   "text": "Why has dark matter not been identified?",
+   "file": "seg_14_00_f7bcbd98e4.wav"
+  },
+  {
+   "start": 621.565125,
+   "end": 623.7329166666667,
+   "text": "The search space is immense.",
+   "file": "seg_14_01_edeca0acd6.wav"
+  },
+  {
+   "start": 624.3279166666666,
+   "end": 635.5266666666666,
+   "text": "Candidate masses span more than fifty powers of ten, and the strength of any non-gravitational interaction could be far below what our instruments can reach.",
+   "file": "seg_14_02_f4b41224e0.wav"
+  },
+  {
+   "start": 636.1216666666667,
+   "end": 643.2697916666667,
+   "text": "We have strong evidence that something is there, and a shrinking, though still large, list of what it might be.",
+   "file": "seg_14_03_b5bb18cbb1.wav"
+  },
+  {
+   "start": 643.8647916666666,
+   "end": 650.38625,
+   "text": "Meanwhile, the sky holds a second puzzle, uncovered by watching distant stars explode.",
+   "file": "seg_14_04_3aa5035a9d.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.941458333333333,
+   "end": 42.63366666666667,
+   "vis": [
+    "dark matter simulation halo",
+    "galaxy halo dark matter visualization",
+    "cosmic simulation"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 42.63366666666667,
+   "end": 88.29016666666666,
+   "vis": [
+    "neutrino detector super-kamiokande",
+    "neutrino observatory",
+    "icecube neutrino"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 88.29016666666666,
+   "end": 129.68304166666667,
+   "vis": [
+    "particle collision cern",
+    "particle physics illustration",
+    "big bang particles early universe"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 129.68304166666667,
+   "end": 172.668625,
+   "vis": [
+    "lux-zeplin detector",
+    "underground laboratory dark matter",
+    "sanford underground research facility"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 172.668625,
+   "end": 222.49754166666668,
+   "vis": [
+    "xenon detector photomultiplier",
+    "xenon1t gran sasso",
+    "dark matter detector installation"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 222.49754166666668,
+   "end": 272.0095416666667,
+   "vis": [
+    "solar neutrinos sun",
+    "sun sdo ultraviolet",
+    "sun core illustration"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 272.0095416666667,
+   "end": 317.93516666666665,
+   "vis": [
+    "large hadron collider tunnel",
+    "atlas detector cern",
+    "cern accelerator"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 317.93516666666665,
+   "end": 359.9535416666667,
+   "vis": [
+    "fermi gamma ray sky map",
+    "fermi galactic center gamma excess",
+    "gamma ray telescope fermi"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 359.9535416666667,
+   "end": 394.55225,
+   "vis": [
+    "axion haloscope admx",
+    "superconducting magnet physics experiment",
+    "microwave cavity experiment"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 394.55225,
+   "end": 439.3904166666667,
+   "vis": [
+    "admx experiment university of washington",
+    "radio frequency cavity",
+    "cryogenic experiment magnet"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 439.3904166666667,
+   "end": 493.6805,
+   "vis": [
+    "xrism satellite",
+    "x-ray spectrum galaxy cluster",
+    "perseus cluster xrism"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 493.6805,
+   "end": 530.610875,
+   "vis": [
+    "black hole illustration",
+    "primordial black holes early universe",
+    "gravitational waves ligo"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 530.610875,
+   "end": 580.4124166666667,
+   "vis": [
+    "large magellanic cloud microlensing",
+    "microlensing illustration",
+    "ogle telescope las campanas"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 580.4124166666667,
+   "end": 617.7262916666666,
+   "vis": [
+    "dwarf galaxy dark matter core",
+    "simulation self interacting dark matter",
+    "galaxy simulation small structures"
+   ]
+  },
+  {
+   "index": 14,
+   "start": 617.7262916666666,
+   "end": 650.38625,
+   "vis": [
+    "night sky underground contrast",
+    "galaxy halo deep image",
+    "physics laboratory"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.941458333333333
+ ],
+ "duration": 653.0,
+ "frames": 19590,
+ "pause_scale": 0.85,
+ "speech_seconds": 585.3247916666667,
+ "words": 1271,
+ "wpm_effective": 118.70280682354351
+}

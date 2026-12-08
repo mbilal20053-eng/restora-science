@@ -1,0 +1,50 @@
+transcribed ch01: 1078 words
+ch01 transcript match 98.6%, sentences below 80%: 2
+transcribed ch02: 832 words
+ch02 transcript match 97.8%, sentences below 80%: 0
+transcribed ch03: 783 words
+ch03 transcript match 99.0%, sentences below 80%: 1
+transcribed ch04: 734 words
+ch04 transcript match 91.7%, sentences below 80%: 5
+transcribed ch05: 882 words
+ch05 transcript match 98.5%, sentences below 80%: 1
+transcribed ch06: 741 words
+ch06 transcript match 98.0%, sentences below 80%: 1
+transcribed ch07: 726 words
+ch07 transcript match 96.1%, sentences below 80%: 2
+transcribed ch08: 762 words
+ch08 transcript match 96.4%, sentences below 80%: 2
+transcribed ch09: 788 words
+ch09 transcript match 97.2%, sentences below 80%: 0
+transcribed ch10: 720 words
+ch10 transcript match 96.2%, sentences below 80%: 1
+transcribed ch11: 776 words
+ch11 transcript match 97.0%, sentences below 80%: 1
+transcribed ch12: 763 words
+ch12 transcript match 97.4%, sentences below 80%: 1
+transcribed ch13: 770 words
+ch13 transcript match 96.8%, sentences below 80%: 1
+transcribed ch14: 720 words
+ch14 transcript match 96.4%, sentences below 80%: 2
+transcribed ch15: 639 words
+ch15 transcript match 94.0%, sentences below 80%: 2
+transcribed ch16: 654 words
+ch16 transcript match 96.9%, sentences below 80%: 1
+transcribed ch17: 740 words
+ch17 transcript match 96.1%, sentences below 80%: 1
+transcribed ch18: 677 words
+ch18 transcript match 94.6%, sentences below 80%: 2
+transcribed ch19: 769 words
+ch19 transcript match 97.6%, sentences below 80%: 0
+transcribed ch20: 688 words
+ch20 transcript match 96.2%, sentences below 80%: 2
+transcribed ch21: 780 words
+ch21 transcript match 95.2%, sentences below 80%: 1
+transcribed ch22: 770 words
+ch22 transcript match 96.8%, sentences below 80%: 1
+transcribed ch23: 795 words
+ch23 transcript match 97.1%, sentences below 80%: 0
+transcribed ch24: 763 words
+ch24 transcript match 98.8%, sentences below 80%: 1
+sentences timed by text length: 2
+1962 cues; duration min 1.14s max 7.44s; longest line 45 chars

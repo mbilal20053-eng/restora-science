@@ -1,0 +1,26 @@
+transcribed ch01: 1068 words
+ch01 transcript match 96.7%, sentences below 80%: 4
+transcribed ch02: 1006 words
+ch02 transcript match 97.0%, sentences below 80%: 2
+transcribed ch03: 1054 words
+ch03 transcript match 95.5%, sentences below 80%: 1
+transcribed ch04: 1044 words
+ch04 transcript match 95.2%, sentences below 80%: 3
+transcribed ch05: 1052 words
+ch05 transcript match 95.4%, sentences below 80%: 2
+transcribed ch06: 973 words
+ch06 transcript match 95.7%, sentences below 80%: 2
+transcribed ch07: 962 words
+ch07 transcript match 96.1%, sentences below 80%: 1
+transcribed ch08: 1015 words
+ch08 transcript match 94.0%, sentences below 80%: 4
+transcribed ch09: 1029 words
+ch09 transcript match 97.7%, sentences below 80%: 2
+transcribed ch10: 1003 words
+ch10 transcript match 98.0%, sentences below 80%: 0
+transcribed ch11: 1013 words
+ch11 transcript match 97.8%, sentences below 80%: 3
+transcribed ch12: 1038 words
+ch12 transcript match 96.4%, sentences below 80%: 2
+sentences timed by text length: 0
+1241 cues; duration min 1.94s max 7.41s; longest line 45 chars

@@ -1,0 +1,600 @@
+{
+ "chapter": 8,
+ "title": "The Discovery of Accelerating Expansion",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 6.228958333333333,
+   "text": "Chapter Eight. The Discovery of Accelerating Expansion.",
+   "file": "title"
+  },
+  {
+   "start": 9.028958333333334,
+   "end": 14.4765,
+   "text": "For most of the twentieth century, one expectation seemed almost unavoidable.",
+   "file": "seg_00_00_5512d4e102.wav"
+  },
+  {
+   "start": 15.248916666666666,
+   "end": 18.641291666666667,
+   "text": "The universe was expanding, and gravity pulls.",
+   "file": "seg_00_01_34b2dc272b.wav"
+  },
+  {
+   "start": 19.413708333333332,
+   "end": 25.584375,
+   "text": "All the matter within the cosmos should act as a brake, gradually slowing the expansion.",
+   "file": "seg_00_02_068a46b357.wav"
+  },
+  {
+   "start": 26.356791666666666,
+   "end": 30.257,
+   "text": "The open question was how strong that brake might be.",
+   "file": "seg_00_03_fa7094b0bc.wav"
+  },
+  {
+   "start": 31.029416666666666,
+   "end": 35.16741666666667,
+   "text": "With enough matter, expansion would one day halt and reverse.",
+   "file": "seg_00_04_96cb90dbcc.wav"
+  },
+  {
+   "start": 35.93983333333333,
+   "end": 39.599666666666664,
+   "text": "With less, it would continue forever, ever more slowly.",
+   "file": "seg_00_05_21127568a0.wav"
+  },
+  {
+   "start": 40.372083333333336,
+   "end": 47.424625,
+   "text": "To find out, astronomers needed to compare the expansion rate in the distant past with the rate today.",
+   "file": "seg_00_06_86c0446ee4.wav"
+  },
+  {
+   "start": 49.4108125,
+   "end": 52.74885416666667,
+   "text": "Distant Type Ia supernovae offered a way.",
+   "file": "seg_01_00_f72db12876.wav"
+  },
+  {
+   "start": 53.34710416666667,
+   "end": 65.1470625,
+   "text": "In nineteen eighty-eight, researchers at Lawrence Berkeley National Laboratory began what became the Supernova Cosmology Project, led by Saul Perlmutter.",
+   "file": "seg_01_01_c0e3571c1e.wav"
+  },
+  {
+   "start": 65.91947916666666,
+   "end": 81.34727083333334,
+   "text": "In nineteen ninety-four, an international group called the High-z Supernova Search Team formed, led by Brian Schmidt, with Nicholas Suntzeff among its founders and Adam Riess taking a central role in its analysis.",
+   "file": "seg_01_02_76cdefe9f9.wav"
+  },
+  {
+   "start": 82.1196875,
+   "end": 84.68535416666667,
+   "text": "The letter z refers to redshift.",
+   "file": "seg_01_03_453d1fa814.wav"
+  },
+  {
+   "start": 85.45777083333333,
+   "end": 89.8566875,
+   "text": "The two teams worked independently, and competed intensely.",
+   "file": "seg_01_04_16d1490f7c.wav"
+  },
+  {
+   "start": 91.842875,
+   "end": 94.06625,
+   "text": "The early years were difficult.",
+   "file": "seg_02_00_e3ec3e0e99.wav"
+  },
+  {
+   "start": 94.83866666666667,
+   "end": 99.879,
+   "text": "Distant supernovae are faint, and they must be caught while still brightening.",
+   "file": "seg_02_01_3cc5dcad28.wav"
+  },
+  {
+   "start": 100.70158333333333,
+   "end": 117.46958333333333,
+   "text": "The Berkeley group developed a strategy of imaging many fields just after one new Moon and again before the next, which produced batches of fresh candidates that could be predicted in advance, allowing time on large telescopes to be booked ahead.",
+   "file": "seg_02_02_19c45fffe1.wav"
+  },
+  {
+   "start": 118.242,
+   "end": 130.70066666666668,
+   "text": "Both teams relied on wide-field cameras in Chile, on the great Keck telescopes in Hawaii for spectra, and on the Hubble Space Telescope for some of the most precise measurements.",
+   "file": "seg_02_03_285c4898e4.wav"
+  },
+  {
+   "start": 132.68685416666668,
+   "end": 138.1049375,
+   "text": "By late nineteen ninety-seven, the data were pointing somewhere unexpected.",
+   "file": "seg_03_00_3378aad493.wav"
+  },
+  {
+   "start": 138.87735416666666,
+   "end": 149.11297916666666,
+   "text": "If the expansion had been slowing, supernovae at a given redshift should appear relatively bright, because the light would have had a shorter distance to cross.",
+   "file": "seg_03_01_62371c1baa.wav"
+  },
+  {
+   "start": 150.16035416666668,
+   "end": 153.0796875,
+   "text": "Instead they appeared fainter than expected.",
+   "file": "seg_03_02_f09f1e1f8d.wav"
+  },
+  {
+   "start": 153.85210416666666,
+   "end": 162.93052083333333,
+   "text": "Not only fainter than in a universe full of matter, but fainter than in a nearly empty one, where there would be hardly any braking at all.",
+   "file": "seg_03_03_3077d8d9dd.wav"
+  },
+  {
+   "start": 164.91670833333333,
+   "end": 176.30166666666668,
+   "text": "In nineteen ninety-eight, the High-z team published an analysis led by Riess, based on sixteen distant supernovae together with thirty-four nearby ones.",
+   "file": "seg_04_00_64d06b7770.wav"
+  },
+  {
+   "start": 177.124375,
+   "end": 188.26095833333332,
+   "text": "The remote explosions were, on average, ten to fifteen percent farther away than expected in a universe with a low density of matter and nothing else.",
+   "file": "seg_04_01_c1d959e73f.wav"
+  },
+  {
+   "start": 189.033375,
+   "end": 203.35483333333335,
+   "text": "The Supernova Cosmology Project, whose results were announced that same year and published in full in nineteen ninety-nine, analysed forty-two distant supernovae and reached a consistent conclusion.",
+   "file": "seg_04_02_ae82ed09ee.wav"
+  },
+  {
+   "start": 205.39102083333333,
+   "end": 212.09760416666666,
+   "text": "The simplest way to explain the measurements was that the expansion of the universe has been speeding up.",
+   "file": "seg_05_00_56cc591972.wav"
+  },
+  {
+   "start": 212.87002083333334,
+   "end": 225.63302083333335,
+   "text": "Within general relativity, that is possible if the universe contains a component whose effect is repulsive on cosmic scales, outweighing the braking pull of matter at late times.",
+   "file": "seg_05_01_f76a8d307a.wav"
+  },
+  {
+   "start": 226.4054375,
+   "end": 235.90935416666667,
+   "text": "The mathematical term for one such possibility had been written down by Einstein decades earlier, and then largely set aside.",
+   "file": "seg_05_02_d0736c82fb.wav"
+  },
+  {
+   "start": 236.68177083333333,
+   "end": 239.25264583333333,
+   "text": "We will explore it in the next chapter.",
+   "file": "seg_05_03_a63226620e.wav"
+  },
+  {
+   "start": 241.23883333333333,
+   "end": 245.297625,
+   "text": "Extraordinary conclusions called for extraordinary caution.",
+   "file": "seg_06_00_1a539ab409.wav"
+  },
+  {
+   "start": 246.07004166666667,
+   "end": 249.95275,
+   "text": "The researchers themselves spent months searching for errors.",
+   "file": "seg_06_01_66a8d2a82a.wav"
+  },
+  {
+   "start": 250.72516666666667,
+   "end": 256.331125,
+   "text": "Perhaps a thin, even screen of dust between galaxies was dimming the light.",
+   "file": "seg_06_02_2487596739.wav"
+  },
+  {
+   "start": 257.1035416666667,
+   "end": 261.8888333333333,
+   "text": "Perhaps supernovae in the younger universe were intrinsically weaker.",
+   "file": "seg_06_03_8b270f7738.wav"
+  },
+  {
+   "start": 262.6315416666667,
+   "end": 268.536375,
+   "text": "Perhaps the nearby and distant samples had been selected or calibrated differently.",
+   "file": "seg_06_04_77a6d9f2d4.wav"
+  },
+  {
+   "start": 269.30879166666665,
+   "end": 272.81820833333336,
+   "text": "Some of these effects could imitate part of the signal.",
+   "file": "seg_06_05_bbeecd22af.wav"
+  },
+  {
+   "start": 273.590625,
+   "end": 279.31154166666664,
+   "text": "The teams compared spectra, checked colors, and tested alternative assumptions.",
+   "file": "seg_06_06_c380ef9a50.wav"
+  },
+  {
+   "start": 280.0839583333333,
+   "end": 282.838,
+   "text": "Neither could make the result disappear.",
+   "file": "seg_06_07_5ddf1c9712.wav"
+  },
+  {
+   "start": 283.61041666666665,
+   "end": 287.53879166666667,
+   "text": "The fact that two rival groups agreed carried real weight.",
+   "file": "seg_06_08_f9362ba53c.wav"
+  },
+  {
+   "start": 289.52497916666664,
+   "end": 292.20422916666666,
+   "text": "One test was especially powerful.",
+   "file": "seg_07_00_59e4df86df.wav"
+  },
+  {
+   "start": 292.97664583333335,
+   "end": 303.8282708333333,
+   "text": "If acceleration is recent, then at earlier times, when matter was packed more densely, gravity should have dominated and the expansion should have been slowing.",
+   "file": "seg_07_01_39e5b234c5.wav"
+  },
+  {
+   "start": 304.6006875,
+   "end": 310.2966875,
+   "text": "Dust or steady evolution would tend to make supernovae ever fainter with distance.",
+   "file": "seg_07_02_9c27252d04.wav"
+  },
+  {
+   "start": 311.17577083333333,
+   "end": 315.6065625,
+   "text": "Acceleration with an earlier slowdown predicts a turnaround.",
+   "file": "seg_07_03_db689033aa.wav"
+  },
+  {
+   "start": 316.3789791666667,
+   "end": 326.3585625,
+   "text": "A very distant supernova found in Hubble data, and then a larger set gathered with the telescope in the following years, showed that turnaround.",
+   "file": "seg_07_04_716c14bdbb.wav"
+  },
+  {
+   "start": 327.1309791666667,
+   "end": 335.07452083333334,
+   "text": "The expansion had indeed decelerated first, and began accelerating roughly five or six billion years ago.",
+   "file": "seg_07_05_a6e9b076a6.wav"
+  },
+  {
+   "start": 337.0607083333333,
+   "end": 341.1972916666667,
+   "text": "Support also arrived from entirely separate directions.",
+   "file": "seg_08_00_d9a38e3d0c.wav"
+  },
+  {
+   "start": 341.96970833333336,
+   "end": 355.57529166666666,
+   "text": "Around the year two thousand, balloon experiments measuring the microwave background, among them BOOMERanG, which flew over Antarctica, showed that the geometry of space is very close to flat.",
+   "file": "seg_08_01_5b76c59bb6.wav"
+  },
+  {
+   "start": 356.34770833333334,
+   "end": 362.6985833333333,
+   "text": "In general relativity, that implies a particular total density of matter and energy.",
+   "file": "seg_08_02_ddf9838bd0.wav"
+  },
+  {
+   "start": 363.471,
+   "end": 372.088,
+   "text": "Yet surveys of galaxies and clusters showed that matter, dark and ordinary together, supplies only around a third of it.",
+   "file": "seg_08_03_01dc25c705.wav"
+  },
+  {
+   "start": 372.86041666666665,
+   "end": 376.41875,
+   "text": "Something else had to make up the remaining two thirds.",
+   "file": "seg_08_04_7a4852701a.wav"
+  },
+  {
+   "start": 378.4049375,
+   "end": 381.55977083333335,
+   "text": "Acceleration eased an old tension too.",
+   "file": "seg_09_00_6991015741.wav"
+  },
+  {
+   "start": 382.3321875,
+   "end": 395.5596875,
+   "text": "In a universe containing only matter, the measured expansion rate implied an age uncomfortably close to, or even younger than, the estimated ages of the oldest star clusters.",
+   "file": "seg_09_01_470e116537.wav"
+  },
+  {
+   "start": 396.3321041666667,
+   "end": 405.81114583333334,
+   "text": "A universe that had been slowing less in the past, and then speeding up, turns out to be older, comfortably older than its oldest stars.",
+   "file": "seg_09_02_e7106dee3c.wav"
+  },
+  {
+   "start": 407.7973333333333,
+   "end": 419.4205416666667,
+   "text": "In two thousand and five, large galaxy surveys detected a subtle preferred spacing between galaxies, left over from the sound waves of the early universe.",
+   "file": "seg_10_00_4aba53d442.wav"
+  },
+  {
+   "start": 420.1929583333333,
+   "end": 428.9939166666667,
+   "text": "This pattern, called baryon acoustic oscillations, provides a ruler of known length that can be measured at different epochs.",
+   "file": "seg_10_01_6842159b93.wav"
+  },
+  {
+   "start": 429.7663333333333,
+   "end": 441.698375,
+   "text": "It offers a geometric record of expansion that does not rely on supernovae at all, and it has since become one of the pillars of the case for cosmic acceleration.",
+   "file": "seg_10_02_596a7ac54b.wav"
+  },
+  {
+   "start": 443.68435416666665,
+   "end": 451.00247916666666,
+   "text": "The journal Science named the accelerating universe its breakthrough of the year for nineteen ninety-eight.",
+   "file": "seg_11_00_69ac606465.wav"
+  },
+  {
+   "start": 451.77489583333335,
+   "end": 463.09960416666667,
+   "text": "In two thousand and eleven, the Nobel Prize in Physics was awarded for the discovery, with one half going to Perlmutter and the other shared by Schmidt and Riess.",
+   "file": "seg_11_01_fbaa073080.wav"
+  },
+  {
+   "start": 463.87202083333335,
+   "end": 475.48685416666666,
+   "text": "Behind those three names stood dozens of colleagues in both collaborations, along with the people who built the instruments and refined supernova methods over many years.",
+   "file": "seg_11_02_8bfabebecb.wav"
+  },
+  {
+   "start": 476.25927083333335,
+   "end": 480.4044375,
+   "text": "Other major prizes recognised the teams as a whole.",
+   "file": "seg_11_03_3f186be95b.wav"
+  },
+  {
+   "start": 482.390625,
+   "end": 486.2085,
+   "text": "Why did this result change cosmology so deeply?",
+   "file": "seg_12_00_ced0ffa2a9.wav"
+  },
+  {
+   "start": 486.98091666666664,
+   "end": 497.019,
+   "text": "Before it, many theorists preferred a flat universe made almost entirely of matter, though observations of galaxies kept finding too little.",
+   "file": "seg_12_01_8a13618605.wav"
+  },
+  {
+   "start": 497.7914166666667,
+   "end": 516.296,
+   "text": "Afterwards, the pieces fitted into a single framework, in which ordinary matter, cold dark matter, and a form of dark energy together account for the microwave background, the clustering of galaxies, the abundance of light elements, and the supernova distances.",
+   "file": "seg_12_02_0428733da2.wav"
+  },
+  {
+   "start": 517.0684166666666,
+   "end": 527.048875,
+   "text": "This framework is known as Lambda CDM, after the Greek letter used for Einstein's constant and the initials of cold dark matter.",
+   "file": "seg_12_03_0c13abe66d.wav"
+  },
+  {
+   "start": 529.0350625,
+   "end": 531.1689375,
+   "text": "Scrutiny has not ended.",
+   "file": "seg_13_00_48ad753ccd.wav"
+  },
+  {
+   "start": 531.9413541666667,
+   "end": 546.7680208333334,
+   "text": "Researchers continue to question calibrations, host galaxy effects, and the ages of the stars behind each explosion, and a few recent studies argue that such corrections could weaken the supernova case.",
+   "file": "seg_13_01_456e3e1542.wav"
+  },
+  {
+   "start": 547.5404375,
+   "end": 557.7377708333333,
+   "text": "Most specialists have not been persuaded, partly because acceleration is also required, within standard assumptions, by other kinds of measurement.",
+   "file": "seg_13_02_84c3f2965f.wav"
+  },
+  {
+   "start": 558.5101875,
+   "end": 561.3148125,
+   "text": "This is how a mature result is treated.",
+   "file": "seg_13_03_d42efcfb9f.wav"
+  },
+  {
+   "start": 562.0872291666667,
+   "end": 566.8409791666667,
+   "text": "It is tested repeatedly, from as many directions as possible.",
+   "file": "seg_13_04_e3c5bb7c3a.wav"
+  },
+  {
+   "start": 568.8271666666667,
+   "end": 579.2776666666666,
+   "text": "So the observations establish, with considerable strength, that distant galaxies are receding in a way that reveals accelerating expansion.",
+   "file": "seg_14_00_59427b1762.wav"
+  },
+  {
+   "start": 580.0500833333333,
+   "end": 581.9327916666666,
+   "text": "They do not tell us why.",
+   "file": "seg_14_01_5ac9a3775e.wav"
+  },
+  {
+   "start": 582.7052083333333,
+   "end": 589.10575,
+   "text": "The name dark energy was attached to the unknown cause around the time of the discovery.",
+   "file": "seg_14_02_1d1d05cb48.wav"
+  },
+  {
+   "start": 589.8781666666666,
+   "end": 595.3730416666667,
+   "text": "It describes an effect we can measure and a physics we do not yet understand.",
+   "file": "seg_14_03_aff8804202.wav"
+  },
+  {
+   "start": 596.1454583333333,
+   "end": 600.4004583333333,
+   "text": "What could possibly make empty space push the universe apart?",
+   "file": "seg_14_04_bc6b88330a.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 9.028958333333334,
+   "end": 49.4108125,
+   "vis": [
+    "big bang expansion timeline nasa",
+    "expanding universe gravity illustration",
+    "galaxies expanding"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 49.4108125,
+   "end": 91.842875,
+   "vis": [
+    "berkeley lab supernova cosmology project",
+    "observatory telescope 1990s",
+    "blanco telescope cerro tololo"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 91.842875,
+   "end": 132.68685416666668,
+   "vis": [
+    "blanco telescope night",
+    "keck observatory",
+    "supernova search images"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 132.68685416666668,
+   "end": 164.91670833333333,
+   "vis": [
+    "supernova high redshift hubble",
+    "distant supernovae hubble images",
+    "host galaxies distant supernova"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 164.91670833333333,
+   "end": 205.39102083333333,
+   "vis": [
+    "adam riess astronomer",
+    "brian schmidt astronomer",
+    "saul perlmutter"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 205.39102083333333,
+   "end": 241.23883333333333,
+   "vis": [
+    "accelerating universe diagram nasa",
+    "universe expansion timeline dark energy",
+    "cosmic history graphic"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 241.23883333333333,
+   "end": 289.52497916666664,
+   "vis": [
+    "supernova spectrum comparison",
+    "dust extinction supernova",
+    "astronomers data analysis"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 289.52497916666664,
+   "end": 337.0607083333333,
+   "vis": [
+    "hubble supernova 1997ff",
+    "hubble deep field supernova",
+    "very distant supernova hubble goods"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 337.0607083333333,
+   "end": 378.4049375,
+   "vis": [
+    "boomerang cmb antarctica balloon",
+    "cmb flat universe",
+    "planck map"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 378.4049375,
+   "end": 407.7973333333333,
+   "vis": [
+    "globular cluster hubble old stars",
+    "oldest stars",
+    "ancient star cluster"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 407.7973333333333,
+   "end": 443.68435416666665,
+   "vis": [
+    "baryon acoustic oscillation illustration",
+    "sdss galaxy map",
+    "galaxy survey ruler"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 443.68435416666665,
+   "end": 482.390625,
+   "vis": [
+    "nobel prize physics medal",
+    "nobel stockholm",
+    "astronomers celebration"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 482.390625,
+   "end": 529.0350625,
+   "vis": [
+    "supernova pantheon hubble diagram",
+    "modern supernova cosmology",
+    "deep field supernova search"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 529.0350625,
+   "end": 568.8271666666667,
+   "vis": [
+    "supernova research telescope",
+    "cosmology data plot",
+    "observatory astronomers"
+   ]
+  },
+  {
+   "index": 14,
+   "start": 568.8271666666667,
+   "end": 600.4004583333333,
+   "vis": [
+    "universe expansion deep space calm",
+    "galaxies far away",
+    "cosmic horizon"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  9.028958333333334
+ ],
+ "duration": 603.0333333333333,
+ "frames": 18091,
+ "pause_scale": 1.1034394409937893,
+ "speech_seconds": 520.3095416666666,
+ "words": 1156,
+ "wpm_effective": 117.28668020017875
+}

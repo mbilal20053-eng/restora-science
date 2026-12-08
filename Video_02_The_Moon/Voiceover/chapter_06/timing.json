@@ -1,0 +1,484 @@
+{
+ "chapter": 6,
+ "title": "The First Footsteps",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.935083333333333,
+   "text": "Chapter Six. The First Footsteps.",
+   "file": "title"
+  },
+  {
+   "start": 7.735083333333334,
+   "end": 13.908708333333333,
+   "text": "Before people could land on the Moon, machines had to find out what the ground was like.",
+   "file": "seg_00_00_4c9b11a3dc.wav"
+  },
+  {
+   "start": 15.808708333333334,
+   "end": 27.85183333333333,
+   "text": "In the early nineteen sixties, nobody knew for certain whether the surface was firm rock, or a deep layer of fine dust that might swallow a landing craft.",
+   "file": "seg_00_01_5a7476ca01.wav"
+  },
+  {
+   "start": 29.751833333333334,
+   "end": 38.504333333333335,
+   "text": "NASA's Ranger probes were built to fly straight into the Moon, sending back pictures until the moment of impact.",
+   "file": "seg_00_02_715eb98560.wav"
+  },
+  {
+   "start": 40.404333333333334,
+   "end": 49.03225,
+   "text": "In nineteen sixty-four, Ranger seven succeeded, returning thousands of images, each closer than the last.",
+   "file": "seg_00_03_86f2ae454a.wav"
+  },
+  {
+   "start": 53.97225,
+   "end": 55.801375,
+   "text": "Then came landings.",
+   "file": "seg_01_00_2d54168348.wav"
+  },
+  {
+   "start": 57.701375,
+   "end": 68.504,
+   "text": "The Soviet Union's Luna nine touched down softly in early nineteen sixty-six, and a few months later NASA's Surveyor one followed.",
+   "file": "seg_01_01_053492eb5f.wav"
+  },
+  {
+   "start": 70.404,
+   "end": 75.09245833333334,
+   "text": "Surveyor's footpads pressed only a few centimetres into the soil.",
+   "file": "seg_01_02_3f47a179d0.wav"
+  },
+  {
+   "start": 76.99245833333333,
+   "end": 81.40925,
+   "text": "The ground would hold a spacecraft, and it would hold a person.",
+   "file": "seg_01_03_610593802c.wav"
+  },
+  {
+   "start": 83.30925,
+   "end": 98.88258333333333,
+   "text": "Lunar Orbiter spacecraft, meanwhile, mapped the Moon from above, photographing possible landing sites in detail, so that planners could choose places that were smooth, safe, and scientifically interesting.",
+   "file": "seg_01_04_810eb16978.wav"
+  },
+  {
+   "start": 103.82258333333333,
+   "end": 117.52770833333334,
+   "text": "In December nineteen sixty-eight, Apollo eight carried Frank Borman, Jim Lovell and Bill Anders into orbit around the Moon, the first people ever to leave the Earth's neighbourhood.",
+   "file": "seg_02_00_61f5d2f36b.wav"
+  },
+  {
+   "start": 119.42770833333333,
+   "end": 127.99554166666667,
+   "text": "On their fourth orbit, as the spacecraft came around from the far side, the Earth rose over the lunar horizon.",
+   "file": "seg_02_01_c476d37b68.wav"
+  },
+  {
+   "start": 129.89554166666667,
+   "end": 135.615,
+   "text": "Anders took a photograph of a blue and white world above a grey landscape.",
+   "file": "seg_02_02_020016dd1d.wav"
+  },
+  {
+   "start": 137.515,
+   "end": 144.486625,
+   "text": "It became known as Earthrise, and it is still one of the most recognised images ever made.",
+   "file": "seg_02_03_fff22dc401.wav"
+  },
+  {
+   "start": 149.426625,
+   "end": 158.03283333333334,
+   "text": "Seven months later, on the sixteenth of July nineteen sixty-nine, Apollo eleven lifted off from Florida.",
+   "file": "seg_03_00_3585931f10.wav"
+  },
+  {
+   "start": 159.93283333333332,
+   "end": 164.97091666666665,
+   "text": "On board were Neil Armstrong, Buzz Aldrin and Michael Collins.",
+   "file": "seg_03_01_15fc244efb.wav"
+  },
+  {
+   "start": 166.87091666666666,
+   "end": 179.86779166666668,
+   "text": "Four days later, while Collins orbited alone in the command module Columbia, Armstrong and Aldrin descended in the lunar module Eagle toward the Sea of Tranquillity.",
+   "file": "seg_03_02_9309739d86.wav"
+  },
+  {
+   "start": 181.76779166666665,
+   "end": 194.13925,
+   "text": "Near the end, the planned landing area turned out to be strewn with boulders, and Armstrong flew on, searching for a clear patch, with very little fuel left to spare.",
+   "file": "seg_03_03_b9bead8989.wav"
+  },
+  {
+   "start": 199.07925,
+   "end": 203.464125,
+   "text": "On the twentieth of July, Eagle settled onto the plain.",
+   "file": "seg_04_00_b439275ebb.wav"
+  },
+  {
+   "start": 205.364125,
+   "end": 210.748375,
+   "text": "Hours later, Armstrong climbed down the ladder and stepped onto the surface.",
+   "file": "seg_04_01_efb4bb53af.wav"
+  },
+  {
+   "start": 212.648375,
+   "end": 222.19125,
+   "text": "He and Aldrin spent about two and a half hours outside, collecting rock and soil, setting up experiments, and planting a flag.",
+   "file": "seg_04_02_65d63d2c78.wav"
+  },
+  {
+   "start": 224.09125,
+   "end": 231.63366666666667,
+   "text": "Their footprints, pressed into the fine grey soil, became one of the defining images of the century.",
+   "file": "seg_04_03_4eeb79e831.wav"
+  },
+  {
+   "start": 233.53366666666668,
+   "end": 240.86954166666666,
+   "text": "Back on Earth, hundreds of millions of people had watched the first steps on grainy live television.",
+   "file": "seg_04_04_71059e4a68.wav"
+  },
+  {
+   "start": 245.80954166666666,
+   "end": 251.74754166666668,
+   "text": "Armstrong and Aldrin brought back about twenty-one kilograms of rock and soil.",
+   "file": "seg_05_00_5371a8bf05.wav"
+  },
+  {
+   "start": 253.64754166666665,
+   "end": 265.778625,
+   "text": "At the time, no one could be completely sure that lunar material was free of harmful microbes, so the crew spent around three weeks in quarantine after splashdown.",
+   "file": "seg_05_01_1275be285c.wav"
+  },
+  {
+   "start": 267.678625,
+   "end": 275.5515,
+   "text": "Tests found no sign of life in the lunar samples, and the quarantine was dropped after the early missions.",
+   "file": "seg_05_02_aac1345ac1.wav"
+  },
+  {
+   "start": 277.4515,
+   "end": 286.0905,
+   "text": "The rocks themselves were rushed to laboratories, where scientists began reading the history of the Sea of Tranquillity.",
+   "file": "seg_05_03_95cd874101.wav"
+  },
+  {
+   "start": 291.0305,
+   "end": 293.36158333333333,
+   "text": "They left more than footprints.",
+   "file": "seg_06_00_32faf914e4.wav"
+  },
+  {
+   "start": 295.2615833333333,
+   "end": 304.4560416666667,
+   "text": "Among their equipment was a seismometer to listen for moonquakes, and a panel of small mirrors called a retroreflector.",
+   "file": "seg_06_01_b3621db3c2.wav"
+  },
+  {
+   "start": 306.35604166666667,
+   "end": 311.27183333333335,
+   "text": "Each mirror sends light straight back in the direction it came from.",
+   "file": "seg_06_02_a5f13332b3.wav"
+  },
+  {
+   "start": 313.1718333333333,
+   "end": 324.89779166666665,
+   "text": "Observatories on Earth still aim lasers at that panel and time the return of the light, measuring the distance to the Moon with extraordinary precision.",
+   "file": "seg_06_03_234a7ebda0.wav"
+  },
+  {
+   "start": 326.7977916666667,
+   "end": 331.34391666666664,
+   "text": "More than half a century later, the experiment is still running.",
+   "file": "seg_06_04_d33d94241b.wav"
+  },
+  {
+   "start": 336.28391666666664,
+   "end": 342.2285,
+   "text": "From orbit, the Lunar Reconnaissance Orbiter has photographed Tranquility Base.",
+   "file": "seg_07_00_d0e65d7835.wav"
+  },
+  {
+   "start": 344.1285,
+   "end": 350.67575,
+   "text": "The descent stage of Eagle is still there, a small bright square casting a long shadow.",
+   "file": "seg_07_01_c35bfbef2d.wav"
+  },
+  {
+   "start": 352.57575,
+   "end": 361.7337083333333,
+   "text": "Faint dark paths in the soil show where the two astronauts walked, to the experiments and to the rim of a nearby crater.",
+   "file": "seg_07_02_b4eeb41beb.wav"
+  },
+  {
+   "start": 363.63370833333335,
+   "end": 367.8822916666667,
+   "text": "The tracks have barely changed since nineteen sixty-nine.",
+   "file": "seg_07_03_4367955530.wav"
+  },
+  {
+   "start": 369.78229166666665,
+   "end": 376.573125,
+   "text": "In such stillness, a single afternoon's walk becomes a permanent mark on another world.",
+   "file": "seg_07_04_522d1d4aae.wav"
+  },
+  {
+   "start": 381.513125,
+   "end": 391.03425,
+   "text": "Four months later, Apollo twelve landed in the Ocean of Storms, demonstrating something difficult: a precise landing.",
+   "file": "seg_08_00_8cfa7e009a.wav"
+  },
+  {
+   "start": 392.93425,
+   "end": 404.71454166666666,
+   "text": "Pete Conrad and Alan Bean set down within walking distance of Surveyor three, a robotic lander that had been sitting there since nineteen sixty-seven.",
+   "file": "seg_08_01_329accfabd.wav"
+  },
+  {
+   "start": 406.61454166666664,
+   "end": 419.627875,
+   "text": "They walked over, examined it, and cut off pieces, including its camera, to bring home, so that engineers could study how materials changed after years on the Moon.",
+   "file": "seg_08_02_a110e4c57b.wav"
+  },
+  {
+   "start": 424.567875,
+   "end": 431.83045833333335,
+   "text": "Apollo thirteen, in April nineteen seventy, was meant to land in the hills of Fra Mauro.",
+   "file": "seg_09_00_fc521b4fee.wav"
+  },
+  {
+   "start": 433.73045833333333,
+   "end": 441.762875,
+   "text": "On the way to the Moon, an oxygen tank in the service module exploded, and the landing was abandoned.",
+   "file": "seg_09_01_c78f164149.wav"
+  },
+  {
+   "start": 443.662875,
+   "end": 453.00008333333335,
+   "text": "Jim Lovell, Jack Swigert and Fred Haise swung around the Moon and returned to Earth, using the lunar module as a lifeboat.",
+   "file": "seg_09_02_dfae568bd9.wav"
+  },
+  {
+   "start": 454.9000833333333,
+   "end": 460.26508333333334,
+   "text": "They saw the far side pass beneath them, but never touched the surface.",
+   "file": "seg_09_03_f114aea855.wav"
+  },
+  {
+   "start": 462.1650833333333,
+   "end": 466.867875,
+   "text": "Their safe return was a triumph of calm problem solving.",
+   "file": "seg_09_04_4cf9cfd148.wav"
+  },
+  {
+   "start": 471.807875,
+   "end": 476.37741666666665,
+   "text": "That same year, the Soviet Union achieved something different.",
+   "file": "seg_10_00_56062a0f40.wav"
+  },
+  {
+   "start": 478.2774166666667,
+   "end": 492.462375,
+   "text": "In September nineteen seventy, the robotic lander Luna sixteen set down in the Sea of Fertility, drilled into the ground, and sent a small capsule of lunar soil back to Earth.",
+   "file": "seg_10_01_25f2612c15.wav"
+  },
+  {
+   "start": 494.362375,
+   "end": 498.76725,
+   "text": "It was the first robotic sample return from another world.",
+   "file": "seg_10_02_c1b9ac22ef.wav"
+  },
+  {
+   "start": 500.66725,
+   "end": 513.3321666666667,
+   "text": "Two more Luna missions would follow, and the Soviets also sent two remote-controlled rovers, the Lunokhods, which drove for kilometres across the lunar plains.",
+   "file": "seg_10_03_2e1e83e4df.wav"
+  },
+  {
+   "start": 518.2721666666666,
+   "end": 521.35625,
+   "text": "The next crew went to Fra Mauro instead.",
+   "file": "seg_11_00_7646dd8089.wav"
+  },
+  {
+   "start": 523.25625,
+   "end": 538.74425,
+   "text": "In February nineteen seventy-one, Apollo fourteen's Alan Shepard and Edgar Mitchell landed in rolling highland terrain thought to be covered with material blasted out by the Imbrium impact.",
+   "file": "seg_11_01_71609ce25a.wav"
+  },
+  {
+   "start": 540.64425,
+   "end": 550.4640833333333,
+   "text": "They pulled a small cart of tools up toward the rim of Cone Crater, though the undulating ground made it hard to see how close they were.",
+   "file": "seg_11_02_b44a4465bf.wav"
+  },
+  {
+   "start": 552.3640833333334,
+   "end": 557.84525,
+   "text": "Later analysis showed they had come within a few tens of metres of the rim.",
+   "file": "seg_11_03_b870c8b641.wav"
+  },
+  {
+   "start": 562.78525,
+   "end": 566.8836666666666,
+   "text": "In just over a year and a half, three crews had landed.",
+   "file": "seg_12_00_edb63d6bf0.wav"
+  },
+  {
+   "start": 568.7836666666667,
+   "end": 578.80675,
+   "text": "Each mission had built on the last, from proving a landing was possible to landing precisely, and then to exploring rougher ground.",
+   "file": "seg_12_01_7af2d21a39.wav"
+  },
+  {
+   "start": 580.70675,
+   "end": 592.746,
+   "text": "But the greatest scientific journeys were still to come, with longer stays, and a vehicle that would let the explorers range for kilometres across the lunar surface.",
+   "file": "seg_12_02_32da9ee800.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.735083333333334,
+   "end": 53.97225,
+   "vis": [
+    "ranger spacecraft moon",
+    "ranger 7 image moon",
+    "surveyor spacecraft"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 53.97225,
+   "end": 103.82258333333333,
+   "vis": [
+    "surveyor 1 moon surface",
+    "surveyor footpad lunar soil",
+    "surveyor 3 camera"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 103.82258333333333,
+   "end": 149.426625,
+   "vis": [
+    "apollo 8 earthrise",
+    "earthrise 1968",
+    "apollo 8 moon far side"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 149.426625,
+   "end": 199.07925,
+   "vis": [
+    "apollo 11 launch saturn v",
+    "apollo 11 crew",
+    "lunar module eagle"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 199.07925,
+   "end": 245.80954166666666,
+   "vis": [
+    "tranquility base apollo 11 surface",
+    "apollo 11 footprint",
+    "aldrin moon surface"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 245.80954166666666,
+   "end": 291.0305,
+   "vis": [
+    "apollo 11 quarantine",
+    "apollo 11 crew mobile quarantine",
+    "apollo 11 samples"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 291.0305,
+   "end": 336.28391666666664,
+   "vis": [
+    "apollo 11 seismometer laser reflector",
+    "lunar laser ranging retroreflector",
+    "apollo 11 experiments"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 336.28391666666664,
+   "end": 381.513125,
+   "vis": [
+    "apollo 11 landing site lro",
+    "tranquility base from orbit",
+    "lro apollo landing site"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 381.513125,
+   "end": 424.567875,
+   "vis": [
+    "apollo 12 surveyor 3",
+    "apollo 12 ocean of storms",
+    "conrad surveyor"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 424.567875,
+   "end": 471.807875,
+   "vis": [
+    "apollo 13",
+    "apollo 13 service module damage",
+    "apollo 13 moon view"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 471.807875,
+   "end": 518.2721666666666,
+   "vis": [
+    "luna 16 sample return",
+    "soviet lunar sample",
+    "luna lander"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 518.2721666666666,
+   "end": 562.78525,
+   "vis": [
+    "apollo 14 fra mauro",
+    "apollo 14 shepard mitchell",
+    "apollo 14 cone crater"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 562.78525,
+   "end": 592.746,
+   "vis": [
+    "apollo 14 retroreflector",
+    "apollo surface experiment package",
+    "apollo footprints lro"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.735083333333334
+ ],
+ "duration": 595.3666666666667,
+ "frames": 17861,
+ "pause_scale": 1.9,
+ "speech_seconds": 445.9309166666667,
+ "words": 974,
+ "wpm_effective": 99.89557174930212
+}

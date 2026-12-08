@@ -1,0 +1,46 @@
+# Chapter 5: Gravitational Lensing
+
+@vis einstein albert | einstein general relativity illustration | spacetime curvature illustration
+In November nineteen fifteen, Albert Einstein presented the final form of his general theory of relativity. In it, gravity is not simply a force pulling one object toward another. Matter and energy curve space and time, and objects moving freely follow the straightest paths available through that curved geometry. Light is no exception. A ray passing near a massive body arrives travelling in a slightly different direction from the one it started with.
+
+@vis solar eclipse corona | total solar eclipse | 1919 eclipse photograph eddington
+The prediction could be tested. Stars that appear close to the Sun are normally lost in its glare, but during a total eclipse they can be photographed. Einstein's theory predicted that light grazing the Sun's edge should be deflected by about one and three quarter seconds of arc, twice the value suggested by a simpler Newtonian argument. In May nineteen nineteen, British expeditions observed an eclipse from the island of Príncipe, off the coast of Africa, and from Sobral in Brazil. When the plates had been measured, the results favoured Einstein. The announcement that November made him famous around the world.
+
+@vis gravitational lensing diagram nasa | lensing illustration light bending galaxy cluster | gravitational lens schematic
+An eclipse measurement involves a tiny shift near a single star. But the same physics permits something grander. If one object lies almost directly behind another, light from the farther one can travel around the nearer one by more than one route. The foreground mass then acts as a lens, producing magnified, stretched, or multiple images. Einstein examined the case of one star lensing another, and doubted it would ever be seen. In nineteen thirty-seven, Fritz Zwicky argued that galaxies and clusters of galaxies would make far more promising lenses.
+
+@vis twin quasar lens | quasar gravitational lens hubble | einstein cross quasar
+It took more than forty years for observation to catch up. In nineteen seventy-nine, Dennis Walsh, Robert Carswell, and Ray Weymann reported two quasars, extremely bright galactic cores, sitting very close together on the sky with strikingly similar spectra and the same redshift. They proposed that these were two images of one object, split by the gravity of something in the foreground. A lensing galaxy was soon found. The twin quasar turned a theoretical curiosity into an observed phenomenon.
+
+@vis abell 370 hubble | giant arc galaxy cluster | cluster lensing arcs
+In the middle of the nineteen eighties, astronomers noticed immense luminous arcs curving through certain galaxy clusters. One of the most famous lies in the cluster called Abell 370. Spectroscopy showed that its arc was far more distant than the cluster itself. It was a background galaxy, drawn out into a long thin curve by the gravity in front of it. Deeper images from Hubble have since revealed clusters laced with dozens of such arcs and many families of repeated images.
+
+@vis einstein ring hubble | horseshoe einstein ring | einstein ring galaxy lens
+When the alignment between source, lens, and observer is very close, and the foreground mass is suitably symmetrical, the distorted light can form a complete or nearly complete circle. This is known as an Einstein ring. The first examples were identified in the late nineteen eighties using radio telescopes, and many have since been photographed in visible and infrared light. The size of a ring is a direct measure of the mass enclosed within it, making each one a natural set of scales.
+
+@vis euclid einstein ring ngc 6505 | euclid galaxy image | euclid space telescope
+Some rings have been hiding in familiar places. In early two thousand and twenty-five, the European Space Agency's Euclid mission revealed a delicate, complete ring around the core of a relatively nearby galaxy, NGC 6505, an object that had been catalogued for more than a century. The ring is light from a much more distant galaxy. In November two thousand and twenty-six, Euclid's first large data release included around fifteen thousand candidate strong lenses. Many still need confirmation, but the number shows how quickly rare events accumulate when a telescope surveys wide areas sharply.
+
+@vis webb first deep field smacs 0723 | webb gravitational lensing cluster | abell 2744 webb
+Strong lensing also acts as a natural telescope. A massive cluster can magnify distant galaxies many times over, bringing into view objects that would otherwise be too faint to study. One of the first images released from the James Webb Space Telescope, in July two thousand and twenty-two, showed the cluster SMACS 0723 surrounded by stretched and magnified galaxies from the early universe. To interpret such pictures, researchers build models of the cluster's mass, adjusting them until they reproduce the positions and shapes of the lensed images. Those models require concentrations of dark matter well beyond the visible galaxies.
+
+@vis supernova refsdal hubble | lensed supernova multiple images | macs j1149 hubble
+Lensing can even play with time. Different light paths have different lengths and pass through different depths of gravity, so a change in the source appears in one image before another. In two thousand and fourteen, Hubble observers found a distant supernova appearing as four points of light around a galaxy within a cluster. Models predicted that another image of the same explosion would appear in a different part of the cluster. In December two thousand and fifteen, it did. Such delays also offer an independent way to measure the expansion rate of the universe.
+
+@vis weak lensing simulation | galaxy shapes distortion illustration | deep field many galaxies hubble
+Most lines of sight through the universe do not pass so close to a dense concentration of mass. There the effect is far gentler. A background galaxy is stretched by perhaps a percent or so, far too little to notice, because galaxies already come in many shapes and orientations. This regime is called weak lensing. The trick is to study not one galaxy, but many thousands. If their intrinsic orientations are random, then any shared tendency to line up in a particular direction reveals the gravity along the way.
+
+@vis hubble space telescope optics | telescope point spread function stars | star field diffraction hubble
+The measurement is demanding. The atmosphere blurs images from the ground. Telescope optics and detectors introduce their own distortions, which must be mapped using stars, which appear as points. Neighbouring galaxies may be physically aligned with one another for reasons unrelated to lensing. And the distances to millions of faint objects must be estimated, often from their colors alone. In nineteen ninety, Anthony Tyson and colleagues detected weak distortions around clusters. In the year two thousand, several teams independently measured the faint, pervasive signal produced by large-scale structure itself, known as cosmic shear.
+
+@vis dark matter map cosmos hubble 3d | hubble dark matter map | mass map weak lensing
+From these patterns, astronomers can reconstruct maps of mass. In two thousand and seven, the COSMOS project used Hubble images to chart the distribution of matter across a patch of sky, with an indication of how it was arranged at different distances. The maps showed a loose network of clumps and filaments, broadly following the galaxies, and consistent with dark matter forming a framework in which ordinary matter gathered.
+
+@vis webb cosmos-web dark matter map | cosmos web webb galaxies | dark matter map webb 2026
+The James Webb Space Telescope has recently sharpened that view. A map published in two thousand and twenty-six, from a survey called COSMOS-Web, measured the shapes of far more galaxies in each patch of sky than Hubble could, achieving roughly twice the earlier resolution over a related region. Features that had appeared as soft smudges separated into clusters, bridges of matter, and quieter regions between them.
+
+@vis des dark matter map | dark energy survey map | kids survey dark matter map
+On far larger scales, ground-based projects including the Dark Energy Survey, the Kilo-Degree Survey, and Japan's Hyper Suprime-Cam program have measured shapes across large areas of sky. Their results describe how clumpy matter has become over cosmic time. For several years, some of these measurements seemed to find slightly less clumpiness than predicted from the microwave background. Newer analyses have narrowed the gap in several cases, though not identically, and the question of how well they agree is still being examined.
+
+@vis galaxy cluster lensing webb beautiful | hubble frontier fields | deep space lensing
+Gravitational lensing offers something rare in astronomy, a way of detecting matter that does not depend on that matter shining, absorbing, or even behaving in any particular manner. It needs only gravity and a background of distant light. It tells us where the mass is, and how much. What it cannot tell us is what that mass is made of. That question has sent physicists deep underground, into radio-quiet chambers, and to the highest energy machines ever built.

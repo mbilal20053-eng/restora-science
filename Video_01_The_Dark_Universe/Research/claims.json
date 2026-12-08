@@ -1,0 +1,2233 @@
+[
+ {
+  "id": "C01-01",
+  "ch": 1,
+  "claim": "The universe is about 68% dark energy, about 27% dark matter and about 5% ordinary matter.",
+  "status": "Established (within the standard model)",
+  "urls": [
+   "https://science.nasa.gov/dark-energy/",
+   "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe",
+   "https://science.nasa.gov/universe/dark-matter-dark-energy/",
+   "https://map.gsfc.nasa.gov/universe/uni_matter.html",
+   "https://en.wikipedia.org/wiki/Lambda-CDM_model"
+  ],
+  "keys": [
+   "(68|69)",
+   "dark (matter|energy)"
+  ]
+ },
+ {
+  "id": "C01-02",
+  "ch": 1,
+  "claim": "The universe is about 13.8 billion years old.",
+  "status": "Established",
+  "urls": [
+   "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe",
+   "https://science.nasa.gov/universe/overview/",
+   "https://science.nasa.gov/mission/hubble/science/science-highlights/discovering-the-age-and-size-of-the-universe/"
+  ],
+  "keys": [
+   "13\\.8",
+   "billion"
+  ]
+ },
+ {
+  "id": "C01-03",
+  "ch": 1,
+  "claim": "The Andromeda galaxy is about 2.5 million light-years away.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/",
+   "https://en.wikipedia.org/wiki/Andromeda_Galaxy",
+   "https://science.nasa.gov/missions/hubble/nasas-hubble-traces-giant-halo-around-andromeda-galaxy/"
+  ],
+  "keys": [
+   "2\\.5 million",
+   "light.years"
+  ]
+ },
+ {
+  "id": "C01-04",
+  "ch": 1,
+  "claim": "Only a few thousand stars are visible to the unaided eye on a dark night.",
+  "status": "Established (approximate)",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Night_sky",
+   "https://en.wikipedia.org/wiki/Naked_eye",
+   "https://en.wikipedia.org/wiki/Bortle_scale",
+   "https://en.wikipedia.org/wiki/Apparent_magnitude",
+   "https://en.wikipedia.org/wiki/Star"
+  ],
+  "keys": [
+   "(thousand|\\d,\\d{3})",
+   "stars",
+   "(eye|visible)"
+  ]
+ },
+ {
+  "id": "C01-05",
+  "ch": 1,
+  "claim": "Visible light spans roughly 380 to 750 nanometres, a narrow part of the electromagnetic spectrum.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/ems/09_visiblelight/",
+   "https://en.wikipedia.org/wiki/Visible_spectrum"
+  ],
+  "keys": [
+   "(380|400)",
+   "(700|750)",
+   "nan?om|nm"
+  ]
+ },
+ {
+  "id": "C01-06",
+  "ch": 1,
+  "claim": "The observable universe is about 93 billion light-years across.",
+  "status": "Established (model dependent)",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Observable_universe",
+   "https://www.space.com/24073-how-big-is-the-universe.html",
+   "https://en.wikipedia.org/wiki/Universe"
+  ],
+  "keys": [
+   "93",
+   "billion light.years"
+  ]
+ },
+ {
+  "id": "C01-07",
+  "ch": 1,
+  "claim": "Estimates of the galaxy count range from hundreds of billions to about two trillion; New Horizons background-light data do NOT constrain the total number (per NASA correction).",
+  "status": "Current interpretation; uncertain",
+  "urls": [
+   "https://science.nasa.gov/missions/new-horizons/new-horizons-spacecraft-answers-question-how-dark-is-space/",
+   "https://en.wikipedia.org/wiki/Observable_universe",
+   "https://en.wikipedia.org/wiki/Galaxy"
+  ],
+  "keys": [
+   "(trillion|hundred billion|hundreds of billions|billion galaxies)",
+   "galaxies"
+  ]
+ },
+ {
+  "id": "C02-01",
+  "ch": 2,
+  "claim": "Henrietta Leavitt discovered the relation between the period and brightness of Cepheid variable stars (published 1908-1912).",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/people/henrietta-leavitt/",
+   "https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt",
+   "https://en.wikipedia.org/wiki/Period-luminosity_relation"
+  ],
+  "keys": [
+   "Leavitt",
+   "(period|1912|Cepheid)",
+   "(luminosity|bright)"
+  ]
+ },
+ {
+  "id": "C02-02",
+  "ch": 2,
+  "claim": "Vesto Slipher measured large velocities of spiral nebulae from their spectral shifts starting in 1912.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Vesto_Slipher",
+   "https://www.nasa.gov/history/vesto-slipher/",
+   "https://en.wikipedia.org/wiki/Redshift",
+   "https://en.wikipedia.org/wiki/Hubble%27s_law"
+  ],
+  "keys": [
+   "Slipher",
+   "(1912|1913)",
+   "(velocity|redshift|Andromeda)"
+  ]
+ },
+ {
+  "id": "C02-03",
+  "ch": 2,
+  "claim": "In 1923 Hubble identified a Cepheid variable in Andromeda with the 100-inch Hooker telescope, showing it lies far outside the Milky Way.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/",
+   "https://hubblesite.org/contents/news-releases/2011/news-2011-15.html",
+   "https://esahubble.org/news/heic1107/"
+  ],
+  "keys": [
+   "1923",
+   "(Cepheid|variable|star)",
+   "(Andromeda|M31)"
+  ]
+ },
+ {
+  "id": "C02-04",
+  "ch": 2,
+  "claim": "Georges Lemaitre derived an expanding universe and a velocity-distance relation in 1927.",
+  "status": "Established",
+  "urls": [
+   "https://www.iau.org/news/pressreleases/detail/iau1812/",
+   "https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre",
+   "https://en.wikipedia.org/wiki/Hubble%27s_law"
+  ],
+  "keys": [
+   "1927",
+   "Lema",
+   "(expan|velocity|distance)"
+  ]
+ },
+ {
+  "id": "C02-05",
+  "ch": 2,
+  "claim": "Hubble published the relation between distance and radial velocity of galaxies in 1929.",
+  "status": "Established",
+  "urls": [
+   "https://www.pnas.org/doi/10.1073/pnas.15.3.168",
+   "https://en.wikipedia.org/wiki/Hubble%27s_law",
+   "https://en.wikipedia.org/wiki/Edwin_Hubble"
+  ],
+  "keys": [
+   "1929",
+   "(velocity|distance|redshift)"
+  ]
+ },
+ {
+  "id": "C02-06",
+  "ch": 2,
+  "claim": "Hubble's original expansion rate was about 500 km/s per megaparsec, far higher than modern values.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Hubble%27s_law",
+   "https://w.astro.berkeley.edu/~mwhite/hubble/hubble.html",
+   "https://lweb.cfa.harvard.edu/~dfabricant/huchra/hubble/"
+  ],
+  "keys": [
+   "500",
+   "(km|Hubble)"
+  ]
+ },
+ {
+  "id": "C02-07",
+  "ch": 2,
+  "claim": "In 2018 the IAU recommended calling the relation the Hubble-Lemaitre law.",
+  "status": "Established",
+  "urls": [
+   "https://www.iau.org/news/pressreleases/detail/iau1812/?lang",
+   "https://en.wikipedia.org/wiki/Hubble%27s_law",
+   "https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre",
+   "https://www.nature.com/articles/d41586-018-07180-4"
+  ],
+  "keys": [
+   "(2018|vote|recommend)",
+   "Lema"
+  ]
+ },
+ {
+  "id": "C02-08",
+  "ch": 2,
+  "claim": "The cosmic microwave background was found by Penzias and Wilson in the mid-1960s; its temperature is about 2.7 K.",
+  "status": "Established",
+  "urls": [
+   "https://www.nobelprize.org/prizes/physics/1978/summary/",
+   "https://science.nasa.gov/mission/cobe/",
+   "https://en.wikipedia.org/wiki/Cosmic_microwave_background"
+  ],
+  "keys": [
+   "(Penzias|2\\.7)",
+   "(microwave|background|radiation)"
+  ]
+ },
+ {
+  "id": "C02-09",
+  "ch": 2,
+  "claim": "Local distance-ladder measurements give a Hubble constant near 73 km/s/Mpc.",
+  "status": "Established measurement; interpretation debated",
+  "urls": [
+   "https://arxiv.org/abs/2112.04510",
+   "https://arxiv.org/html/2606.20434v2",
+   "https://science.nasa.gov/missions/hubble/hubble-reaches-new-milestone-in-mystery-of-universes-expansion-rate/"
+  ],
+  "keys": [
+   "73",
+   "(km|Hubble|H_?0)"
+  ]
+ },
+ {
+  "id": "C02-10",
+  "ch": 2,
+  "claim": "Cosmic microwave background analyses give a Hubble constant near 67 to 68 km/s/Mpc.",
+  "status": "Model-dependent measurement",
+  "urls": [
+   "https://arxiv.org/abs/1807.06209",
+   "https://arxiv.org/html/2606.20434v2"
+  ],
+  "keys": [
+   "67\\.[0-9]",
+   "(km|H_?0|Hubble)"
+  ]
+ },
+ {
+  "id": "C03-01",
+  "ch": 3,
+  "claim": "In 1933 Fritz Zwicky found galaxies in the Coma cluster moving too fast for the visible mass and spoke of dark matter.",
+  "status": "Established history",
+  "urls": [
+   "https://science.nasa.gov/dark-matter/",
+   "https://en.wikipedia.org/wiki/Fritz_Zwicky",
+   "https://en.wikipedia.org/wiki/Dark_matter"
+  ],
+  "keys": [
+   "Zwicky",
+   "(1933|Coma)",
+   "(dark matter|mass|velocit)"
+  ]
+ },
+ {
+  "id": "C03-02",
+  "ch": 3,
+  "claim": "Horace Babcock measured the rotation of Andromeda in 1939 and found high speeds in its outer parts.",
+  "status": "Established history",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Horace_W._Babcock",
+   "https://en.wikipedia.org/wiki/Galaxy_rotation_curve"
+  ],
+  "keys": [
+   "(Babcock|1939)",
+   "(rotation|Andromeda)"
+  ]
+ },
+ {
+  "id": "C03-03",
+  "ch": 3,
+  "claim": "Vera Rubin and Kent Ford published optical rotation measurements of Andromeda in 1970.",
+  "status": "Established history",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Vera_Rubin",
+   "https://carnegiescience.edu/vera-rubin",
+   "https://en.wikipedia.org/wiki/Galaxy_rotation_curve"
+  ],
+  "keys": [
+   "(Rubin|Ford)",
+   "(1970|Andromeda)"
+  ]
+ },
+ {
+  "id": "C03-04",
+  "ch": 3,
+  "claim": "Around 1978-1980 Rubin, Ford and Thonnard showed flat rotation curves in a sample of 21 spiral galaxies.",
+  "status": "Established",
+  "urls": [
+   "https://ui.adsabs.harvard.edu/abs/1980ApJ...238..471R/abstract",
+   "https://en.wikipedia.org/wiki/Vera_Rubin",
+   "https://arxiv.org/abs/astro-ph/0010594"
+  ],
+  "keys": [
+   "(21|1980|1978|rotation)",
+   "(Rubin|galax|rotation)"
+  ]
+ },
+ {
+  "id": "C03-05",
+  "ch": 3,
+  "claim": "Radio observations of hydrogen gas (21 cm) extended rotation curves far beyond the starlight; Albert Bosma's 1978 thesis showed flat curves.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Galaxy_rotation_curve",
+   "https://en.wikipedia.org/wiki/Albert_Bosma",
+   "https://arxiv.org/abs/astro-ph/0010594"
+  ],
+  "keys": [
+   "(Bosma|21.?cm|hydrogen|HI)",
+   "(rotation|galax)"
+  ]
+ },
+ {
+  "id": "C03-06",
+  "ch": 3,
+  "claim": "In 1970s theoretical work (Ostriker, Peebles, Yahil; Einasto and colleagues) argued galaxies have massive halos.",
+  "status": "Established history",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Dark_matter_halo",
+   "https://en.wikipedia.org/wiki/Jeremiah_P._Ostriker",
+   "https://en.wikipedia.org/wiki/Jaan_Einasto"
+  ],
+  "keys": [
+   "(Ostriker|Einasto)",
+   "(halo|mass|dark)"
+  ]
+ },
+ {
+  "id": "C03-07",
+  "ch": 3,
+  "claim": "The Sun orbits the Milky Way once in roughly 220 to 250 million years at roughly 220-230 km/s.",
+  "status": "Established (approximate)",
+  "urls": [
+   "https://science.nasa.gov/sun/facts/",
+   "https://en.wikipedia.org/wiki/Galactic_year"
+  ],
+  "keys": [
+   "(230|225|250) million",
+   "(orbit|year)"
+  ]
+ },
+ {
+  "id": "C03-08",
+  "ch": 3,
+  "claim": "Vera Rubin received the US National Medal of Science in 1993; she died in 2016.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Vera_Rubin",
+   "https://carnegiescience.edu/vera-rubin",
+   "https://rubinobservatory.org/about/vera-rubin",
+   "https://www.britannica.com/biography/Vera-Rubin"
+  ],
+  "keys": [
+   "(National Medal of Science|1993|2016)"
+  ]
+ },
+ {
+  "id": "C03-09",
+  "ch": 3,
+  "claim": "Mordehai Milgrom proposed Modified Newtonian Dynamics (MOND) in 1983 as an alternative to unseen mass.",
+  "status": "Alternative hypothesis; minority view",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Modified_Newtonian_dynamics",
+   "http://www.scholarpedia.org/article/The_MOND_paradigm_of_modified_dynamics"
+  ],
+  "keys": [
+   "1983",
+   "(Milgrom|MOND)"
+  ]
+ },
+ {
+  "id": "C04-01",
+  "ch": 4,
+  "claim": "Most ordinary matter in galaxy clusters is hot X-ray emitting gas, and holding it requires far more mass than gas and stars provide.",
+  "status": "Established",
+  "urls": [
+   "https://chandra.harvard.edu/xray_astro/dark_matter/",
+   "https://chandra.harvard.edu/xray_sources/galaxy_clusters.html",
+   "https://en.wikipedia.org/wiki/Galaxy_cluster"
+  ],
+  "keys": [
+   "(hot gas|X-ray)",
+   "(cluster)",
+   "(mass|dark matter|gravity)"
+  ]
+ },
+ {
+  "id": "C04-02",
+  "ch": 4,
+  "claim": "In the Bullet Cluster, gravitational lensing places most mass apart from the hot gas, reported in 2006.",
+  "status": "Strong evidence",
+  "urls": [
+   "https://chandra.harvard.edu/photo/2006/1e0657/",
+   "https://arxiv.org/abs/astro-ph/0608407",
+   "https://en.wikipedia.org/wiki/Bullet_Cluster"
+  ],
+  "keys": [
+   "(dark matter|mass|lensing)",
+   "(gas|collision|offset|separat)"
+  ]
+ },
+ {
+  "id": "C04-03",
+  "ch": 4,
+  "claim": "COBE announced the detection of tiny temperature variations in the microwave background in 1992.",
+  "status": "Established",
+  "urls": [
+   "https://www.nobelprize.org/prizes/physics/2006/summary/",
+   "https://science.nasa.gov/mission/cobe/",
+   "https://en.wikipedia.org/wiki/Cosmic_Background_Explorer"
+  ],
+  "keys": [
+   "(1992|anisotrop|variation|Mather|Smoot)"
+  ]
+ },
+ {
+  "id": "C04-04",
+  "ch": 4,
+  "claim": "The microwave background was released about 380,000 years after the Big Bang.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/mission/wmap/",
+   "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_and_the_cosmic_microwave_background",
+   "https://map.gsfc.nasa.gov/universe/bb_tests_cmb.html"
+  ],
+  "keys": [
+   "(380,?000|375,?000)",
+   "years"
+  ]
+ },
+ {
+  "id": "C04-05",
+  "ch": 4,
+  "claim": "Temperature variations in the microwave background are about one part in 100,000.",
+  "status": "Established",
+  "urls": [
+   "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_and_the_cosmic_microwave_background",
+   "https://en.wikipedia.org/wiki/Cosmic_microwave_background",
+   "https://map.gsfc.nasa.gov/universe/bb_cosmo_fluct.html",
+   "https://en.wikipedia.org/wiki/Cosmology",
+   "https://science.nasa.gov/mission/wmap/",
+   "https://wmap.gsfc.nasa.gov/universe/bb_cosmo_fluct.html"
+  ],
+  "keys": [
+   "(100,?000|hundred.thousandth)"
+  ]
+ },
+ {
+  "id": "C04-06",
+  "ch": 4,
+  "claim": "Big Bang nucleosynthesis light-element abundances limit ordinary matter to a few percent of the critical density.",
+  "status": "Established",
+  "urls": [
+   "https://map.gsfc.nasa.gov/universe/bb_tests_ele.html",
+   "https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis",
+   "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-bbang-nucleosynthesis.pdf"
+  ],
+  "keys": [
+   "(deuterium|baryon)",
+   "(density|dark matter|abundance)"
+  ]
+ },
+ {
+  "id": "C04-07",
+  "ch": 4,
+  "claim": "Galaxy NGC1052-DF2 was reported in 2018 to contain little or no dark matter, an example discussed as evidence that dark matter is separable from visible matter (distance debated).",
+  "status": "Debated",
+  "urls": [
+   "https://science.nasa.gov/missions/hubble/dark-matter-goes-missing-in-oddball-galaxy/",
+   "https://en.wikipedia.org/wiki/NGC_1052-DF2"
+  ],
+  "keys": [
+   "(dark matter)",
+   "(DF2|galaxy|missing|lack)"
+  ]
+ },
+ {
+  "id": "C05-01",
+  "ch": 5,
+  "claim": "The 1919 solar eclipse expeditions measured the bending of starlight predicted by general relativity.",
+  "status": "Established",
+  "urls": [
+   "https://www.esa.int/Science_Exploration/Space_Science/Relativity_and_the_1919_eclipse",
+   "https://en.wikipedia.org/wiki/Eddington_experiment"
+  ],
+  "keys": [
+   "1919",
+   "(eclipse)",
+   "(Einstein|Eddington|bend|deflect|relativity)"
+  ]
+ },
+ {
+  "id": "C05-02",
+  "ch": 5,
+  "claim": "General relativity predicts a deflection of about 1.75 arcseconds at the Sun's edge, twice the Newtonian value.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Eddington_experiment",
+   "https://en.wikipedia.org/wiki/Tests_of_general_relativity"
+  ],
+  "keys": [
+   "1\\.75"
+  ]
+ },
+ {
+  "id": "C05-03",
+  "ch": 5,
+  "claim": "The first gravitationally lensed quasar pair, Q0957+561, was reported in 1979 by Walsh, Carswell and Weymann.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Twin_Quasar",
+   "https://www.nature.com/articles/279381a0"
+  ],
+  "keys": [
+   "(1979|Walsh)",
+   "(quasar|lens|0957)"
+  ]
+ },
+ {
+  "id": "C05-04",
+  "ch": 5,
+  "claim": "Zwicky proposed in 1937 that galaxies and clusters could act as gravitational lenses.",
+  "status": "Established history",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Gravitational_lens",
+   "https://esahubble.org/wordbank/gravitational-lensing/",
+   "https://en.wikipedia.org/wiki/Fritz_Zwicky"
+  ],
+  "keys": [
+   "(1937|Zwicky)",
+   "(lens)"
+  ]
+ },
+ {
+  "id": "C05-05",
+  "ch": 5,
+  "claim": "An Einstein ring forms when source, lens and observer are nearly aligned.",
+  "status": "Established",
+  "urls": [
+   "https://esahubble.org/wordbank/einstein-ring/",
+   "https://en.wikipedia.org/wiki/Einstein_ring",
+   "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-gravitational-lenses/",
+   "https://www.esa.int/Science_Exploration/Space_Science/Euclid/Euclid_discovers_a_stunning_Einstein_ring"
+  ],
+  "keys": [
+   "(align)",
+   "(ring)"
+  ]
+ },
+ {
+  "id": "C05-06",
+  "ch": 5,
+  "claim": "Euclid imaged a complete Einstein ring around the nearby galaxy NGC 6505, announced in 2025.",
+  "status": "Established",
+  "urls": [
+   "https://www.esa.int/Science_Exploration/Space_Science/Euclid/Euclid_discovers_a_stunning_Einstein_ring",
+   "https://en.wikipedia.org/wiki/NGC_6505"
+  ],
+  "keys": [
+   "NGC ?6505",
+   "(ring)"
+  ]
+ },
+ {
+  "id": "C05-07",
+  "ch": 5,
+  "claim": "Supernova Refsdal appeared as multiple images in 2014 and a further predicted image appeared in 2015.",
+  "status": "Established",
+  "urls": [
+   "https://esahubble.org/news/heic1525/",
+   "https://en.wikipedia.org/wiki/SN_Refsdal"
+  ],
+  "keys": [
+   "(Refsdal|supernova)",
+   "(predict|reappear|2015|image)"
+  ]
+ },
+ {
+  "id": "C05-08",
+  "ch": 5,
+  "claim": "Weak lensing by large-scale structure (cosmic shear) was first detected in 2000.",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/astro-ph/0003014",
+   "https://arxiv.org/abs/astro-ph/0003338",
+   "https://en.wikipedia.org/wiki/Weak_gravitational_lensing"
+  ],
+  "keys": [
+   "(cosmic shear|weak)",
+   "(2000|detect)"
+  ]
+ },
+ {
+  "id": "C05-09",
+  "ch": 5,
+  "claim": "A JWST COSMOS-Web weak lensing map published in 2026 doubles the resolution of the earlier Hubble-based map.",
+  "status": "Established (single study)",
+  "urls": [
+   "https://arxiv.org/abs/2601.17239",
+   "https://science.nasa.gov/missions/webb/nasa-reveals-new-details-about-dark-matters-influence-on-universe/",
+   "https://arxiv.org/pdf/2601.17239",
+   "https://arxiv.org/html/2601.17239v1",
+   "https://www.nasa.gov/missions/webb/nasa-reveals-new-details-about-dark-matters-influence-on-universe/"
+  ],
+  "keys": [
+   "(resolution|dark matter)",
+   "(map)"
+  ]
+ },
+ {
+  "id": "C05-10",
+  "ch": 5,
+  "claim": "Euclid's November 2026 DR1-Foundation release includes about 15,000 strong lens candidates and no cosmology results yet.",
+  "status": "Established announcement",
+  "urls": [
+   "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe",
+   "https://arxiv.org/html/2611.16444",
+   "https://physicsworld.com/a/esas-euclid-mission-unveils-treasure-trove-of-cosmic-data/"
+  ],
+  "keys": [
+   "(15[, ]?000|billion)",
+   "(lens|galaxies|objects)"
+  ]
+ },
+ {
+  "id": "C06-01",
+  "ch": 6,
+  "claim": "The LZ experiment sits about a mile underground in South Dakota and uses liquid xenon to search for WIMPs.",
+  "status": "Established",
+  "urls": [
+   "https://newscenter.lbl.gov/2025/12/08/lz-sets-a-worlds-best-in-the-hunt-for-galactic-dark-matter/",
+   "https://lz.lbl.gov/",
+   "https://www.ucdavis.edu/blog/lux-zeplin-latest-no-dark-matter-yet-close-look-solar-neutrinos",
+   "https://www.imperial.ac.uk/news/articles/natural-sciences/physics/2025/dark-matter-search-sets-new-limits-and-achieves-neutrino-breakthrough/",
+   "https://news.liverpool.ac.uk/2025/12/08/lz-sets-a-worlds-best-in-hunt-for-dark-matter-and-gets-new-look-at-neutrinos-from-suns-core/",
+   "https://www.ucl.ac.uk/news/2025/dec/dark-matter-search-achieves-new-record-and-spots-neutrinos-suns-core",
+   "https://www.bnl.gov/newsroom/news.php?a=122730"
+  ],
+  "keys": [
+   "(xenon)",
+   "(underground|mile|South Dakota)"
+  ]
+ },
+ {
+  "id": "C06-02",
+  "ch": 6,
+  "claim": "LZ's December 2025 results, from 417 live days, found no WIMP signal and set leading limits.",
+  "status": "Established result",
+  "urls": [
+   "https://newscenter.lbl.gov/2025/12/08/lz-sets-a-worlds-best-in-the-hunt-for-galactic-dark-matter/",
+   "https://phys.org/news/2025-12-dark-narrows-detector-limits-solar.html",
+   "https://www.ucl.ac.uk/news/2025/dec/dark-matter-search-achieves-new-record-and-spots-neutrinos-suns-core",
+   "https://www.imperial.ac.uk/news/articles/natural-sciences/physics/2025/dark-matter-search-sets-new-limits-and-achieves-neutrino-breakthrough/",
+   "https://news.liverpool.ac.uk/2025/12/08/lz-sets-a-worlds-best-in-hunt-for-dark-matter-and-gets-new-look-at-neutrinos-from-suns-core/",
+   "https://www.ucdavis.edu/blog/lux-zeplin-latest-no-dark-matter-yet-close-look-solar-neutrinos",
+   "https://www.bnl.gov/newsroom/news.php?a=122730"
+  ],
+  "keys": [
+   "417"
+  ]
+ },
+ {
+  "id": "C06-03",
+  "ch": 6,
+  "claim": "LZ saw boron-8 solar neutrinos, a background that can mimic dark matter (the neutrino fog).",
+  "status": "Established result",
+  "urls": [
+   "https://newscenter.lbl.gov/2025/12/08/lz-sets-a-worlds-best-in-the-hunt-for-galactic-dark-matter/",
+   "https://phys.org/news/2025-12-dark-narrows-detector-limits-solar.html",
+   "https://www.imperial.ac.uk/news/articles/natural-sciences/physics/2025/dark-matter-search-sets-new-limits-and-achieves-neutrino-breakthrough/",
+   "https://news.liverpool.ac.uk/2025/12/08/lz-sets-a-worlds-best-in-hunt-for-dark-matter-and-gets-new-look-at-neutrinos-from-suns-core/",
+   "https://www.ucdavis.edu/blog/lux-zeplin-latest-no-dark-matter-yet-close-look-solar-neutrinos",
+   "https://www.ucl.ac.uk/news/2025/dec/dark-matter-search-achieves-new-record-and-spots-neutrinos-suns-core",
+   "https://www.bnl.gov/newsroom/news.php?a=122730"
+  ],
+  "keys": [
+   "(neutrino)",
+   "(boron|fog|mimic|Sun)"
+  ]
+ },
+ {
+  "id": "C06-04",
+  "ch": 6,
+  "claim": "Axions were first proposed in connection with the strong CP problem (Peccei-Quinn, 1977; Weinberg and Wilczek, 1978).",
+  "status": "Hypothetical particle",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Axion",
+   "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-axions.pdf",
+   "https://en.wikipedia.org/wiki/Peccei%E2%80%93Quinn_theory"
+  ],
+  "keys": [
+   "(1977|1978|Peccei|strong CP)"
+  ]
+ },
+ {
+  "id": "C06-05",
+  "ch": 6,
+  "claim": "ADMX searches for axions converting to microwaves in a strong magnetic field and has excluded some benchmark axion models in narrow mass ranges.",
+  "status": "Established result",
+  "urls": [
+   "https://arxiv.org/abs/2408.15227",
+   "https://arxiv.org/abs/2504.07279",
+   "https://en.wikipedia.org/wiki/Axion_Dark_Matter_Experiment"
+  ],
+  "keys": [
+   "(axion)",
+   "(exclu|search|cavity|magnet)"
+  ]
+ },
+ {
+  "id": "C06-06",
+  "ch": 6,
+  "claim": "In December 2025, MicroBooNE found no evidence for a single light sterile neutrino.",
+  "status": "Established result",
+  "urls": [
+   "https://news.fnal.gov/2025/12/microboone-finds-no-evidence-for-a-sterile-neutrino/",
+   "https://www.bnl.gov/newsroom/news.php?a=122312"
+  ],
+  "keys": [
+   "(sterile)",
+   "(95|no evidence|rule)"
+  ]
+ },
+ {
+  "id": "C06-07",
+  "ch": 6,
+  "claim": "XRISM observations in 2025 found no 3.5 keV line once proposed as a sterile neutrino decay signal.",
+  "status": "Null result",
+  "urls": [
+   "https://arxiv.org/abs/2510.24560",
+   "https://en.wikipedia.org/wiki/3.5_keV_line",
+   "https://arxiv.org/html/2510.24560v1"
+  ],
+  "keys": [
+   "3\\.5",
+   "(no |not |upper limit|XRISM|Hitomi)"
+  ]
+ },
+ {
+  "id": "C06-08",
+  "ch": 6,
+  "claim": "OGLE microlensing shows compact objects between about 1e-4 and several solar masses make up at most about 1% of dark matter (contested by some authors).",
+  "status": "Strong constraint",
+  "urls": [
+   "https://arxiv.org/abs/2403.02386",
+   "https://www.eurekalert.org/news-releases/1048791",
+   "https://arxiv.org/abs/2410.06251"
+  ],
+  "keys": [
+   "(1%|1 ?per ?cent|10%|1\\.2%)",
+   "(dark matter)"
+  ]
+ },
+ {
+  "id": "C06-09",
+  "ch": 6,
+  "claim": "A 2025 claim of a dark matter gamma-ray halo in Fermi data (Totani) is unconfirmed.",
+  "status": "Speculative / unconfirmed",
+  "urls": [
+   "https://www.u-tokyo.ac.jp/focus/en/press/z0508_00433.html",
+   "https://www.eurekalert.org/news-releases/1106867"
+  ],
+  "keys": [
+   "(gamma)",
+   "(dark matter)"
+  ]
+ },
+ {
+  "id": "C06-10",
+  "ch": 6,
+  "claim": "The Large Hadron Collider has not found any dark matter particle.",
+  "status": "Established",
+  "urls": [
+   "https://home.cern/science/physics/dark-matter",
+   "https://atlas.cern/Discover/Physics/Dark-Matter",
+   "https://en.wikipedia.org/wiki/Dark_matter"
+  ],
+  "keys": [
+   "(dark matter)",
+   "(LHC|collider|experiment|ATLAS)"
+  ]
+ },
+ {
+  "id": "C07-01",
+  "ch": 7,
+  "claim": "A Type Ia supernova is the thermonuclear explosion of a white dwarf in a binary system.",
+  "status": "Established; progenitor details debated",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Type_Ia_supernova",
+   "https://science.nasa.gov/mission/roman-space-telescope/type-ia-supernovae/"
+  ],
+  "keys": [
+   "(white dwarf)",
+   "(explo|supernova)"
+  ]
+ },
+ {
+  "id": "C07-02",
+  "ch": 7,
+  "claim": "The Chandrasekhar limit for a white dwarf is about 1.4 solar masses.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Chandrasekhar_limit",
+   "https://www.nobelprize.org/prizes/physics/1983/summary/",
+   "https://chandra.harvard.edu/xray_sources/white_dwarfs.html"
+  ],
+  "keys": [
+   "1\\.4"
+  ]
+ },
+ {
+  "id": "C07-03",
+  "ch": 7,
+  "claim": "Type Ia supernova light is powered by radioactive decay of nickel-56 to cobalt and then iron.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Type_Ia_supernova",
+   "https://en.wikipedia.org/wiki/Nickel-56"
+  ],
+  "keys": [
+   "(nickel|56)",
+   "(decay|cobalt)"
+  ]
+ },
+ {
+  "id": "C07-04",
+  "ch": 7,
+  "claim": "Mark Phillips showed in 1993 that brighter Type Ia supernovae fade more slowly.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Phillips_relationship",
+   "https://ui.adsabs.harvard.edu/abs/1993ApJ...413L.105P/abstract",
+   "https://en.wikipedia.org/wiki/Mark_M._Phillips",
+   "https://arxiv.org/abs/astro-ph/9907052"
+  ],
+  "keys": [
+   "(1993|Phillips|decline)",
+   "(luminosity|bright|decline|magnitude)"
+  ]
+ },
+ {
+  "id": "C07-05",
+  "ch": 7,
+  "claim": "Tycho Brahe observed a new star in 1572, now known to be a Type Ia supernova.",
+  "status": "Established",
+  "urls": [
+   "https://chandra.harvard.edu/photo/2019/tycho/",
+   "https://en.wikipedia.org/wiki/SN_1572"
+  ],
+  "keys": [
+   "(1572|Tycho)",
+   "(Type Ia|supernova)"
+  ]
+ },
+ {
+  "id": "C07-06",
+  "ch": 7,
+  "claim": "Distant supernova light curves are stretched by cosmic time dilation, measured by the Dark Energy Survey.",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/2406.05050",
+   "https://en.wikipedia.org/wiki/Time_dilation_of_supernovae",
+   "https://www.darkenergysurvey.org/",
+   "https://en.wikipedia.org/wiki/Time_dilation",
+   "https://phys.org/news/2024-07-dark-energy-survey-distant-supernovae.html"
+  ],
+  "keys": [
+   "(time dilation)"
+  ]
+ },
+ {
+  "id": "C07-07",
+  "ch": 7,
+  "claim": "Gaia measures parallaxes that anchor the first rung of the distance ladder.",
+  "status": "Established",
+  "urls": [
+   "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_overview",
+   "https://science.nasa.gov/mission/hubble/science/science-highlights/discovering-the-age-and-size-of-the-universe/",
+   "https://en.wikipedia.org/wiki/Cosmic_distance_ladder",
+   "https://www.esa.int/Science_Exploration/Space_Science/Gaia",
+   "https://en.wikipedia.org/wiki/Gaia_(spacecraft)"
+  ],
+  "keys": [
+   "(parallax|distance)",
+   "(Gaia|stars|ladder)"
+  ]
+ },
+ {
+  "id": "C08-01",
+  "ch": 8,
+  "claim": "Saul Perlmutter led the Supernova Cosmology Project; Brian Schmidt led the High-z Supernova Search Team, with Adam Riess.",
+  "status": "Established",
+  "urls": [
+   "https://www.nobelprize.org/prizes/physics/2011/press-release/",
+   "https://www.nobelprize.org/prizes/physics/2011/popular-information/"
+  ],
+  "keys": [
+   "(Perlmutter|Schmidt)",
+   "(Riess|team|project)"
+  ]
+ },
+ {
+  "id": "C08-02",
+  "ch": 8,
+  "claim": "More than 50 distant supernovae were found to be fainter than expected, indicating accelerating expansion.",
+  "status": "Established",
+  "urls": [
+   "https://www.nobelprize.org/prizes/physics/2011/press-release/",
+   "https://www.nobelprize.org/prizes/physics/2011/popular-information/"
+  ],
+  "keys": [
+   "(50|fifty)",
+   "(supernova)"
+  ]
+ },
+ {
+  "id": "C08-03",
+  "ch": 8,
+  "claim": "The High-z team published in 1998 using 16 high-redshift and 34 nearby supernovae.",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/astro-ph/9805201"
+  ],
+  "keys": [
+   "(16|34)",
+   "(supernova|SNe)"
+  ]
+ },
+ {
+  "id": "C08-04",
+  "ch": 8,
+  "claim": "The Supernova Cosmology Project analysed 42 high-redshift supernovae (published 1999).",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/astro-ph/9812133"
+  ],
+  "keys": [
+   "42",
+   "(supernova)"
+  ]
+ },
+ {
+  "id": "C08-05",
+  "ch": 8,
+  "claim": "The 2011 Nobel Prize in Physics went half to Perlmutter and half jointly to Schmidt and Riess.",
+  "status": "Established",
+  "urls": [
+   "https://www.nobelprize.org/prizes/physics/2011/summary/",
+   "https://www.nobelprize.org/prizes/physics/2011/press-release/"
+  ],
+  "keys": [
+   "(Perlmutter|accelerat)",
+   "(2011|half|Schmidt|expansion)"
+  ]
+ },
+ {
+  "id": "C08-06",
+  "ch": 8,
+  "claim": "Science magazine named the accelerating universe its Breakthrough of the Year for 1998.",
+  "status": "Established",
+  "urls": [
+   "https://www.science.org/doi/10.1126/science.282.5397.2156",
+   "https://en.wikipedia.org/wiki/Accelerating_expansion_of_the_universe",
+   "https://supernova.lbl.gov/",
+   "https://en.wikipedia.org/wiki/Breakthrough_of_the_Year",
+   "https://en.wikipedia.org/wiki/Adam_Riess",
+   "https://en.wikipedia.org/wiki/Supernova_Cosmology_Project"
+  ],
+  "keys": [
+   "(Breakthrough)",
+   "(1998|year|accelerat)"
+  ]
+ },
+ {
+  "id": "C08-07",
+  "ch": 8,
+  "claim": "Hubble observations of very distant supernovae showed the expansion was decelerating before it began to accelerate, roughly 5-6 billion years ago.",
+  "status": "Established within model",
+  "urls": [
+   "https://science.nasa.gov/missions/hubble/blast-from-the-past-farthest-supernova-ever-seen-sheds-light-on-dark-universe/",
+   "https://arxiv.org/abs/astro-ph/0402512",
+   "https://science.nasa.gov/dark-energy/"
+  ],
+  "keys": [
+   "(decelerat|slow|speed(ing)? up|accelerat)",
+   "(billion|transition)"
+  ]
+ },
+ {
+  "id": "C08-08",
+  "ch": 8,
+  "claim": "Baryon acoustic oscillations were detected in the galaxy distribution in 2005.",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/astro-ph/0501171",
+   "https://en.wikipedia.org/wiki/Baryon_acoustic_oscillations"
+  ],
+  "keys": [
+   "(acoustic)",
+   "(peak|detect|2005)"
+  ]
+ },
+ {
+  "id": "C09-01",
+  "ch": 9,
+  "claim": "Einstein added a cosmological constant to his equations in 1917 to permit a static universe.",
+  "status": "Established history",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Cosmological_constant",
+   "https://science.nasa.gov/dark-energy/"
+  ],
+  "keys": [
+   "(1917|static)",
+   "(Einstein|cosmological constant)"
+  ]
+ },
+ {
+  "id": "C09-02",
+  "ch": 9,
+  "claim": "Quantum estimates of vacuum energy exceed the observed value by many tens of orders of magnitude (often quoted as up to 120).",
+  "status": "Open problem",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Cosmological_constant_problem",
+   "https://science.nasa.gov/dark-energy/"
+  ],
+  "keys": [
+   "(120|orders of magnitude|times)"
+  ]
+ },
+ {
+  "id": "C09-03",
+  "ch": 9,
+  "claim": "Steven Weinberg in 1987 used anthropic reasoning to bound the cosmological constant.",
+  "status": "Established history; interpretation debated",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Anthropic_principle",
+   "https://en.wikipedia.org/wiki/Cosmological_constant_problem",
+   "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.59.2607"
+  ],
+  "keys": [
+   "(Weinberg|anthropic)"
+  ]
+ },
+ {
+  "id": "C09-04",
+  "ch": 9,
+  "claim": "Quintessence models treat dark energy as a changing field.",
+  "status": "Hypothesis",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Quintessence_(physics)",
+   "https://arxiv.org/abs/astro-ph/9708069",
+   "https://arxiv.org/abs/astro-ph/9807002"
+  ],
+  "keys": [
+   "(quintessence)",
+   "(field|time|vary|dynamic|component)"
+  ]
+ },
+ {
+  "id": "C09-05",
+  "ch": 9,
+  "claim": "DESI's second data release (March 2025) used more than 14 million galaxies and quasars and found hints that dark energy may evolve, at 2.8 to 4.2 sigma depending on supernova data.",
+  "status": "Hint, not a discovery",
+  "urls": [
+   "https://arxiv.org/abs/2503.14738",
+   "https://newscenter.lbl.gov/2025/03/19/new-desi-results-strengthen-hints-that-dark-energy-may-evolve/",
+   "https://www.desi.lbl.gov/2025/03/19/desi-dr2-results-march-19-guide/",
+   "https://arxiv.org/html/2503.14738"
+  ],
+  "keys": [
+   "(4\\.2|14 million)"
+  ]
+ },
+ {
+  "id": "C09-06",
+  "ch": 9,
+  "claim": "A recalibrated Dark Energy Survey supernova sample reduced the preference for evolving dark energy from 4.2 to about 3.2 sigma.",
+  "status": "Current debate",
+  "urls": [
+   "https://arxiv.org/abs/2511.07517",
+   "https://academic.oup.com/mnras/article/548/4/stag632/8653925",
+   "https://arxiv.org/html/2511.07517"
+  ],
+  "keys": [
+   "3\\.2"
+  ]
+ },
+ {
+  "id": "C09-07",
+  "ch": 9,
+  "claim": "DESI completed its planned five-year survey in April 2026 with more than 47 million galaxies and quasars; full-sample dark energy results are expected in 2027.",
+  "status": "Established announcement",
+  "urls": [
+   "https://news.fnal.gov/2026/04/desi-completes-planned-3d-map-of-the-universe-and-continues-exploring/",
+   "https://phys.org/news/2026-04-desi-3d-universe-exploring.html",
+   "https://www.desi.lbl.gov/2026/04/15/desi-completes-planned-3d-map-of-the-universe-and-continues-exploring/"
+  ],
+  "keys": [
+   "(47 million|2027)"
+  ]
+ },
+ {
+  "id": "C10-01",
+  "ch": 10,
+  "claim": "A 1986 redshift slice by de Lapparent, Geller and Huchra showed galaxies arranged around voids on bubble-like surfaces.",
+  "status": "Established",
+  "urls": [
+   "https://ui.adsabs.harvard.edu/abs/1986ApJ...302L...1D/abstract",
+   "https://en.wikipedia.org/wiki/Margaret_Geller",
+   "https://en.wikipedia.org/wiki/CfA_Redshift_Survey"
+  ],
+  "keys": [
+   "(Geller|Lapparent|bubble|slice)",
+   "(galax|void|survey|structure)"
+  ]
+ },
+ {
+  "id": "C10-02",
+  "ch": 10,
+  "claim": "The CfA2 Great Wall was reported in 1989 by Geller and Huchra.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/CfA2_Great_Wall",
+   "https://en.wikipedia.org/wiki/Margaret_Geller"
+  ],
+  "keys": [
+   "(1989|Great Wall)"
+  ]
+ },
+ {
+  "id": "C10-03",
+  "ch": 10,
+  "claim": "The Bootes void was discovered in 1981 by Kirshner and colleagues; it spans a few hundred million light-years.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Bo%C3%B6tes_Void",
+   "https://ui.adsabs.harvard.edu/abs/1981ApJ...248L..57K/abstract"
+  ],
+  "keys": [
+   "(void)",
+   "(1981|million|Kirshner)"
+  ]
+ },
+ {
+  "id": "C10-04",
+  "ch": 10,
+  "claim": "The 2005 Millennium Simulation followed about 10 billion particles.",
+  "status": "Established",
+  "urls": [
+   "https://wwwmpa.mpa-garching.mpg.de/galform/virgo/millennium/",
+   "https://en.wikipedia.org/wiki/Millennium_Run",
+   "https://arxiv.org/abs/astro-ph/0504097"
+  ],
+  "keys": [
+   "(10 billion|10,?000,?000,?000|2160|1010)",
+   "(particle)"
+  ]
+ },
+ {
+  "id": "C10-05",
+  "ch": 10,
+  "claim": "In 2014 Tully and colleagues defined the Laniakea supercluster, home of the Milky Way.",
+  "status": "Established definition",
+  "urls": [
+   "https://public.nrao.edu/news/supercluster-gbt/",
+   "https://en.wikipedia.org/wiki/Laniakea_Supercluster",
+   "https://arxiv.org/abs/1409.0880"
+  ],
+  "keys": [
+   "(Laniakea)"
+  ]
+ },
+ {
+  "id": "C10-06",
+  "ch": 10,
+  "claim": "The Sloan Digital Sky Survey has mapped millions of galaxies and quasars in three dimensions.",
+  "status": "Established",
+  "urls": [
+   "https://www.sdss.org/science/",
+   "https://www.sdss4.org/science/",
+   "https://en.wikipedia.org/wiki/Sloan_Digital_Sky_Survey"
+  ],
+  "keys": [
+   "(million)",
+   "(galax|quasar|object)"
+  ]
+ },
+ {
+  "id": "C10-07",
+  "ch": 10,
+  "claim": "Astronomers have imaged faint gas filaments of the cosmic web directly, including with the MUSE instrument.",
+  "status": "Established",
+  "urls": [
+   "https://www.mpg.de/24060014/researchers-capture-direct-high-definition-image-of-the-cosmic-web",
+   "https://eso.org/public/images/potw2504a/",
+   "https://arxiv.org/abs/2406.17035"
+  ],
+  "keys": [
+   "(filament|cosmic web)",
+   "(gas|image|galax)"
+  ]
+ },
+ {
+  "id": "C11-01",
+  "ch": 11,
+  "claim": "Roman launched on 30 August 2026 on a SpaceX Falcon Heavy from Kennedy Space Center.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/mission/roman-space-telescope/roman-launch/",
+   "https://www.nasaspaceflight.com/2026/08/roman-telescope-launch/",
+   "https://www.popsci.com/science/nancy-grace-roman-space-telescope-launch/"
+  ],
+  "keys": [
+   "(Falcon Heavy)",
+   "(Aug|30|Kennedy|launch)"
+  ]
+ },
+ {
+  "id": "C11-02",
+  "ch": 11,
+  "claim": "Roman has a 2.4 metre primary mirror, the same size as Hubble's.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/mission/roman-space-telescope/roman-observatory/",
+   "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions",
+   "https://science.nasa.gov/roman-and-hubble/"
+  ],
+  "keys": [
+   "(2\\.4)",
+   "(mirror|meters)"
+  ]
+ },
+ {
+  "id": "C11-03",
+  "ch": 11,
+  "claim": "The Wide Field Instrument is a roughly 300-megapixel (288 million science pixels) infrared camera with a field of view at least 100 times Hubble's.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/",
+   "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions"
+  ],
+  "keys": [
+   "(300|288).?megapixel"
+  ]
+ },
+ {
+  "id": "C11-04",
+  "ch": 11,
+  "claim": "The High-Latitude Wide-Area Survey covers more than 5,000 square degrees, about 12% of the sky, in just under a year and a half.",
+  "status": "Planned",
+  "urls": [
+   "https://science.nasa.gov/mission/roman-space-telescope/high-latitude-wide-area-survey/",
+   "https://science.nasa.gov/mission/roman-space-telescope/core-community-surveys/",
+   "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions"
+  ],
+  "keys": [
+   "5,?000",
+   "(square degrees)"
+  ]
+ },
+ {
+  "id": "C11-05",
+  "ch": 11,
+  "claim": "The High-Latitude Time-Domain Survey's main part revisits about 18 square degrees every five days for two years.",
+  "status": "Planned",
+  "urls": [
+   "https://science.nasa.gov/mission/roman-space-telescope/high-latitude-time-domain-survey/"
+  ],
+  "keys": [
+   "(five days|5 days|18 square)"
+  ]
+ },
+ {
+  "id": "C11-06",
+  "ch": 11,
+  "claim": "The Galactic Bulge Time-Domain Survey watches six fields totalling about 1.7 square degrees every 12 minutes during its observing seasons.",
+  "status": "Planned",
+  "urls": [
+   "https://science.nasa.gov/mission/roman-space-telescope/galactic-bulge-time-domain-survey/"
+  ],
+  "keys": [
+   "(12 minutes|1\\.7)"
+  ]
+ },
+ {
+  "id": "C11-07",
+  "ch": 11,
+  "claim": "Roman is expected to find tens of thousands of Type Ia supernovae.",
+  "status": "Expectation",
+  "urls": [
+   "https://science.nasa.gov/roman-and-hubble/",
+   "https://roman.ipac.caltech.edu/news/nasa-roman-core-survey-will-trace-cosmic-expansion-over-time"
+  ],
+  "keys": [
+   "(tens of thousands|27,?000)"
+  ]
+ },
+ {
+  "id": "C11-08",
+  "ch": 11,
+  "claim": "Roman's primary mission is five years, with a possible extension.",
+  "status": "Established plan",
+  "urls": [
+   "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions"
+  ],
+  "keys": [
+   "(five|5).?year",
+   "(primary|mission|extend)"
+  ]
+ },
+ {
+  "id": "C11-09",
+  "ch": 11,
+  "claim": "All Roman data will be public with no proprietary period.",
+  "status": "Established policy",
+  "urls": [
+   "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions",
+   "https://science.nasa.gov/mission/roman-space-telescope/planned-observations/"
+  ],
+  "keys": [
+   "(proprietary|publicly available|limited access)"
+  ]
+ },
+ {
+  "id": "C11-10",
+  "ch": 11,
+  "claim": "Nancy Grace Roman (1925-2018) was NASA's first chief of astronomy, often called the mother of Hubble.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/mission/roman-space-telescope/who-is-nancy-grace-roman/",
+   "https://en.wikipedia.org/wiki/Nancy_Roman"
+  ],
+  "keys": [
+   "(mother of|Chief of Astronomy|chief of astronomy)"
+  ]
+ },
+ {
+  "id": "C11-11",
+  "ch": 11,
+  "claim": "The observatory entered its science commissioning phase in October 2026 and its instruments were aligned by 13 November.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/blogs/roman/2026/10/22/nasas-roman-space-telescope-enters-final-commissioning-phase/",
+   "https://science.nasa.gov/blogs/roman/2026/11/13/instruments-on-nasas-roman-space-telescope-get-in-sync-for-science/"
+  ],
+  "keys": [
+   "(commissioning|alignment|aligned)"
+  ]
+ },
+ {
+  "id": "C11-12",
+  "ch": 11,
+  "claim": "NASA plans to release Roman's first images on 7 December 2026.",
+  "status": "Scheduled as of 28 Nov 2026",
+  "urls": [
+   "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/"
+  ],
+  "keys": [
+   "(Dec\\. 7|December 7)"
+  ]
+ },
+ {
+  "id": "C11-13",
+  "ch": 11,
+  "claim": "The Coronagraph Instrument is a technology demonstration for imaging faint planets next to stars.",
+  "status": "Established plan",
+  "urls": [
+   "https://science.nasa.gov/mission/roman-space-telescope/coronagraph/",
+   "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions"
+  ],
+  "keys": [
+   "(technology demonstration|coronagraph)",
+   "(planet|demonstrat)"
+  ]
+ },
+ {
+  "id": "C11-14",
+  "ch": 11,
+  "claim": "Roman's wide-area survey aims to study dark energy with weak lensing and galaxy clustering far more precisely than before.",
+  "status": "Planned goal",
+  "urls": [
+   "https://science.nasa.gov/mission/roman-space-telescope/high-latitude-wide-area-survey/"
+  ],
+  "keys": [
+   "(weak (gravitational )?lensing)"
+  ]
+ },
+ {
+  "id": "C11-15",
+  "ch": 11,
+  "claim": "Roman orbits the Sun-Earth L2 point about 1.5 million km (930,000 miles) from Earth.",
+  "status": "Planned orbit; arrival not yet announced",
+  "urls": [
+   "https://science.nasa.gov/mission/roman-space-telescope/roman-observatory/",
+   "https://science.nasa.gov/missions/roman-space-telescope/roman-commissioning/"
+  ],
+  "keys": [
+   "(L2|Lagrange)"
+  ]
+ },
+ {
+  "id": "C12-01",
+  "ch": 12,
+  "claim": "Rubin Observatory began its ten-year Legacy Survey of Space and Time on 30 June 2026.",
+  "status": "Established",
+  "urls": [
+   "https://rubinobservatory.org/news/action-rubin-lsst-begins",
+   "https://www.washington.edu/news/2026/06/30/rubin-observatory-legacy-survey-space-time-lsst/",
+   "https://skyandtelescope.org/astronomy-news/vera-c-rubin-observatory-begins-its-long-awaited-all-sky-survey/"
+  ],
+  "keys": [
+   "(10.year|ten.year|Legacy Survey)"
+  ]
+ },
+ {
+  "id": "C12-02",
+  "ch": 12,
+  "claim": "Euclid was launched in July 2023 to survey about a third of the sky.",
+  "status": "Established",
+  "urls": [
+   "https://sci.esa.int/web/euclid",
+   "https://en.wikipedia.org/wiki/Euclid_(spacecraft)",
+   "https://science.nasa.gov/mission/euclid/"
+  ],
+  "keys": [
+   "(2023|third of the sky|14[, ]?000|15[, ]?000)"
+  ]
+ },
+ {
+  "id": "C12-03",
+  "ch": 12,
+  "claim": "In flat standard cosmology, Dark Energy Survey Year 6 results agree broadly with the microwave background, with a mild difference in clumpiness.",
+  "status": "Current result",
+  "urls": [
+   "https://arxiv.org/abs/2601.14559"
+  ],
+  "keys": [
+   "(S_?8|sigma|CMB)"
+  ]
+ },
+ {
+  "id": "C12-04",
+  "ch": 12,
+  "claim": "SPHEREx launched in March 2025 to map the whole sky in infrared colours.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/mission/spherex/",
+   "https://en.wikipedia.org/wiki/SPHEREx"
+  ],
+  "keys": [
+   "(2025|all.sky|entire sky)"
+  ]
+ },
+ {
+  "id": "C01-08",
+  "ch": 1,
+  "claim": "William Herschel discovered infrared radiation in 1800.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Infrared",
+   "https://science.nasa.gov/ems/07_infraredwaves/"
+  ],
+  "keys": [
+   "Herschel",
+   "(1800|infrared)"
+  ]
+ },
+ {
+  "id": "C01-09",
+  "ch": 1,
+  "claim": "The Milky Way holds on the order of 100 billion to several hundred billion stars.",
+  "status": "Estimate",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Milky_Way",
+   "https://science.nasa.gov/universe/galaxies/"
+  ],
+  "keys": [
+   "(100|hundred).{0,20}billion",
+   "stars"
+  ]
+ },
+ {
+  "id": "C02-11",
+  "ch": 2,
+  "claim": "JWST has confirmed galaxies at redshift above 14, seen less than 300 million years after the Big Bang.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/blogs/webb/2024/05/30/nasas-james-webb-space-telescope-finds-most-distant-known-galaxy/",
+   "https://en.wikipedia.org/wiki/JADES-GS-z14-0",
+   "https://en.wikipedia.org/wiki/MoM-z14"
+  ],
+  "keys": [
+   "(14\\.[0-9]+)",
+   "(redshift|million years|galax)"
+  ]
+ },
+ {
+  "id": "C02-12",
+  "ch": 2,
+  "claim": "The Hubble Key Project reported H0 about 72 with about 10 percent uncertainty in 2001.",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/astro-ph/0012376",
+   "https://en.wikipedia.org/wiki/Hubble%27s_law"
+  ],
+  "keys": [
+   "72",
+   "(8|10|km)"
+  ]
+ },
+ {
+  "id": "C02-13",
+  "ch": 2,
+  "claim": "Milton Humason began at Mount Wilson as a mule driver and janitor.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Milton_L._Humason",
+   "https://en.wikipedia.org/wiki/Mount_Wilson_Observatory"
+  ],
+  "keys": [
+   "(mule|janitor)"
+  ]
+ },
+ {
+  "id": "C03-10",
+  "ch": 3,
+  "claim": "Rubin became the first woman officially allowed to observe at Palomar (mid-1960s).",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Vera_Rubin",
+   "https://rubinobservatory.org/about/vera-rubin",
+   "https://science.nasa.gov/people/vera-rubin/"
+  ],
+  "keys": [
+   "Palomar",
+   "(woman|women|first)"
+  ]
+ },
+ {
+  "id": "C03-11",
+  "ch": 3,
+  "claim": "The 21 cm hydrogen line was predicted in 1944 and detected in 1951.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Hydrogen_line",
+   "https://www.nrao.edu/whatisra/hist_ewenpurcell.shtml"
+  ],
+  "keys": [
+   "1951"
+  ]
+ },
+ {
+  "id": "C03-12",
+  "ch": 3,
+  "claim": "Ostriker and Peebles (1973) found that massive halos stabilise galactic disks.",
+  "status": "Established",
+  "urls": [
+   "https://ui.adsabs.harvard.edu/abs/1973ApJ...186..467O/abstract",
+   "https://en.wikipedia.org/wiki/Disk_galaxy_instability",
+   "https://en.wikipedia.org/wiki/Ostriker%E2%80%93Peebles_criterion",
+   "https://en.wikipedia.org/wiki/Jeremiah_P._Ostriker"
+  ],
+  "keys": [
+   "(stab|instab)",
+   "(halo|disk|galax)"
+  ]
+ },
+ {
+  "id": "C04-08",
+  "ch": 4,
+  "claim": "Sinclair Smith (1936) found a similar mass discrepancy in the Virgo cluster.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Sinclair_Smith",
+   "https://en.wikipedia.org/wiki/Dark_matter",
+   "https://en.wikipedia.org/wiki/Virgo_Cluster"
+  ],
+  "keys": [
+   "Smith",
+   "(Virgo|1936)"
+  ]
+ },
+ {
+  "id": "C04-09",
+  "ch": 4,
+  "claim": "Gas and stars make up only about a seventh or less of cluster mass.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Galaxy_cluster",
+   "https://chandra.harvard.edu/xray_sources/galaxy_clusters.html"
+  ],
+  "keys": [
+   "(percent|%)",
+   "(dark matter|gas)"
+  ]
+ },
+ {
+  "id": "C04-10",
+  "ch": 4,
+  "claim": "The standard model implies dark matter outweighs ordinary matter by about five to one.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Lambda-CDM_model",
+   "https://en.wikipedia.org/wiki/Dark_matter"
+  ],
+  "keys": [
+   "(5|five|85|26|27)",
+   "(dark matter)",
+   "(ordinary|baryon|total|matter)"
+  ]
+ },
+ {
+  "id": "C04-11",
+  "ch": 4,
+  "claim": "The predicted primordial lithium abundance disagrees with observations (lithium problem).",
+  "status": "Open problem",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Cosmological_lithium_problem",
+   "https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis"
+  ],
+  "keys": [
+   "lithium",
+   "(problem|discrepan|observ)"
+  ]
+ },
+ {
+  "id": "C04-12",
+  "ch": 4,
+  "claim": "A relativistic modified-gravity theory (Skordis and Zlosnik 2021) reproduces CMB data.",
+  "status": "Single theoretical study",
+  "urls": [
+   "https://arxiv.org/abs/2007.00082"
+  ],
+  "keys": [
+   "(cosmic microwave|CMB)"
+  ]
+ },
+ {
+  "id": "C04-13",
+  "ch": 4,
+  "claim": "JWST data refined the Bullet Cluster lensing map in 2025.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/missions/webb/nasas-webb-bullet-cluster-observations-uncover-new-details/",
+   "https://esawebb.org/news/weic2517/",
+   "https://arxiv.org/abs/2503.21870",
+   "https://en.wikipedia.org/wiki/Bullet_Cluster",
+   "https://esawebb.org/images/archive/category/gravitationallensing/",
+   "https://arxiv.org/abs/2503.21870v2"
+  ],
+  "keys": [
+   "(Webb|JWST)",
+   "(Bullet|dark matter|lens)"
+  ]
+ },
+ {
+  "id": "C05-11",
+  "ch": 5,
+  "claim": "The 1919 expeditions observed from Principe and Sobral.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Eddington_experiment",
+   "https://www.esa.int/Science_Exploration/Space_Science/Relativity_and_the_1919_eclipse"
+  ],
+  "keys": [
+   "(Sobral|Pr.ncipe)"
+  ]
+ },
+ {
+  "id": "C05-12",
+  "ch": 5,
+  "claim": "NGC 6505 was catalogued in the 1880s.",
+  "status": "Established",
+  "urls": [
+   "https://www.esa.int/Science_Exploration/Space_Science/Euclid/Euclid_discovers_a_stunning_Einstein_ring",
+   "https://en.wikipedia.org/wiki/NGC_6505"
+  ],
+  "keys": [
+   "(1884|century)"
+  ]
+ },
+ {
+  "id": "C05-13",
+  "ch": 5,
+  "claim": "Webb's first deep field (July 2022) showed lensing by cluster SMACS 0723.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/missions/webb/nasas-webb-delivers-deepest-infrared-image-of-universe-yet/",
+   "https://en.wikipedia.org/wiki/Webb%27s_First_Deep_Field"
+  ],
+  "keys": [
+   "SMACS",
+   "(lens|deep)"
+  ]
+ },
+ {
+  "id": "C05-14",
+  "ch": 5,
+  "claim": "Tyson and colleagues detected weak lensing around clusters in 1990.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Weak_gravitational_lensing",
+   "https://en.wikipedia.org/wiki/J._Anthony_Tyson",
+   "https://ui.adsabs.harvard.edu/abs/1990ApJ...349L...1T/abstract"
+  ],
+  "keys": [
+   "(1990|Tyson)",
+   "(lens)"
+  ]
+ },
+ {
+  "id": "C05-15",
+  "ch": 5,
+  "claim": "The COSMOS project published a three-dimensional dark matter map from Hubble data in 2007.",
+  "status": "Established",
+  "urls": [
+   "https://esahubble.org/news/heic0701/",
+   "https://arxiv.org/abs/astro-ph/0701594"
+  ],
+  "keys": [
+   "(dark matter)",
+   "(map|three|3)"
+  ]
+ },
+ {
+  "id": "C05-16",
+  "ch": 5,
+  "claim": "KiDS-Legacy (2025) found cosmic shear consistent with the CMB, narrowing the clumpiness tension.",
+  "status": "Current result",
+  "urls": [
+   "https://arxiv.org/abs/2503.19441",
+   "https://en.wikipedia.org/wiki/Kilo-Degree_Survey"
+  ],
+  "keys": [
+   "(consistent|agreement|tension)",
+   "(Planck|CMB|microwave)"
+  ]
+ },
+ {
+  "id": "C06-11",
+  "ch": 6,
+  "claim": "DAMA's annual modulation has not been reproduced by experiments using sodium iodide (ANAIS, COSINE).",
+  "status": "Contested",
+  "urls": [
+   "https://en.wikipedia.org/wiki/DAMA/LIBRA",
+   "https://en.wikipedia.org/wiki/DAMA/NaI",
+   "https://arxiv.org/abs/2502.01542"
+  ],
+  "keys": [
+   "(ANAIS|COSINE)",
+   "(DAMA|modulation)"
+  ]
+ },
+ {
+  "id": "C06-12",
+  "ch": 6,
+  "claim": "Hawking and Carr studied primordial black holes in the early 1970s.",
+  "status": "Hypothesis",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Primordial_black_hole"
+  ],
+  "keys": [
+   "(Hawking|Carr)",
+   "(197)"
+  ]
+ },
+ {
+  "id": "C07-08",
+  "ch": 7,
+  "claim": "SN 1006 was recorded by observers in China and the Arab world.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/SN_1006",
+   "https://chandra.harvard.edu/photo/2013/sn1006/"
+  ],
+  "keys": [
+   "1006",
+   "(China|Chinese|Arab|record)"
+  ]
+ },
+ {
+  "id": "C07-09",
+  "ch": 7,
+  "claim": "Evidence for a double-detonation (sub-Chandrasekhar) explosion was found in remnant SNR 0509-67.5 in 2025.",
+  "status": "Recent evidence",
+  "urls": [
+   "https://www.eso.org/public/news/eso2511/",
+   "https://eso.org/public/images/eso2511a/",
+   "https://en.wikipedia.org/wiki/SNR_0509-67.5"
+  ],
+  "keys": [
+   "(double.deton|twice|two explosions|double explosion)"
+  ]
+ },
+ {
+  "id": "C07-10",
+  "ch": 7,
+  "claim": "Gaia has measured parallaxes for over a billion stars.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Gaia_(spacecraft)",
+   "https://www.cosmos.esa.int/web/gaia/dr3"
+  ],
+  "keys": [
+   "billion",
+   "(parallax|stars)"
+  ]
+ },
+ {
+  "id": "C07-11",
+  "ch": 7,
+  "claim": "JWST observations use tip-of-the-red-giant-branch and carbon stars as distance indicators.",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/2408.06153",
+   "https://news.uchicago.edu/story/new-measurement-universes-expansion-rate-webb-telescope",
+   "https://en.wikipedia.org/wiki/Cosmic_distance_ladder"
+  ],
+  "keys": [
+   "(red giant|carbon)",
+   "(distance|Hubble)"
+  ]
+ },
+ {
+  "id": "C07-12",
+  "ch": 7,
+  "claim": "A typical Type Ia supernova peaks at several billion solar luminosities.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Type_Ia_supernova"
+  ],
+  "keys": [
+   "billion",
+   "(Sun|solar|lumin)"
+  ]
+ },
+ {
+  "id": "C08-08b",
+  "ch": 8,
+  "claim": "Riess et al found distances 10 to 15 percent farther than expected in a low-density universe.",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/astro-ph/9805201"
+  ],
+  "keys": [
+   "10%",
+   "15%"
+  ]
+ },
+ {
+  "id": "C08-09",
+  "ch": 8,
+  "claim": "BOOMERanG showed the universe is close to spatially flat (2000).",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/astro-ph/0004404",
+   "https://en.wikipedia.org/wiki/BOOMERanG_experiment"
+  ],
+  "keys": [
+   "flat"
+  ]
+ },
+ {
+  "id": "C08-10",
+  "ch": 8,
+  "claim": "The High-z Supernova Search Team formed in 1994 under Schmidt and Suntzeff.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/High-Z_Supernova_Search_Team",
+   "https://en.wikipedia.org/wiki/Brian_Schmidt",
+   "https://en.wikipedia.org/wiki/Nicholas_B._Suntzeff"
+  ],
+  "keys": [
+   "(1994)",
+   "(Schmidt|Suntzeff|team)"
+  ]
+ },
+ {
+  "id": "C08-11",
+  "ch": 8,
+  "claim": "The Supernova Cosmology Project began in 1988 at Berkeley.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Supernova_Cosmology_Project",
+   "https://en.wikipedia.org/wiki/Saul_Perlmutter"
+  ],
+  "keys": [
+   "(1988|Perlmutter)",
+   "(project|supernova)"
+  ]
+ },
+ {
+  "id": "C08-12",
+  "ch": 8,
+  "claim": "A 2025-2026 study argues progenitor-age corrections weaken the supernova case for acceleration (contested).",
+  "status": "Minority, contested",
+  "urls": [
+   "https://arxiv.org/abs/2510.13121",
+   "https://arxiv.org/abs/2411.05299"
+  ],
+  "keys": [
+   "(accelerat|progenitor)",
+   "(age)"
+  ]
+ },
+ {
+  "id": "C09-08",
+  "ch": 9,
+  "claim": "Acceleration requires w below -1/3 (follows from the Friedmann acceleration equation, in which acceleration is proportional to -(1+3w) times density).",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Equation_of_state_(cosmology)",
+   "https://en.wikipedia.org/wiki/Friedmann_equations"
+  ],
+  "keys": [
+   "(1 \\+ 3 w|acceleration equation)"
+  ]
+ },
+ {
+  "id": "C09-09",
+  "ch": 9,
+  "claim": "GW170817 showed gravitational waves travel at essentially light speed, ruling out many modified gravity models.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/GW170817",
+   "https://arxiv.org/abs/1710.05834"
+  ],
+  "keys": [
+   "(speed)",
+   "(gravit)"
+  ]
+ },
+ {
+  "id": "C09-10",
+  "ch": 9,
+  "claim": "DESI uses 5,000 robotic positioners on the Mayall telescope at Kitt Peak.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Dark_Energy_Spectroscopic_Instrument",
+   "https://news.fnal.gov/2026/04/desi-completes-planned-3d-map-of-the-universe-and-continues-exploring/"
+  ],
+  "keys": [
+   "(5,?000)",
+   "(fib|robot|position)"
+  ]
+ },
+ {
+  "id": "C09-11",
+  "ch": 9,
+  "claim": "Ratra and Peebles (1988) explored a rolling scalar field model of dark energy.",
+  "status": "Hypothesis",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Quintessence_(physics)",
+   "https://en.wikipedia.org/wiki/Bharat_Ratra"
+  ],
+  "keys": [
+   "(Ratra)"
+  ]
+ },
+ {
+  "id": "C09-12",
+  "ch": 9,
+  "claim": "The Big Rip is a hypothetical fate under phantom dark energy.",
+  "status": "Speculative",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Big_Rip",
+   "https://arxiv.org/abs/astro-ph/0302506"
+  ],
+  "keys": [
+   "(phantom)"
+  ]
+ },
+ {
+  "id": "C10-08",
+  "ch": 10,
+  "claim": "The Sloan Great Wall was reported in 2003 from SDSS data.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Sloan_Great_Wall"
+  ],
+  "keys": [
+   "(2003)"
+  ]
+ },
+ {
+  "id": "C10-09",
+  "ch": 10,
+  "claim": "The 2dF Galaxy Redshift Survey measured more than 200,000 redshifts.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/2dF_Galaxy_Redshift_Survey",
+   "http://www.2dfgrs.net/"
+  ],
+  "keys": [
+   "(2[0-9]{2},?[0-9]{3})",
+   "(galax|redshift)"
+  ]
+ },
+ {
+  "id": "C10-10",
+  "ch": 10,
+  "claim": "Laniakea means immense heaven and spans about 500 million light-years.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Laniakea_Supercluster"
+  ],
+  "keys": [
+   "(immense heaven|520 million|500 million)"
+  ]
+ },
+ {
+  "id": "C10-11",
+  "ch": 10,
+  "claim": "Zel'dovich (1970) showed collapse forms sheet-like structures first.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Zeldovich_pancake",
+   "https://en.wikipedia.org/wiki/Zeldovich_approximation",
+   "https://en.wikipedia.org/wiki/Yakov_Zeldovich"
+  ],
+  "keys": [
+   "(pancake|sheet)"
+  ]
+ },
+ {
+  "id": "C10-12",
+  "ch": 10,
+  "claim": "The term cosmic web was popularised by Bond, Kofman and Pogosyan (1996).",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Observable_universe",
+   "https://en.wikipedia.org/wiki/Galaxy_filament",
+   "https://arxiv.org/abs/astro-ph/9512141"
+  ],
+  "keys": [
+   "(Bond|cosmic web|filaments are woven)"
+  ]
+ },
+ {
+  "id": "C10-13",
+  "ch": 10,
+  "claim": "Fast radio bursts trace ordinary matter between galaxies.",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/2005.13161",
+   "https://www.cfa.harvard.edu/news/astronomers-locate-universes-missing-matter",
+   "https://en.wikipedia.org/wiki/Missing_baryon_problem"
+  ],
+  "keys": [
+   "(baryon|matter)",
+   "(radio burst|FRB|intergalactic)"
+  ]
+ },
+ {
+  "id": "C10-14",
+  "ch": 10,
+  "claim": "IllustrisTNG simulations include gas physics, magnetic fields and feedback.",
+  "status": "Established",
+  "urls": [
+   "https://www.tng-project.org/about/",
+   "https://en.wikipedia.org/wiki/Illustris_project"
+  ],
+  "keys": [
+   "(magnet)"
+  ]
+ },
+ {
+  "id": "C11-16",
+  "ch": 11,
+  "claim": "The 2010 decadal survey ranked a wide-field infrared survey telescope as top large space priority.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope",
+   "https://science.nasa.gov/mission/roman-space-telescope/timeline/"
+  ],
+  "keys": [
+   "2010",
+   "(decadal|priority|survey)"
+  ]
+ },
+ {
+  "id": "C11-17",
+  "ch": 11,
+  "claim": "NASA received a 2.4 m telescope assembly from another US agency (NRO), changing the design.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope",
+   "https://science.nasa.gov/mission/roman-space-telescope/timeline/"
+  ],
+  "keys": [
+   "(National Reconnaissance|NRO)",
+   "(donat|telescope)"
+  ]
+ },
+ {
+  "id": "C11-18",
+  "ch": 11,
+  "claim": "The mission was named for Roman in May 2020.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/mission/roman-space-telescope/timeline/",
+   "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope",
+   "https://science.nasa.gov/mission/roman-space-telescope/who-is-nancy-grace-roman/"
+  ],
+  "keys": [
+   "(named|rename)",
+   "(Nancy Grace Roman|Roman Space Telescope)"
+  ]
+ },
+ {
+  "id": "C11-19",
+  "ch": 11,
+  "claim": "The first course correction saved fuel expected to more than double the potential lifetime.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/blogs/roman/",
+   "https://science.nasa.gov/blogs/roman/2026/09/14/nasas-roman-space-telescope-completes-first-mid-course-correction/"
+  ],
+  "keys": [
+   "double"
+  ]
+ },
+ {
+  "id": "C11-20",
+  "ch": 11,
+  "claim": "Roman's data volume is expected to be the highest of any NASA astrophysics mission so far.",
+  "status": "Expectation",
+  "urls": [
+   "https://science.nasa.gov/blogs/roman/2026/09/01/nasa-roman-space-telescopes-antenna-visor-deployed/",
+   "https://science.nasa.gov/blogs/roman/"
+  ],
+  "keys": [
+   "data volume"
+  ]
+ },
+ {
+  "id": "C11-21",
+  "ch": 11,
+  "claim": "Roman's Galactic Bulge survey is expected to find many planets and isolated black holes.",
+  "status": "Expectation",
+  "urls": [
+   "https://science.nasa.gov/mission/roman-space-telescope/galactic-bulge-time-domain-survey/"
+  ],
+  "keys": [
+   "(planet|black hole)"
+  ]
+ },
+ {
+  "id": "C12-05",
+  "ch": 12,
+  "claim": "The LISA mission is planned for launch in the mid-2030s.",
+  "status": "Planned",
+  "urls": [
+   "https://www.esa.int/Science_Exploration/Space_Science/LISA/LISA_factsheet",
+   "https://en.wikipedia.org/wiki/Laser_Interferometer_Space_Antenna"
+  ],
+  "keys": [
+   "2035"
+  ]
+ },
+ {
+  "id": "C12-06",
+  "ch": 12,
+  "claim": "JWST found more bright early galaxies than many models predicted.",
+  "status": "Under study",
+  "urls": [
+   "https://science.nasa.gov/mission/webb/science-overview/",
+   "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+   "https://www.nasa.gov/missions/webb/webb-telescope-finds-bright-galaxies-early/"
+  ],
+  "keys": [
+   "(luminous|bright)",
+   "(high.redshift|early|Big Bang)"
+  ]
+ },
+ {
+  "id": "C12-07",
+  "ch": 12,
+  "claim": "The full Euclid DR1 is scheduled for mid-2027.",
+  "status": "Scheduled",
+  "urls": [
+   "https://www.cosmos.esa.int/web/euclid/euclid-dr1",
+   "https://telescoper.blog/2026/11/12/euclid-dr1-foundation/",
+   "https://xenospectrum.com/en/euclid-dr1-foundation-3d-universe-map/"
+  ],
+  "keys": [
+   "2027"
+  ]
+ },
+ {
+  "id": "C12-08",
+  "ch": 12,
+  "claim": "In an accelerating universe, light now emitted by sufficiently distant galaxies will never reach us.",
+  "status": "Model prediction",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Future_of_an_expanding_universe",
+   "https://en.wikipedia.org/wiki/Cosmological_horizon"
+  ],
+  "keys": [
+   "(never|horizon)",
+   "(light|galax|reach)"
+  ]
+ }
+]

@@ -1,0 +1,38 @@
+g_north 0 / 660
+g_north 150 / 660
+g_north 300 / 660
+g_north 450 / 660
+g_north 600 / 660
+done g_north
+g_day 0 / 660
+g_day 150 / 660
+g_day 300 / 660
+g_day 450 / 660
+g_day 600 / 660
+done g_day
+g_night 0 / 660
+g_night 150 / 660
+g_night 300 / 660
+g_night 450 / 660
+g_night 600 / 660
+done g_night
+g_artemis 0 / 660
+g_artemis 150 / 660
+g_artemis 300 / 660
+g_artemis 450 / 660
+g_artemis 600 / 660
+done g_artemis
+g_intro 0 / 1020
+g_intro 150 / 1020
+g_intro 300 / 1020
+g_intro 450 / 1020
+g_intro 600 / 1020
+g_intro 750 / 1020
+g_intro 900 / 1020
+done g_intro
+g_full 0 / 660
+g_full 150 / 660
+g_full 300 / 660
+g_full 450 / 660
+g_full 600 / 660
+done g_full

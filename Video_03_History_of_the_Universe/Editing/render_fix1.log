@@ -1,0 +1,133 @@
+ch01 frames=16199 visuals=41 mean=12.4s
+ch02 frames=14567 visuals=33 mean=14.5s
+ch03 frames=13516 visuals=30 mean=14.8s
+ch04 frames=14598 visuals=30 mean=16.0s
+ch05 frames=15000 visuals=30 mean=16.4s
+ch06 frames=13689 visuals=30 mean=14.9s
+ch07 frames=13661 visuals=30 mean=14.9s
+ch08 frames=13983 visuals=30 mean=15.3s
+ch09 frames=14036 visuals=36 mean=12.8s
+ch10 frames=13560 visuals=34 mean=13.1s
+ch11 frames=13817 visuals=30 mean=15.1s
+ch12 frames=13659 visuals=30 mean=14.9s
+ch13 frames=13655 visuals=35 mean=12.8s
+ch14 frames=13313 visuals=31 mean=14.0s
+ch15 frames=11041 visuals=30 mean=12.0s
+ch16 frames=11418 visuals=30 mean=12.4s
+ch17 frames=13347 visuals=37 mean=11.8s
+ch18 frames=12188 visuals=33 mean=12.1s
+ch19 frames=14431 visuals=31 mean=15.3s
+ch20 frames=13759 visuals=30 mean=15.0s
+ch21 frames=14315 visuals=30 mean=15.7s
+ch22 frames=15001 visuals=33 mean=14.9s
+ch23 frames=13758 visuals=30 mean=15.0s
+ch24 frames=14111 visuals=30 mean=15.4s
+total 11020.7s (183.68 min); archive assets used 765 unique 765; diagrams 0 unique 0
+ch3 scene 9: 1742 held 42s
+ch7 scene 8: 1792 held 45s
+ch7 scene 9: 914 held 38s
+ch7 scene 10: 1717 held 35s
+ch8 scene 7: 1750 held 53s
+ch8 scene 10: 497 held 34s
+ch11 scene 8: 818 held 46s
+ch11 scene 9: 903 held 43s
+ch12 scene 9: 607 held 53s
+ch20 scene 7: 1640 held 43s
+ch20 scene 8: 1669 held 47s
+ch07 1800/13661 7.5 fps
+ch07 3600/13661 9.1 fps
+ch07 5400/13661 9.8 fps
+ch07 7200/13661 10.0 fps
+ch07 9000/13661 10.4 fps
+ch07 10800/13661 10.7 fps
+ch07 12600/13661 11.5 fps
+DONE ch07 held_frames=0 13661 frames in 19.2 min
+ch01 frames=16199 visuals=41 mean=12.4s
+ch02 frames=14567 visuals=33 mean=14.5s
+ch03 frames=13516 visuals=30 mean=14.8s
+ch04 frames=14598 visuals=30 mean=16.0s
+ch05 frames=15000 visuals=30 mean=16.4s
+ch06 frames=13689 visuals=30 mean=14.9s
+ch07 frames=13661 visuals=30 mean=14.9s
+ch08 frames=13983 visuals=30 mean=15.3s
+ch09 frames=14036 visuals=36 mean=12.8s
+ch10 frames=13560 visuals=34 mean=13.1s
+ch11 frames=13817 visuals=30 mean=15.1s
+ch12 frames=13659 visuals=30 mean=14.9s
+ch13 frames=13655 visuals=35 mean=12.8s
+ch14 frames=13313 visuals=31 mean=14.0s
+ch15 frames=11041 visuals=30 mean=12.0s
+ch16 frames=11418 visuals=30 mean=12.4s
+ch17 frames=13347 visuals=37 mean=11.8s
+ch18 frames=12188 visuals=33 mean=12.1s
+ch19 frames=14431 visuals=31 mean=15.3s
+ch20 frames=13759 visuals=30 mean=15.0s
+ch21 frames=14315 visuals=30 mean=15.7s
+ch22 frames=15001 visuals=33 mean=14.9s
+ch23 frames=13758 visuals=30 mean=15.0s
+ch24 frames=14111 visuals=30 mean=15.4s
+total 11020.7s (183.68 min); archive assets used 765 unique 765; diagrams 0 unique 0
+ch3 scene 9: 1742 held 42s
+ch7 scene 8: 1792 held 45s
+ch7 scene 9: 914 held 38s
+ch7 scene 10: 1717 held 35s
+ch8 scene 7: 1750 held 53s
+ch8 scene 10: 497 held 34s
+ch11 scene 8: 818 held 46s
+ch11 scene 9: 903 held 43s
+ch12 scene 9: 607 held 53s
+ch20 scene 7: 1640 held 43s
+ch20 scene 8: 1669 held 47s
+ch09 1800/14036 14.4 fps
+ch09 3600/14036 16.7 fps
+ch09 5400/14036 17.6 fps
+ch09 7200/14036 18.8 fps
+ch09 9000/14036 19.2 fps
+ch09 10800/14036 19.4 fps
+ch09 12600/14036 19.7 fps
+DONE ch09 held_frames=0 14036 frames in 11.9 min
+ch01 frames=16199 visuals=41 mean=12.4s
+ch02 frames=14567 visuals=33 mean=14.5s
+ch03 frames=13516 visuals=30 mean=14.8s
+ch04 frames=14598 visuals=30 mean=16.0s
+ch05 frames=15000 visuals=30 mean=16.4s
+ch06 frames=13689 visuals=30 mean=14.9s
+ch07 frames=13661 visuals=30 mean=14.9s
+ch08 frames=13983 visuals=30 mean=15.3s
+ch09 frames=14036 visuals=36 mean=12.8s
+ch10 frames=13560 visuals=34 mean=13.1s
+ch11 frames=13817 visuals=30 mean=15.1s
+ch12 frames=13659 visuals=30 mean=14.9s
+ch13 frames=13655 visuals=35 mean=12.8s
+ch14 frames=13313 visuals=31 mean=14.0s
+ch15 frames=11041 visuals=30 mean=12.0s
+ch16 frames=11418 visuals=30 mean=12.4s
+ch17 frames=13347 visuals=37 mean=11.8s
+ch18 frames=12188 visuals=33 mean=12.1s
+ch19 frames=14431 visuals=31 mean=15.3s
+ch20 frames=13759 visuals=30 mean=15.0s
+ch21 frames=14315 visuals=30 mean=15.7s
+ch22 frames=15001 visuals=33 mean=14.9s
+ch23 frames=13758 visuals=30 mean=15.0s
+ch24 frames=14111 visuals=30 mean=15.4s
+total 11020.7s (183.68 min); archive assets used 765 unique 765; diagrams 0 unique 0
+ch3 scene 9: 1742 held 42s
+ch7 scene 8: 1792 held 45s
+ch7 scene 9: 914 held 38s
+ch7 scene 10: 1717 held 35s
+ch8 scene 7: 1750 held 53s
+ch8 scene 10: 497 held 34s
+ch11 scene 8: 818 held 46s
+ch11 scene 9: 903 held 43s
+ch12 scene 9: 607 held 53s
+ch20 scene 7: 1640 held 43s
+ch20 scene 8: 1669 held 47s
+ch11 1800/13817 8.2 fps
+ch11 3600/13817 9.9 fps
+ch11 5400/13817 11.7 fps
+ch11 7200/13817 12.8 fps
+ch11 9000/13817 13.6 fps
+ch11 10800/13817 14.4 fps
+ch11 12600/13817 15.5 fps
+DONE ch11 held_frames=0 13817 frames in 14.3 min
+all chapters built

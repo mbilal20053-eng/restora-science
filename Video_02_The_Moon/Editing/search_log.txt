@@ -1,0 +1,314 @@
+ch1 'e:moon rising': 9 found, 9 new
+ch1 'e:moonrise': 9 found, 9 new
+ch1 'e:full moon': 9 found, 7 new
+ch1 'l:moon over': 9 found, 9 new
+ch1 'l:moonrise': 9 found, 9 new
+ch1 'e:crescent moon': 9 found, 8 new
+ch1 'e:earthshine': 8 found, 7 new
+ch1 'n:earthshine': 3 found, 3 new
+ch1 'n:full moon': 10 found, 10 new
+ch1 'n:moon phases': 10 found, 10 new
+ch1 'n:crescent moon': 10 found, 10 new
+ch1 's:moon phase and libration': 6 found, 6 new
+ch1 's:moon libration': 6 found, 0 new
+ch1 'n:supermoon': 10 found, 10 new
+ch1 'n:Lunar Reconnaissance Orbiter': 10 found, 10 new
+ch1 'n:LRO spacecraft': 10 found, 10 new
+ch1 'n:moon terminator': 10 found, 9 new
+ch1 'e:moon over Paranal': 0 found, 0 new
+ch1 'e:moonlight': 9 found, 9 new
+ch1 'l:moonlight': 9 found, 9 new
+ch1 'n:moon over': 10 found, 10 new
+ch1 'vn:moon phases': 6 found, 6 new
+ch1 've:moon': 5 found, 5 new
+sheet ch01_01.jpg
+sheet ch01_02.jpg
+sheet ch01_03.jpg
+sheet ch01_04.jpg
+sheet ch01_05.jpg
+ch1: 175 new candidates
+ch2 'n:moon formation': 10 found, 9 new
+ch2 'n:giant impact': 10 found, 10 new
+ch2 'n:protoplanetary disk': 5 found, 5 new
+ch2 'h:protoplanetary disc': 9 found, 9 new
+ch2 'n:lunar sample laboratory': 10 found, 10 new
+ch2 'n:moon rock': 10 found, 10 new
+ch2 'n:Genesis Rock': 2 found, 2 new
+ch2 'n:anorthosite': 1 found, 0 new
+ch2 'n:lunar magma ocean': 0 found, 0 new
+ch2 'n:GRAIL': 10 found, 7 new
+ch2 'n:GRAIL gravity map': 10 found, 6 new
+ch2 's:GRAIL gravity': 6 found, 6 new
+ch2 'n:moon interior': 10 found, 7 new
+ch2 'n:lunar sample curation': 10 found, 10 new
+ch2 'n:Apollo 17 sample': 10 found, 10 new
+ch2 'n:thin section lunar': 1 found, 1 new
+ch2 'n:young solar system illustration': 4 found, 4 new
+ch2 'vn:moon formation': 4 found, 4 new
+sheet ch02_01.jpg
+sheet ch02_02.jpg
+sheet ch02_03.jpg
+sheet ch02_04.jpg
+ch2: 110 new candidates
+ch3 'n:Mare Tranquillitatis': 10 found, 10 new
+ch3 'n:Sea of Tranquility': 10 found, 9 new
+ch3 'n:Mare Imbrium': 7 found, 7 new
+ch3 'n:Oceanus Procellarum': 10 found, 10 new
+ch3 'n:Mare Crisium': 6 found, 2 new
+ch3 'n:Mare Serenitatis': 1 found, 1 new
+ch3 'n:lunar mare': 10 found, 5 new
+ch3 'n:wrinkle ridge': 10 found, 6 new
+ch3 'n:lunar highlands': 10 found, 7 new
+ch3 'n:mare basalt': 5 found, 4 new
+ch3 'n:lunar basalt sample': 1 found, 1 new
+ch3 'n:moon color mosaic': 10 found, 10 new
+ch3 'n:Galileo moon mosaic': 10 found, 9 new
+ch3 's:moon topography': 6 found, 2 new
+ch3 'n:lunar gravity': 10 found, 6 new
+ch3 'n:moon near side': 10 found, 6 new
+ch3 'h:moon hubble': 0 found, 0 new
+sheet ch03_01.jpg
+sheet ch03_02.jpg
+sheet ch03_03.jpg
+ch3: 95 new candidates
+ch4 'n:Copernicus crater': 10 found, 9 new
+ch4 'n:Tycho crater': 6 found, 5 new
+ch4 'n:Tycho central peak': 0 found, 0 new
+ch4 'n:Orientale basin': 10 found, 9 new
+ch4 'n:Mare Orientale': 10 found, 6 new
+ch4 'n:Clavius crater': 1 found, 0 new
+ch4 'n:Linne crater': 1 found, 1 new
+ch4 'n:lunar crater': 10 found, 7 new
+ch4 'n:impact crater moon': 10 found, 9 new
+ch4 'n:new crater moon': 10 found, 10 new
+ch4 'n:lunar impact flash': 4 found, 4 new
+ch4 'n:secondary craters': 10 found, 9 new
+ch4 'n:lunar regolith': 10 found, 10 new
+ch4 'n:Apollo footprint': 10 found, 10 new
+ch4 's:Tycho': 6 found, 6 new
+ch4 's:Orientale': 6 found, 5 new
+ch4 's:Copernicus': 6 found, 6 new
+ch4 'h:Tycho': 5 found, 5 new
+ch4 'vn:Tycho crater': 1 found, 1 new
+sheet ch04_01.jpg
+sheet ch04_02.jpg
+sheet ch04_03.jpg
+sheet ch04_04.jpg
+ch4: 112 new candidates
+ch5 'n:Apennine mountains moon': 10 found, 9 new
+ch5 'n:Montes Apenninus': 1 found, 0 new
+ch5 'n:Mons Hadley': 1 found, 1 new
+ch5 'n:Hadley Rille': 10 found, 6 new
+ch5 'n:Rima Hadley': 1 found, 1 new
+ch5 "n:Schroter's Valley": 0 found, 0 new
+ch5 'n:Aristarchus': 10 found, 10 new
+ch5 'n:Aristarchus plateau': 8 found, 1 new
+ch5 'h:Aristarchus': 7 found, 7 new
+ch5 'n:Marius Hills': 3 found, 2 new
+ch5 'n:lunar pit': 10 found, 8 new
+ch5 'n:lunar skylight': 1 found, 0 new
+ch5 'n:lava tube': 5 found, 4 new
+ch5 'n:Ina caldera': 0 found, 0 new
+ch5 'n:Reiner Gamma': 5 found, 3 new
+ch5 'n:lunar swirl': 10 found, 6 new
+ch5 'n:Rupes Recta': 1 found, 1 new
+ch5 'n:Straight Wall moon': 1 found, 1 new
+ch5 'n:lobate scarp': 7 found, 6 new
+ch5 's:Aristarchus': 6 found, 4 new
+ch5 's:lunar pits': 3 found, 3 new
+sheet ch05_01.jpg
+sheet ch05_02.jpg
+sheet ch05_03.jpg
+ch5: 73 new candidates
+ch6 'n:Ranger 7': 6 found, 6 new
+ch6 'n:Ranger moon': 8 found, 6 new
+ch6 'n:Surveyor 1': 10 found, 9 new
+ch6 'n:Surveyor 3': 10 found, 10 new
+ch6 'n:Lunar Orbiter': 10 found, 4 new
+ch6 'n:Earthrise': 10 found, 10 new
+ch6 'n:Apollo 8': 10 found, 10 new
+ch6 'n:Apollo 11 launch': 10 found, 10 new
+ch6 'n:Apollo 11 crew': 10 found, 10 new
+ch6 'n:Apollo 11 lunar module': 10 found, 10 new
+ch6 'n:Apollo 11 Aldrin': 10 found, 10 new
+ch6 'n:Apollo 11 footprint': 10 found, 4 new
+ch6 'n:Apollo 11 laser reflector': 4 found, 3 new
+ch6 'n:Apollo 11 seismometer': 4 found, 4 new
+ch6 'n:Apollo 11 quarantine': 10 found, 10 new
+ch6 'n:Apollo 11 landing site LRO': 0 found, 0 new
+ch6 'n:Apollo 12 Surveyor': 10 found, 1 new
+ch6 'n:Apollo 12': 10 found, 9 new
+ch6 'n:Apollo 13': 10 found, 10 new
+ch6 'n:Apollo 14': 10 found, 10 new
+ch6 'n:Apollo 14 Fra Mauro': 10 found, 8 new
+ch6 'vn:Apollo 11': 6 found, 6 new
+ch6 'vn:Apollo 12': 6 found, 6 new
+sheet ch06_01.jpg
+sheet ch06_02.jpg
+sheet ch06_03.jpg
+sheet ch06_04.jpg
+sheet ch06_05.jpg
+ch6: 166 new candidates
+ch7 'n:Apollo 15 rover': 9 found, 9 new
+ch7 'n:Apollo 15 Hadley': 10 found, 2 new
+ch7 'n:Apollo 15 Irwin': 10 found, 8 new
+ch7 'n:Apollo 15 Scott': 10 found, 4 new
+ch7 'n:Apollo 15 Worden': 10 found, 8 new
+ch7 'n:Apollo 15 Endeavour': 1 found, 1 new
+ch7 'n:Apollo 16 rover': 10 found, 10 new
+ch7 'n:Apollo 16 Young': 10 found, 10 new
+ch7 'n:Apollo 16 Duke': 10 found, 6 new
+ch7 'n:Apollo 16 Descartes': 10 found, 9 new
+ch7 'n:Apollo 16 House Rock': 2 found, 2 new
+ch7 'n:Apollo 17 Taurus-Littrow': 10 found, 8 new
+ch7 'n:Apollo 17 Schmitt': 10 found, 10 new
+ch7 'n:Apollo 17 Cernan': 10 found, 10 new
+ch7 'n:Apollo 17 orange soil': 6 found, 5 new
+ch7 'n:Apollo 17 boulder': 10 found, 8 new
+ch7 'n:Blue Marble Apollo 17': 0 found, 0 new
+ch7 'n:Apollo 17 rover': 10 found, 1 new
+ch7 'n:lunar sample vault': 0 found, 0 new
+ch7 'n:Apollo 17 landing site': 10 found, 4 new
+ch7 'n:Apollo 15 landing site': 10 found, 6 new
+ch7 'vn:Apollo 15': 6 found, 6 new
+ch7 'vn:Apollo 17': 6 found, 6 new
+ch7 'vn:Apollo 16': 6 found, 4 new
+sheet ch07_01.jpg
+sheet ch07_02.jpg
+sheet ch07_03.jpg
+sheet ch07_04.jpg
+ch7: 137 new candidates
+ch8 'n:far side of the moon': 10 found, 3 new
+ch8 'n:lunar far side': 10 found, 4 new
+ch8 'n:farside': 10 found, 10 new
+ch8 'n:South Pole-Aitken': 10 found, 5 new
+ch8 'n:Korolev crater': 0 found, 0 new
+ch8 'n:Hertzsprung': 9 found, 5 new
+ch8 'n:Tsiolkovskiy': 4 found, 4 new
+ch8 'n:Daedalus crater': 1 found, 1 new
+ch8 'n:Mare Moscoviense': 8 found, 1 new
+ch8 "n:Chang'e 4": 0 found, 0 new
+ch8 'n:Von Karman crater': 0 found, 0 new
+ch8 "n:Chang'e 6": 0 found, 0 new
+ch8 'n:Apollo 16 far side': 5 found, 5 new
+ch8 'n:Artemis II moon': 10 found, 6 new
+ch8 'n:Artemis II Earthset': 10 found, 4 new
+ch8 'n:Artemis II eclipse': 10 found, 9 new
+ch8 'n:Artemis II far side': 10 found, 7 new
+ch8 's:far side': 6 found, 4 new
+ch8 's:South Pole-Aitken': 6 found, 4 new
+ch8 'vn:far side moon': 6 found, 6 new
+sheet ch08_01.jpg
+sheet ch08_02.jpg
+sheet ch08_03.jpg
+ch8: 78 new candidates
+ch9 'n:lunar south pole': 10 found, 10 new
+ch9 'n:moon south pole': 10 found, 6 new
+ch9 'n:Shackleton crater': 0 found, 0 new
+ch9 'n:permanently shadowed': 10 found, 9 new
+ch9 'n:ShadowCam': 0 found, 0 new
+ch9 'n:LCROSS': 10 found, 10 new
+ch9 'n:Cabeus': 0 found, 0 new
+ch9 'n:moon water ice': 10 found, 9 new
+ch9 'n:Moon Mineralogy Mapper': 10 found, 10 new
+ch9 'n:SOFIA moon water': 0 found, 0 new
+ch9 'n:Diviner': 10 found, 9 new
+ch9 'n:Chandrayaan-3': 0 found, 0 new
+ch9 'n:Vikram lander': 0 found, 0 new
+ch9 'n:Artemis landing regions': 6 found, 4 new
+ch9 'n:Malapert': 1 found, 1 new
+ch9 'n:Odysseus lander': 10 found, 10 new
+ch9 'n:IM-1': 10 found, 10 new
+ch9 'n:lunar north pole': 10 found, 8 new
+ch9 'n:Peary crater': 1 found, 0 new
+ch9 's:south pole': 6 found, 3 new
+ch9 's:Shackleton': 6 found, 5 new
+ch9 's:permanently shadowed': 6 found, 4 new
+ch9 'vn:lunar south pole': 6 found, 5 new
+sheet ch09_01.jpg
+sheet ch09_02.jpg
+sheet ch09_03.jpg
+sheet ch09_04.jpg
+ch9: 113 new candidates
+ch10 'n:lunar sunrise': 10 found, 10 new
+ch10 'n:sunrise moon surface': 10 found, 8 new
+ch10 'n:lunar surface temperature': 10 found, 10 new
+ch10 'n:Diviner temperature': 7 found, 1 new
+ch10 'n:lunar day': 10 found, 9 new
+ch10 'n:LADEE': 10 found, 9 new
+ch10 'n:lunar exosphere': 10 found, 7 new
+ch10 'n:lunar dust': 10 found, 9 new
+ch10 'n:Apollo dust spacesuit': 0 found, 0 new
+ch10 'n:moonquake': 6 found, 4 new
+ch10 'n:passive seismic experiment': 10 found, 4 new
+ch10 'n:lobate scarp': 7 found, 0 new
+ch10 'n:shrinking moon': 10 found, 10 new
+ch10 'n:Blue Ghost': 10 found, 10 new
+ch10 'n:Blue Ghost sunset': 0 found, 0 new
+ch10 'n:solar wind composition experiment': 10 found, 10 new
+ch10 'n:earth from moon surface': 10 found, 8 new
+ch10 'n:earthlit': 0 found, 0 new
+ch10 's:shrinking moon': 6 found, 6 new
+ch10 's:lunar temperature': 6 found, 4 new
+ch10 'vn:Blue Ghost': 6 found, 6 new
+sheet ch10_01.jpg
+sheet ch10_02.jpg
+sheet ch10_03.jpg
+sheet ch10_04.jpg
+ch10: 125 new candidates
+ch11 'n:Earth and Moon': 10 found, 9 new
+ch11 'n:DSCOVR moon': 3 found, 3 new
+ch11 'n:moon transit earth': 10 found, 9 new
+ch11 'n:tides': 10 found, 10 new
+ch11 'n:Bay of Fundy': 5 found, 3 new
+ch11 'n:laser ranging moon': 10 found, 7 new
+ch11 'n:lunar laser ranging': 10 found, 2 new
+ch11 'n:total solar eclipse': 10 found, 10 new
+ch11 'n:solar eclipse 2024': 10 found, 10 new
+ch11 'e:solar eclipse': 9 found, 9 new
+ch11 'n:lunar eclipse': 10 found, 10 new
+ch11 'e:lunar eclipse': 9 found, 9 new
+ch11 'l:lunar eclipse': 9 found, 9 new
+ch11 'e:total lunar eclipse': 9 found, 4 new
+ch11 'n:Earthrise LRO': 0 found, 0 new
+ch11 'n:earth from lunar orbit': 10 found, 6 new
+ch11 'n:Kaguya earthrise': 0 found, 0 new
+ch11 'n:harvest moon': 10 found, 7 new
+ch11 'n:coral spawning': 6 found, 6 new
+ch11 'e:moon over sea': 0 found, 0 new
+ch11 'l:moon': 9 found, 4 new
+sheet ch11_01.jpg
+sheet ch11_02.jpg
+sheet ch11_03.jpg
+sheet ch11_04.jpg
+ch11: 127 new candidates
+ch12 'n:Artemis I launch': 10 found, 10 new
+ch12 'n:Artemis I Orion moon': 10 found, 10 new
+ch12 'n:Artemis I Earth': 10 found, 10 new
+ch12 'n:Artemis I splashdown': 10 found, 10 new
+ch12 'n:Artemis II launch': 10 found, 10 new
+ch12 'n:Artemis II crew': 10 found, 10 new
+ch12 'n:Artemis II Orion': 10 found, 10 new
+ch12 'n:Artemis II splashdown': 10 found, 10 new
+ch12 'n:Artemis II moon': 10 found, 0 new
+ch12 'n:Human Landing System': 10 found, 10 new
+ch12 'n:Starship HLS': 10 found, 8 new
+ch12 'n:Blue Moon lander': 10 found, 2 new
+ch12 'n:CLPS': 10 found, 9 new
+ch12 'n:Blue Ghost lander': 10 found, 4 new
+ch12 'n:SLIM lander': 0 found, 0 new
+ch12 'n:Vikram crash': 0 found, 0 new
+ch12 'n:LRO': 10 found, 4 new
+ch12 'n:Artemis Accords': 10 found, 10 new
+ch12 'n:Artemis base camp': 0 found, 0 new
+ch12 'n:Apollo bootprint': 9 found, 6 new
+ch12 'e:moon setting': 5 found, 3 new
+ch12 'e:moonset': 9 found, 9 new
+ch12 'n:moon from space station': 10 found, 10 new
+ch12 'vn:Artemis II': 6 found, 5 new
+sheet ch12_01.jpg
+sheet ch12_02.jpg
+sheet ch12_03.jpg
+sheet ch12_04.jpg
+sheet ch12_05.jpg
+ch12: 160 new candidates

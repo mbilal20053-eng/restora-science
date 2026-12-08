@@ -1,0 +1,604 @@
+{
+ "chapter": 11,
+ "title": "The Roman Space Telescope",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.423625,
+   "text": "Chapter Eleven. The Roman Space Telescope.",
+   "file": "title"
+  },
+  {
+   "start": 8.223625,
+   "end": 15.563583333333334,
+   "text": "The observatory is named for an astronomer who spent much of her life making space telescopes possible.",
+   "file": "seg_00_00_66050b89cb.wav"
+  },
+  {
+   "start": 16.158583333333333,
+   "end": 22.00883333333333,
+   "text": "Nancy Grace Roman was born in Nashville, Tennessee, in nineteen twenty-five.",
+   "file": "seg_00_01_3bcddd63b4.wav"
+  },
+  {
+   "start": 22.603833333333334,
+   "end": 32.54754166666667,
+   "text": "She earned a doctorate in astronomy at the University of Chicago, and joined NASA in nineteen fifty-nine, within months of its founding.",
+   "file": "seg_00_02_c09d387148.wav"
+  },
+  {
+   "start": 33.142541666666666,
+   "end": 41.53875,
+   "text": "As its first chief of astronomy, she built support among scientists and lawmakers for observing from above the atmosphere.",
+   "file": "seg_00_03_d7a37d0b2a.wav"
+  },
+  {
+   "start": 42.13375,
+   "end": 49.09433333333333,
+   "text": "Her role in bringing the Hubble Space Telescope into being earned her the affectionate title, mother of Hubble.",
+   "file": "seg_00_04_0841352ea3.wav"
+  },
+  {
+   "start": 49.68933333333333,
+   "end": 52.28595833333333,
+   "text": "She died in two thousand and eighteen.",
+   "file": "seg_00_05_66a92cbb72.wav"
+  },
+  {
+   "start": 53.815958333333334,
+   "end": 59.998625,
+   "text": "The mission grew out of several scientific ambitions that happened to need similar tools.",
+   "file": "seg_01_00_3b4e7cbdc2.wav"
+  },
+  {
+   "start": 60.593625,
+   "end": 78.03420833333334,
+   "text": "In two thousand and ten, a national survey of American astronomers ranked a wide-field infrared space telescope as its highest priority among large new space missions, to study dark energy, search for planets, and survey the sky.",
+   "file": "seg_01_01_6bc187bb15.wav"
+  },
+  {
+   "start": 78.62920833333334,
+   "end": 89.153125,
+   "text": "Its design later changed when NASA received a spare telescope mirror assembly from another government agency, larger than originally planned.",
+   "file": "seg_01_02_ae9c6ade14.wav"
+  },
+  {
+   "start": 89.748125,
+   "end": 94.27345833333334,
+   "text": "In two thousand and twenty, the project was named for Roman.",
+   "file": "seg_01_03_0c34193218.wav"
+  },
+  {
+   "start": 95.80345833333334,
+   "end": 102.71966666666667,
+   "text": "Its primary mirror is two point four metres across, the same width as Hubble's, though far lighter.",
+   "file": "seg_02_00_ac1fef82d4.wav"
+  },
+  {
+   "start": 103.31466666666667,
+   "end": 108.28883333333333,
+   "text": "That means it can resolve fine detail in a broadly comparable way.",
+   "file": "seg_02_01_0db797379a.wav"
+  },
+  {
+   "start": 108.88383333333333,
+   "end": 113.18916666666667,
+   "text": "What sets Roman apart is how much sky it captures at once.",
+   "file": "seg_02_02_136f1d9030.wav"
+  },
+  {
+   "start": 113.78416666666666,
+   "end": 124.44858333333333,
+   "text": "A single image from its main camera covers an area at least one hundred times larger than a Hubble image, with similar sharpness in infrared light.",
+   "file": "seg_02_03_a802c232cd.wav"
+  },
+  {
+   "start": 125.97858333333333,
+   "end": 129.01120833333334,
+   "text": "That camera is the Wide Field Instrument.",
+   "file": "seg_03_00_228a7b449d.wav"
+  },
+  {
+   "start": 129.60620833333334,
+   "end": 137.15820833333333,
+   "text": "Its focal plane is a mosaic of eighteen detectors, together holding roughly three hundred million pixels.",
+   "file": "seg_03_01_45cdecc6f5.wav"
+  },
+  {
+   "start": 137.75320833333333,
+   "end": 144.41791666666666,
+   "text": "It observes from the red end of visible light into the near infrared, using a set of filters.",
+   "file": "seg_03_02_e5aea0f731.wav"
+  },
+  {
+   "start": 145.01291666666665,
+   "end": 162.46870833333332,
+   "text": "It can also spread the light of everything in its view into low-resolution spectra, using devices called a grism and a prism, so that distances to enormous numbers of galaxies, and identities of fading supernovae, can be gathered together.",
+   "file": "seg_03_03_cac01c7e87.wav"
+  },
+  {
+   "start": 163.97741666666667,
+   "end": 173.62595833333333,
+   "text": "Roman launched on a SpaceX Falcon Heavy rocket from NASA's Kennedy Space Center on the thirtieth of August, two thousand and twenty-six.",
+   "file": "seg_04_00_c9a0b04958.wav"
+  },
+  {
+   "start": 174.22095833333333,
+   "end": 184.53425,
+   "text": "An accurate first course correction saved fuel, and NASA expected the savings to more than double the potential operating life of the observatory.",
+   "file": "seg_04_01_e526746471.wav"
+  },
+  {
+   "start": 185.12925,
+   "end": 195.61866666666666,
+   "text": "Over the following weeks, its antenna and sunshade deployed, its instruments were switched on, and engineers worked to bring its optics into focus.",
+   "file": "seg_04_02_9787589b6c.wav"
+  },
+  {
+   "start": 197.14866666666666,
+   "end": 207.01108333333335,
+   "text": "Its destination is a region about one and a half million kilometres from Earth, around a point known as L2, on the side away from the Sun.",
+   "file": "seg_05_00_c82c7229d2.wav"
+  },
+  {
+   "start": 207.60608333333334,
+   "end": 220.75925,
+   "text": "There, an observatory can keep the Sun, Earth, and Moon broadly in one direction, shield its instruments from their heat, and observe large parts of the sky in a stable environment.",
+   "file": "seg_05_01_68dc37a137.wav"
+  },
+  {
+   "start": 221.35425,
+   "end": 227.23683333333332,
+   "text": "In late October, NASA announced that Roman had entered its science commissioning phase.",
+   "file": "seg_05_02_9044fd5db8.wav"
+  },
+  {
+   "start": 227.83183333333332,
+   "end": 233.03129166666668,
+   "text": "In mid November, it reported that the instruments had been precisely aligned.",
+   "file": "seg_05_03_e32942afbd.wav"
+  },
+  {
+   "start": 233.62629166666667,
+   "end": 245.91,
+   "text": "As this film was produced, first images were scheduled for release on the seventh of December, with full science operations expected by early two thousand and twenty-seven.",
+   "file": "seg_05_04_2421abb68f.wav"
+  },
+  {
+   "start": 247.44,
+   "end": 252.43204166666666,
+   "text": "Much of the first five years is devoted to three large core surveys.",
+   "file": "seg_06_00_95bf16c032.wav"
+  },
+  {
+   "start": 253.02704166666666,
+   "end": 256.5890416666667,
+   "text": "The first is the High-Latitude Wide-Area Survey.",
+   "file": "seg_06_01_39edeecf73.wav"
+  },
+  {
+   "start": 257.18404166666664,
+   "end": 271.0246666666667,
+   "text": "It is planned to cover more than five thousand square degrees, about twelve percent of the sky, in just under a year and a half of observing time, mostly away from the crowded plane of our galaxy.",
+   "file": "seg_06_02_b39e986b92.wav"
+  },
+  {
+   "start": 271.61966666666666,
+   "end": 277.77270833333336,
+   "text": "It will combine imaging with spectroscopy across hundreds of millions of galaxies.",
+   "file": "seg_06_03_0db6c52dbf.wav"
+  },
+  {
+   "start": 279.3027083333333,
+   "end": 286.6141666666667,
+   "text": "From the shapes of those galaxies, researchers will measure weak lensing and map the distribution of matter.",
+   "file": "seg_07_00_262e9d838e.wav"
+  },
+  {
+   "start": 287.20916666666665,
+   "end": 298.259375,
+   "text": "From their positions and redshifts, they will measure the acoustic ruler, and the subtle distortions caused by galaxies falling toward concentrations of mass.",
+   "file": "seg_07_01_81979f0701.wav"
+  },
+  {
+   "start": 298.854375,
+   "end": 310.34095833333333,
+   "text": "Because Roman works above the atmosphere, with a very steady point of view, many of the blurring effects that complicate ground-based shape measurements are greatly reduced.",
+   "file": "seg_07_02_c647f323df.wav"
+  },
+  {
+   "start": 310.93595833333336,
+   "end": 318.95925,
+   "text": "NASA aims for an improvement in precision on dark energy of roughly tenfold over earlier measurements.",
+   "file": "seg_07_03_dd46aeb53d.wav"
+  },
+  {
+   "start": 320.48925,
+   "end": 324.09366666666665,
+   "text": "The second is the High-Latitude Time-Domain Survey.",
+   "file": "seg_08_00_a279854981.wav"
+  },
+  {
+   "start": 324.6886666666667,
+   "end": 327.5430416666667,
+   "text": "Time domain means watching for change.",
+   "file": "seg_08_01_c0ae45b81d.wav"
+  },
+  {
+   "start": 328.13804166666665,
+   "end": 338.83125,
+   "text": "In its main component, Roman is planned to return to the same fields, about eighteen square degrees in total, every five days for around two years.",
+   "file": "seg_08_02_91937d462b.wav"
+  },
+  {
+   "start": 339.42625,
+   "end": 354.6188333333333,
+   "text": "By comparing the visits, astronomers expect to discover tens of thousands of Type Ia supernovae, many so distant that their light set out billions of years ago, along with other brief or changing events.",
+   "file": "seg_08_03_3b92f15d6e.wav"
+  },
+  {
+   "start": 356.1279166666667,
+   "end": 360.77454166666666,
+   "text": "This is a major step for the method that revealed acceleration.",
+   "file": "seg_09_00_81150444cf.wav"
+  },
+  {
+   "start": 361.3695416666667,
+   "end": 368.6442083333333,
+   "text": "Observing in the infrared captures light stretched by expansion, and reduces the dimming effect of dust.",
+   "file": "seg_09_01_8af270d6e1.wav"
+  },
+  {
+   "start": 369.23920833333335,
+   "end": 380.327125,
+   "text": "Gathering a very large sample with one stable instrument limits the troublesome mismatches that arise when data from many telescopes are stitched together.",
+   "file": "seg_09_02_3d28e68658.wav"
+  },
+  {
+   "start": 380.922125,
+   "end": 393.210125,
+   "text": "Roman's supernovae will chart expansion across the era when dark energy's influence was growing, precisely where models that differ from a constant make different predictions.",
+   "file": "seg_09_03_8f4e336cc9.wav"
+  },
+  {
+   "start": 394.95345833333334,
+   "end": 401.972125,
+   "text": "The third, the Galactic Bulge Time-Domain Survey, turns toward the crowded center of the Milky Way.",
+   "file": "seg_10_00_23bc50a0d3.wav"
+  },
+  {
+   "start": 402.567125,
+   "end": 413.088875,
+   "text": "During six observing seasons, Roman is planned to image a small set of fields there every twelve minutes, monitoring hundreds of millions of stars.",
+   "file": "seg_10_01_11b6943310.wav"
+  },
+  {
+   "start": 413.683875,
+   "end": 423.40375,
+   "text": "Through microlensing and transits, it is expected to reveal many thousands of planets, including cold worlds far from their stars.",
+   "file": "seg_10_02_08a14d9f5a.wav"
+  },
+  {
+   "start": 423.99875,
+   "end": 436.87525,
+   "text": "Microlensing can also expose isolated black holes, and may place fresh limits on small dark compact objects, including some proposed forms of primordial black holes.",
+   "file": "seg_10_03_20ad296b4c.wav"
+  },
+  {
+   "start": 438.40525,
+   "end": 452.08508333333333,
+   "text": "Roman also carries a Coronagraph Instrument, a technology demonstration designed to block the glare of a star so that much fainter planets and dust disks nearby can be detected.",
+   "file": "seg_11_00_7db3b2e8ed.wav"
+  },
+  {
+   "start": 452.68008333333336,
+   "end": 459.315875,
+   "text": "A substantial share of the mission is reserved for other proposals from the astronomical community.",
+   "file": "seg_11_01_c470580073.wav"
+  },
+  {
+   "start": 459.910875,
+   "end": 474.4848333333333,
+   "text": "Observations of nearby galaxies, stellar streams, and strong gravitational lenses could reveal small clumps of dark matter, testing how it behaves on scales where candidate theories differ.",
+   "file": "seg_11_02_0fe7057939.wav"
+  },
+  {
+   "start": 476.01483333333334,
+   "end": 479.70254166666666,
+   "text": "Roman works best alongside other observatories.",
+   "file": "seg_12_00_8a7a63c0c9.wav"
+  },
+  {
+   "start": 480.2975416666667,
+   "end": 483.97791666666666,
+   "text": "Hubble sees ultraviolet light that Roman cannot.",
+   "file": "seg_12_01_e3a7754d83.wav"
+  },
+  {
+   "start": 484.5729166666667,
+   "end": 495.09025,
+   "text": "Webb, with a much larger mirror and sensitivity to longer infrared wavelengths, can examine selected objects in extraordinary depth and detail.",
+   "file": "seg_12_02_23d932c458.wav"
+  },
+  {
+   "start": 495.68525,
+   "end": 502.46875,
+   "text": "Roman can find rare targets across wide areas, which Webb or Hubble may then study closely.",
+   "file": "seg_12_03_fcc8807ed4.wav"
+  },
+  {
+   "start": 503.06375,
+   "end": 507.01241666666664,
+   "text": "It is a partnership between the survey and the microscope.",
+   "file": "seg_12_04_af73fe782d.wav"
+  },
+  {
+   "start": 508.54241666666667,
+   "end": 511.41841666666664,
+   "text": "Two other projects share much of its purpose.",
+   "file": "seg_13_00_9b282a4040.wav"
+  },
+  {
+   "start": 512.0134166666667,
+   "end": 518.949875,
+   "text": "Euclid surveys a larger area of sky, with sharp visible imaging and infrared measurements.",
+   "file": "seg_13_01_e9dd8d77be.wav"
+  },
+  {
+   "start": 519.544875,
+   "end": 532.335,
+   "text": "The Rubin Observatory, which began its ten-year survey in June two thousand and twenty-six, repeatedly images the southern sky from Chile in visible and near-infrared light.",
+   "file": "seg_13_02_8e65fe8ace.wav"
+  },
+  {
+   "start": 532.93,
+   "end": 538.562625,
+   "text": "Their different wavelengths, depths, and sources of error allow them to check one another.",
+   "file": "seg_13_03_87a95300e2.wav"
+  },
+  {
+   "start": 539.157625,
+   "end": 543.1442916666666,
+   "text": "Where independent instruments agree, confidence grows.",
+   "file": "seg_13_04_5356e01ada.wav"
+  },
+  {
+   "start": 543.7392916666666,
+   "end": 547.592125,
+   "text": "Where they disagree, researchers learn where to look harder.",
+   "file": "seg_13_05_6a98d1326c.wav"
+  },
+  {
+   "start": 549.122125,
+   "end": 555.5647916666667,
+   "text": "Roman's data are intended to be public, without a period reserved for any private group.",
+   "file": "seg_14_00_ee37d80340.wav"
+  },
+  {
+   "start": 556.1597916666667,
+   "end": 562.487625,
+   "text": "NASA expects the volume to be the largest of any of its astrophysics missions so far.",
+   "file": "seg_14_01_df6d66f306.wav"
+  },
+  {
+   "start": 563.082625,
+   "end": 578.929625,
+   "text": "Turning it into cosmology will require careful calibration, enormous simulations, and analyses that are often blinded, so that scientists do not see the final answer while making choices that could influence it.",
+   "file": "seg_14_02_e097fa8f87.wav"
+  },
+  {
+   "start": 580.459625,
+   "end": 584.4742083333333,
+   "text": "It is worth being clear about what Roman cannot promise.",
+   "file": "seg_15_00_5629573e88.wav"
+  },
+  {
+   "start": 585.0692083333333,
+   "end": 589.1243333333333,
+   "text": "It will not capture a particle of dark matter in a detector.",
+   "file": "seg_15_01_d138ca5840.wav"
+  },
+  {
+   "start": 589.7193333333333,
+   "end": 595.4457916666667,
+   "text": "It may narrow the possibilities for dark energy without explaining its origin.",
+   "file": "seg_15_02_561e08e1db.wav"
+  },
+  {
+   "start": 596.0407916666667,
+   "end": 605.3770833333333,
+   "text": "It may confirm a cosmological constant to far greater precision, which would be an important result, if a less dramatic one.",
+   "file": "seg_15_03_cec064def9.wav"
+  },
+  {
+   "start": 605.9720833333333,
+   "end": 610.2015416666667,
+   "text": "Or it may find a clear departure that survives every check.",
+   "file": "seg_15_04_ed2e835720.wav"
+  },
+  {
+   "start": 610.7965416666667,
+   "end": 612.6377083333333,
+   "text": "The surveys are planned.",
+   "file": "seg_15_05_3ac9bcbc3c.wav"
+  },
+  {
+   "start": 613.2327083333333,
+   "end": 617.1273333333334,
+   "text": "The discoveries, whatever they are, have not yet been made.",
+   "file": "seg_15_06_104b2d6d6c.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 8.223625,
+   "end": 53.815958333333334,
+   "vis": [
+    "nancy grace roman portrait",
+    "nancy grace roman nasa",
+    "nancy grace roman astronomer"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 53.815958333333334,
+   "end": 95.80345833333334,
+   "vis": [
+    "roman space telescope assembly goddard",
+    "roman telescope clean room",
+    "wfirst mirror"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 95.80345833333334,
+   "end": 125.97858333333333,
+   "vis": [
+    "roman space telescope primary mirror",
+    "roman optical telescope assembly",
+    "roman mirror inspection"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 125.97858333333333,
+   "end": 163.97741666666667,
+   "vis": [
+    "roman wide field instrument detectors",
+    "roman focal plane array",
+    "roman wfi"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 163.97741666666667,
+   "end": 197.14866666666666,
+   "vis": [
+    "falcon heavy roman launch",
+    "roman launch kennedy 2026",
+    "falcon heavy liftoff"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 197.14866666666666,
+   "end": 247.44,
+   "vis": [
+    "lagrange point l2 diagram",
+    "roman telescope space illustration l2",
+    "sun earth l2 orbit"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 247.44,
+   "end": 279.3027083333333,
+   "vis": [
+    "roman high latitude wide area survey",
+    "roman survey footprint sky map",
+    "roman simulated galaxies"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 279.3027083333333,
+   "end": 320.48925,
+   "vis": [
+    "roman weak lensing simulation",
+    "roman dark matter map simulation",
+    "weak lensing roman"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 320.48925,
+   "end": 356.1279166666667,
+   "vis": [
+    "roman high latitude time domain survey",
+    "roman supernova simulation",
+    "roman time domain"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 356.1279166666667,
+   "end": 394.95345833333334,
+   "vis": [
+    "roman supernova hubble comparison",
+    "distant supernova infrared",
+    "roman supernova infographic"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 394.95345833333334,
+   "end": 438.40525,
+   "vis": [
+    "roman galactic bulge survey",
+    "milky way galactic center stars",
+    "roman microlensing illustration"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 438.40525,
+   "end": 476.01483333333334,
+   "vis": [
+    "roman coronagraph instrument",
+    "coronagraph exoplanet imaging",
+    "roman coronagraph jpl"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 476.01483333333334,
+   "end": 508.54241666666667,
+   "vis": [
+    "roman hubble webb comparison",
+    "hubble webb telescopes",
+    "james webb space telescope"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 508.54241666666667,
+   "end": 549.122125,
+   "vis": [
+    "euclid rubin roman complement",
+    "rubin observatory lsst camera",
+    "euclid spacecraft"
+   ]
+  },
+  {
+   "index": 14,
+   "start": 549.122125,
+   "end": 580.459625,
+   "vis": [
+    "roman space telescope illustration deep space",
+    "roman observatory render",
+    "roman data"
+   ]
+  },
+  {
+   "index": 15,
+   "start": 580.459625,
+   "end": 617.1273333333334,
+   "vis": [
+    "roman space telescope sunset launch",
+    "milky way stars calm",
+    "roman telescope journey"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  8.223625
+ ],
+ "duration": 619.7333333333333,
+ "frames": 18592,
+ "pause_scale": 0.85,
+ "speech_seconds": 553.8237083333333,
+ "words": 1236,
+ "wpm_effective": 121.79265618694907
+}

@@ -1,0 +1,6 @@
+{
+ "dissolve_frames": 36,
+ "chapter_fade_frames": 36,
+ "type": "linear-light cross-dissolve with smoothstep easing",
+ "chapter_join": "fade to black, then fade from black into the next title card, over continuous music"
+}

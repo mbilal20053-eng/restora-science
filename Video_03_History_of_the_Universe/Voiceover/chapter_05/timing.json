@@ -1,0 +1,458 @@
+{
+ "chapter": 5,
+ "title": "The Primordial Soup",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.952333333333334,
+   "text": "Chapter Five. The Primordial Soup.",
+   "file": "title"
+  },
+  {
+   "start": 7.7523333333333335,
+   "end": 15.733458333333333,
+   "text": "When inflation ended, the universe was filled with an extremely hot mixture of particles and radiation.",
+   "file": "seg_00_00_1088cb107b.wav"
+  },
+  {
+   "start": 16.89164583333333,
+   "end": 25.7670625,
+   "text": "In the first tiny fraction of a second, it was too hot for the particles we know as protons and neutrons to exist.",
+   "file": "seg_00_01_cb95eccc89.wav"
+  },
+  {
+   "start": 26.92525,
+   "end": 38.086958333333335,
+   "text": "Instead, their smaller constituents, called quarks, moved freely in a hot soup alongside gluons, the carriers of the strong nuclear force.",
+   "file": "seg_00_02_2d77165c79.wav"
+  },
+  {
+   "start": 39.24514583333333,
+   "end": 42.6090625,
+   "text": "This state is called a quark–gluon plasma.",
+   "file": "seg_00_03_286c440621.wav"
+  },
+  {
+   "start": 43.76725,
+   "end": 50.593916666666665,
+   "text": "Physicists believe the whole universe was in this state for the first few millionths of a second.",
+   "file": "seg_00_04_30afe3cdbb.wav"
+  },
+  {
+   "start": 53.60520833333333,
+   "end": 58.05566666666667,
+   "text": "We can study a tiny sample of this state in the laboratory.",
+   "file": "seg_01_00_f8ae411742.wav"
+  },
+  {
+   "start": 59.213854166666664,
+   "end": 72.36727083333334,
+   "text": "At the Relativistic Heavy Ion Collider in New York, and at the Large Hadron Collider in Europe, physicists collide the nuclei of heavy atoms at nearly the speed of light.",
+   "file": "seg_01_01_6f443471eb.wav"
+  },
+  {
+   "start": 73.52545833333333,
+   "end": 80.40595833333333,
+   "text": "For a moment, a droplet of quark–gluon plasma forms, hotter than anything in the Sun.",
+   "file": "seg_01_02_a246ffd548.wav"
+  },
+  {
+   "start": 81.56414583333333,
+   "end": 87.9773125,
+   "text": "Surprisingly, it behaves less like a gas and more like a nearly perfect liquid.",
+   "file": "seg_01_03_e23a87c36b.wav"
+  },
+  {
+   "start": 89.1355,
+   "end": 95.54683333333334,
+   "text": "These experiments give real data about the conditions of the very early universe.",
+   "file": "seg_01_04_e9dc322131.wav"
+  },
+  {
+   "start": 98.558125,
+   "end": 101.34116666666667,
+   "text": "As the universe expanded, it cooled.",
+   "file": "seg_02_00_ff7dca1d94.wav"
+  },
+  {
+   "start": 102.49935416666666,
+   "end": 119.28672916666666,
+   "text": "When it was about a millionth of a second old, and the temperature had fallen to around a trillion degrees, the quarks became bound together in threes to form protons and neutrons, and in pairs to form short-lived particles.",
+   "file": "seg_02_01_19aa6b4b53.wav"
+  },
+  {
+   "start": 120.44491666666667,
+   "end": 123.33033333333333,
+   "text": "This process is called confinement.",
+   "file": "seg_02_02_8757f5e303.wav"
+  },
+  {
+   "start": 124.48852083333334,
+   "end": 129.86452083333333,
+   "text": "Free quarks have never been observed in nature or in experiments since.",
+   "file": "seg_02_03_a0ebb8d18f.wav"
+  },
+  {
+   "start": 131.02270833333333,
+   "end": 134.73545833333333,
+   "text": "They exist only inside larger particles.",
+   "file": "seg_02_04_08283c7e8e.wav"
+  },
+  {
+   "start": 137.74675,
+   "end": 139.92275,
+   "text": "There is a deep puzzle here.",
+   "file": "seg_03_00_62b9efebde.wav"
+  },
+  {
+   "start": 141.0809375,
+   "end": 147.84202083333332,
+   "text": "Every particle of matter has a corresponding antiparticle with the opposite charge.",
+   "file": "seg_03_01_0fc24ee032.wav"
+  },
+  {
+   "start": 149.00020833333335,
+   "end": 154.93441666666666,
+   "text": "When a particle meets its antiparticle, both vanish in a flash of energy.",
+   "file": "seg_03_02_2c1e18c0e1.wav"
+  },
+  {
+   "start": 156.09260416666666,
+   "end": 168.0985625,
+   "text": "If the early universe had contained exactly equal amounts of matter and antimatter, they would have annihilated almost completely, leaving only radiation.",
+   "file": "seg_03_03_abf50c33be.wav"
+  },
+  {
+   "start": 169.25675,
+   "end": 174.32916666666668,
+   "text": "Yet our universe is full of matter, and has almost no antimatter.",
+   "file": "seg_03_04_54784d019e.wav"
+  },
+  {
+   "start": 175.48735416666668,
+   "end": 183.7366875,
+   "text": "A slight imbalance, of roughly one extra particle of matter for every billion pairs, must have existed.",
+   "file": "seg_03_05_e7c8a56164.wav"
+  },
+  {
+   "start": 186.74797916666665,
+   "end": 189.11839583333332,
+   "text": "Why was there an imbalance?",
+   "file": "seg_04_00_b875901eb0.wav"
+  },
+  {
+   "start": 190.27658333333332,
+   "end": 200.208125,
+   "text": "In nineteen sixty-seven, the physicist Andrei Sakharov listed the conditions that any explanation would need to satisfy.",
+   "file": "seg_04_01_4cfdfd92f9.wav"
+  },
+  {
+   "start": 201.3663125,
+   "end": 211.94152083333333,
+   "text": "Experiments have found small differences in the behaviour of matter and antimatter, called charge-parity violation, in certain particles.",
+   "file": "seg_04_02_6ef6da449e.wav"
+  },
+  {
+   "start": 213.09970833333333,
+   "end": 218.33025,
+   "text": "But the known effects are far too small to account for the observed excess.",
+   "file": "seg_04_03_22434b0c6a.wav"
+  },
+  {
+   "start": 219.4884375,
+   "end": 233.7261875,
+   "text": "The origin of the matter–antimatter asymmetry is therefore one of the great unsolved questions in physics, and experiments in neutrino physics are among those searching for clues.",
+   "file": "seg_04_04_1e26d37283.wav"
+  },
+  {
+   "start": 236.73747916666667,
+   "end": 244.18422916666665,
+   "text": "Neutrinos are among the most abundant particles in the universe, and also the least interactive.",
+   "file": "seg_05_00_48da9ac2d4.wav"
+  },
+  {
+   "start": 245.34241666666668,
+   "end": 249.67075,
+   "text": "They pass through ordinary matter almost without notice.",
+   "file": "seg_05_01_6d89281539.wav"
+  },
+  {
+   "start": 250.8289375,
+   "end": 261.3368125,
+   "text": "When the universe was about a second old, it had cooled enough that neutrinos stopped interacting much with other matter and began to travel freely.",
+   "file": "seg_05_02_7899cd6bea.wav"
+  },
+  {
+   "start": 262.495,
+   "end": 270.709,
+   "text": "They have been streaming through space ever since, and the cosmic neutrino background should be a relic of that moment.",
+   "file": "seg_05_03_aefa574641.wav"
+  },
+  {
+   "start": 271.8671875,
+   "end": 280.85347916666666,
+   "text": "It has not been directly detected, but its effects on the early universe have been inferred from the microwave background.",
+   "file": "seg_05_04_de90d8476c.wav"
+  },
+  {
+   "start": 283.86477083333335,
+   "end": 290.8256875,
+   "text": "Earlier, when the universe was around a trillionth of a second old, another transition occurred.",
+   "file": "seg_06_00_f9b77096b7.wav"
+  },
+  {
+   "start": 291.983875,
+   "end": 298.72225,
+   "text": "The Higgs field, which gives mass to elementary particles, settled into its present state.",
+   "file": "seg_06_01_78582e34d7.wav"
+  },
+  {
+   "start": 299.8804375,
+   "end": 311.07297916666664,
+   "text": "Before this, particles such as the W and Z bosons were massless in the model, and the weak and electromagnetic forces behaved as one.",
+   "file": "seg_06_02_8008b5e634.wav"
+  },
+  {
+   "start": 312.23116666666664,
+   "end": 317.79158333333334,
+   "text": "Afterward, those particles acquired mass, and the two forces separated.",
+   "file": "seg_06_03_76432184fb.wav"
+  },
+  {
+   "start": 318.94977083333333,
+   "end": 326.24322916666665,
+   "text": "The discovery of the Higgs boson in two thousand and twelve confirmed a key part of this picture.",
+   "file": "seg_06_04_bd23fbdf23.wav"
+  },
+  {
+   "start": 329.25452083333334,
+   "end": 339.6894791666667,
+   "text": "As the temperature continued to fall, electrons and their antiparticles, positrons, were produced less easily from radiation.",
+   "file": "seg_07_00_9e96890469.wav"
+  },
+  {
+   "start": 340.84766666666667,
+   "end": 348.225375,
+   "text": "At about ten seconds, the temperature dropped below the level at which light could create such pairs.",
+   "file": "seg_07_01_0d5ee7df8c.wav"
+  },
+  {
+   "start": 349.3835625,
+   "end": 356.5171041666667,
+   "text": "The remaining pairs annihilated, leaving the small excess of electrons that exists today.",
+   "file": "seg_07_02_3460a94ab5.wav"
+  },
+  {
+   "start": 357.6752916666667,
+   "end": 365.588875,
+   "text": "The energy released slightly heated the radiation, but not the neutrinos, which had already decoupled.",
+   "file": "seg_07_03_50f1156914.wav"
+  },
+  {
+   "start": 366.7470625,
+   "end": 374.3630625,
+   "text": "This is why the neutrino background is predicted to be a little cooler than the microwave background.",
+   "file": "seg_07_04_59c1f14350.wav"
+  },
+  {
+   "start": 377.37435416666665,
+   "end": 382.66252083333336,
+   "text": "Somewhere in this early period, dark matter also had to originate.",
+   "file": "seg_08_00_3dca061231.wav"
+  },
+  {
+   "start": 383.82070833333336,
+   "end": 391.38354166666664,
+   "text": "We know from many observations that most of the matter in the universe does not interact with light.",
+   "file": "seg_08_01_2a29a84d97.wav"
+  },
+  {
+   "start": 392.54172916666664,
+   "end": 394.9197291666667,
+   "text": "Its nature is unknown.",
+   "file": "seg_08_02_ab23913252.wav"
+  },
+  {
+   "start": 396.0779166666667,
+   "end": 406.317,
+   "text": "It may be made of a particle not yet found, such as a weakly interacting massive particle or an axion, or it might be something else.",
+   "file": "seg_08_03_83797f07cf.wav"
+  },
+  {
+   "start": 407.4751875,
+   "end": 412.25177083333335,
+   "text": "How and when it was produced depends on which idea is correct.",
+   "file": "seg_08_04_1a0b334066.wav"
+  },
+  {
+   "start": 413.40995833333335,
+   "end": 420.9835,
+   "text": "Experiments deep underground and in space continue to search, and so far none has detected it.",
+   "file": "seg_08_05_e4cd18ab72.wav"
+  },
+  {
+   "start": 423.9947916666667,
+   "end": 434.5842916666667,
+   "text": "In the standard model of cosmology, ordinary matter accounts for only about five percent of the total energy content of the universe.",
+   "file": "seg_09_00_2571c67948.wav"
+  },
+  {
+   "start": 435.74247916666667,
+   "end": 442.8065625,
+   "text": "About twenty-seven percent is dark matter, and about sixty-eight percent is dark energy.",
+   "file": "seg_09_01_61a8791431.wav"
+  },
+  {
+   "start": 443.96475,
+   "end": 451.2540416666667,
+   "text": "These figures come from measurements of the microwave background, galaxy surveys and supernovae.",
+   "file": "seg_09_02_b1e0990864.wav"
+  },
+  {
+   "start": 452.4122291666667,
+   "end": 464.6479791666667,
+   "text": "At the time we are describing, shortly after the Big Bang, radiation was by far the dominant component, and matter would become more important only later.",
+   "file": "seg_09_03_1cc994e062.wav"
+  },
+  {
+   "start": 467.6592708333333,
+   "end": 484.3614375,
+   "text": "By the time the universe was a few seconds old, it consisted of a hot, dense plasma of protons, neutrons, electrons, photons and neutrinos, with the unknown dark matter as an unseen companion.",
+   "file": "seg_10_00_f6b838fe32.wav"
+  },
+  {
+   "start": 485.519625,
+   "end": 488.164625,
+   "text": "It was still much too hot for atoms.",
+   "file": "seg_10_01_5b9eba97f8.wav"
+  },
+  {
+   "start": 489.3228125,
+   "end": 497.39972916666665,
+   "text": "In the next chapter, we reach the moment when the first atomic nuclei could form, in the first three minutes.",
+   "file": "seg_10_02_81710bbb70.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.7523333333333335,
+   "end": 53.60520833333333,
+   "vis": [
+    "quark gluon plasma",
+    "early universe plasma illustration",
+    "rhic collision plasma"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 53.60520833333333,
+   "end": 98.558125,
+   "vis": [
+    "brookhaven rhic",
+    "alice cern lead collisions",
+    "heavy ion collision detector"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 98.558125,
+   "end": 137.74675,
+   "vis": [
+    "hadron formation diagram",
+    "protons neutrons forming",
+    "quark confinement illustration"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 137.74675,
+   "end": 186.74797916666665,
+   "vis": [
+    "matter antimatter symmetry",
+    "antimatter annihilation illustration",
+    "cern antimatter"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 186.74797916666665,
+   "end": 236.73747916666667,
+   "vis": [
+    "sakharov conditions diagram",
+    "baryon asymmetry",
+    "cp violation diagram"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 236.73747916666667,
+   "end": 283.86477083333335,
+   "vis": [
+    "neutrino detector",
+    "super kamiokande",
+    "neutrino physics experiment"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 283.86477083333335,
+   "end": 329.25452083333334,
+   "vis": [
+    "electroweak symmetry breaking",
+    "higgs boson cms",
+    "higgs field illustration"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 329.25452083333334,
+   "end": 377.37435416666665,
+   "vis": [
+    "electron positron annihilation",
+    "pair production illustration",
+    "gamma ray pair production"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 377.37435416666665,
+   "end": 423.9947916666667,
+   "vis": [
+    "dark matter early universe",
+    "dark matter candidates diagram",
+    "wimp axion illustration"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 423.9947916666667,
+   "end": 467.6592708333333,
+   "vis": [
+    "universe composition pie chart",
+    "dark matter dark energy ordinary matter",
+    "planck cosmic recipe"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 467.6592708333333,
+   "end": 497.39972916666665,
+   "vis": [
+    "night sky stars calm",
+    "quiet starfield",
+    "stars night"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.7523333333333335
+ ],
+ "duration": 500.0,
+ "frames": 15000,
+ "pause_scale": 1.1581920289855065,
+ "speech_seconds": 409.73241666666667,
+ "words": 869,
+ "wpm_effective": 106.48478975623402
+}

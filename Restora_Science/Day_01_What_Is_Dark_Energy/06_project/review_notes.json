@@ -1,0 +1,29 @@
+{
+ "summary": "The frame sheets and both thumbnails were also inspected visually by the AI producer. No person has watched or listened to the finished Short.",
+ "inspection": [
+  "All 15 pictures sit on a dark background with a dominant object. Shots 1, 2 and 15 are crowded galaxy fields with one brightest subject. Full-size crops from shots 4, 6, 9, 11, 13 and 14 show no blocky enlargement; faint targets show the telescope's own grain (shots 11 and 14), and the lensed ring (shot 13) is slightly soft.",
+  "Captions are large, spelled as in the script, inside the side margins and never clipped. Over the brighter pictures (shots 8 and 9) they stay readable thanks to the outline and shading, but the background is busier there.",
+  "Frame 0.00 s and the last frame are black by design (fades).",
+  "Mid-dissolve frames show two overlapping pictures with no flash or hard cut.",
+  "Thumbnail and cover: one large galaxy, two words, readable in a 168-pixel-wide preview.",
+  "Narrator median pitch measured at about 99 Hz (a low male register)."
+ ],
+ "fixed": [
+  "First render: captions came out at about 56 px type size, below the 72-86 px specification. Raised to 78 px and re-rendered.",
+  "Supernova 1994D sat under the caption area, and a few galaxies crowded it. Reframed; one picture rotated differently to move a bright star out of the way.",
+  "Picture order adjusted so that each change follows its line of narration.",
+  "One caption was too wide for the margins and was regrouped.",
+  "A single-pass transcription of the whole voice track misheard two words. Checked sentence by sentence with two speech models, the audio matched the script; caption timing now uses the sentence-by-sentence method."
+ ],
+ "limitations": [
+  "The voice is synthetic (Kokoro-82M). Please listen once before publishing, especially around 0:26-0:30 and the last line, where the first whole-file transcription had differed.",
+  "Pictures illustrate the narration; they are not the 1998 survey data. SN 1994D is a nearby supernova, Kepler's remnant is in our own galaxy, and the edge-on galaxy hosted a supernova in 1999.",
+  "Telescope colours are processed representations (X-ray and infrared light shown as visible colours). Five pictures are rotated for the vertical frame, and all are colour graded.",
+  "The 68% figure belongs to the standard cosmological model; published values range from about 68% to 70%.",
+  "Facts were checked by matching quoted passages on primary-source pages. No scientist has reviewed the script.",
+  "The Kepler picture's publisher record names only 'Chandra X-Ray Observatory'; the credit used here adds 'NASA /'. The other 14 credits match their publisher records exactly.",
+  "The caption safe zone follows the percentages in the brief; YouTube's overlay differs between devices, so preview on a phone.",
+  "The reference channel ScienceBeforeSleep was not viewed; the look follows the written brief, and nothing was copied.",
+  "The build uses the Python environment and voice model in ../../../_pipeline, and the picture download step reads the Video 01 image catalogue."
+ ]
+}

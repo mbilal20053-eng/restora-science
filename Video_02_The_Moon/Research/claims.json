@@ -1,0 +1,1705 @@
+[
+ {
+  "id": "M01-01",
+  "ch": 1,
+  "claim": "The Moon is about 3,474 km across, a little over a quarter of Earth's width.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/moon/facts/",
+   "https://en.wikipedia.org/wiki/Moon"
+  ],
+  "keys": [
+   "3,?47[45]",
+   "(kilomet|km)"
+  ]
+ },
+ {
+  "id": "M01-02",
+  "ch": 1,
+  "claim": "The Moon's average distance is about 384,400 km.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/moon/facts/",
+   "https://science.nasa.gov/moon/facts/",
+   "https://en.wikipedia.org/wiki/Lunar_distance"
+  ],
+  "keys": [
+   "384,?40\\d|238,?85\\d",
+   "(km|kilomet|mile)"
+  ]
+ },
+ {
+  "id": "M01-03",
+  "ch": 1,
+  "claim": "Moonlight takes about 1.3 seconds to reach Earth.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Lunar_distance",
+   "https://en.wikipedia.org/wiki/Moon"
+  ],
+  "keys": [
+   "1\\.2\\d|1\\.3",
+   "second"
+  ]
+ },
+ {
+  "id": "M01-04",
+  "ch": 1,
+  "claim": "All the other planets would fit between Earth and the Moon at average distance.",
+  "status": "Established",
+  "urls": [
+   "https://www.universetoday.com/115672/you-could-fit-all-the-planets-between-the-earth-and-the-moon/",
+   "https://en.wikipedia.org/wiki/Lunar_distance"
+  ],
+  "keys": [
+   "planets",
+   "(fit|between)"
+  ]
+ },
+ {
+  "id": "M01-05",
+  "ch": 1,
+  "claim": "The cycle of phases (synodic month) is about 29.5 days.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/moon/moon-phases/",
+   "https://en.wikipedia.org/wiki/Lunar_month"
+  ],
+  "keys": [
+   "29\\.5",
+   "day"
+  ]
+ },
+ {
+  "id": "M01-06",
+  "ch": 1,
+  "claim": "The Moon's distance ranges from about 363,000 km to about 405,000 km.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/moon/facts/",
+   "https://en.wikipedia.org/wiki/Lunar_distance",
+   "https://science.nasa.gov/solar-system/skywatching/what-is-a-supermoon/"
+  ],
+  "keys": [
+   "36[23],?\\d{3}|225,?\\d{3}",
+   "40[56],?\\d{3}|252,?\\d{3}"
+  ]
+ },
+ {
+  "id": "M01-07",
+  "ch": 1,
+  "claim": "A full Moon at perigee looks about 14% larger than at apogee.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/solar-system/skywatching/what-is-a-supermoon/",
+   "https://science.nasa.gov/moon/supermoon/",
+   "https://en.wikipedia.org/wiki/Supermoon"
+  ],
+  "keys": [
+   "14\\s?(%|percent)"
+  ]
+ },
+ {
+  "id": "M01-08",
+  "ch": 1,
+  "claim": "Leonardo da Vinci explained earthshine in his notebooks (Codex Leicester).",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Earthshine",
+   "https://en.wikipedia.org/wiki/Codex_Leicester"
+  ],
+  "keys": [
+   "Leonardo",
+   "(earthshine|ashen|light)"
+  ]
+ },
+ {
+  "id": "M01-09",
+  "ch": 1,
+  "claim": "The Moon is in synchronous rotation; libration lets us see about 59% of its surface.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Libration",
+   "https://science.nasa.gov/moon/moon-phases/",
+   "https://en.wikipedia.org/wiki/Tidal_locking"
+  ],
+  "keys": [
+   "59\\s?(%|percent)"
+  ]
+ },
+ {
+  "id": "M01-10",
+  "ch": 1,
+  "claim": "The dark regions are called maria, Latin for seas, and are plains of volcanic basalt.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Lunar_mare",
+   "https://science.nasa.gov/moon/composition/"
+  ],
+  "keys": [
+   "(maria|mare)",
+   "basalt"
+  ]
+ },
+ {
+  "id": "M01-11",
+  "ch": 1,
+  "claim": "Thomas Harriot drew the Moon through a telescope in July 1609, before Galileo.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Thomas_Harriot",
+   "https://www.royalsociety.org/blog/2014/08/harriot-moon/"
+  ],
+  "keys": [
+   "Harriot",
+   "1609"
+  ]
+ },
+ {
+  "id": "M01-12",
+  "ch": 1,
+  "claim": "Galileo's Sidereus Nuncius (March 1610) showed lunar mountains and an irregular terminator.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Sidereus_Nuncius"
+  ],
+  "keys": [
+   "1610",
+   "(mountain|Moon)"
+  ]
+ },
+ {
+  "id": "M01-13",
+  "ch": 1,
+  "claim": "NASA's Lunar Reconnaissance Orbiter has orbited the Moon since 2009.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/mission/lro/",
+   "https://en.wikipedia.org/wiki/Lunar_Reconnaissance_Orbiter"
+  ],
+  "keys": [
+   "2009",
+   "(launch|orbit)"
+  ]
+ },
+ {
+  "id": "M01-14",
+  "ch": 1,
+  "claim": "The full Moon is roughly 400,000 times fainter than the Sun.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Moonlight",
+   "https://en.wikipedia.org/wiki/Full_moon"
+  ],
+  "keys": [
+   "(400,?000|400 000|four hundred thousand)"
+  ]
+ },
+ {
+  "id": "M02-01",
+  "ch": 2,
+  "claim": "The giant impact hypothesis: a Mars-sized body struck the young Earth and debris formed the Moon.",
+  "status": "Leading interpretation",
+  "urls": [
+   "https://science.nasa.gov/moon/formation/",
+   "https://en.wikipedia.org/wiki/Giant-impact_hypothesis"
+  ],
+  "keys": [
+   "Mars",
+   "(impact|collision)"
+  ]
+ },
+ {
+  "id": "M02-02",
+  "ch": 2,
+  "claim": "The giant impact idea was proposed in the mid-1970s (Hartmann & Davis 1975; Cameron & Ward 1976).",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Giant-impact_hypothesis"
+  ],
+  "keys": [
+   "197[56]",
+   "(Hartmann|Cameron)"
+  ]
+ },
+ {
+  "id": "M02-03",
+  "ch": 2,
+  "claim": "The impactor is often called Theia, after the mother of Selene.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Theia_(planet)",
+   "https://en.wikipedia.org/wiki/Giant-impact_hypothesis"
+  ],
+  "keys": [
+   "Theia",
+   "Selene"
+  ]
+ },
+ {
+  "id": "M02-04",
+  "ch": 2,
+  "claim": "The Moon has a small iron core and is depleted in volatile elements.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Giant-impact_hypothesis",
+   "https://science.nasa.gov/moon/composition/"
+  ],
+  "keys": [
+   "(iron|core)",
+   "(small|volatile)"
+  ]
+ },
+ {
+  "id": "M02-05",
+  "ch": 2,
+  "claim": "Lunar and terrestrial oxygen isotopes are nearly identical, a puzzle for the impact model.",
+  "status": "Hypothesis / debated",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Giant-impact_hypothesis"
+  ],
+  "keys": [
+   "isotop",
+   "(identical|similar|indistinguishable)"
+  ]
+ },
+ {
+  "id": "M02-06",
+  "ch": 2,
+  "claim": "2022 NASA Ames simulations suggested a moon could form within hours of the impact.",
+  "status": "Hypothesis / debated",
+  "urls": [
+   "https://www.nasa.gov/centers-and-facilities/ames/moon-formed-in-hours-simulations-at-nasa-ames-suggest/",
+   "https://www.nasa.gov/missions/moon-formed-in-hours-nasa-simulations/",
+   "https://en.wikipedia.org/wiki/Giant-impact_hypothesis"
+  ],
+  "keys": [
+   "hours"
+  ]
+ },
+ {
+  "id": "M02-07",
+  "ch": 2,
+  "claim": "The lunar magma ocean idea came from anorthosite fragments in Apollo 11 samples.",
+  "status": "Leading interpretation",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Lunar_magma_ocean",
+   "https://en.wikipedia.org/wiki/Anorthosite"
+  ],
+  "keys": [
+   "(Apollo 11|Apollo)",
+   "anorthosite"
+  ]
+ },
+ {
+  "id": "M02-08",
+  "ch": 2,
+  "claim": "The Genesis Rock (Apollo 15) is an anorthosite about 4 billion years old.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Genesis_Rock",
+   "https://curator.jsc.nasa.gov/lunar/lsc/15415.pdf"
+  ],
+  "keys": [
+   "(4\\.0|4\\.1|4\\.46|billion)",
+   "(anorthosite|Genesis)"
+  ]
+ },
+ {
+  "id": "M02-09",
+  "ch": 2,
+  "claim": "Zircons from Apollo 17 samples show the crust formed at least 4.46 billion years ago (2023).",
+  "status": "Established",
+  "urls": [
+   "https://news.uchicago.edu/story/moon-older-scientists-thought-new-study-finds",
+   "https://en.wikipedia.org/wiki/Moon"
+  ],
+  "keys": [
+   "4\\.46",
+   "(zircon|billion)"
+  ]
+ },
+ {
+  "id": "M02-10",
+  "ch": 2,
+  "claim": "Seismic and other data suggest a solid inner core and fluid outer core, about a fifth of the radius.",
+  "status": "Leading interpretation",
+  "urls": [
+   "https://science.nasa.gov/moon/composition/",
+   "https://en.wikipedia.org/wiki/Internal_structure_of_the_Moon"
+  ],
+  "keys": [
+   "(inner core|core)",
+   "(solid|fluid|molten)"
+  ]
+ },
+ {
+  "id": "M02-11",
+  "ch": 2,
+  "claim": "The early Moon had a magnetic field recorded in lunar rocks.",
+  "status": "Leading interpretation",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Magnetic_field_of_the_Moon",
+   "https://science.nasa.gov/moon/composition/"
+  ],
+  "keys": [
+   "(dynamo|magnetic field)",
+   "(ancient|early|once)"
+  ]
+ },
+ {
+  "id": "M02-12",
+  "ch": 2,
+  "claim": "GRAIL (2012) mapped lunar gravity; the crust is porous and thinner on the near side.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/mission/grail/",
+   "https://en.wikipedia.org/wiki/GRAIL"
+  ],
+  "keys": [
+   "GRAIL",
+   "(gravity|crust)"
+  ]
+ },
+ {
+  "id": "M02-13",
+  "ch": 2,
+  "claim": "The Moon recedes from Earth by about 3.8 cm per year.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/moon/facts/",
+   "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiment",
+   "https://en.wikipedia.org/wiki/Orbit_of_the_Moon"
+  ],
+  "keys": [
+   "3\\.8",
+   "(cm|centimet)"
+  ]
+ },
+ {
+  "id": "M03-01",
+  "ch": 3,
+  "claim": "The maria cover about 16% of the lunar surface, mostly on the near side.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Lunar_mare"
+  ],
+  "keys": [
+   "(16|17)\\s?(%|percent)"
+  ]
+ },
+ {
+  "id": "M03-02",
+  "ch": 3,
+  "claim": "Riccioli and Grimaldi's 1651 map established names used for lunar features.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Giovanni_Battista_Riccioli",
+   "https://en.wikipedia.org/wiki/Lunar_nomenclature"
+  ],
+  "keys": [
+   "1651",
+   "(Riccioli|Grimaldi)"
+  ]
+ },
+ {
+  "id": "M03-03",
+  "ch": 3,
+  "claim": "Mare Imbrium fills a basin more than 1,000 km wide.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Mare_Imbrium"
+  ],
+  "keys": [
+   "1,?1\\d\\d\\s?km|1,1\\d\\d|Imbrium"
+  ]
+ },
+ {
+  "id": "M03-04",
+  "ch": 3,
+  "claim": "Oceanus Procellarum is more than 2,500 km across.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Oceanus_Procellarum"
+  ],
+  "keys": [
+   "2,?5\\d\\d\\s?km|2,?5\\d\\d",
+   "(Procellarum|ocean)"
+  ]
+ },
+ {
+  "id": "M03-05",
+  "ch": 3,
+  "claim": "Chang'e 5 (2020) returned samples about 2 billion years old from Oceanus Procellarum.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Chang%27e_5",
+   "https://www.nature.com/articles/s41586-021-04100-2"
+  ],
+  "keys": [
+   "(2\\.0|two) billion|2\\.0\\s?(Ga|billion)|1\\.97|2,0"
+  ]
+ },
+ {
+  "id": "M03-06",
+  "ch": 3,
+  "claim": "Most mare basalts are about 3 to 3.9 billion years old.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Lunar_mare"
+  ],
+  "keys": [
+   "3\\.\\d",
+   "billion"
+  ]
+ },
+ {
+  "id": "M03-07",
+  "ch": 3,
+  "claim": "Mare Crisium is about 550 km across; Luna 24 landed there in 1976.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Mare_Crisium",
+   "https://en.wikipedia.org/wiki/Luna_24"
+  ],
+  "keys": [
+   "(Crisium|Luna 24)",
+   "(55\\d|556|1976)"
+  ]
+ },
+ {
+  "id": "M03-08",
+  "ch": 3,
+  "claim": "Mascons were discovered in 1968 from spacecraft tracking.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Mass_concentration_(astronomy)"
+  ],
+  "keys": [
+   "1968",
+   "(mascon|mass concentration)"
+  ]
+ },
+ {
+  "id": "M03-09",
+  "ch": 3,
+  "claim": "The near-side crust is thinner than the far side's.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Near_side_of_the_Moon",
+   "https://en.wikipedia.org/wiki/Far_side_of_the_Moon"
+  ],
+  "keys": [
+   "crust",
+   "(thin|thick)"
+  ]
+ },
+ {
+  "id": "M04-01",
+  "ch": 4,
+  "claim": "Almost all lunar craters were formed by impacts.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Lunar_craters",
+   "https://science.nasa.gov/moon/composition/"
+  ],
+  "keys": [
+   "impact",
+   "crater"
+  ]
+ },
+ {
+  "id": "M04-02",
+  "ch": 4,
+  "claim": "Linné is a small fresh crater in Mare Serenitatis about 2.4 km across.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Linn%C3%A9_(crater)"
+  ],
+  "keys": [
+   "2\\.\\d",
+   "(km|Serenitatis)"
+  ]
+ },
+ {
+  "id": "M04-03",
+  "ch": 4,
+  "claim": "Copernicus is about 93 km wide and about 800 million years old.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Copernicus_(lunar_crater)"
+  ],
+  "keys": [
+   "(93|800)"
+  ]
+ },
+ {
+  "id": "M04-04",
+  "ch": 4,
+  "claim": "Tycho is about 85 km wide, about 108 million years old, with rays reaching ~1,500 km.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Tycho_(lunar_crater)"
+  ],
+  "keys": [
+   "(108|100) million|85 km|86 km|1,?500"
+  ]
+ },
+ {
+  "id": "M04-05",
+  "ch": 4,
+  "claim": "Tycho's central peak has a boulder about 120 m across (LRO 2011).",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/image-article/tychos-central-peak/",
+   "https://www.nasa.gov/image-article/tychos-central-peak/",
+   "https://www.lroc.asu.edu/posts/347",
+   "https://en.wikipedia.org/wiki/Tycho_(lunar_crater)"
+  ],
+  "keys": [
+   "120",
+   "(boulder|meter|metre)"
+  ]
+ },
+ {
+  "id": "M04-06",
+  "ch": 4,
+  "claim": "Orientale basin is about 930 km across and about 3.8 billion years old.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Mare_Orientale",
+   "https://science.nasa.gov/resource/orientale-basin/"
+  ],
+  "keys": [
+   "(930|950)",
+   "(km|kilomet)"
+  ]
+ },
+ {
+  "id": "M04-07",
+  "ch": 4,
+  "claim": "Crater counts calibrated with Apollo and Luna sample ages are used to date surfaces.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Crater_counting",
+   "https://en.wikipedia.org/wiki/Lunar_craters"
+  ],
+  "keys": [
+   "(crater count|crater density|counting)",
+   "(age|date)"
+  ]
+ },
+ {
+  "id": "M04-08",
+  "ch": 4,
+  "claim": "A 2013 impact flash was seen from Earth; LRO later found the new ~18 m crater.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/missions/lro/nasas-lro-spacecraft-captures-images-of-new-crater/",
+   "https://en.wikipedia.org/wiki/Lunar_Reconnaissance_Orbiter"
+  ],
+  "keys": [
+   "(18|19)",
+   "(meter|metre|crater)"
+  ]
+ },
+ {
+  "id": "M04-09",
+  "ch": 4,
+  "claim": "LRO has found more than 200 new impact craters by comparing images over time.",
+  "status": "Established",
+  "urls": [
+   "https://www.nature.com/articles/nature19773",
+   "https://en.wikipedia.org/wiki/Lunar_Reconnaissance_Orbiter"
+  ],
+  "keys": [
+   "(222|200)",
+   "crater"
+  ]
+ },
+ {
+  "id": "M04-10",
+  "ch": 4,
+  "claim": "Clavius is one of the largest near-side craters, about 225 km across.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Clavius_(crater)"
+  ],
+  "keys": [
+   "2[23]\\d\\s?km|2[23]\\d"
+  ]
+ },
+ {
+  "id": "M05-01",
+  "ch": 5,
+  "claim": "Montes Apenninus are ~600 km long with peaks around 5 km high, the rim of the Imbrium basin.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Montes_Apenninus"
+  ],
+  "keys": [
+   "(600|5,000|5 km|Imbrium)"
+  ]
+ },
+ {
+  "id": "M05-02",
+  "ch": 5,
+  "claim": "Rupes Recta is a fault about 110 km long.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Rupes_Recta"
+  ],
+  "keys": [
+   "110",
+   "(km|long)"
+  ]
+ },
+ {
+  "id": "M05-03",
+  "ch": 5,
+  "claim": "Hadley Rille is a sinuous rille more than 1 km wide and about 300 m deep, likely a lava channel.",
+  "status": "Leading interpretation",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Rima_Hadley"
+  ],
+  "keys": [
+   "(1\\.\\d\\s?km|300|meter|metre)"
+  ]
+ },
+ {
+  "id": "M05-04",
+  "ch": 5,
+  "claim": "Vallis Schröteri is about 160 km long, starting at the Cobra Head.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Vallis_Schr%C3%B6teri"
+  ],
+  "keys": [
+   "16\\d",
+   "km"
+  ]
+ },
+ {
+  "id": "M05-05",
+  "ch": 5,
+  "claim": "Aristarchus is about 40 km wide and one of the brightest features on the Moon.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Aristarchus_(crater)"
+  ],
+  "keys": [
+   "40",
+   "bright"
+  ]
+ },
+ {
+  "id": "M05-06",
+  "ch": 5,
+  "claim": "Kaguya found a ~65 m pit in the Marius Hills in 2009.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Marius_Hills",
+   "https://science.nasa.gov/image-article/lunar-pits/"
+  ],
+  "keys": [
+   "(65|Kaguya|SELENE)"
+  ]
+ },
+ {
+  "id": "M05-07",
+  "ch": 5,
+  "claim": "A 2024 radar study found evidence of a cave beneath the Mare Tranquillitatis pit.",
+  "status": "Established",
+  "urls": [
+   "https://www.nature.com/articles/s41550-024-02302-y",
+   "https://en.wikipedia.org/wiki/Lunar_lava_tube"
+  ],
+  "keys": [
+   "(cave|conduit)",
+   "(Tranquillitatis|radar)"
+  ]
+ },
+ {
+  "id": "M05-08",
+  "ch": 5,
+  "claim": "Ina is a small, unusual depression in Lacus Felicitatis that may be young.",
+  "status": "Hypothesis / debated",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Ina_(crater)"
+  ],
+  "keys": [
+   "Ina",
+   "(young|million)"
+  ]
+ },
+ {
+  "id": "M05-09",
+  "ch": 5,
+  "claim": "Reiner Gamma is a lunar swirl associated with a magnetic anomaly.",
+  "status": "Leading interpretation",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Reiner_Gamma"
+  ],
+  "keys": [
+   "(swirl|magnetic)"
+  ]
+ },
+ {
+  "id": "M05-10",
+  "ch": 5,
+  "claim": "Chang'e 5 landed near Mons Rümker in December 2020; the first samples since Luna 24 (1976).",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Chang%27e_5"
+  ],
+  "keys": [
+   "(Rümker|R.mker|1976|Luna 24)"
+  ]
+ },
+ {
+  "id": "M06-01",
+  "ch": 6,
+  "claim": "Ranger 7 (July 1964) returned thousands of images before impact.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Ranger_7"
+  ],
+  "keys": [
+   "4,?3\\d\\d|thousand",
+   "(image|photograph)"
+  ]
+ },
+ {
+  "id": "M06-02",
+  "ch": 6,
+  "claim": "Luna 9 made the first soft landing in February 1966; Surveyor 1 followed in June 1966.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Luna_9",
+   "https://en.wikipedia.org/wiki/Surveyor_1"
+  ],
+  "keys": [
+   "1966",
+   "(soft|land)"
+  ]
+ },
+ {
+  "id": "M06-03",
+  "ch": 6,
+  "claim": "Apollo 8 (December 1968) was the first crewed lunar orbit; Bill Anders took Earthrise.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Earthrise",
+   "https://www.nasa.gov/mission/apollo-8/"
+  ],
+  "keys": [
+   "(Anders|Earthrise)",
+   "1968"
+  ]
+ },
+ {
+  "id": "M06-04",
+  "ch": 6,
+  "claim": "Apollo 11 launched 16 July 1969 and landed on 20 July 1969 in the Sea of Tranquility.",
+  "status": "Established",
+  "urls": [
+   "https://www.nasa.gov/mission/apollo-11/",
+   "https://en.wikipedia.org/wiki/Apollo_11"
+  ],
+  "keys": [
+   "(July 20|20 July|July 16)",
+   "1969"
+  ]
+ },
+ {
+  "id": "M06-05",
+  "ch": 6,
+  "claim": "Armstrong and Aldrin spent about two and a half hours outside.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Apollo_11"
+  ],
+  "keys": [
+   "(two and a half|2\\.5|2 hours 31|2½|21\\.5 hours)"
+  ]
+ },
+ {
+  "id": "M06-06",
+  "ch": 6,
+  "claim": "Apollo 11 returned about 21.5 kg of samples; the crew was quarantined about three weeks.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Apollo_11"
+  ],
+  "keys": [
+   "21\\.5|47\\.5",
+   "(kg|kilogram|pound)"
+  ]
+ },
+ {
+  "id": "M06-07",
+  "ch": 6,
+  "claim": "Apollo 11 left a laser retroreflector still used for lunar laser ranging.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiment",
+   "https://en.wikipedia.org/wiki/Apollo_11"
+  ],
+  "keys": [
+   "retroreflector",
+   "(laser|still)"
+  ]
+ },
+ {
+  "id": "M06-08",
+  "ch": 6,
+  "claim": "Apollo 12 landed near Surveyor 3 and returned parts including its camera.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Apollo_12",
+   "https://en.wikipedia.org/wiki/Surveyor_3"
+  ],
+  "keys": [
+   "Surveyor 3",
+   "camera"
+  ]
+ },
+ {
+  "id": "M06-09",
+  "ch": 6,
+  "claim": "Apollo 13's oxygen tank explosion (April 1970) forced the landing to be cancelled.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Apollo_13"
+  ],
+  "keys": [
+   "oxygen tank",
+   "(explo|fail)"
+  ]
+ },
+ {
+  "id": "M06-10",
+  "ch": 6,
+  "claim": "Apollo 14 (Feb 1971) landed at Fra Mauro; the crew came within tens of metres of Cone Crater's rim.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Apollo_14"
+  ],
+  "keys": [
+   "Cone",
+   "(rim|crater)"
+  ]
+ },
+ {
+  "id": "M06-11",
+  "ch": 6,
+  "claim": "Luna 16 (September 1970) made the first robotic sample return.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Luna_16"
+  ],
+  "keys": [
+   "(first|robotic)",
+   "sample"
+  ]
+ },
+ {
+  "id": "M07-01",
+  "ch": 7,
+  "claim": "Apollo 15 used the first Lunar Roving Vehicle, driving about 27.9 km.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Apollo_15",
+   "https://en.wikipedia.org/wiki/Lunar_Roving_Vehicle"
+  ],
+  "keys": [
+   "27\\.\\d",
+   "km"
+  ]
+ },
+ {
+  "id": "M07-02",
+  "ch": 7,
+  "claim": "Dave Scott's hammer and feather fell together on Apollo 15.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Apollo_15"
+  ],
+  "keys": [
+   "(hammer|feather)"
+  ]
+ },
+ {
+  "id": "M07-03",
+  "ch": 7,
+  "claim": "Al Worden made the first deep-space spacewalk on the way home from Apollo 15.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Alfred_Worden",
+   "https://en.wikipedia.org/wiki/Apollo_15"
+  ],
+  "keys": [
+   "(deep space|extravehicular|spacewalk|EVA)"
+  ]
+ },
+ {
+  "id": "M07-04",
+  "ch": 7,
+  "claim": "Apollo 16 found mainly breccias in the Descartes highlands, not volcanic rocks.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Apollo_16"
+  ],
+  "keys": [
+   "breccia",
+   "(volcanic|expected)"
+  ]
+ },
+ {
+  "id": "M07-05",
+  "ch": 7,
+  "claim": "House Rock at North Ray crater was sampled on Apollo 16.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Apollo_16",
+   "https://en.wikipedia.org/wiki/North_Ray_(crater)"
+  ],
+  "keys": [
+   "House Rock"
+  ]
+ },
+ {
+  "id": "M07-06",
+  "ch": 7,
+  "claim": "Apollo 17 (Dec 1972) landed at Taurus-Littrow; Harrison Schmitt was a geologist.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Apollo_17"
+  ],
+  "keys": [
+   "(Taurus|Littrow)",
+   "(Schmitt|geologist)"
+  ]
+ },
+ {
+  "id": "M07-07",
+  "ch": 7,
+  "claim": "Schmitt found orange soil (volcanic glass beads) at Shorty crater.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Apollo_17",
+   "https://en.wikipedia.org/wiki/Shorty_(crater)"
+  ],
+  "keys": [
+   "orange",
+   "(soil|glass)"
+  ]
+ },
+ {
+  "id": "M07-08",
+  "ch": 7,
+  "claim": "Apollo 17 spent about 75 hours on the surface with about 22 hours of moonwalks.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Apollo_17"
+  ],
+  "keys": [
+   "(75|22)",
+   "hour"
+  ]
+ },
+ {
+  "id": "M07-09",
+  "ch": 7,
+  "claim": "The Blue Marble photo was taken on 7 December 1972 by the Apollo 17 crew.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/The_Blue_Marble"
+  ],
+  "keys": [
+   "(December 7|7 December)",
+   "1972"
+  ]
+ },
+ {
+  "id": "M07-10",
+  "ch": 7,
+  "claim": "Twelve astronauts walked on the Moon and returned 382 kg of samples.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Moon_rock",
+   "https://en.wikipedia.org/wiki/Apollo_program"
+  ],
+  "keys": [
+   "382",
+   "kg"
+  ]
+ },
+ {
+  "id": "M07-11",
+  "ch": 7,
+  "claim": "LRO has imaged all six Apollo landing sites, including rover tracks.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/mission/lro/",
+   "https://en.wikipedia.org/wiki/Lunar_Reconnaissance_Orbiter"
+  ],
+  "keys": [
+   "(landing sites|Apollo)",
+   "(track|imag)"
+  ]
+ },
+ {
+  "id": "M08-01",
+  "ch": 8,
+  "claim": "The far side receives as much sunlight as the near side; 'dark side' is a misnomer.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Far_side_of_the_Moon"
+  ],
+  "keys": [
+   "(dark side|sunlight)"
+  ]
+ },
+ {
+  "id": "M08-02",
+  "ch": 8,
+  "claim": "Luna 3 photographed the far side in October 1959.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Luna_3"
+  ],
+  "keys": [
+   "1959",
+   "far side"
+  ]
+ },
+ {
+  "id": "M08-03",
+  "ch": 8,
+  "claim": "The far side has few maria; its crust is thicker.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Far_side_of_the_Moon"
+  ],
+  "keys": [
+   "(maria|mare)",
+   "(crust|thick|few)"
+  ]
+ },
+ {
+  "id": "M08-04",
+  "ch": 8,
+  "claim": "The South Pole–Aitken basin is about 2,500 km across.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/South_Pole%E2%80%93Aitken_basin"
+  ],
+  "keys": [
+   "2,?500",
+   "km"
+  ]
+ },
+ {
+  "id": "M08-05",
+  "ch": 8,
+  "claim": "Chang'e 4 made the first far side soft landing (January 2019) in Von Kármán crater, using a relay satellite.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Chang%27e_4"
+  ],
+  "keys": [
+   "(Von K|2019)",
+   "(far side|relay)"
+  ]
+ },
+ {
+  "id": "M08-06",
+  "ch": 8,
+  "claim": "Cotton seeds sprouted aboard Chang'e 4.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Chang%27e_4"
+  ],
+  "keys": [
+   "cotton"
+  ]
+ },
+ {
+  "id": "M08-07",
+  "ch": 8,
+  "claim": "Chang'e 6 (June 2024) returned about 1.9 kg of far side samples from the Apollo crater.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Chang%27e_6"
+  ],
+  "keys": [
+   "1,?93\\d|1\\.9",
+   "(g|kg|gram)"
+  ]
+ },
+ {
+  "id": "M08-08",
+  "ch": 8,
+  "claim": "Chang'e 6 samples include basalt about 2.8 billion years old.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Chang%27e_6",
+   "https://www.nature.com/articles/s41586-024-08382-0"
+  ],
+  "keys": [
+   "2\\.8",
+   "(billion|Ga)"
+  ]
+ },
+ {
+  "id": "M08-09",
+  "ch": 8,
+  "claim": "Artemis II flew around the Moon in April 2026, with Wiseman, Glover, Koch and Hansen.",
+  "status": "Event (dated)",
+  "urls": [
+   "https://www.nasa.gov/mission/artemis-ii/",
+   "https://en.wikipedia.org/wiki/Artemis_II"
+  ],
+  "keys": [
+   "(Wiseman|Glover|Koch|Hansen)",
+   "(Moon|lunar)"
+  ]
+ },
+ {
+  "id": "M08-10",
+  "ch": 8,
+  "claim": "During the Artemis II flyby the crew photographed an Earthset and a solar eclipse from behind the Moon.",
+  "status": "Event (dated)",
+  "urls": [
+   "https://www.cnn.com/2026/04/07/science/artemis-2-lunar-flyby-images-earthset",
+   "https://en.wikipedia.org/wiki/Artemis_II"
+  ],
+  "keys": [
+   "(Earthset|eclipse)"
+  ]
+ },
+ {
+  "id": "M08-11",
+  "ch": 8,
+  "claim": "Mare Moscoviense is one of the few far side maria.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Mare_Moscoviense"
+  ],
+  "keys": [
+   "(Moscoviense|far side)"
+  ]
+ },
+ {
+  "id": "M09-01",
+  "ch": 9,
+  "claim": "The Moon's axial tilt is only about 1.5 degrees.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Moon",
+   "https://en.wikipedia.org/wiki/Lunar_south_pole"
+  ],
+  "keys": [
+   "1\\.5\\d?\\s?°|1\\.54|1\\.5 degree"
+  ]
+ },
+ {
+  "id": "M09-02",
+  "ch": 9,
+  "claim": "Diviner measured permanently shadowed region temperatures below -240 °C.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/moon/weather-on-the-moon/",
+   "https://en.wikipedia.org/wiki/Diviner_(LRO)",
+   "https://en.wikipedia.org/wiki/Lunar_south_pole"
+  ],
+  "keys": [
+   "(−|-|minus )2[34]\\d|2[56] K|(−|-)4[01]\\d"
+  ]
+ },
+ {
+  "id": "M09-03",
+  "ch": 9,
+  "claim": "Shackleton crater is about 21 km wide and over 4 km deep, at the south pole.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Shackleton_(crater)"
+  ],
+  "keys": [
+   "21",
+   "(km|deep)"
+  ]
+ },
+ {
+  "id": "M09-04",
+  "ch": 9,
+  "claim": "LCROSS (October 2009) impacted Cabeus and detected water.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/LCROSS",
+   "https://science.nasa.gov/mission/lcross/"
+  ],
+  "keys": [
+   "Cabeus",
+   "water"
+  ]
+ },
+ {
+  "id": "M09-05",
+  "ch": 9,
+  "claim": "Moon Mineralogy Mapper data (2018) showed exposed water ice in shadowed polar regions.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Moon_Mineralogy_Mapper",
+   "https://en.wikipedia.org/wiki/Lunar_water"
+  ],
+  "keys": [
+   "(2018|ice)",
+   "(polar|pole|shadow)"
+  ]
+ },
+ {
+  "id": "M09-06",
+  "ch": 9,
+  "claim": "SOFIA detected molecular water in sunlit Clavius crater in 2020.",
+  "status": "Established",
+  "urls": [
+   "https://www.nasa.gov/news-release/nasas-sofia-discovers-water-on-sunlit-surface-of-moon/",
+   "https://en.wikipedia.org/wiki/Lunar_water"
+  ],
+  "keys": [
+   "(SOFIA|Clavius)",
+   "water"
+  ]
+ },
+ {
+  "id": "M09-07",
+  "ch": 9,
+  "claim": "ShadowCam on Korea's Danuri images permanently shadowed regions.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Korea_Pathfinder_Lunar_Orbiter",
+   "https://science.nasa.gov/mission/shadowcam/"
+  ],
+  "keys": [
+   "ShadowCam",
+   "(shadow)"
+  ]
+ },
+ {
+  "id": "M09-08",
+  "ch": 9,
+  "claim": "Chandrayaan-3 landed on 23 August 2023 near 69°S.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Chandrayaan-3"
+  ],
+  "keys": [
+   "23 August 2023|August 23, 2023",
+   "(69|south)"
+  ]
+ },
+ {
+  "id": "M09-09",
+  "ch": 9,
+  "claim": "IM-1 Odysseus landed near Malapert A in February 2024, the first US soft landing since 1972, and tipped over.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/IM-1",
+   "https://en.wikipedia.org/wiki/Odysseus_(spacecraft)"
+  ],
+  "keys": [
+   "(Malapert|1972)",
+   "(tip|side|land)"
+  ]
+ },
+ {
+  "id": "M09-10",
+  "ch": 9,
+  "claim": "Polar hydrogen deposits appear offset, suggesting true polar wander (2016).",
+  "status": "Hypothesis / debated",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Lunar_water",
+   "https://www.nasa.gov/news-release/lunar-ice-reveals-moons-tilt/"
+  ],
+  "keys": [
+   "(polar wander|spin axis|tilt)"
+  ]
+ },
+ {
+  "id": "M10-01",
+  "ch": 10,
+  "claim": "Equatorial temperatures reach about 120 °C by day and about -130 °C at night.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/moon/weather-on-the-moon/",
+   "https://en.wikipedia.org/wiki/Moon"
+  ],
+  "keys": [
+   "(120|250)",
+   "(−|-|minus )(130|208)"
+  ]
+ },
+ {
+  "id": "M10-02",
+  "ch": 10,
+  "claim": "LADEE studied the lunar exosphere and dust in 2013-2014.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/LADEE"
+  ],
+  "keys": [
+   "exosphere",
+   "(dust|2013)"
+  ]
+ },
+ {
+  "id": "M10-03",
+  "ch": 10,
+  "claim": "Apollo astronauts said lunar dust smelled like spent gunpowder.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Lunar_soil",
+   "https://en.wikipedia.org/wiki/Lunar_regolith"
+  ],
+  "keys": [
+   "gunpowder"
+  ]
+ },
+ {
+  "id": "M10-04",
+  "ch": 10,
+  "claim": "Apollo seismometers recorded moonquakes from 1969 to 1977; shallow quakes could last many minutes.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/moon/moonquakes/",
+   "https://en.wikipedia.org/wiki/Moonquake"
+  ],
+  "keys": [
+   "(1977|shallow)",
+   "(quake|minute)"
+  ]
+ },
+ {
+  "id": "M10-05",
+  "ch": 10,
+  "claim": "The Moon has shrunk by about 50 m in radius as its interior cooled, forming lobate scarps.",
+  "status": "Leading interpretation",
+  "urls": [
+   "https://science.nasa.gov/moon/moonquakes/",
+   "https://en.wikipedia.org/wiki/Moonquake"
+  ],
+  "keys": [
+   "(50 m|150 feet|50 meters)"
+  ]
+ },
+ {
+  "id": "M10-06",
+  "ch": 10,
+  "claim": "Blue Ghost landed in Mare Crisium on 2 March 2025, worked through a lunar day and imaged a lunar sunset and eclipse.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Blue_Ghost_Mission_1"
+  ],
+  "keys": [
+   "(Crisium|March 2)",
+   "(2025|sunset|eclipse)"
+  ]
+ },
+ {
+  "id": "M10-07",
+  "ch": 10,
+  "claim": "Apollo 11's Solar Wind Composition experiment was an aluminium foil sheet, run by the University of Bern.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Solar_Wind_Composition_Experiment",
+   "https://en.wikipedia.org/wiki/Apollo_11"
+  ],
+  "keys": [
+   "(foil|Bern)"
+  ]
+ },
+ {
+  "id": "M10-08",
+  "ch": 10,
+  "claim": "Chang'e 4 measured surface radiation dose about 2-3 times that inside the ISS.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Chang%27e_4",
+   "https://www.science.org/doi/10.1126/sciadv.aaz1334"
+  ],
+  "keys": [
+   "(2\\.6|ISS|International Space Station|times)"
+  ]
+ },
+ {
+  "id": "M11-01",
+  "ch": 11,
+  "claim": "The Moon reflects about 12% of incoming sunlight, similar to worn asphalt.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Moon",
+   "https://en.wikipedia.org/wiki/Albedo"
+  ],
+  "keys": [
+   "0\\.1[2-4]|12\\s?%|asphalt"
+  ]
+ },
+ {
+  "id": "M11-02",
+  "ch": 11,
+  "claim": "The Sun's tidal effect is a little under half the Moon's.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/moon/tides/",
+   "https://en.wikipedia.org/wiki/Tide"
+  ],
+  "keys": [
+   "(46|half)",
+   "(Sun|solar)"
+  ]
+ },
+ {
+  "id": "M11-03",
+  "ch": 11,
+  "claim": "Spring tides occur at new and full Moon; neap tides at quarter Moons.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/moon/tides/",
+   "https://en.wikipedia.org/wiki/Tide"
+  ],
+  "keys": [
+   "spring tide",
+   "(neap|full|new)"
+  ]
+ },
+ {
+  "id": "M11-04",
+  "ch": 11,
+  "claim": "Some coastlines have tidal ranges over 10 m (e.g., Bay of Fundy).",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Bay_of_Fundy"
+  ],
+  "keys": [
+   "(16|1\\d) (m|metre|meter)|tidal range"
+  ]
+ },
+ {
+  "id": "M11-05",
+  "ch": 11,
+  "claim": "Lunar laser ranging uses reflectors from Apollo 11, 14, 15 and two Lunokhod rovers.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiment"
+  ],
+  "keys": [
+   "Lunokhod",
+   "(Apollo|reflector)"
+  ]
+ },
+ {
+  "id": "M11-06",
+  "ch": 11,
+  "claim": "Tidal rhythmites show Earth's day was shorter in the past (about 22 hours ~620 Myr ago).",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Tidal_acceleration",
+   "https://en.wikipedia.org/wiki/Tidal_rhythmites"
+  ],
+  "keys": [
+   "(620|21\\.9|22)",
+   "(hour|day)"
+  ]
+ },
+ {
+  "id": "M11-07",
+  "ch": 11,
+  "claim": "The Sun is about 400 times wider and 400 times farther than the Moon.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Solar_eclipse",
+   "https://science.nasa.gov/moon/eclipses/"
+  ],
+  "keys": [
+   "400"
+  ]
+ },
+ {
+  "id": "M11-08",
+  "ch": 11,
+  "claim": "During a total lunar eclipse, the Moon turns red from sunlight refracted through Earth's atmosphere.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Lunar_eclipse",
+   "https://science.nasa.gov/moon/eclipses/"
+  ],
+  "keys": [
+   "(red|refract)",
+   "atmosphere"
+  ]
+ },
+ {
+  "id": "M11-09",
+  "ch": 11,
+  "claim": "The Moon may stabilise Earth's axial tilt; the extent is debated.",
+  "status": "Hypothesis / debated",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Axial_tilt",
+   "https://en.wikipedia.org/wiki/Moon"
+  ],
+  "keys": [
+   "(stabili)",
+   "(tilt|obliquity)"
+  ]
+ },
+ {
+  "id": "M11-10",
+  "ch": 11,
+  "claim": "Big Bear Solar Observatory earthshine studies found Earth dimming over ~20 years (2021).",
+  "status": "Established",
+  "urls": [
+   "https://news.njit.edu/earth-dimming-due-climate-change",
+   "https://en.wikipedia.org/wiki/Earthshine"
+  ],
+  "keys": [
+   "(Big Bear|earthshine)",
+   "(dim|reflect)"
+  ]
+ },
+ {
+  "id": "M11-11",
+  "ch": 11,
+  "claim": "Coral spawning is timed to the lunar cycle.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Coral_spawning",
+   "https://en.wikipedia.org/wiki/Coral"
+  ],
+  "keys": [
+   "(lunar|moon)"
+  ]
+ },
+ {
+  "id": "M12-01",
+  "ch": 12,
+  "claim": "Artemis I launched in November 2022 and splashed down in December 2022.",
+  "status": "Established",
+  "urls": [
+   "https://www.nasa.gov/mission/artemis-i/",
+   "https://en.wikipedia.org/wiki/Artemis_I"
+  ],
+  "keys": [
+   "(November 16|16 November)",
+   "2022"
+  ]
+ },
+ {
+  "id": "M12-02",
+  "ch": 12,
+  "claim": "Artemis II launched on 1 April 2026 and splashed down on 10 April 2026.",
+  "status": "Event (dated)",
+  "urls": [
+   "https://www.nasa.gov/mission/artemis-ii/",
+   "https://en.wikipedia.org/wiki/Artemis_II"
+  ],
+  "keys": [
+   "(April 1|1 April)",
+   "2026"
+  ]
+ },
+ {
+  "id": "M12-03",
+  "ch": 12,
+  "claim": "Glover, Koch and Hansen were the first person of colour, woman and Canadian to travel to the Moon.",
+  "status": "Event (dated)",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Artemis_II",
+   "https://en.wikipedia.org/wiki/Victor_Glover"
+  ],
+  "keys": [
+   "(first (woman|Canadian|person of colou?r|Black))"
+  ]
+ },
+ {
+  "id": "M12-04",
+  "ch": 12,
+  "claim": "Artemis II set a new record for human distance from Earth.",
+  "status": "Event (dated)",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Artemis_II"
+  ],
+  "keys": [
+   "(record|farthest)",
+   "(distance|Apollo 13)"
+  ]
+ },
+ {
+  "id": "M12-05",
+  "ch": 12,
+  "claim": "In 2026 NASA changed Artemis III to an Earth-orbit test with commercial landers; the first landing moved to a later mission.",
+  "status": "Event (dated)",
+  "urls": [
+   "https://www.nasa.gov/artemis-iii-news-and-updates/",
+   "https://en.wikipedia.org/wiki/Artemis_III"
+  ],
+  "keys": [
+   "(Earth orbit|low Earth orbit|LEO)",
+   "(lander|landing|Artemis IV)"
+  ]
+ },
+ {
+  "id": "M12-06",
+  "ch": 12,
+  "claim": "SLIM landed in January 2024 within about 100 m of its target, ending on its nose.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Smart_Lander_for_Investigating_Moon"
+  ],
+  "keys": [
+   "(100|55|10) ?m",
+   "(target|landing)"
+  ]
+ },
+ {
+  "id": "M12-07",
+  "ch": 12,
+  "claim": "China has returned lunar samples with Chang'e 5 and Chang'e 6.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Chinese_Lunar_Exploration_Program"
+  ],
+  "keys": [
+   "Chang.e 6",
+   "sample"
+  ]
+ },
+ {
+  "id": "M12-08",
+  "ch": 12,
+  "claim": "LRO images helped an amateur find Vikram's crash site in 2019 (Shanmuga Subramanian).",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Vikram_(lunar_lander)",
+   "https://en.wikipedia.org/wiki/Chandrayaan-2"
+  ],
+  "keys": [
+   "Subramanian",
+   "(debris|crash)"
+  ]
+ },
+ {
+  "id": "M12-09",
+  "ch": 12,
+  "claim": "The Outer Space Treaty (1967) forbids national appropriation of the Moon; dozens have signed the Artemis Accords.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Outer_Space_Treaty",
+   "https://en.wikipedia.org/wiki/Artemis_Accords"
+  ],
+  "keys": [
+   "(1967|appropriation|Artemis Accords)"
+  ]
+ }
+]

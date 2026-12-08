@@ -1,0 +1,5 @@
+﻿asset_no,chapter,scene,title,source_page,reason
+739,6,4,Gaia’s View of the Milky Way,https://www.eso.org/public/images/eso1908e/,ValueError: restricted licence noted on page
+1263,8,12,Milky Way Rising Over Cerro Tololo Timelapse,https://noirlab.edu/public/videos/TL1-Blanco-Night-Out-CC/,ValueError: no downloadable video listed
+1282,9,7,Artist's impression time-lapse of distant supernovae (fulldome),https://www.eso.org/public/videos/Supernovas-in-Galaxies/,ValueError: no downloadable video listed
+1290,10,1,Blueprints of the Universe,https://www.eso.org/public/videos/cluesAdler-cylindrical/,ValueError: no downloadable video listed

@@ -1,0 +1,354 @@
+{
+ "chapter": 18,
+ "title": "A Young Earth",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.676583333333333,
+   "text": "Chapter Eighteen. A Young Earth.",
+   "file": "title"
+  },
+  {
+   "start": 7.476583333333333,
+   "end": 19.572583333333334,
+   "text": "The Earth's first few hundred million years are called the Hadean eon, named after Hades, since the planet was probably hot, violent, and inhospitable.",
+   "file": "seg_00_00_3754cc636c.wav"
+  },
+  {
+   "start": 21.172583333333332,
+   "end": 31.602291666666666,
+   "text": "Soon after formation, heat from impacts, radioactive decay and the collapse of material toward the core melted much of the planet.",
+   "file": "seg_00_01_7dd19b406e.wav"
+  },
+  {
+   "start": 33.20229166666667,
+   "end": 41.204375,
+   "text": "A global magma ocean may have covered the surface, at least after the giant impact that formed the Moon.",
+   "file": "seg_00_02_a6a2677429.wav"
+  },
+  {
+   "start": 42.804375,
+   "end": 45.778083333333335,
+   "text": "As it cooled, a thin crust formed.",
+   "file": "seg_00_03_ab41499538.wav"
+  },
+  {
+   "start": 49.93808333333333,
+   "end": 52.590583333333335,
+   "text": "The Earth separated into layers.",
+   "file": "seg_01_00_3b61155b52.wav"
+  },
+  {
+   "start": 54.190583333333336,
+   "end": 60.361916666666666,
+   "text": "Dense iron sank to form the core, and lighter rock formed the mantle and the crust.",
+   "file": "seg_01_01_e8210b121f.wav"
+  },
+  {
+   "start": 61.96191666666667,
+   "end": 69.27966666666667,
+   "text": "The core is still partly molten today, and its motion produces the planet's magnetic field.",
+   "file": "seg_01_02_f850eb5763.wav"
+  },
+  {
+   "start": 70.87966666666667,
+   "end": 79.70579166666667,
+   "text": "This magnetic field, which may have existed early in Earth's history, helps shield the atmosphere from the solar wind.",
+   "file": "seg_01_03_0574e60d39.wav"
+  },
+  {
+   "start": 81.30579166666666,
+   "end": 88.32445833333334,
+   "text": "The oldest evidence of a magnetic field comes from rocks more than three billion years old.",
+   "file": "seg_01_04_c627ccf57f.wav"
+  },
+  {
+   "start": 92.48445833333334,
+   "end": 96.072375,
+   "text": "Almost no rock from the Hadean survives.",
+   "file": "seg_02_00_edb855d56f.wav"
+  },
+  {
+   "start": 97.672375,
+   "end": 106.77541666666667,
+   "text": "What survives are tiny crystals of the mineral zircon, found in sandstone in the Jack Hills of Western Australia.",
+   "file": "seg_02_01_52bef53cf7.wav"
+  },
+  {
+   "start": 108.37541666666667,
+   "end": 117.31854166666666,
+   "text": "These crystals, about the size of a grain of dust, have been dated to as much as four point four billion years ago.",
+   "file": "seg_02_02_d9c918c684.wav"
+  },
+  {
+   "start": 118.91854166666667,
+   "end": 124.14395833333333,
+   "text": "Their chemistry suggests that they formed in the presence of liquid water.",
+   "file": "seg_02_03_4d17a78598.wav"
+  },
+  {
+   "start": 125.74395833333334,
+   "end": 136.69841666666667,
+   "text": "This indicates that the Earth had a solid crust and possibly oceans quite early, within about a hundred and fifty million years of formation.",
+   "file": "seg_02_04_743821b435.wav"
+  },
+  {
+   "start": 140.85841666666667,
+   "end": 142.94195833333333,
+   "text": "Where did the water come from?",
+   "file": "seg_03_00_1dc66b1d7f.wav"
+  },
+  {
+   "start": 144.54195833333333,
+   "end": 152.68183333333334,
+   "text": "Earth formed in a region of the disc where water was not stable as ice, yet it has abundant oceans.",
+   "file": "seg_03_01_33220447f7.wav"
+  },
+  {
+   "start": 154.28183333333334,
+   "end": 164.48695833333332,
+   "text": "Possible sources include water trapped in the material that formed the planet, and water delivered by water-rich asteroids and comets.",
+   "file": "seg_03_02_68640553c9.wav"
+  },
+  {
+   "start": 166.08695833333334,
+   "end": 175.56445833333333,
+   "text": "The ratio of hydrogen isotopes in Earth's oceans is similar to that in certain types of carbonaceous meteorites.",
+   "file": "seg_03_03_84cc637143.wav"
+  },
+  {
+   "start": 177.16445833333333,
+   "end": 186.518375,
+   "text": "This suggests that a substantial part of the water came from asteroid-like material, though the exact balance is debated.",
+   "file": "seg_03_04_a377a16e8b.wav"
+  },
+  {
+   "start": 190.678375,
+   "end": 197.44716666666667,
+   "text": "The first atmosphere was lost, and a second one was produced by volcanic outgassing.",
+   "file": "seg_04_00_302a420345.wav"
+  },
+  {
+   "start": 199.04716666666667,
+   "end": 208.384875,
+   "text": "It probably contained mostly nitrogen and carbon dioxide, with water vapour, and little or no free oxygen.",
+   "file": "seg_04_01_66d1100d93.wav"
+  },
+  {
+   "start": 209.984875,
+   "end": 216.36833333333334,
+   "text": "As the surface cooled, the water vapour condensed and fell as rain, forming oceans.",
+   "file": "seg_04_02_a853088081.wav"
+  },
+  {
+   "start": 217.96833333333333,
+   "end": 231.30166666666668,
+   "text": "The early atmosphere was thick with carbon dioxide, which may have helped keep the planet warm despite the faint young Sun, a puzzle known as the faint young Sun paradox.",
+   "file": "seg_04_03_a8cc1da80f.wav"
+  },
+  {
+   "start": 235.46166666666667,
+   "end": 243.07791666666665,
+   "text": "The surface of the Moon, covered in craters, shows that the early Solar System was an active place.",
+   "file": "seg_05_00_2158937bc7.wav"
+  },
+  {
+   "start": 244.67791666666668,
+   "end": 253.12754166666667,
+   "text": "Some scientists have proposed a Late Heavy Bombardment, a surge of impacts about four billion years ago.",
+   "file": "seg_05_01_33b7938a73.wav"
+  },
+  {
+   "start": 254.72754166666667,
+   "end": 261.55420833333335,
+   "text": "Others think the evidence points instead to a more gradual decline in the rate of impacts.",
+   "file": "seg_05_02_e0a9addd54.wav"
+  },
+  {
+   "start": 263.1542083333333,
+   "end": 265.51770833333336,
+   "text": "The debate is not settled.",
+   "file": "seg_05_03_7328e5e161.wav"
+  },
+  {
+   "start": 267.1177083333333,
+   "end": 277.23325,
+   "text": "What is clear is that Earth was struck often in its early history, and that large impacts may have temporarily boiled away its oceans.",
+   "file": "seg_05_04_8ef40d8c3f.wav"
+  },
+  {
+   "start": 281.39325,
+   "end": 294.59525,
+   "text": "The oldest known rocks lie in places such as Canada's Acasta region, and the Isua belt in Greenland, dating to about four billion and three point eight billion years.",
+   "file": "seg_06_00_18a8c8d32e.wav"
+  },
+  {
+   "start": 296.19525,
+   "end": 305.68916666666667,
+   "text": "These rocks include sedimentary layers, which means that water was present and that erosion and deposition were happening.",
+   "file": "seg_06_01_d29c967db7.wav"
+  },
+  {
+   "start": 307.2891666666667,
+   "end": 311.38754166666666,
+   "text": "They also record the beginnings of continental crust.",
+   "file": "seg_06_02_4a3078613a.wav"
+  },
+  {
+   "start": 312.9875416666667,
+   "end": 325.8258333333333,
+   "text": "Archean Earth, from four to two and a half billion years ago, had volcanic islands, shallow seas and a hot interior, and was probably much more active than today.",
+   "file": "seg_06_03_7b29ab2674.wav"
+  },
+  {
+   "start": 329.98583333333335,
+   "end": 339.28095833333333,
+   "text": "Plate tectonics, the movement of the rigid plates of Earth's outer layer, is unique among the planets we know in its extent.",
+   "file": "seg_07_00_73a5812946.wav"
+  },
+  {
+   "start": 340.88095833333335,
+   "end": 344.17766666666665,
+   "text": "Scientists disagree about when it began.",
+   "file": "seg_07_01_0a98cdde46.wav"
+  },
+  {
+   "start": 345.7776666666667,
+   "end": 353.1065,
+   "text": "Estimates range from more than four billion years ago to about three billion years ago or later.",
+   "file": "seg_07_02_4712e7983c.wav"
+  },
+  {
+   "start": 354.7065,
+   "end": 363.1915,
+   "text": "Plate tectonics recycles carbon, regulates the climate over long timescales, and shapes the continents.",
+   "file": "seg_07_03_46ad7a8acb.wav"
+  },
+  {
+   "start": 364.7915,
+   "end": 370.60470833333335,
+   "text": "Many researchers believe it is linked to the long-term habitability of Earth.",
+   "file": "seg_07_04_426634edb3.wav"
+  },
+  {
+   "start": 374.7647083333333,
+   "end": 385.740875,
+   "text": "By about four billion years ago, the Earth had a solid crust, an ocean, an atmosphere, and a Moon in a close orbit, raising large tides.",
+   "file": "seg_08_00_9ad4e83388.wav"
+  },
+  {
+   "start": 387.340875,
+   "end": 393.43583333333333,
+   "text": "It had no life that we can detect in the rock record, but it had the ingredients.",
+   "file": "seg_08_01_d57554c143.wav"
+  },
+  {
+   "start": 395.03583333333336,
+   "end": 403.6575,
+   "text": "The next chapter turns to one of the most important and most uncertain questions in science: how did life begin?",
+   "file": "seg_08_02_9157b1aee4.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.476583333333333,
+   "end": 49.93808333333333,
+   "vis": [
+    "hadean earth illustration",
+    "young earth magma ocean",
+    "early earth artist concept"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 49.93808333333333,
+   "end": 92.48445833333334,
+   "vis": [
+    "earth layers core mantle crust",
+    "earth interior diagram",
+    "earth structure"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 92.48445833333334,
+   "end": 140.85841666666667,
+   "vis": [
+    "jack hills zircon",
+    "zircon crystal",
+    "oldest mineral on earth"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 140.85841666666667,
+   "end": 190.678375,
+   "vis": [
+    "early earth ocean formation",
+    "ocean formation water earth",
+    "water origin earth"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 190.678375,
+   "end": 235.46166666666667,
+   "vis": [
+    "early atmosphere earth",
+    "volcanic outgassing early earth",
+    "hadean atmosphere"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 235.46166666666667,
+   "end": 281.39325,
+   "vis": [
+    "late heavy bombardment moon craters",
+    "lunar craters impact",
+    "impact basin moon"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 281.39325,
+   "end": 329.98583333333335,
+   "vis": [
+    "pillow lava archean",
+    "greenstone belt",
+    "archean rock isua"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 329.98583333333335,
+   "end": 374.7647083333333,
+   "vis": [
+    "plate tectonics diagram",
+    "tectonic plates earth",
+    "continental drift"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 374.7647083333333,
+   "end": 403.6575,
+   "vis": [
+    "night sky earth moon rising calm",
+    "moon over ocean",
+    "moonlit sea"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.476583333333333
+ ],
+ "duration": 406.26666666666665,
+ "frames": 12188,
+ "pause_scale": 1.6,
+ "speech_seconds": 313.3009166666667,
+ "words": 683,
+ "wpm_effective": 103.43759195872424
+}

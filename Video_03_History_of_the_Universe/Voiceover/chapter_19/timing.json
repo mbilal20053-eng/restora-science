@@ -1,0 +1,388 @@
+{
+ "chapter": 19,
+ "title": "The Beginning of Life",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.316666666666666,
+   "text": "Chapter Nineteen. The Beginning of Life.",
+   "file": "title"
+  },
+  {
+   "start": 8.116666666666667,
+   "end": 11.972333333333333,
+   "text": "No one knows exactly how life began on Earth.",
+   "file": "seg_00_00_13dcab7193.wav"
+  },
+  {
+   "start": 13.572333333333333,
+   "end": 17.876166666666666,
+   "text": "That is a plain statement of the present state of science.",
+   "file": "seg_00_01_aa9d3fa3e9.wav"
+  },
+  {
+   "start": 19.476166666666668,
+   "end": 29.373666666666665,
+   "text": "What we have is a good deal of evidence about when life existed, and a number of well-studied hypotheses about how it might have started.",
+   "file": "seg_00_02_32f227936b.wav"
+  },
+  {
+   "start": 30.973666666666666,
+   "end": 33.404291666666666,
+   "text": "Here, we will separate the two.",
+   "file": "seg_00_03_83965559f8.wav"
+  },
+  {
+   "start": 35.00429166666667,
+   "end": 42.5545,
+   "text": "The evidence is in rocks, and the hypotheses are in laboratories and in the minds of scientists.",
+   "file": "seg_00_04_d49c3eee13.wav"
+  },
+  {
+   "start": 46.7145,
+   "end": 55.19316666666667,
+   "text": "The oldest convincing evidence of life comes from rocks in Western Australia, South Africa and Greenland.",
+   "file": "seg_01_00_78bab70458.wav"
+  },
+  {
+   "start": 56.793166666666664,
+   "end": 69.02904166666667,
+   "text": "Stromatolites, layered structures built by communities of microbes, have been found in rocks about three point five billion years old in the Pilbara region.",
+   "file": "seg_01_01_f34b1442be.wav"
+  },
+  {
+   "start": 70.62904166666667,
+   "end": 79.33945833333334,
+   "text": "Microscopic fossils of similar age have also been reported, though their interpretation has been debated.",
+   "file": "seg_01_02_e02a414ba6.wav"
+  },
+  {
+   "start": 80.93945833333333,
+   "end": 94.799625,
+   "text": "Some chemical signatures, in carbon isotopes, have been interpreted as evidence of life in rocks as old as three point seven billion years, a claim that is still discussed.",
+   "file": "seg_01_03_f742aa584e.wav"
+  },
+  {
+   "start": 98.959625,
+   "end": 118.39029166666667,
+   "text": "In nineteen fifty-three, Stanley Miller, working with Harold Urey at the University of Chicago, passed electric sparks through a mixture of gases meant to mimic the early atmosphere, and found that amino acids formed, the building blocks of proteins.",
+   "file": "seg_02_00_63e7345a61.wav"
+  },
+  {
+   "start": 119.99029166666666,
+   "end": 126.06629166666667,
+   "text": "The experiment showed that organic molecules can form from simple ingredients.",
+   "file": "seg_02_01_c07a51db66.wav"
+  },
+  {
+   "start": 127.66629166666667,
+   "end": 140.51304166666668,
+   "text": "Since then, scientists have recognised that the early atmosphere may have been different from the one they assumed, but many other experiments have also produced organic molecules.",
+   "file": "seg_02_02_46e5d56d2f.wav"
+  },
+  {
+   "start": 144.67304166666668,
+   "end": 148.421375,
+   "text": "Space also supplies organic molecules.",
+   "file": "seg_03_00_b2b74421a1.wav"
+  },
+  {
+   "start": 150.021375,
+   "end": 162.50916666666666,
+   "text": "The Murchison meteorite, which fell in Australia in nineteen sixty-nine, contains dozens of amino acids, as well as other organic compounds.",
+   "file": "seg_03_01_7984b26791.wav"
+  },
+  {
+   "start": 164.10916666666665,
+   "end": 180.64054166666668,
+   "text": "In two thousand and twenty-three, NASA's OSIRIS-REx mission returned samples from the asteroid Bennu, and early analyses found amino acids, nucleobases, and salts that point to a watery past.",
+   "file": "seg_03_02_6622d743ea.wav"
+  },
+  {
+   "start": 182.24054166666667,
+   "end": 190.89483333333334,
+   "text": "These findings do not show that life began in space, but they show that its raw materials were widely available.",
+   "file": "seg_03_03_4dd685d372.wav"
+  },
+  {
+   "start": 195.05483333333333,
+   "end": 199.11570833333334,
+   "text": "One leading hypothesis is the RNA world.",
+   "file": "seg_04_00_4130b856a4.wav"
+  },
+  {
+   "start": 200.71570833333334,
+   "end": 210.78820833333333,
+   "text": "RNA is a molecule that can carry genetic information, like DNA, and can also act as a catalyst, like proteins.",
+   "file": "seg_04_01_803393686f.wav"
+  },
+  {
+   "start": 212.38820833333332,
+   "end": 222.84154166666667,
+   "text": "Walter Gilbert named the idea in nineteen eighty-six, building on earlier work by Carl Woese, Francis Crick and Leslie Orgel.",
+   "file": "seg_04_02_8fa80eba10.wav"
+  },
+  {
+   "start": 224.44154166666667,
+   "end": 231.02720833333333,
+   "text": "In this picture, self-copying RNA molecules came before DNA and proteins.",
+   "file": "seg_04_03_d8025b898a.wav"
+  },
+  {
+   "start": 232.62720833333333,
+   "end": 246.76766666666666,
+   "text": "Experiments have shown that RNA building blocks can form under plausible early Earth conditions, but a complete route from chemistry to a living cell has not been demonstrated.",
+   "file": "seg_04_04_2b663d1c7c.wav"
+  },
+  {
+   "start": 250.92766666666665,
+   "end": 260.99441666666667,
+   "text": "Another idea is that life began near hydrothermal vents on the sea floor, where hot, mineral-rich water meets cold seawater.",
+   "file": "seg_05_00_8266b2b12d.wav"
+  },
+  {
+   "start": 262.5944166666667,
+   "end": 279.5912916666667,
+   "text": "Some researchers, such as Michael Russell and Nick Lane, have suggested that alkaline vents, such as those at the Lost City field in the Atlantic, provide natural chemical gradients that could drive early metabolism.",
+   "file": "seg_05_01_12162c027b.wav"
+  },
+  {
+   "start": 281.19129166666664,
+   "end": 288.4850833333333,
+   "text": "Others consider warm pools on land, with cycles of wetting and drying, to be a better setting.",
+   "file": "seg_05_02_758d4c6a91.wav"
+  },
+  {
+   "start": 290.08508333333333,
+   "end": 297.194625,
+   "text": "Each idea has supporting experiments and limitations, and no consensus has emerged.",
+   "file": "seg_05_03_fad676e947.wav"
+  },
+  {
+   "start": 301.354625,
+   "end": 308.2511666666667,
+   "text": "Despite the uncertainty about the origin, the history after it has a firm foundation.",
+   "file": "seg_06_00_6f7a6e4acb.wav"
+  },
+  {
+   "start": 309.85116666666664,
+   "end": 313.11204166666664,
+   "text": "All known life shares a common ancestry.",
+   "file": "seg_06_01_f92be445fb.wav"
+  },
+  {
+   "start": 314.71204166666666,
+   "end": 325.37725,
+   "text": "Cells everywhere use DNA to store information, RNA to copy it, proteins to do work, and nearly the same genetic code.",
+   "file": "seg_06_02_1c6bf8d5fe.wav"
+  },
+  {
+   "start": 326.97725,
+   "end": 336.34970833333335,
+   "text": "Comparisons of genes suggest a last universal common ancestor, living perhaps around four billion years ago.",
+   "file": "seg_06_03_bcee7a7150.wav"
+  },
+  {
+   "start": 337.9497083333333,
+   "end": 348.06758333333335,
+   "text": "A study in two thousand and twenty-four estimated its age at about four point two billion years, with considerable uncertainty.",
+   "file": "seg_06_04_8876918afe.wav"
+  },
+  {
+   "start": 352.2275833333333,
+   "end": 360.2135416666667,
+   "text": "For about two billion years, the planet's life consisted of microbes, such as bacteria and archaea.",
+   "file": "seg_07_00_6ff9b97ef3.wav"
+  },
+  {
+   "start": 361.81354166666665,
+   "end": 365.038125,
+   "text": "They are single-celled and lack a nucleus.",
+   "file": "seg_07_01_fcdf556014.wav"
+  },
+  {
+   "start": 366.638125,
+   "end": 372.63866666666667,
+   "text": "They were nonetheless enormously successful, spreading through the oceans and the crust.",
+   "file": "seg_07_02_09b2786635.wav"
+  },
+  {
+   "start": 374.2386666666667,
+   "end": 380.95483333333334,
+   "text": "Some used chemical energy, from hydrogen or sulphur, and some began to use light.",
+   "file": "seg_07_03_2e927b7320.wav"
+  },
+  {
+   "start": 382.5548333333333,
+   "end": 392.0415,
+   "text": "Their activity slowly changed the chemistry of the oceans and the atmosphere, in ways that would prepare the way for later life.",
+   "file": "seg_07_04_3c6cb46703.wav"
+  },
+  {
+   "start": 396.2015,
+   "end": 403.1062083333333,
+   "text": "An important step was the evolution of photosynthesis, the use of light to make food.",
+   "file": "seg_08_00_3cedae4df3.wav"
+  },
+  {
+   "start": 404.70620833333334,
+   "end": 408.087,
+   "text": "Early forms did not release oxygen.",
+   "file": "seg_08_01_a271e17b2d.wav"
+  },
+  {
+   "start": 409.687,
+   "end": 417.77375,
+   "text": "Later, cyanobacteria evolved a version that split water and released oxygen as a waste product.",
+   "file": "seg_08_02_33c81a20cf.wav"
+  },
+  {
+   "start": 419.37375,
+   "end": 430.3294583333333,
+   "text": "The timing of this innovation is uncertain, with estimates ranging from about three billion years ago to nearly three point five billion.",
+   "file": "seg_08_03_0152c5979f.wav"
+  },
+  {
+   "start": 431.92945833333334,
+   "end": 438.67645833333336,
+   "text": "The consequences of this oxygen, which we explore in the next chapter, were profound.",
+   "file": "seg_08_04_f8eabc5df7.wav"
+  },
+  {
+   "start": 442.8364583333333,
+   "end": 448.31458333333336,
+   "text": "So the origin of life remains one of the open questions of science.",
+   "file": "seg_09_00_006341c166.wav"
+  },
+  {
+   "start": 449.9145833333333,
+   "end": 462.18125,
+   "text": "What we know is that life appeared on Earth early, within perhaps a few hundred million years of the planet becoming habitable, and that it has continued ever since.",
+   "file": "seg_09_01_aa821eec18.wav"
+  },
+  {
+   "start": 463.78125,
+   "end": 471.2696666666667,
+   "text": "Whether that suggests that life is common in the universe, or that Earth was special, we do not know.",
+   "file": "seg_09_02_bc65ff0142.wav"
+  },
+  {
+   "start": 472.86966666666666,
+   "end": 478.4044583333333,
+   "text": "In the next chapter, life changes the planet, and the planet changes life.",
+   "file": "seg_09_03_e9d0efef10.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 8.116666666666667,
+   "end": 46.7145,
+   "vis": [
+    "stromatolites shark bay",
+    "stromatolite fossil",
+    "ancient stromatolites"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 46.7145,
+   "end": 98.959625,
+   "vis": [
+    "oldest fossils",
+    "pilbara microfossils",
+    "apex chert fossils"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 98.959625,
+   "end": 144.67304166666668,
+   "vis": [
+    "miller urey experiment",
+    "primordial soup experiment",
+    "amino acids laboratory"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 144.67304166666668,
+   "end": 195.05483333333333,
+   "vis": [
+    "murchison meteorite amino acids",
+    "carbonaceous meteorite organic",
+    "bennu osiris rex sample"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 195.05483333333333,
+   "end": 250.92766666666665,
+   "vis": [
+    "rna world diagram",
+    "rna molecule",
+    "ribozyme illustration"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 250.92766666666665,
+   "end": 301.354625,
+   "vis": [
+    "hydrothermal vent black smoker",
+    "lost city hydrothermal field",
+    "deep sea vent"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 301.354625,
+   "end": 352.2275833333333,
+   "vis": [
+    "luca tree of life",
+    "universal common ancestor",
+    "phylogenetic tree life"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 352.2275833333333,
+   "end": 396.2015,
+   "vis": [
+    "bacteria archaea microscope",
+    "prokaryote cell",
+    "early microbial life"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 396.2015,
+   "end": 442.8364583333333,
+   "vis": [
+    "early earth microbial mat",
+    "purple bacteria",
+    "photosynthesis early life"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 442.8364583333333,
+   "end": 478.4044583333333,
+   "vis": [
+    "night sky life earth calm",
+    "earth from space night",
+    "city lights earth"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  8.116666666666667
+ ],
+ "duration": 481.03333333333336,
+ "frames": 14431,
+ "pause_scale": 1.6,
+ "speech_seconds": 378.44779166666666,
+ "words": 768,
+ "wpm_effective": 97.98255624858078
+}

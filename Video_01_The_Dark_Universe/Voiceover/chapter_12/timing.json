@@ -1,0 +1,584 @@
+{
+ "chapter": 12,
+ "title": "Open Questions and Possible Futures",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 6.274416666666666,
+   "text": "Chapter Twelve. Open Questions and Possible Futures.",
+   "file": "title"
+  },
+  {
+   "start": 9.074416666666666,
+   "end": 14.725041666666666,
+   "text": "We began beneath an ordinary night sky, looking at what our eyes could manage.",
+   "file": "seg_00_00_8abdeff8b6.wav"
+  },
+  {
+   "start": 15.670041666666666,
+   "end": 26.16325,
+   "text": "Since then, we have followed light from pulsing stars, spinning disks, colliding clusters, exploding white dwarfs, and the glow left over from the beginning.",
+   "file": "seg_00_01_032c52edd1.wav"
+  },
+  {
+   "start": 27.10825,
+   "end": 33.10608333333333,
+   "text": "It is worth pausing now, quietly, to separate what we know from what we merely suspect.",
+   "file": "seg_00_02_93f427250e.wav"
+  },
+  {
+   "start": 35.53608333333333,
+   "end": 40.184666666666665,
+   "text": "For dark matter, the case rests on many independent foundations.",
+   "file": "seg_01_00_88b2157291.wav"
+  },
+  {
+   "start": 41.129666666666665,
+   "end": 45.15858333333333,
+   "text": "Galaxies rotate too quickly for their visible contents.",
+   "file": "seg_01_01_930d8aa440.wav"
+  },
+  {
+   "start": 46.10358333333333,
+   "end": 50.71154166666667,
+   "text": "Clusters hold gas and galaxies that they otherwise could not.",
+   "file": "seg_01_02_aa40bef659.wav"
+  },
+  {
+   "start": 51.65654166666667,
+   "end": 54.394041666666666,
+   "text": "Light bends around mass we do not see.",
+   "file": "seg_01_03_a02731a31c.wav"
+  },
+  {
+   "start": 55.33904166666667,
+   "end": 65.224,
+   "text": "The microwave background, the abundance of light elements, and the growth of structure all point to matter that is not made of ordinary atoms.",
+   "file": "seg_01_04_1c9c6cf5c4.wav"
+  },
+  {
+   "start": 66.169,
+   "end": 75.209,
+   "text": "Most researchers regard its existence as strongly supported, while accepting that gravity itself must continue to be tested.",
+   "file": "seg_01_05_ded4cfddc8.wav"
+  },
+  {
+   "start": 77.639,
+   "end": 79.91975,
+   "text": "Its identity is unknown.",
+   "file": "seg_02_00_ca8acf2e94.wav"
+  },
+  {
+   "start": 80.86475,
+   "end": 86.23479166666667,
+   "text": "WIMP searches have excluded large territories without finding a signal.",
+   "file": "seg_02_01_2b9c5d1806.wav"
+  },
+  {
+   "start": 87.17979166666667,
+   "end": 91.059625,
+   "text": "Axion experiments are steadily scanning new masses.",
+   "file": "seg_02_02_13c3aea72c.wav"
+  },
+  {
+   "start": 92.004625,
+   "end": 97.23791666666666,
+   "text": "Primordial black holes are tightly limited over many ranges, though not all.",
+   "file": "seg_02_03_6f8a032a1f.wav"
+  },
+  {
+   "start": 98.18291666666667,
+   "end": 106.00670833333334,
+   "text": "The answer could emerge suddenly, from a repeatable signal in a detector, confirmed by an independent one.",
+   "file": "seg_02_04_2ebccd76c3.wav"
+  },
+  {
+   "start": 106.95170833333333,
+   "end": 115.18716666666667,
+   "text": "It could come indirectly, as astronomers learn whether the smallest dark structures behave as cold dark matter predicts.",
+   "file": "seg_02_05_2511cc5129.wav"
+  },
+  {
+   "start": 116.13216666666666,
+   "end": 119.60625,
+   "text": "Or it might remain elusive for a very long time.",
+   "file": "seg_02_06_973f16b251.wav"
+  },
+  {
+   "start": 122.03625,
+   "end": 131.50825,
+   "text": "Larger xenon detectors are being planned, aiming to explore the remaining reach before solar and atmospheric neutrinos dominate.",
+   "file": "seg_03_00_1f5acf800f.wav"
+  },
+  {
+   "start": 132.45325,
+   "end": 142.30525,
+   "text": "Smaller, inventive experiments are searching at far lighter masses, using quantum sensors, crystals, and superconducting devices.",
+   "file": "seg_03_01_fce88484ea.wav"
+  },
+  {
+   "start": 143.25025,
+   "end": 145.64495833333334,
+   "text": "None is guaranteed to succeed.",
+   "file": "seg_03_02_43d0ccf5db.wav"
+  },
+  {
+   "start": 146.58995833333333,
+   "end": 153.06645833333334,
+   "text": "Each narrows the question, and a clear exclusion is still a piece of knowledge about the universe.",
+   "file": "seg_03_03_d41f4cfdbc.wav"
+  },
+  {
+   "start": 155.49645833333332,
+   "end": 168.55245833333333,
+   "text": "For dark energy, the central observation is the accelerating expansion, supported by supernovae and consistent with measurements of the microwave background and galaxy clustering.",
+   "file": "seg_04_00_d4318a40a1.wav"
+  },
+  {
+   "start": 169.56204166666666,
+   "end": 174.92879166666665,
+   "text": "A cosmological constant remains a simple and successful description.",
+   "file": "seg_04_01_0113d0830c.wav"
+  },
+  {
+   "start": 175.87379166666668,
+   "end": 187.9415,
+   "text": "Recent hints that dark energy may change over time are among the most closely watched results in science, but they depend on how datasets are combined and calibrated.",
+   "file": "seg_04_02_e87c8aa8e8.wav"
+  },
+  {
+   "start": 188.8865,
+   "end": 196.321125,
+   "text": "The reason empty space should carry just this much energy, if that is what it does, is still unexplained.",
+   "file": "seg_04_03_fdc925399c.wav"
+  },
+  {
+   "start": 198.751125,
+   "end": 201.273875,
+   "text": "Other loose threads run alongside.",
+   "file": "seg_05_00_5f35bcfe1d.wav"
+  },
+  {
+   "start": 202.218875,
+   "end": 207.23445833333332,
+   "text": "Local and early-universe estimates of the expansion rate disagree.",
+   "file": "seg_05_01_55ba4e87eb.wav"
+  },
+  {
+   "start": 208.17945833333334,
+   "end": 213.46958333333333,
+   "text": "The clumpiness of matter has been measured slightly differently by some methods.",
+   "file": "seg_05_02_289917ac64.wav"
+  },
+  {
+   "start": 214.41458333333333,
+   "end": 228.70791666666668,
+   "text": "The Webb telescope has found more bright galaxies in the very early universe than many astronomers expected, and researchers are still working out how much this reflects the way early galaxies formed stars.",
+   "file": "seg_05_03_d8825e7763.wav"
+  },
+  {
+   "start": 229.65291666666667,
+   "end": 232.77133333333333,
+   "text": "Such tensions can dissolve with better data.",
+   "file": "seg_05_04_a8cef3ef23.wav"
+  },
+  {
+   "start": 233.71633333333332,
+   "end": 238.33570833333334,
+   "text": "Occasionally, one of them turns out to be the first sign of something new.",
+   "file": "seg_05_05_50fd1fe935.wav"
+  },
+  {
+   "start": 240.76570833333332,
+   "end": 244.95958333333334,
+   "text": "The coming years will bring an unusual abundance of evidence.",
+   "file": "seg_06_00_7e8404ccd1.wav"
+  },
+  {
+   "start": 245.90458333333333,
+   "end": 251.891875,
+   "text": "DESI's full five-year analysis is expected from two thousand and twenty-seven.",
+   "file": "seg_06_01_ecd9e48358.wav"
+  },
+  {
+   "start": 252.836875,
+   "end": 257.5140416666667,
+   "text": "Euclid's fuller first release is scheduled for the middle of that year.",
+   "file": "seg_06_02_afa5082f29.wav"
+  },
+  {
+   "start": 258.4590416666667,
+   "end": 264.69595833333335,
+   "text": "The Rubin Observatory will build an ever deeper record of the changing southern sky.",
+   "file": "seg_06_03_780807fe62.wav"
+  },
+  {
+   "start": 265.64095833333334,
+   "end": 283.0312916666667,
+   "text": "New observations of the microwave background, from the ground, will sharpen our view of the starting conditions, and infrared surveys such as NASA's SPHEREx, launched in two thousand and twenty-five, will map the whole sky in many colors.",
+   "file": "seg_06_04_51d7f8dc2f.wav"
+  },
+  {
+   "start": 285.4612916666667,
+   "end": 298.62108333333333,
+   "text": "Roman enters this landscape with a particular strength: the ability to study supernovae, galaxy clustering, and gravitational lensing with one exceptionally stable observatory.",
+   "file": "seg_07_00_0e60df471b.wav"
+  },
+  {
+   "start": 299.5660833333333,
+   "end": 306.571,
+   "text": "Its first pictures will be beautiful, but its most important cosmological answers will take years.",
+   "file": "seg_07_01_0705168b05.wav"
+  },
+  {
+   "start": 307.516,
+   "end": 321.02304166666664,
+   "text": "They will come gradually, as areas of sky accumulate, as the same fields are revisited, and as teams test their methods against simulated universes before turning to the real one.",
+   "file": "seg_07_02_483c855ad9.wav"
+  },
+  {
+   "start": 323.45304166666665,
+   "end": 325.68695833333334,
+   "text": "Imagine the possibilities.",
+   "file": "seg_08_00_9427cba83f.wav"
+  },
+  {
+   "start": 326.63195833333333,
+   "end": 337.12675,
+   "text": "Roman, Euclid, Rubin, and DESI might converge on a constant dark energy, indistinguishable from Lambda at a new level of precision.",
+   "file": "seg_08_01_eed7bf1ba9.wav"
+  },
+  {
+   "start": 338.07175,
+   "end": 343.20341666666667,
+   "text": "That would close off many alternatives and sharpen the theoretical puzzle.",
+   "file": "seg_08_02_846edaab26.wav"
+  },
+  {
+   "start": 344.14841666666666,
+   "end": 350.6818333333333,
+   "text": "They might agree that dark energy has varied, which would demand physics beyond the present model.",
+   "file": "seg_08_03_76e9d6fed7.wav"
+  },
+  {
+   "start": 351.6268333333333,
+   "end": 362.0493333333333,
+   "text": "They might show that the rate at which structure grew does not match the rate of expansion under general relativity, pointing toward new behavior of gravity.",
+   "file": "seg_08_04_fd4d420e50.wav"
+  },
+  {
+   "start": 362.9943333333333,
+   "end": 367.5445833333333,
+   "text": "Or they might expose subtle errors that dissolve today's tensions.",
+   "file": "seg_08_05_6571f3fc18.wav"
+  },
+  {
+   "start": 369.9745833333333,
+   "end": 384.4599166666667,
+   "text": "Further ahead, gravitational waves may provide another independent measure of cosmic distance, since the signal from a merging pair of compact objects carries information about how far away it is.",
+   "file": "seg_09_00_cb6cba243a.wav"
+  },
+  {
+   "start": 385.4049166666667,
+   "end": 393.04225,
+   "text": "The European-led LISA mission, planned for the middle of the twenty thirties, aims to detect waves from space.",
+   "file": "seg_09_01_71fe1aa79d.wav"
+  },
+  {
+   "start": 393.98725,
+   "end": 401.20254166666666,
+   "text": "Radio surveys and new giant telescopes on the ground will add further paths to the same questions.",
+   "file": "seg_09_02_77b49d767f.wav"
+  },
+  {
+   "start": 402.14754166666665,
+   "end": 407.351625,
+   "text": "Agreement between very different messengers would be especially persuasive.",
+   "file": "seg_09_03_727736644a.wav"
+  },
+  {
+   "start": 409.781625,
+   "end": 417.4495,
+   "text": "If acceleration continues as a cosmological constant predicts, the far future will be a quiet one.",
+   "file": "seg_10_00_49108b8efe.wav"
+  },
+  {
+   "start": 418.3945,
+   "end": 424.49470833333334,
+   "text": "Galaxies bound in our local neighbourhood will eventually merge into a single system.",
+   "file": "seg_10_01_c09979beee.wav"
+  },
+  {
+   "start": 425.43970833333333,
+   "end": 432.56191666666666,
+   "text": "More distant galaxies will recede so quickly that light they emit from then on can never reach us.",
+   "file": "seg_10_02_e9a40fc121.wav"
+  },
+  {
+   "start": 433.50691666666665,
+   "end": 443.91766666666666,
+   "text": "Over spans vastly longer than the present age of the universe, star formation will dwindle, and the longest lived stars will finally fade.",
+   "file": "seg_10_03_5abaeaaf65.wav"
+  },
+  {
+   "start": 444.86266666666666,
+   "end": 452.48679166666665,
+   "text": "This forecast holds only if our description is right, and the evidence that might revise it is being collected now.",
+   "file": "seg_10_04_cda35b6ae3.wav"
+  },
+  {
+   "start": 454.91679166666665,
+   "end": 458.902375,
+   "text": "There is something hopeful in how this knowledge has been built.",
+   "file": "seg_11_00_dcfaf8313e.wav"
+  },
+  {
+   "start": 459.847375,
+   "end": 463.39475,
+   "text": "Leavitt measured variable stars on glass plates.",
+   "file": "seg_11_01_74359aa625.wav"
+  },
+  {
+   "start": 464.33975,
+   "end": 467.67966666666666,
+   "text": "Zwicky noticed a cluster that moved too fast.",
+   "file": "seg_11_02_4effdc8a05.wav"
+  },
+  {
+   "start": 468.62466666666666,
+   "end": 473.78066666666666,
+   "text": "Rubin and Ford followed faint gas far from the bright heart of a galaxy.",
+   "file": "seg_11_03_4bd54e0848.wav"
+  },
+  {
+   "start": 474.72566666666665,
+   "end": 484.016,
+   "text": "Two competing teams of supernova hunters found the opposite of what they set out to measure, and kept checking until they trusted it.",
+   "file": "seg_11_04_535774f913.wav"
+  },
+  {
+   "start": 484.961,
+   "end": 491.358,
+   "text": "Progress came from careful observation, honest doubt, and the willingness to be surprised.",
+   "file": "seg_11_05_5486e43901.wav"
+  },
+  {
+   "start": 493.788,
+   "end": 499.004,
+   "text": "It would be easy to feel small beside a universe that is mostly unseen.",
+   "file": "seg_12_00_754bfe50cb.wav"
+  },
+  {
+   "start": 499.949,
+   "end": 514.2001666666666,
+   "text": "Yet it is remarkable that we can know the proportion of things we cannot touch, trace the shape of invisible matter by the bending of ancient light, and ask precise questions about the energy of empty space.",
+   "file": "seg_12_01_e55ca5e35e.wav"
+  },
+  {
+   "start": 515.1451666666667,
+   "end": 521.653875,
+   "text": "We are a part of the ordinary five percent, and we have learned to read the rest through its effects.",
+   "file": "seg_12_02_fd6c827ad8.wav"
+  },
+  {
+   "start": 524.083875,
+   "end": 529.2531666666666,
+   "text": "So the next time you stand somewhere dark, let your eyes adjust, and look up.",
+   "file": "seg_13_00_997dad6f41.wav"
+  },
+  {
+   "start": 530.1981666666667,
+   "end": 534.225,
+   "text": "The stars you see are real, and they are only the beginning.",
+   "file": "seg_13_01_4472190fbe.wav"
+  },
+  {
+   "start": 535.17,
+   "end": 538.1630833333334,
+   "text": "Around them lies a halo we cannot see.",
+   "file": "seg_13_02_68685d4a0e.wav"
+  },
+  {
+   "start": 539.1080833333333,
+   "end": 542.5172083333333,
+   "text": "Between the galaxies, space is slowly opening.",
+   "file": "seg_13_03_7aa07862df.wav"
+  },
+  {
+   "start": 543.4622083333334,
+   "end": 554.748,
+   "text": "And somewhere far beyond the Moon, a new telescope is gathering light that has travelled for billions of years, patiently, toward an answer we do not yet have.",
+   "file": "seg_13_04_6329027fd0.wav"
+  },
+  {
+   "start": 555.693,
+   "end": 558.0208333333334,
+   "text": "For tonight, it is enough to wonder.",
+   "file": "seg_13_05_348545edcc.wav"
+  },
+  {
+   "start": 558.9658333333333,
+   "end": 560.4044166666666,
+   "text": "Rest easy.",
+   "file": "seg_13_06_9da7dc1802.wav"
+  },
+  {
+   "start": 561.3494166666667,
+   "end": 563.4109583333334,
+   "text": "The sky will still be there.",
+   "file": "seg_13_07_a0fdcbdef4.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 9.074416666666666,
+   "end": 35.53608333333333,
+   "vis": [
+    "milky way over mountains calm",
+    "starry night landscape",
+    "night sky observatory"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 35.53608333333333,
+   "end": 77.639,
+   "vis": [
+    "dark matter halo galaxy",
+    "galaxy rotation spiral",
+    "bullet cluster"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 77.639,
+   "end": 122.03625,
+   "vis": [
+    "underground dark matter detector",
+    "axion experiment",
+    "dark matter search laboratory"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 122.03625,
+   "end": 155.49645833333332,
+   "vis": [
+    "next generation dark matter detector xlzd",
+    "darwin xenon detector",
+    "neutrino fog detector"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 155.49645833333332,
+   "end": 198.751125,
+   "vis": [
+    "dark energy accelerating universe",
+    "supernova hubble diagram",
+    "expanding universe nasa"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 198.751125,
+   "end": 240.76570833333332,
+   "vis": [
+    "hubble tension measurement",
+    "cosmology telescope data",
+    "cmb telescope atacama"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 240.76570833333332,
+   "end": 285.4612916666667,
+   "vis": [
+    "atacama cosmology telescope",
+    "simons observatory",
+    "south pole telescope"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 285.4612916666667,
+   "end": 323.45304166666665,
+   "vis": [
+    "roman space telescope illustration",
+    "roman survey simulation galaxies",
+    "roman first images"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 323.45304166666665,
+   "end": 369.9745833333333,
+   "vis": [
+    "galaxy survey statistics",
+    "cosmic web simulation comparison",
+    "astronomers computers data"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 369.9745833333333,
+   "end": 409.781625,
+   "vis": [
+    "gravitational wave observatory lisa",
+    "ligo observatory",
+    "lisa spacecraft illustration"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 409.781625,
+   "end": 454.91679166666665,
+   "vis": [
+    "red dwarf stars far future",
+    "galaxy fading universe",
+    "distant future universe illustration"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 454.91679166666665,
+   "end": 493.788,
+   "vis": [
+    "scientists collaboration observatory",
+    "telescope engineers",
+    "observatory dome sunset"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 493.788,
+   "end": 524.083875,
+   "vis": [
+    "galaxies deep field peaceful",
+    "hubble deep field wide",
+    "webb galaxies calm"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 524.083875,
+   "end": 563.4109583333334,
+   "vis": [
+    "night sky milky way stars calm",
+    "earth horizon stars from space",
+    "milky way reflection lake"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  9.074416666666666
+ ],
+ "duration": 589.4333333333333,
+ "frames": 17683,
+ "pause_scale": 1.35,
+ "speech_seconds": 469.8265416666667,
+ "words": 1062,
+ "wpm_effective": 114.94822226299503
+}

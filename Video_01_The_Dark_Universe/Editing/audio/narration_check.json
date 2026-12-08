@@ -1,0 +1,390 @@
+[
+ {
+  "chapter": 1,
+  "sentences": 78,
+  "script_words_normalised": 1214,
+  "transcript_match": 0.9778,
+  "sentences_below_80pct": [
+   {
+    "at": 4.0,
+    "match": 0.67,
+    "script": "This is RestoraScience.",
+    "heard": "this is restora science",
+    "isolated_recheck": {
+     "heard": "This is Restora Science.",
+     "match": 0.57,
+     "seconds": 2.15,
+     "words": 3,
+     "seconds_per_word": 0.72,
+     "rms": 0.0632
+    }
+   },
+   {
+    "at": 245.0,
+    "match": 0.15,
+    "script": "Most are too faint to count directly, so the true total remains uncertain.",
+    "heard": "most are",
+    "isolated_recheck": {
+     "heard": "Most are too faint to count directly, so the true total remains uncertain.",
+     "match": 1.0,
+     "seconds": 5.31,
+     "words": 13,
+     "seconds_per_word": 0.41,
+     "rms": 0.0583
+    }
+   },
+   {
+    "at": 360.2,
+    "match": 0.0,
+    "script": "The books did not balance.",
+    "heard": "",
+    "isolated_recheck": {
+     "heard": "The books did not balance.",
+     "match": 1.0,
+     "seconds": 1.96,
+     "words": 5,
+     "seconds_per_word": 0.39,
+     "rms": 0.0734
+    }
+   }
+  ]
+ },
+ {
+  "chapter": 2,
+  "sentences": 78,
+  "script_words_normalised": 1241,
+  "transcript_match": 0.9742,
+  "sentences_below_80pct": [
+   {
+    "at": 153.6,
+    "match": 0.77,
+    "script": "His figure was well short of the modern value, but the conclusion held.",
+    "heard": "his figure was well short of the modern value but",
+    "isolated_recheck": {
+     "heard": "His figure was well short of the modern value, but the conclusion held.",
+     "match": 1.0,
+     "seconds": 5.01,
+     "words": 13,
+     "seconds_per_word": 0.39,
+     "rms": 0.0552
+    }
+   },
+   {
+    "at": 159.2,
+    "match": 0.4,
+    "script": "The spiral was another galaxy.",
+    "heard": "but the galaxy",
+    "isolated_recheck": {
+     "heard": "The spiral was another galaxy.",
+     "match": 1.0,
+     "seconds": 2.49,
+     "words": 5,
+     "seconds_per_word": 0.5,
+     "rms": 0.0597
+    }
+   }
+  ]
+ },
+ {
+  "chapter": 3,
+  "sentences": 76,
+  "script_words_normalised": 1258,
+  "transcript_match": 0.9571,
+  "sentences_below_80pct": [
+   {
+    "at": 35.3,
+    "match": 0.71,
+    "script": "Neptune, far out in the cold, moves at only about five and a half.",
+    "heard": "neptune far out in the cold moves at only about 5 5 nearly",
+    "isolated_recheck": {
+     "heard": "Neptune, far out in the cold, moves at only about five and a half.",
+     "match": 1.0,
+     "seconds": 5.12,
+     "words": 14,
+     "seconds_per_word": 0.37,
+     "rms": 0.0569
+    }
+   },
+   {
+    "at": 395.4,
+    "match": 0.0,
+    "script": "Each step outward adds more gravitating material, even where there is very little light.",
+    "heard": "",
+    "isolated_recheck": {
+     "heard": "Each step outward adds more gravitating material, even where there is very little light.",
+     "match": 1.0,
+     "seconds": 6.05,
+     "words": 14,
+     "seconds_per_word": 0.43,
+     "rms": 0.0545
+    }
+   },
+   {
+    "at": 584.5,
+    "match": 0.58,
+    "script": "Rubin received the United States National Medal of Science in nineteen ninety-three, and spent much of her life encouraging others, particularly young women, to take up astronomy.",
+    "heard": "is matter and spent much of her life encouraging others particularly young women to take up astronomy",
+    "isolated_recheck": {
+     "heard": "Rubin received the United States National Medal of Science in 1993 and spent much of her life encouraging others, particularly young women, to take up astronomy.",
+     "match": 1.0,
+     "seconds": 12.56,
+     "words": 27,
+     "seconds_per_word": 0.47,
+     "rms": 0.0555
+    }
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "sentences": 83,
+  "script_words_normalised": 1282,
+  "transcript_match": 0.9844,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.67,
+    "script": "Chapter Four. Evidence for Dark Matter.",
+    "heard": "4 evidence for dark matter galaxies",
+    "isolated_recheck": {
+     "heard": "Chapter 4, Evidence for Dark Matter",
+     "match": 0.83,
+     "seconds": 2.8,
+     "words": 6,
+     "seconds_per_word": 0.47,
+     "rms": 0.0711
+    }
+   },
+   {
+    "at": 328.7,
+    "match": 0.78,
+    "script": "In nineteen ninety-two, the team behind NASA's COBE satellite announced faint variations in temperature across the sky, at a level of about one part in a hundred thousand.",
+    "heard": "in 1992 the team behind nasa cobi satellite announced faint variations in temperature across the sky at a level of one part in 100 000",
+    "isolated_recheck": {
+     "heard": "In 1992, the team behind NASA-COBE satellite announced faint variations in temperature across the sky, at a level of about one part in 100,000.",
+     "match": 0.88,
+     "seconds": 12.7,
+     "words": 28,
+     "seconds_per_word": 0.45,
+     "rms": 0.0597
+    }
+   }
+  ]
+ },
+ {
+  "chapter": 5,
+  "sentences": 76,
+  "script_words_normalised": 1251,
+  "transcript_match": 0.9776,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.5,
+    "script": "Chapter Five. Gravitational Lensing.",
+    "heard": "5 gravitational lensing",
+    "isolated_recheck": {
+     "heard": "Chapter 5, Gravitational Lensing",
+     "match": 0.75,
+     "seconds": 2.92,
+     "words": 4,
+     "seconds_per_word": 0.73,
+     "rms": 0.0676
+    }
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "sentences": 76,
+  "script_words_normalised": 1266,
+  "transcript_match": 0.966,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.71,
+    "script": "Chapter Six. What Dark Matter Might Be.",
+    "heard": "6 what dark matter might be",
+    "isolated_recheck": {
+     "heard": "Chapter 6, What Dark Matter Might Be",
+     "match": 0.86,
+     "seconds": 2.94,
+     "words": 7,
+     "seconds_per_word": 0.42,
+     "rms": 0.0701
+    }
+   },
+   {
+    "at": 459.8,
+    "match": 0.71,
+    "script": "In two thousand and fourteen, researchers reported an unexplained X-ray line near three and a half thousand electron volts.",
+    "heard": "in 2014 researchers reported an unexplained x ray line near 3 500 electron volts",
+    "isolated_recheck": {
+     "heard": "In 2014, researchers reported an unexplained X-ray line near 3,500 electron volts.",
+     "match": 0.8,
+     "seconds": 9.39,
+     "words": 19,
+     "seconds_per_word": 0.49,
+     "rms": 0.0588
+    }
+   },
+   {
+    "at": 497.8,
+    "match": 0.5,
+    "script": "In the nineteen seventies, Stephen Hawking and Bernard Carr explored the possibility that dense regions in the very early universe collapsed into primordial black holes.",
+    "heard": "in the 1970s stephen hawking and bernard collapsed into primordial black holes",
+    "isolated_recheck": {
+     "heard": "In the 1970s, Stephen Hawking and Bernard Carr explored the possibility that dense regions in the very early universe collapsed into primordial black holes.",
+     "match": 1.0,
+     "seconds": 12.29,
+     "words": 25,
+     "seconds_per_word": 0.49,
+     "rms": 0.0589
+    }
+   }
+  ]
+ },
+ {
+  "chapter": 7,
+  "sentences": 77,
+  "script_words_normalised": 1177,
+  "transcript_match": 0.9771,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.67,
+    "script": "Chapter Seven. Supernovae as Cosmic Rulers.",
+    "heard": "7 supernovae as cosmic rulers",
+    "isolated_recheck": {
+     "heard": "Chapter 7 Supernovae as Cosmic Rulers",
+     "match": 0.83,
+     "seconds": 3.73,
+     "words": 6,
+     "seconds_per_word": 0.62,
+     "rms": 0.0624
+    }
+   },
+   {
+    "at": 80.3,
+    "match": 0.75,
+    "script": "In the nineteen thirties, Walter Baade and Fritz Zwicky distinguished these immense outbursts from ordinary novae and popularised the name supernova.",
+    "heard": "the 1930s walter bada and fritz zwicki distinguished these immense outbursts from ordinary novi and popularized the name supernova",
+    "isolated_recheck": {
+     "heard": "In the 1930s, Walter Bada and Fritz Zwicky distinguished these immense outbursts from ordinary Novi and popularized the name Supernova.",
+     "match": 0.85,
+     "seconds": 10.54,
+     "words": 21,
+     "seconds_per_word": 0.5,
+     "rms": 0.0591
+    }
+   }
+  ]
+ },
+ {
+  "chapter": 8,
+  "sentences": 72,
+  "script_words_normalised": 1153,
+  "transcript_match": 0.9792,
+  "sentences_below_80pct": [
+   {
+    "at": 49.4,
+    "match": 0.57,
+    "script": "Distant Type Ia supernovae offered a way.",
+    "heard": "distant type 1 a supernovae offered away",
+    "isolated_recheck": {
+     "heard": "Distant type 1, a supernovae offered away.",
+     "match": 0.57,
+     "seconds": 3.34,
+     "words": 7,
+     "seconds_per_word": 0.48,
+     "rms": 0.0597
+    }
+   }
+  ]
+ },
+ {
+  "chapter": 9,
+  "sentences": 81,
+  "script_words_normalised": 1219,
+  "transcript_match": 0.9631,
+  "sentences_below_80pct": [
+   {
+    "at": 357.6,
+    "match": 0.0,
+    "script": "In such theories, w differs from minus one and can vary.",
+    "heard": "",
+    "isolated_recheck": {
+     "heard": "In such theories, W differs from minus 1 and can vary.",
+     "match": 0.91,
+     "seconds": 4.45,
+     "words": 11,
+     "seconds_per_word": 0.4,
+     "rms": 0.0634
+    }
+   },
+   {
+    "at": 559.6,
+    "match": 0.55,
+    "script": "DESI completed its planned five-year survey in April two thousand and twenty-six, with more than forty-seven million galaxies and quasars, and has continued observing.",
+    "heard": "not yet established 6 with more than 47 million galaxies and quasars and has continued observing",
+    "isolated_recheck": {
+     "heard": "DESI completed its planned five-year survey in April 2026 with more than 47 million galaxies and quasars and has continued observing.",
+     "match": 1.0,
+     "seconds": 12.39,
+     "words": 24,
+     "seconds_per_word": 0.52,
+     "rms": 0.0555
+    }
+   }
+  ]
+ },
+ {
+  "chapter": 10,
+  "sentences": 72,
+  "script_words_normalised": 1144,
+  "transcript_match": 0.9816,
+  "sentences_below_80pct": []
+ },
+ {
+  "chapter": 11,
+  "sentences": 71,
+  "script_words_normalised": 1227,
+  "transcript_match": 0.9813,
+  "sentences_below_80pct": []
+ },
+ {
+  "chapter": 12,
+  "sentences": 71,
+  "script_words_normalised": 1065,
+  "transcript_match": 0.9681,
+  "sentences_below_80pct": [
+   {
+    "at": 98.2,
+    "match": 0.71,
+    "script": "The answer could emerge suddenly, from a repeatable signal in a detector, confirmed by an independent one.",
+    "heard": "the answer could emerge suddenly from a repeatable signal in a detector it",
+    "isolated_recheck": {
+     "heard": "The answer could emerge suddenly from a repeatable signal in a detector confirmed by an independent one.",
+     "match": 1.0,
+     "seconds": 7.82,
+     "words": 17,
+     "seconds_per_word": 0.46,
+     "rms": 0.059
+    }
+   },
+   {
+    "at": 444.9,
+    "match": 0.25,
+    "script": "This forecast holds only if our description is right, and the evidence that might revise it is being collected now.",
+    "heard": "this forecast holds only if",
+    "isolated_recheck": {
+     "heard": "This forecast holds only if our description is right, and the evidence that might revise it is being collected now.",
+     "match": 1.0,
+     "seconds": 7.62,
+     "words": 20,
+     "seconds_per_word": 0.38,
+     "rms": 0.0596
+    }
+   }
+  ]
+ }
+]

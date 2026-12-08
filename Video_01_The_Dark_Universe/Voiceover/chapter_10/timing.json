@@ -1,0 +1,610 @@
+{
+ "chapter": 10,
+ "title": "The Cosmic Web",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.550166666666667,
+   "text": "Chapter Ten. The Cosmic Web.",
+   "file": "title"
+  },
+  {
+   "start": 7.3501666666666665,
+   "end": 16.310166666666667,
+   "text": "Step far enough back, past planets, past stars, past individual galaxies, and a larger architecture comes into view.",
+   "file": "seg_00_00_527f9018a8.wav"
+  },
+  {
+   "start": 16.926458333333333,
+   "end": 22.229958333333332,
+   "text": "Galaxies are not scattered evenly through space, like dust in still air.",
+   "file": "seg_00_01_24b52daf43.wav"
+  },
+  {
+   "start": 22.84625,
+   "end": 34.86054166666667,
+   "text": "They collect along long, winding threads, thicken into dense knots where those threads meet, spread across broad sheets, and leave immense regions nearly bare between them.",
+   "file": "seg_00_02_1eb4339112.wav"
+  },
+  {
+   "start": 35.47683333333333,
+   "end": 39.046375,
+   "text": "Astronomers call this arrangement the cosmic web.",
+   "file": "seg_00_03_fce24645f6.wav"
+  },
+  {
+   "start": 40.631125,
+   "end": 43.60854166666667,
+   "text": "Seeing it required adding depth to the sky.",
+   "file": "seg_01_00_b500505bde.wav"
+  },
+  {
+   "start": 44.224833333333336,
+   "end": 50.004583333333336,
+   "text": "A photograph flattens everything, placing near and far objects side by side.",
+   "file": "seg_01_01_0d93dd655f.wav"
+  },
+  {
+   "start": 50.620875,
+   "end": 56.99370833333333,
+   "text": "Redshifts supply an estimate of distance, turning a flat chart into a three-dimensional map.",
+   "file": "seg_01_02_a06ec9c304.wav"
+  },
+  {
+   "start": 57.61,
+   "end": 68.588375,
+   "text": "In the late nineteen seventies and eighties, astronomers at the Harvard-Smithsonian Center for Astrophysics gathered redshifts for galaxy after galaxy.",
+   "file": "seg_01_03_54eb4ddac6.wav"
+  },
+  {
+   "start": 69.20466666666667,
+   "end": 83.60129166666667,
+   "text": "In nineteen eighty-six, Valérie de Lapparent, Margaret Geller, and John Huchra published a thin slice of the universe in which galaxies appeared to lie on the surfaces of vast, bubble-like cavities.",
+   "file": "seg_01_04_a5ada99b8a.wav"
+  },
+  {
+   "start": 85.18604166666667,
+   "end": 98.75695833333333,
+   "text": "Three years later, Geller and Huchra reported an enormous concentration of galaxies stretching across their survey for hundreds of millions of light-years, which became known as the Great Wall.",
+   "file": "seg_02_00_fdf40c4ce0.wav"
+  },
+  {
+   "start": 99.37325,
+   "end": 108.41058333333334,
+   "text": "It extended to the edges of the mapped region, suggesting that surveys were only beginning to grasp the scale of cosmic structure.",
+   "file": "seg_02_01_385b64f4a2.wav"
+  },
+  {
+   "start": 109.026875,
+   "end": 116.94658333333334,
+   "text": "In two thousand and three, data from a larger survey revealed an even longer feature, the Sloan Great Wall.",
+   "file": "seg_02_02_714649c7b6.wav"
+  },
+  {
+   "start": 118.53133333333334,
+   "end": 121.925125,
+   "text": "The empty places are just as remarkable.",
+   "file": "seg_03_00_ab2f70c576.wav"
+  },
+  {
+   "start": 122.54141666666666,
+   "end": 136.15208333333334,
+   "text": "In nineteen eighty-one, Robert Kirshner and colleagues identified a surprisingly sparse region in the direction of the constellation Boötes, spanning a few hundred million light-years.",
+   "file": "seg_03_01_0aa8097d3c.wav"
+  },
+  {
+   "start": 136.768375,
+   "end": 139.524125,
+   "text": "Such voids are not perfectly empty.",
+   "file": "seg_03_02_f6c776d780.wav"
+  },
+  {
+   "start": 140.14041666666665,
+   "end": 144.1605,
+   "text": "They contain a thin scattering of galaxies and some matter.",
+   "file": "seg_03_03_e0d174f74d.wav"
+  },
+  {
+   "start": 144.77679166666667,
+   "end": 153.64629166666666,
+   "text": "But they occupy most of the volume of the universe, while most galaxies are found in the walls, filaments, and clusters around them.",
+   "file": "seg_03_04_e1adf112ee.wav"
+  },
+  {
+   "start": 155.23104166666667,
+   "end": 158.81075,
+   "text": "Later projects expanded these maps dramatically.",
+   "file": "seg_04_00_ac739f84cd.wav"
+  },
+  {
+   "start": 159.42704166666667,
+   "end": 166.22833333333332,
+   "text": "The Two-degree Field survey in Australia measured more than two hundred thousand galaxy redshifts.",
+   "file": "seg_04_01_e5bea7f5f1.wav"
+  },
+  {
+   "start": 166.844625,
+   "end": 178.951125,
+   "text": "The Sloan Digital Sky Survey, using a dedicated telescope in New Mexico, has recorded millions of galaxies and quasars since it began in two thousand.",
+   "file": "seg_04_02_456f916d80.wav"
+  },
+  {
+   "start": 179.56741666666667,
+   "end": 182.36579166666667,
+   "text": "DESI has now mapped many times more.",
+   "file": "seg_04_03_db397dd6ad.wav"
+  },
+  {
+   "start": 182.98208333333332,
+   "end": 190.507,
+   "text": "Each new generation reaches farther back in time, so that the maps show not only structure but its development.",
+   "file": "seg_04_04_70399cbbac.wav"
+  },
+  {
+   "start": 192.09175,
+   "end": 194.80979166666665,
+   "text": "Our own address belongs to this web.",
+   "file": "seg_05_00_fbfcbc30d1.wav"
+  },
+  {
+   "start": 195.42608333333334,
+   "end": 203.87491666666668,
+   "text": "The Milky Way sits in a small collection of galaxies called the Local Group, on the outskirts of larger concentrations.",
+   "file": "seg_05_01_1b7ce2855c.wav"
+  },
+  {
+   "start": 204.49120833333333,
+   "end": 215.38575,
+   "text": "In two thousand and fourteen, Brent Tully and colleagues used the motions of galaxies to trace the basin of matter toward which our neighbourhood is drawn.",
+   "file": "seg_05_02_198f180e0f.wav"
+  },
+  {
+   "start": 216.00204166666666,
+   "end": 220.87958333333333,
+   "text": "They named it Laniakea, a Hawaiian word meaning immense heaven.",
+   "file": "seg_05_03_056e068936.wav"
+  },
+  {
+   "start": 221.495875,
+   "end": 224.88816666666668,
+   "text": "It spans about five hundred million light-years.",
+   "file": "seg_05_04_591da0c0d5.wav"
+  },
+  {
+   "start": 225.50445833333333,
+   "end": 232.76345833333335,
+   "text": "It is a map of flows, and not an object bound tightly enough to stay together as the universe expands.",
+   "file": "seg_05_05_5c6f96eddb.wav"
+  },
+  {
+   "start": 234.34820833333333,
+   "end": 236.645625,
+   "text": "How did such a pattern arise?",
+   "file": "seg_06_00_e36e309da4.wav"
+  },
+  {
+   "start": 237.26191666666668,
+   "end": 243.89658333333333,
+   "text": "The starting point is visible in the microwave background, with its tiny variations in density.",
+   "file": "seg_06_01_3132a19c60.wav"
+  },
+  {
+   "start": 244.512875,
+   "end": 257.75879166666664,
+   "text": "Many cosmologists think these were seeded during an extremely brief period of rapid expansion called inflation, which stretched minute quantum fluctuations to astronomical size.",
+   "file": "seg_06_02_f59758b969.wav"
+  },
+  {
+   "start": 258.14229166666667,
+   "end": 267.84654166666667,
+   "text": "Inflation fits a number of observations well, but its details, and the evidence needed to confirm it, remain subjects of research.",
+   "file": "seg_06_03_e78721e4e6.wav"
+  },
+  {
+   "start": 269.43129166666665,
+   "end": 272.15025,
+   "text": "From those seeds, gravity did the rest.",
+   "file": "seg_07_00_fa40c7a787.wav"
+  },
+  {
+   "start": 272.7665416666667,
+   "end": 282.899875,
+   "text": "Slightly denser regions attracted more material, becoming denser still, while slightly emptier regions lost matter to their surroundings.",
+   "file": "seg_07_01_0cfb2978fe.wav"
+  },
+  {
+   "start": 283.51616666666666,
+   "end": 293.36525,
+   "text": "In nineteen seventy, the physicist Yakov Zel'dovich showed that collapse tends to proceed unevenly, flattening material into sheets first.",
+   "file": "seg_07_02_2fcda65515.wav"
+  },
+  {
+   "start": 293.98154166666666,
+   "end": 299.1374583333333,
+   "text": "Sheets drain into filaments, and filaments feed the knots where clusters grow.",
+   "file": "seg_07_03_24e5383250.wav"
+  },
+  {
+   "start": 299.75375,
+   "end": 310.55825,
+   "text": "The phrase cosmic web gained currency in the nineteen nineties, through theoretical work by Richard Bond, Lev Kofman, and Dmitry Pogosyan.",
+   "file": "seg_07_04_d86bb7cd34.wav"
+  },
+  {
+   "start": 312.143,
+   "end": 315.62475,
+   "text": "Computer simulations let us watch this happen.",
+   "file": "seg_08_00_dd04f2c3ee.wav"
+  },
+  {
+   "start": 316.24104166666666,
+   "end": 329.48904166666665,
+   "text": "Researchers begin with a nearly smooth distribution of simulated matter, matching the conditions inferred from the early universe, and calculate how gravity moves it over billions of years.",
+   "file": "seg_08_01_399e1a6fca.wav"
+  },
+  {
+   "start": 330.1053333333333,
+   "end": 338.2595416666667,
+   "text": "In two thousand and five, the Millennium Simulation followed about ten billion particles representing dark matter.",
+   "file": "seg_08_02_85a0311bf5.wav"
+  },
+  {
+   "start": 338.87583333333333,
+   "end": 346.80825,
+   "text": "Out of near uniformity came a network strikingly similar in its statistics to the one galaxy surveys reveal.",
+   "file": "seg_08_03_c3d5660c97.wav"
+  },
+  {
+   "start": 347.42454166666664,
+   "end": 355.58270833333336,
+   "text": "It is important to remember that these luminous threads are calculations, colored to be visible, and not photographs.",
+   "file": "seg_08_04_234c341bb4.wav"
+  },
+  {
+   "start": 357.16745833333334,
+   "end": 369.15291666666667,
+   "text": "More recent projects, such as IllustrisTNG, add gas, star formation, magnetic fields, and the energy released by supernovae and giant black holes.",
+   "file": "seg_09_00_5e5e98e0ca.wav"
+  },
+  {
+   "start": 369.79333333333335,
+   "end": 381.5705,
+   "text": "These processes are far smaller than the simulation can resolve in full, so they are represented by approximate rules, adjusted to match certain observations.",
+   "file": "seg_09_01_78fdbc8775.wav"
+  },
+  {
+   "start": 382.1867916666667,
+   "end": 389.18079166666666,
+   "text": "The simulations are powerful laboratories, but their finer details depend on those choices.",
+   "file": "seg_09_02_abe496e6e9.wav"
+  },
+  {
+   "start": 390.76554166666665,
+   "end": 396.15375,
+   "text": "Within the web, dark matter collects into roughly rounded clumps called halos.",
+   "file": "seg_10_00_5cc5899274.wav"
+  },
+  {
+   "start": 396.77004166666666,
+   "end": 400.9404583333333,
+   "text": "Small halos form first and merge into larger ones.",
+   "file": "seg_10_01_3b5c7412e0.wav"
+  },
+  {
+   "start": 401.55675,
+   "end": 410.62008333333335,
+   "text": "Galaxies are thought to grow at their centers, where gas can cool and gather, while larger halos hold whole groups and clusters.",
+   "file": "seg_10_02_8c228c19d1.wav"
+  },
+  {
+   "start": 411.236375,
+   "end": 416.308125,
+   "text": "Surrounding a galaxy like ours there should be many smaller subhalos.",
+   "file": "seg_10_03_e1b86b0151.wav"
+  },
+  {
+   "start": 416.9244166666667,
+   "end": 422.3015833333333,
+   "text": "Some host faint dwarf galaxies, and others may contain no stars at all.",
+   "file": "seg_10_04_c2a7a5117c.wav"
+  },
+  {
+   "start": 423.8863333333333,
+   "end": 427.353,
+   "text": "Here the standard picture faces interesting tests.",
+   "file": "seg_11_00_a332f02841.wav"
+  },
+  {
+   "start": 427.96929166666666,
+   "end": 439.766625,
+   "text": "Early comparisons suggested that simulations produced more small satellites than we see, and halos with denser centers than some dwarf galaxies appear to have.",
+   "file": "seg_11_01_2f62b85a76.wav"
+  },
+  {
+   "start": 440.3829166666667,
+   "end": 451.0025,
+   "text": "Improved surveys have since discovered many faint companions, and including the behavior of gas and stars eases several of these discrepancies.",
+   "file": "seg_11_02_964f3553cc.wav"
+  },
+  {
+   "start": 451.61879166666665,
+   "end": 458.73991666666666,
+   "text": "Whether anything is left over, pointing toward different properties for dark matter, is actively studied.",
+   "file": "seg_11_03_b9c8547375.wav"
+  },
+  {
+   "start": 460.32466666666664,
+   "end": 469.471875,
+   "text": "Much of the ordinary matter in the universe also lies within the web, as thin gas between galaxies that is hard to detect.",
+   "file": "seg_12_00_69307421da.wav"
+  },
+  {
+   "start": 470.08816666666667,
+   "end": 482.4820833333333,
+   "text": "Astronomers trace it through the absorption it leaves in the light of distant quasars, through faint X-rays, and through the way it delays brief radio bursts arriving from far away.",
+   "file": "seg_12_01_201c15722b.wav"
+  },
+  {
+   "start": 483.098375,
+   "end": 499.866375,
+   "text": "In work announced in two thousand and twenty-five, a team using the Very Large Telescope in Chile produced a detailed image of a faint filament of gas, about three million light-years long, linking two distant galaxies.",
+   "file": "seg_12_02_03585fb4dc.wav"
+  },
+  {
+   "start": 501.451125,
+   "end": 505.77279166666665,
+   "text": "The web also carries the acoustic ruler we met earlier.",
+   "file": "seg_13_00_99f1684606.wav"
+  },
+  {
+   "start": 506.38908333333336,
+   "end": 515.8824166666667,
+   "text": "Ripples from the early universe left a slight excess of galaxy pairs separated, today, by roughly five hundred million light-years.",
+   "file": "seg_13_01_07437e0323.wav"
+  },
+  {
+   "start": 516.4987083333333,
+   "end": 519.4438333333334,
+   "text": "No single bubble can be picked out by eye.",
+   "file": "seg_13_02_bec71fa4af.wav"
+  },
+  {
+   "start": 520.060125,
+   "end": 524.613875,
+   "text": "The signal emerges statistically, from millions of galaxies.",
+   "file": "seg_13_03_81ba447f6a.wav"
+  },
+  {
+   "start": 525.2301666666667,
+   "end": 532.717875,
+   "text": "Measuring how large that spacing appears at different distances reveals how the universe has expanded.",
+   "file": "seg_13_04_a79e734907.wav"
+  },
+  {
+   "start": 534.302625,
+   "end": 547.2515,
+   "text": "And because galaxies are imperfect tracers of mass, favoring the densest places, astronomers combine galaxy positions with weak lensing, which responds to all the matter.",
+   "file": "seg_14_00_7f416f06d7.wav"
+  },
+  {
+   "start": 547.8677916666667,
+   "end": 555.09525,
+   "text": "Together they show how structure has grown, and therefore how strongly gravity has worked against expansion.",
+   "file": "seg_14_01_5ef437400f.wav"
+  },
+  {
+   "start": 555.7115416666667,
+   "end": 567.4948333333333,
+   "text": "In November two thousand and twenty-six, Europe's Euclid mission released its first large body of data, including observations of more than a billion objects.",
+   "file": "seg_14_02_cd30ddb63b.wav"
+  },
+  {
+   "start": 568.111125,
+   "end": 571.8755,
+   "text": "Its main cosmological results are still to come.",
+   "file": "seg_14_03_bf8a0c4e0f.wav"
+  },
+  {
+   "start": 573.46025,
+   "end": 576.8414166666666,
+   "text": "The cosmic web is where our two mysteries meet.",
+   "file": "seg_15_00_68fb0f04f3.wav"
+  },
+  {
+   "start": 577.4577083333334,
+   "end": 579.9015,
+   "text": "Dark matter shapes the scaffolding.",
+   "file": "seg_15_01_c45b11b9e4.wav"
+  },
+  {
+   "start": 580.5177916666667,
+   "end": 586.1284583333334,
+   "text": "Dark energy influences how quickly that scaffolding can continue to grow.",
+   "file": "seg_15_02_cb1d99edf1.wav"
+  },
+  {
+   "start": 586.74475,
+   "end": 597.12075,
+   "text": "A telescope able to map galaxies and measure their shapes across a great area, and also watch for exploding stars, could examine both at once.",
+   "file": "seg_15_03_062006fdbf.wav"
+  },
+  {
+   "start": 597.7370416666666,
+   "end": 600.4,
+   "text": "Such a telescope has now left Earth.",
+   "file": "seg_15_04_7c4f079d15.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.3501666666666665,
+   "end": 40.631125,
+   "vis": [
+    "cosmic web simulation",
+    "large scale structure universe",
+    "illustris simulation"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 40.631125,
+   "end": 85.18604166666667,
+   "vis": [
+    "galaxy redshift survey slice",
+    "cfa survey stickman",
+    "margaret geller"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 85.18604166666667,
+   "end": 118.53133333333334,
+   "vis": [
+    "great wall galaxies map",
+    "cfa2 great wall",
+    "sloan great wall"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 118.53133333333334,
+   "end": 155.23104166666667,
+   "vis": [
+    "bootes void",
+    "cosmic void illustration",
+    "empty space galaxies sparse"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 155.23104166666667,
+   "end": 192.09175,
+   "vis": [
+    "sloan digital sky survey map",
+    "sdss universe map",
+    "sdss telescope apache point"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 192.09175,
+   "end": 234.34820833333333,
+   "vis": [
+    "laniakea supercluster",
+    "milky way local universe map",
+    "virgo supercluster"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 234.34820833333333,
+   "end": 269.43129166666665,
+   "vis": [
+    "cmb fluctuations planck",
+    "early universe density fluctuations",
+    "inflation illustration"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 269.43129166666665,
+   "end": 312.143,
+   "vis": [
+    "structure formation simulation sequence",
+    "millennium simulation",
+    "n-body simulation dark matter"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 312.143,
+   "end": 357.16745833333334,
+   "vis": [
+    "millennium simulation",
+    "supercomputer simulation cosmology",
+    "dark matter simulation filaments"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 357.16745833333334,
+   "end": 390.76554166666665,
+   "vis": [
+    "illustris tng simulation gas",
+    "cosmological hydrodynamic simulation galaxy formation",
+    "simulated galaxy gas"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 390.76554166666665,
+   "end": 423.8863333333333,
+   "vis": [
+    "dark matter halo illustration",
+    "galaxy halo substructure simulation",
+    "via lactea simulation"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 423.8863333333333,
+   "end": 460.32466666666664,
+   "vis": [
+    "dwarf galaxy satellite milky way",
+    "stellar stream milky way",
+    "ultra faint dwarf galaxy"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 460.32466666666664,
+   "end": 501.451125,
+   "vis": [
+    "cosmic web filament muse",
+    "gas filament between galaxies eso",
+    "cosmic web observed gas"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 501.451125,
+   "end": 534.302625,
+   "vis": [
+    "baryon acoustic oscillations bubble illustration",
+    "galaxy separation ruler",
+    "bao ripple visualization"
+   ]
+  },
+  {
+   "index": 14,
+   "start": 534.302625,
+   "end": 573.46025,
+   "vis": [
+    "weak lensing large scale structure",
+    "euclid sky survey mosaic",
+    "euclid deep field"
+   ]
+  },
+  {
+   "index": 15,
+   "start": 573.46025,
+   "end": 600.4,
+   "vis": [
+    "cosmic web deep field",
+    "universe large scale calm",
+    "galaxies filaments"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.3501666666666665
+ ],
+ "duration": 603.0,
+ "frames": 18090,
+ "pause_scale": 0.8804166666666681,
+ "speech_seconds": 535.3825416666666,
+ "words": 1154,
+ "wpm_effective": 116.752414566623
+}

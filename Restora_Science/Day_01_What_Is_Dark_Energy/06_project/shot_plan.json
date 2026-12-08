@@ -1,0 +1,160 @@
+{
+ "fps": 30,
+ "crossfade_s": 0.4,
+ "zoom": [
+  1.0,
+  1.07
+ ],
+ "shots": [
+  {
+   "shot": 1,
+   "file": "spiral_amongst_thousands",
+   "beat": "Hook: something we cannot see",
+   "start_s": 0.0,
+   "end_s": 3.967,
+   "seconds": 3.967,
+   "rotated_degrees": 0,
+   "source_to_screen_scale_max": 0.785
+  },
+  {
+   "shot": 2,
+   "file": "abell_s1063",
+   "beat": "Gravity expected to slow expansion",
+   "start_s": 3.967,
+   "end_s": 7.433,
+   "seconds": 3.467,
+   "rotated_degrees": 0,
+   "source_to_screen_scale_max": 0.597
+  },
+  {
+   "shot": 3,
+   "file": "knots_and_bursts",
+   "beat": "The expansion of space; 1998",
+   "start_s": 7.433,
+   "end_s": 11.4,
+   "seconds": 3.967,
+   "rotated_degrees": 90,
+   "source_to_screen_scale_max": 0.512
+  },
+  {
+   "shot": 4,
+   "file": "sn1994d",
+   "beat": "Two teams watch exploding stars",
+   "start_s": 11.4,
+   "end_s": 15.333,
+   "seconds": 3.933,
+   "rotated_degrees": 0,
+   "source_to_screen_scale_max": 0.788
+  },
+  {
+   "shot": 5,
+   "file": "kepler_remnant",
+   "beat": "Their light was fainter than expected",
+   "start_s": 15.333,
+   "end_s": 18.533,
+   "seconds": 3.2,
+   "rotated_degrees": 0,
+   "source_to_screen_scale_max": 0.669
+  },
+  {
+   "shot": 6,
+   "file": "edge_on_supernova_host",
+   "beat": "They sat farther away",
+   "start_s": 18.533,
+   "end_s": 21.967,
+   "seconds": 3.433,
+   "rotated_degrees": 0,
+   "source_to_screen_scale_max": 1.033
+  },
+  {
+   "shot": 7,
+   "file": "distant_spiral_virgo",
+   "beat": "Not slowing; speeding up",
+   "start_s": 21.967,
+   "end_s": 25.933,
+   "seconds": 3.967,
+   "rotated_degrees": 270,
+   "source_to_screen_scale_max": 0.55
+  },
+  {
+   "shot": 8,
+   "file": "flaky_disc_galaxy",
+   "beat": "We call it dark energy",
+   "start_s": 25.933,
+   "end_s": 29.9,
+   "seconds": 3.967,
+   "rotated_degrees": 90,
+   "source_to_screen_scale_max": 0.411
+  },
+  {
+   "shot": 9,
+   "file": "cluster_portrait",
+   "beat": "68 percent: many galaxies across dark space",
+   "start_s": 29.9,
+   "end_s": 33.867,
+   "seconds": 3.967,
+   "rotated_degrees": 0,
+   "source_to_screen_scale_max": 0.818
+  },
+  {
+   "shot": 10,
+   "file": "ngc1300",
+   "beat": "No one knows what it truly is",
+   "start_s": 33.867,
+   "end_s": 37.267,
+   "seconds": 3.4,
+   "rotated_degrees": 90,
+   "source_to_screen_scale_max": 0.271
+  },
+  {
+   "shot": 11,
+   "file": "ngc1052_df2",
+   "beat": "Woven into empty space",
+   "start_s": 37.267,
+   "end_s": 41.233,
+   "seconds": 3.967,
+   "rotated_degrees": 0,
+   "source_to_screen_scale_max": 1.027
+  },
+  {
+   "shot": 12,
+   "file": "antennae",
+   "beat": "Something that slowly changes",
+   "start_s": 41.233,
+   "end_s": 44.667,
+   "seconds": 3.433,
+   "rotated_degrees": 0,
+   "source_to_screen_scale_max": 0.484
+  },
+  {
+   "shot": 13,
+   "file": "einstein_ring",
+   "beat": "Is our theory of gravity incomplete",
+   "start_s": 44.667,
+   "end_s": 48.0,
+   "seconds": 3.333,
+   "rotated_degrees": 0,
+   "source_to_screen_scale_max": 0.995
+  },
+  {
+   "shot": 14,
+   "file": "isolated_galaxy",
+   "beat": "Closing: still, in the dark",
+   "start_s": 48.0,
+   "end_s": 51.033,
+   "seconds": 3.033,
+   "rotated_degrees": 0,
+   "source_to_screen_scale_max": 1.036
+  },
+  {
+   "shot": 15,
+   "file": "webb_first_deep_field",
+   "beat": "Closing: deep-field horizon",
+   "start_s": 51.033,
+   "end_s": 55.0,
+   "seconds": 3.967,
+   "rotated_degrees": 0,
+   "source_to_screen_scale_max": 0.482
+  }
+ ]
+}

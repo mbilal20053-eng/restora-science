@@ -1,0 +1,77 @@
+ch11 scene 1/10
+ch11 scene 2/10
+ch11 scene 3/10
+ch11 scene 4/10
+ch11 scene 5/10
+ch11 scene 6/10
+ch11 scene 7/10
+ch11 scene 8/10
+ch11 scene 9/10
+ch11 scene 10/10
+DONE ch11 duration=460.6s words=777 wpm=104 pause_scale=1.60 peak=0.83
+ch13 scene 1/10
+ch13 scene 2/10
+ch13 scene 3/10
+ch13 scene 4/10
+ch13 scene 5/10
+ch13 scene 6/10
+ch13 scene 7/10
+ch13 scene 8/10
+ch13 scene 9/10
+ch13 scene 10/10
+DONE ch13 duration=455.2s words=771 wpm=104 pause_scale=1.60 peak=0.89
+ch15 scene 1/9
+ch15 scene 2/9
+ch15 scene 3/9
+ch15 scene 4/9
+ch15 scene 5/9
+ch15 scene 6/9
+ch15 scene 7/9
+ch15 scene 8/9
+ch15 scene 9/9
+DONE ch15 duration=368.0s words=654 wpm=110 pause_scale=1.60 peak=0.88
+ch17 scene 1/10
+ch17 scene 2/10
+ch17 scene 3/10
+ch17 scene 4/10
+ch17 scene 5/10
+ch17 scene 6/10
+ch17 scene 7/10
+ch17 scene 8/10
+ch17 scene 9/10
+ch17 scene 10/10
+DONE ch17 duration=444.9s words=748 wpm=103 pause_scale=1.60 peak=0.89
+ch19 scene 1/10
+ch19 scene 2/10
+ch19 scene 3/10
+ch19 scene 4/10
+ch19 scene 5/10
+ch19 scene 6/10
+ch19 scene 7/10
+ch19 scene 8/10
+ch19 scene 9/10
+ch19 scene 10/10
+DONE ch19 duration=481.0s words=768 wpm=98 pause_scale=1.60 peak=0.89
+ch21 scene 1/10
+ch21 scene 2/10
+ch21 scene 3/10
+ch21 scene 4/10
+ch21 scene 5/10
+ch21 scene 6/10
+ch21 scene 7/10
+ch21 scene 8/10
+ch21 scene 9/10
+ch21 scene 10/10
+DONE ch21 duration=477.2s words=782 wpm=100 pause_scale=1.60 peak=0.89
+ch23 scene 1/10
+ch23 scene 2/10
+ch23 scene 3/10
+ch23 scene 4/10
+ch23 scene 5/10
+ch23 scene 6/10
+ch23 scene 7/10
+ch23 scene 8/10
+ch23 scene 9/10
+ch23 scene 10/10
+DONE ch23 duration=458.6s words=779 wpm=104 pause_scale=1.60 peak=0.89
+worker finished 1

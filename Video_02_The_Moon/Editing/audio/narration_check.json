@@ -1,0 +1,253 @@
+[
+ {
+  "chapter": 1,
+  "sentences": 69,
+  "script_words_normalised": 1063,
+  "transcript_match": 0.9671,
+  "sentences_below_80pct": [
+   {
+    "at": 4.0,
+    "match": 0.67,
+    "script": "This is RestoraScience.",
+    "heard": "this is restora science"
+   },
+   {
+    "at": 28.7,
+    "match": 0.67,
+    "script": "Chapter One. Moonrise.",
+    "heard": "chapter 1 moonrise low"
+   },
+   {
+    "at": 249.5,
+    "match": 0.67,
+    "script": "This is earthshine.",
+    "heard": "this is earth shignine"
+   },
+   {
+    "at": 323.8,
+    "match": 0.6,
+    "script": "Because the orbit is slightly elliptical and tilted, the Moon seems to rock gently, and over time we glimpse about fifty-nine percent of its surface.",
+    "heard": "because the orbit is slightly elliptical and tilted the moon seems to rock gently and"
+   }
+  ]
+ },
+ {
+  "chapter": 2,
+  "sentences": 63,
+  "script_words_normalised": 992,
+  "transcript_match": 0.9698,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.71,
+    "script": "Chapter Two. A World Born from Fire.",
+    "heard": "2 a world born from fire"
+   },
+   {
+    "at": 8.2,
+    "match": 0.76,
+    "script": "Four and a half billion years ago, the young Sun was surrounded by a crowded disc of rock, dust and gas.",
+    "heard": "4 5 billion years ago the young sun was surrounded by a crowded disk of rock dust and gas"
+   }
+  ]
+ },
+ {
+  "chapter": 3,
+  "sentences": 64,
+  "script_words_normalised": 1045,
+  "transcript_match": 0.955,
+  "sentences_below_80pct": [
+   {
+    "at": 407.3,
+    "match": 0.67,
+    "script": "Oceanus Procellarum, the Ocean of Storms, sprawls across the western side of the near face for more than two and a half thousand kilometres.",
+    "heard": "oceanas pro celar rum the ocean of storms sprawls across the western side of the near face for more than 2 500 km"
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "sentences": 62,
+  "script_words_normalised": 1044,
+  "transcript_match": 0.9521,
+  "sentences_below_80pct": [
+   {
+    "at": 299.8,
+    "match": 0.7,
+    "script": "Within Tycho stands a central peak about two kilometres high.",
+    "heard": "within tyco stands a central peak about 2 km high"
+   },
+   {
+    "at": 445.8,
+    "match": 0.75,
+    "script": "Craters are also clocks.",
+    "heard": "graders are also clocks"
+   },
+   {
+    "at": 564.5,
+    "match": 0.19,
+    "script": "In the seas it is typically a few metres deep, and in the older highlands deeper.",
+    "heard": "called red older highlands deeper"
+   }
+  ]
+ },
+ {
+  "chapter": 5,
+  "sentences": 57,
+  "script_words_normalised": 1043,
+  "transcript_match": 0.954,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.71,
+    "script": "Chapter Five. Mountains, Valleys and Hidden Caves.",
+    "heard": "5 mountains valleys and hidden caves"
+   },
+   {
+    "at": 25.0,
+    "match": 0.78,
+    "script": "It curves for about six hundred kilometres, and some of its peaks stand around five kilometres above the plain.",
+    "heard": "it curves for about 600 kilometers and some of its peaks stand around 5 kilometers above the plane"
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "sentences": 56,
+  "script_words_normalised": 970,
+  "transcript_match": 0.9567,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.6,
+    "script": "Chapter Six. The First Footsteps.",
+    "heard": "chapter 6 the first footstebbs"
+   },
+   {
+    "at": 518.3,
+    "match": 0.75,
+    "script": "The next crew went to Fra Mauro instead.",
+    "heard": "the next crew went to fraa mo roe instead"
+   }
+  ]
+ },
+ {
+  "chapter": 7,
+  "sentences": 53,
+  "script_words_normalised": 953,
+  "transcript_match": 0.9612,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.71,
+    "script": "Chapter Seven. Valleys of the Last Explorers.",
+    "heard": "chapter vii vales of the last explorers"
+   }
+  ]
+ },
+ {
+  "chapter": 8,
+  "sentences": 51,
+  "script_words_normalised": 997,
+  "transcript_match": 0.9398,
+  "sentences_below_80pct": [
+   {
+    "at": 207.2,
+    "match": 0.7,
+    "script": "It stretches about two and a half thousand kilometres, from near the south pole toward the crater Aitken, and its floor lies several kilometres below its surroundings.",
+    "heard": "it stretches about 2 500 kilometers from near the south pole toward the crater 8 kin and its floor lies several kilometers below its surroundings"
+   },
+   {
+    "at": 244.7,
+    "match": 0.78,
+    "script": "The far side's landscape is crowded with names that honour scientists and explorers: Korolev, Hertzsprung, Gagarin, Tsiolkovskiy, Mendeleev.",
+    "heard": "the far sides landscape is crowded with names that honor scientists and explorers coro laiaf hertzsprung gagarin sialkovsky mende leif"
+   },
+   {
+    "at": 362.1,
+    "match": 0.68,
+    "script": "Chang'e four set down in the crater Von Kármán, inside the South Pole–Aitken basin, and released a small rover, Yutu two.",
+    "heard": "chang e 4 set down in the crater vonkar mon inside the south pole 8 kin basin and released a small rover u 2 2 it"
+   },
+   {
+    "at": 485.8,
+    "match": 0.61,
+    "script": "The four astronauts of Artemis two, Reid Wiseman, Victor Glover, Christina Koch and Jeremy Hansen, swung around the Moon in their Orion spacecraft.",
+    "heard": "the four astronauts of artemis ii reed weisman victor glover christina cook and jeremy hanson in their orion spacecraft"
+   }
+  ]
+ },
+ {
+  "chapter": 9,
+  "sentences": 58,
+  "script_words_normalised": 1017,
+  "transcript_match": 0.9774,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.6,
+    "script": "Chapter Nine. The Shadowed Poles.",
+    "heard": "chapter 9 the shadowed polls"
+   },
+   {
+    "at": 99.3,
+    "match": 0.78,
+    "script": "At the south pole itself lies Shackleton crater, about twenty-one kilometres across and more than four kilometres deep.",
+    "heard": "the south pole itself lies shackleton crater about 21 kilometers across and more than 4 kilometers deep"
+   }
+  ]
+ },
+ {
+  "chapter": 10,
+  "sentences": 57,
+  "script_words_normalised": 994,
+  "transcript_match": 0.9799,
+  "sentences_below_80pct": []
+ },
+ {
+  "chapter": 11,
+  "sentences": 61,
+  "script_words_normalised": 1017,
+  "transcript_match": 0.9784,
+  "sentences_below_80pct": [
+   {
+    "at": 41.7,
+    "match": 0.71,
+    "script": "The two have travelled together for more than four billion years, and each has shaped the other.",
+    "heard": "the two have traveled together for more than four billion years and each"
+   },
+   {
+    "at": 237.8,
+    "match": 0.67,
+    "script": "Over long ages, this adds up.",
+    "heard": "overlong ages this adds up"
+   },
+   {
+    "at": 344.5,
+    "match": 0.0,
+    "script": "It turns a deep copper red.",
+    "heard": ""
+   }
+  ]
+ },
+ {
+  "chapter": 12,
+  "sentences": 60,
+  "script_words_normalised": 1024,
+  "transcript_match": 0.9639,
+  "sentences_below_80pct": [
+   {
+    "at": 281.4,
+    "match": 0.73,
+    "script": "India's Chandrayaan three landed near the south polar region in two thousand and twenty-three.",
+    "heard": "indias chundrayan 3 landed near the south polar region in 2000 and 23 3"
+   },
+   {
+    "at": 607.8,
+    "match": 0.75,
+    "script": "Rest well, and goodnight.",
+    "heard": "rest well and good night"
+   }
+  ]
+ }
+]

@@ -1,0 +1,496 @@
+{
+ "chapter": 9,
+ "title": "The Shadowed Poles",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.83125,
+   "text": "Chapter Nine. The Shadowed Poles.",
+   "file": "title"
+  },
+  {
+   "start": 7.63125,
+   "end": 11.073416666666667,
+   "text": "Now we travel south, to the bottom of the Moon.",
+   "file": "seg_00_00_8f448ab43b.wav"
+  },
+  {
+   "start": 12.973416666666667,
+   "end": 15.032333333333334,
+   "text": "Here the light changes.",
+   "file": "seg_00_01_4efa09f217.wav"
+  },
+  {
+   "start": 16.932333333333332,
+   "end": 26.686375,
+   "text": "The Moon's spin axis is tilted only about one and a half degrees, so near the poles the Sun never climbs high in the sky.",
+   "file": "seg_00_02_b41c3e38c8.wav"
+  },
+  {
+   "start": 28.586375,
+   "end": 34.43541666666667,
+   "text": "It skims along the horizon, circling slowly over the course of a lunar day.",
+   "file": "seg_00_03_680249ef88.wav"
+  },
+  {
+   "start": 36.33541666666667,
+   "end": 44.573458333333335,
+   "text": "Long shadows stretch across the ground for kilometres, and they move, but in some places they never lift at all.",
+   "file": "seg_00_04_4aefbe500a.wav"
+  },
+  {
+   "start": 49.51345833333333,
+   "end": 56.07004166666667,
+   "text": "On the floors of certain deep craters near the poles, sunlight never reaches the ground.",
+   "file": "seg_01_00_fb6918c953.wav"
+  },
+  {
+   "start": 57.97004166666667,
+   "end": 61.29775,
+   "text": "These are called permanently shadowed regions.",
+   "file": "seg_01_01_01a0f0e75a.wav"
+  },
+  {
+   "start": 63.19775,
+   "end": 77.21091666666666,
+   "text": "Their rims may catch the light, and in a few cases a nearby peak is lit for most of the year, but the floors have stayed in darkness for a very long time, perhaps billions of years.",
+   "file": "seg_01_02_de4b2b9a79.wav"
+  },
+  {
+   "start": 79.11091666666667,
+   "end": 94.37954166666667,
+   "text": "NASA's Diviner instrument on the Lunar Reconnaissance Orbiter has measured temperatures in some of them below minus two hundred and forty degrees Celsius, among the coldest places known in the solar system.",
+   "file": "seg_01_03_4dd07029d0.wav"
+  },
+  {
+   "start": 99.31954166666667,
+   "end": 108.828125,
+   "text": "At the south pole itself lies Shackleton crater, about twenty-one kilometres across and more than four kilometres deep.",
+   "file": "seg_02_00_1dfb6bd01a.wav"
+  },
+  {
+   "start": 110.728125,
+   "end": 114.129125,
+   "text": "Its rim sits almost exactly on the pole.",
+   "file": "seg_02_01_ef894ac6a8.wav"
+  },
+  {
+   "start": 116.029125,
+   "end": 122.242,
+   "text": "From the rim, the Sun would appear to roll around the horizon, never rising far.",
+   "file": "seg_02_02_fb1e9f95c2.wav"
+  },
+  {
+   "start": 124.142,
+   "end": 126.889,
+   "text": "Its floor is in permanent shadow.",
+   "file": "seg_02_03_d87a6bf79d.wav"
+  },
+  {
+   "start": 128.789,
+   "end": 140.08341666666666,
+   "text": "In such a place, molecules that wander in, such as water, may freeze onto the ground and stay there, because nothing ever warms them enough to escape.",
+   "file": "seg_02_04_fdac256468.wav"
+  },
+  {
+   "start": 145.02341666666666,
+   "end": 150.98779166666668,
+   "text": "The idea that ice might be hiding in these cold traps is decades old.",
+   "file": "seg_03_00_270e9804d0.wav"
+  },
+  {
+   "start": 152.88779166666666,
+   "end": 157.95133333333334,
+   "text": "In October two thousand and nine, NASA tested it directly.",
+   "file": "seg_03_01_572e1baa56.wav"
+  },
+  {
+   "start": 159.85133333333334,
+   "end": 170.11016666666666,
+   "text": "The upper stage of the rocket that had launched the Lunar Reconnaissance Orbiter was sent crashing into Cabeus crater, near the south pole.",
+   "file": "seg_03_02_66170f9fe2.wav"
+  },
+  {
+   "start": 172.01016666666666,
+   "end": 182.542375,
+   "text": "A small spacecraft called LCROSS followed it through the plume of debris, measuring what was thrown up, before striking the surface itself.",
+   "file": "seg_03_03_f7aeb7e5f9.wav"
+  },
+  {
+   "start": 184.442375,
+   "end": 192.58816666666667,
+   "text": "The instruments detected water, mixed with other frozen compounds, in the dust thrown up from the shadows.",
+   "file": "seg_03_04_2f7cc5056c.wav"
+  },
+  {
+   "start": 197.52816666666666,
+   "end": 200.448375,
+   "text": "Other measurements have built up the picture.",
+   "file": "seg_04_00_239b013cb9.wav"
+  },
+  {
+   "start": 202.348375,
+   "end": 218.608625,
+   "text": "Instruments in orbit have found hydrogen concentrated near both poles, and a NASA instrument aboard India's Chandrayaan one orbiter detected the signature of water and hydroxyl on the surface.",
+   "file": "seg_04_01_0a4e42334a.wav"
+  },
+  {
+   "start": 220.508625,
+   "end": 232.11883333333333,
+   "text": "In two thousand and eighteen, scientists using its data reported direct evidence of exposed water ice in some permanently shadowed areas.",
+   "file": "seg_04_02_0295a3ff5a.wav"
+  },
+  {
+   "start": 234.01883333333333,
+   "end": 247.983,
+   "text": "Even in sunlight, there is a trace of water: in two thousand and twenty, an airborne observatory called SOFIA detected water molecules in the sunlit crater Clavius.",
+   "file": "seg_04_03_05bc3d4ccf.wav"
+  },
+  {
+   "start": 252.923,
+   "end": 255.806375,
+   "text": "Where could the polar water have come from?",
+   "file": "seg_05_00_b2f879e2cf.wav"
+  },
+  {
+   "start": 257.706375,
+   "end": 260.31304166666666,
+   "text": "Several sources are possible.",
+   "file": "seg_05_01_c01e5de5d8.wav"
+  },
+  {
+   "start": 262.21304166666664,
+   "end": 271.893875,
+   "text": "Comets and water-rich asteroids that struck the Moon would have released water vapour, some of which could have drifted into the cold traps.",
+   "file": "seg_05_02_5f6f2a0eb4.wav"
+  },
+  {
+   "start": 273.793875,
+   "end": 284.26841666666667,
+   "text": "The solar wind, a stream of particles from the Sun, delivers hydrogen to the surface, which may combine with oxygen in the soil.",
+   "file": "seg_05_03_0d2a36d397.wav"
+  },
+  {
+   "start": 286.16841666666664,
+   "end": 291.78516666666667,
+   "text": "And ancient volcanic eruptions may have released water from the interior.",
+   "file": "seg_05_04_ad3a1aa8d7.wav"
+  },
+  {
+   "start": 293.68516666666665,
+   "end": 298.10116666666664,
+   "text": "Studying the ice could reveal which of these sources mattered most.",
+   "file": "seg_05_05_0ea41d659d.wav"
+  },
+  {
+   "start": 303.04116666666664,
+   "end": 306.0522916666667,
+   "text": "How much ice is there, and in what form?",
+   "file": "seg_06_00_a9452b4944.wav"
+  },
+  {
+   "start": 307.95229166666667,
+   "end": 312.0142916666667,
+   "text": "Is it spread thinly through the soil, or packed in layers?",
+   "file": "seg_06_01_9cc2389b38.wav"
+  },
+  {
+   "start": 313.91429166666666,
+   "end": 316.56933333333336,
+   "text": "Those questions are still open.",
+   "file": "seg_06_02_608a77da41.wav"
+  },
+  {
+   "start": 318.46933333333334,
+   "end": 337.5165,
+   "text": "Since two thousand and twenty-three, a NASA camera called ShadowCam, aboard South Korea's Danuri orbiter, has been photographing the insides of permanently shadowed craters, using faint light reflected from nearby sunlit slopes.",
+   "file": "seg_06_03_5775ce1a11.wav"
+  },
+  {
+   "start": 339.4165,
+   "end": 348.30804166666667,
+   "text": "Its images reveal boulders, small craters and slopes inside places that had never been seen clearly before.",
+   "file": "seg_06_04_cca62dc1ad.wav"
+  },
+  {
+   "start": 353.24804166666667,
+   "end": 369.2267083333333,
+   "text": "In August two thousand and twenty-three, India's Chandrayaan three mission landed at a high southern latitude, about seventy degrees south, further toward the pole than any spacecraft had touched down before.",
+   "file": "seg_07_00_1a359e2677.wav"
+  },
+  {
+   "start": 371.12670833333334,
+   "end": 381.46270833333335,
+   "text": "Its lander, Vikram, and its small rover, Pragyan, worked through one lunar day, measuring the temperature of the soil and the elements in it.",
+   "file": "seg_07_01_59f5daaf7a.wav"
+  },
+  {
+   "start": 383.36270833333333,
+   "end": 393.37220833333333,
+   "text": "The Lunar Reconnaissance Orbiter later photographed the lander from above, a bright speck surrounded by a halo of disturbed soil.",
+   "file": "seg_07_02_e77d9e85ba.wav"
+  },
+  {
+   "start": 398.31220833333333,
+   "end": 404.1951666666667,
+   "text": "The south polar region has become one of the most sought after places on the Moon.",
+   "file": "seg_08_00_e6a1786850.wav"
+  },
+  {
+   "start": 406.09516666666667,
+   "end": 415.8018333333333,
+   "text": "Some ridges and crater rims there receive sunlight for much of the year, useful for solar power and for gentler temperatures.",
+   "file": "seg_08_01_c3641f51ad.wav"
+  },
+  {
+   "start": 417.70183333333335,
+   "end": 426.188625,
+   "text": "Nearby shadows may hold ice, which could one day supply water, oxygen, and even rocket propellant.",
+   "file": "seg_08_02_0867cf2a6c.wav"
+  },
+  {
+   "start": 428.088625,
+   "end": 440.40820833333333,
+   "text": "NASA has identified candidate landing regions near the south pole for future Artemis missions, and several robotic landers have aimed for the region.",
+   "file": "seg_08_03_2847cfb02c.wav"
+  },
+  {
+   "start": 445.34820833333333,
+   "end": 461.2305,
+   "text": "In February two thousand and twenty-four, the commercial lander Odysseus, built by Intuitive Machines, touched down near the crater Malapert A, about three hundred kilometres from the south pole.",
+   "file": "seg_09_00_990535f14d.wav"
+  },
+  {
+   "start": 463.1305,
+   "end": 470.290875,
+   "text": "It was the first American spacecraft to land softly on the Moon since nineteen seventy-two.",
+   "file": "seg_09_01_7cfe19ed10.wav"
+  },
+  {
+   "start": 472.190875,
+   "end": 486.1019166666667,
+   "text": "Odysseus came down too fast and tipped onto its side, but it continued to work for several days, returning data and images from one of the most southerly landing sites yet reached.",
+   "file": "seg_09_02_e4957c2264.wav"
+  },
+  {
+   "start": 491.0419166666667,
+   "end": 495.7366666666667,
+   "text": "At the north pole, the scene is similar, though less often visited.",
+   "file": "seg_10_00_46ba1ff410.wav"
+  },
+  {
+   "start": 497.63666666666666,
+   "end": 507.0751666666667,
+   "text": "The crater Peary lies near the pole, its rim catching long rays of sunlight while the floors of smaller craters stay dark.",
+   "file": "seg_10_01_42e03316a7.wav"
+  },
+  {
+   "start": 508.97516666666667,
+   "end": 518.7458333333333,
+   "text": "Both poles are places of perpetual dawn and dusk, where the ground is either lit at a grazing angle or not lit at all.",
+   "file": "seg_10_02_c87a8221d6.wav"
+  },
+  {
+   "start": 520.6458333333334,
+   "end": 525.8419166666666,
+   "text": "Our idea of day and night, sunrise and sunset, barely applies.",
+   "file": "seg_10_03_0e40a46d63.wav"
+  },
+  {
+   "start": 530.7819166666667,
+   "end": 535.1760416666667,
+   "text": "The pattern of polar hydrogen also holds a puzzle.",
+   "file": "seg_11_00_159e999c44.wav"
+  },
+  {
+   "start": 537.0760416666667,
+   "end": 549.3879166666667,
+   "text": "In two thousand and sixteen, researchers reported that concentrations of hydrogen near both poles appear offset from the poles in matching directions.",
+   "file": "seg_11_01_aab4f3a93c.wav"
+  },
+  {
+   "start": 551.2879166666667,
+   "end": 563.9693333333333,
+   "text": "One explanation is that the Moon's spin axis has shifted slightly over billions of years, as changes deep inside altered how its mass was distributed.",
+   "file": "seg_11_02_f3bc11fa26.wav"
+  },
+  {
+   "start": 565.8693333333333,
+   "end": 574.05425,
+   "text": "If so, the ice may preserve a record of where the poles used to be, a map of the Moon's own slow wobble.",
+   "file": "seg_11_03_72cdc5dc5e.wav"
+  },
+  {
+   "start": 578.99425,
+   "end": 592.4564583333333,
+   "text": "Standing on a crater rim near the south pole, you would see the Sun low on the horizon, a blinding point in a black sky, and before you, a basin of absolute darkness.",
+   "file": "seg_12_00_f0a9e8e93f.wav"
+  },
+  {
+   "start": 594.3564583333333,
+   "end": 606.2704166666666,
+   "text": "Inside it, at a few dozen degrees above absolute zero, the record of water and other volatile substances may have been building quietly for ages.",
+   "file": "seg_12_01_4e30ed6eff.wav"
+  },
+  {
+   "start": 608.1704166666667,
+   "end": 610.8358333333333,
+   "text": "Some of that ice may be very old.",
+   "file": "seg_12_02_27a5915591.wav"
+  },
+  {
+   "start": 612.7358333333333,
+   "end": 621.6524166666667,
+   "text": "It may hold traces of the comets and asteroids that carried it, or of gases that leaked from the Moon's own interior.",
+   "file": "seg_12_03_15943378b6.wav"
+  },
+  {
+   "start": 623.5524166666667,
+   "end": 628.230375,
+   "text": "To read it, someone, or something, will have to go into the dark.",
+   "file": "seg_12_04_2eda469158.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.63125,
+   "end": 49.51345833333333,
+   "vis": [
+    "moon south pole lro mosaic",
+    "lunar south pole",
+    "south pole illumination"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 49.51345833333333,
+   "end": 99.31954166666667,
+   "vis": [
+    "permanently shadowed region diagram",
+    "moon pole sun angle",
+    "shackleton crater lro"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 99.31954166666667,
+   "end": 145.02341666666666,
+   "vis": [
+    "shackleton crater",
+    "shackleton crater shadowcam",
+    "shackleton rim lro"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 145.02341666666666,
+   "end": 197.52816666666666,
+   "vis": [
+    "lcross impact",
+    "lcross spacecraft",
+    "cabeus crater"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 197.52816666666666,
+   "end": 252.923,
+   "vis": [
+    "moon water ice map",
+    "m3 ice poles",
+    "lunar water map"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 252.923,
+   "end": 303.04116666666664,
+   "vis": [
+    "lunar water sources diagram",
+    "solar wind moon",
+    "comet impact moon illustration"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 303.04116666666664,
+   "end": 353.24804166666667,
+   "vis": [
+    "shadowcam image",
+    "shadowcam shackleton interior",
+    "korea pathfinder lunar orbiter"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 353.24804166666667,
+   "end": 398.31220833333333,
+   "vis": [
+    "chandrayaan 3 landing site lro",
+    "vikram lander from orbit",
+    "south polar region landing"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 398.31220833333333,
+   "end": 445.34820833333333,
+   "vis": [
+    "south pole landing sites artemis",
+    "artemis candidate landing regions",
+    "malapert massif"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 445.34820833333333,
+   "end": 491.0419166666667,
+   "vis": [
+    "im-1 odysseus moon",
+    "intuitive machines lander moon surface",
+    "odysseus lander lro"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 491.0419166666667,
+   "end": 530.7819166666667,
+   "vis": [
+    "north pole moon mosaic",
+    "lunar north pole lro",
+    "peary crater"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 530.7819166666667,
+   "end": 578.99425,
+   "vis": [
+    "moon pole tilt diagram",
+    "lunar spin axis",
+    "moon polar wander"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 578.99425,
+   "end": 628.230375,
+   "vis": [
+    "south pole terrain shadows lro",
+    "long shadows moon pole",
+    "grazing sunlight moon"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.63125
+ ],
+ "duration": 630.8333333333334,
+ "frames": 18925,
+ "pause_scale": 1.9,
+ "speech_seconds": 477.719125,
+ "words": 1037,
+ "wpm_effective": 100.25795637401197
+}

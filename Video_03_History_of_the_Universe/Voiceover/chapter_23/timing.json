@@ -1,0 +1,376 @@
+{
+ "chapter": 23,
+ "title": "The Far Future",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.093625,
+   "text": "Chapter Twenty-three. The Far Future.",
+   "file": "title"
+  },
+  {
+   "start": 7.893625,
+   "end": 11.870791666666667,
+   "text": "Let us begin with the nearest future, that of the Sun.",
+   "file": "seg_00_00_a8c8399837.wav"
+  },
+  {
+   "start": 13.470791666666667,
+   "end": 23.032708333333332,
+   "text": "The Sun is about halfway through its main-sequence life, and it brightens slowly, by about ten percent every billion years.",
+   "file": "seg_00_01_9475166f51.wav"
+  },
+  {
+   "start": 24.632708333333333,
+   "end": 36.77641666666667,
+   "text": "In roughly one billion years, it will be bright enough to evaporate the oceans, through a runaway process, making the Earth uninhabitable to the life we know.",
+   "file": "seg_00_02_9dd8c74c65.wav"
+  },
+  {
+   "start": 38.376416666666664,
+   "end": 46.92483333333333,
+   "text": "This is a firm prediction of stellar physics, though the exact timing depends on the details of climate models.",
+   "file": "seg_00_03_f3842226b4.wav"
+  },
+  {
+   "start": 51.084833333333336,
+   "end": 63.057208333333335,
+   "text": "In about five billion years, the Sun will exhaust the hydrogen in its core and swell into a red giant, several hundred times its present size.",
+   "file": "seg_01_00_aa8ed508d2.wav"
+  },
+  {
+   "start": 64.65720833333333,
+   "end": 74.92933333333333,
+   "text": "It will engulf Mercury and Venus, and perhaps the Earth, though the outcome for Earth depends on subtle effects of mass loss and tides.",
+   "file": "seg_01_01_d730a749ae.wav"
+  },
+  {
+   "start": 76.52933333333333,
+   "end": 80.861375,
+   "text": "Even if the Earth escapes engulfment, it will be scorched.",
+   "file": "seg_01_02_0acc530251.wav"
+  },
+  {
+   "start": 82.461375,
+   "end": 93.02391666666666,
+   "text": "After helium burning, the Sun will shed its outer layers as a planetary nebula, leaving a white dwarf about half its present mass.",
+   "file": "seg_01_03_45ae9a2144.wav"
+  },
+  {
+   "start": 97.18391666666666,
+   "end": 110.60191666666667,
+   "text": "In about four to five billion years, the Milky Way is expected to merge with the Andromeda galaxy, which is approaching at about a hundred and ten kilometres per second.",
+   "file": "seg_02_00_e2d2639e47.wav"
+  },
+  {
+   "start": 112.20191666666666,
+   "end": 133.02754166666668,
+   "text": "Observations by Hubble in two thousand and twelve suggested that a collision was likely, though later work using Gaia data indicates that the timing and outcome are more uncertain, and there is perhaps a fifty percent chance of a merger within the next ten billion years.",
+   "file": "seg_02_01_6f56012f50.wav"
+  },
+  {
+   "start": 134.62754166666667,
+   "end": 146.2865,
+   "text": "If it happens, the stars will rarely collide, but the galaxies will form a single, larger elliptical galaxy, sometimes called Milkomeda.",
+   "file": "seg_02_02_a6edea3df7.wav"
+  },
+  {
+   "start": 150.4465,
+   "end": 155.67445833333332,
+   "text": "Over the following trillions of years, star formation will decline.",
+   "file": "seg_03_00_8520f3b4a6.wav"
+  },
+  {
+   "start": 157.27445833333334,
+   "end": 168.145625,
+   "text": "The galaxies will use up their gas, and the last small red dwarf stars will exhaust their hydrogen, perhaps after ten trillion years.",
+   "file": "seg_03_01_20a16b68d3.wav"
+  },
+  {
+   "start": 169.745625,
+   "end": 177.88441666666668,
+   "text": "The universe will be dominated by dim stellar remnants, white dwarfs, neutron stars and black holes.",
+   "file": "seg_03_02_7562877e2a.wav"
+  },
+  {
+   "start": 179.48441666666668,
+   "end": 192.51908333333333,
+   "text": "White dwarfs will cool gradually toward the temperature of the surroundings, becoming hypothetical black dwarfs, which have not yet had time to form in the present universe.",
+   "file": "seg_03_03_94c8b02cea.wav"
+  },
+  {
+   "start": 196.67908333333332,
+   "end": 199.90091666666666,
+   "text": "Dark energy will change what we can see.",
+   "file": "seg_04_00_778c32bd72.wav"
+  },
+  {
+   "start": 201.50091666666665,
+   "end": 208.04283333333333,
+   "text": "If it is a cosmological constant, the expansion will continue to accelerate.",
+   "file": "seg_04_01_f012e3c88b.wav"
+  },
+  {
+   "start": 209.64283333333333,
+   "end": 220.558875,
+   "text": "Galaxies not gravitationally bound to ours will recede beyond a horizon, and their light will fade and become redshifted beyond detection.",
+   "file": "seg_04_02_c7cc9e9b50.wav"
+  },
+  {
+   "start": 222.158875,
+   "end": 230.19170833333334,
+   "text": "In about a hundred billion years, observers in the merged galaxy will see no other galaxies at all.",
+   "file": "seg_04_03_b5ee046648.wav"
+  },
+  {
+   "start": 231.79170833333333,
+   "end": 238.52820833333334,
+   "text": "A future astronomer would find it hard to learn that the universe had ever been so large.",
+   "file": "seg_04_04_6ebe42b64c.wav"
+  },
+  {
+   "start": 242.68820833333334,
+   "end": 255.737375,
+   "text": "In this future, called the Big Freeze or heat death, the universe continues to expand and cool, and approaches a state in which no useful energy can be extracted.",
+   "file": "seg_05_00_de55331c92.wav"
+  },
+  {
+   "start": 257.337375,
+   "end": 264.0147083333333,
+   "text": "This is the outcome favoured by current observations, if dark energy is constant.",
+   "file": "seg_05_01_ecbce5458e.wav"
+  },
+  {
+   "start": 265.61470833333334,
+   "end": 269.840875,
+   "text": "It is a long, quiet decline, not a catastrophe.",
+   "file": "seg_05_02_af13184616.wav"
+  },
+  {
+   "start": 271.440875,
+   "end": 282.25329166666666,
+   "text": "Because it takes place over timescales so large that they are difficult to imagine, it is a kind of cosmic old age, with no sudden end.",
+   "file": "seg_05_03_e244370cb7.wav"
+  },
+  {
+   "start": 286.4132916666667,
+   "end": 291.9629166666667,
+   "text": "Other possibilities exist, depending on the nature of dark energy.",
+   "file": "seg_06_00_6c712b2e67.wav"
+  },
+  {
+   "start": 293.5629166666667,
+   "end": 307.34029166666664,
+   "text": "If dark energy grows stronger with time, a possibility called phantom energy, the expansion could eventually tear apart galaxies, stars, and even atoms, in a Big Rip.",
+   "file": "seg_06_01_573a5cd49c.wav"
+  },
+  {
+   "start": 308.94029166666667,
+   "end": 317.28904166666666,
+   "text": "If dark energy decays or reverses, the universe could stop expanding and collapse, in a Big Crunch.",
+   "file": "seg_06_02_09893ef8eb.wav"
+  },
+  {
+   "start": 318.8890416666667,
+   "end": 330.80058333333335,
+   "text": "Current data do not favour either option, but the possibility of evolving dark energy, which we met in the previous chapter, keeps the question open.",
+   "file": "seg_06_03_6e7fec3825.wav"
+  },
+  {
+   "start": 334.9605833333333,
+   "end": 338.6755,
+   "text": "There is another, more speculative possibility.",
+   "file": "seg_07_00_4d02edeaef.wav"
+  },
+  {
+   "start": 340.2755,
+   "end": 347.2026666666667,
+   "text": "Some calculations suggest that the Higgs field might be in a state that is only metastable.",
+   "file": "seg_07_01_efef7416c4.wav"
+  },
+  {
+   "start": 348.80266666666665,
+   "end": 358.52375,
+   "text": "If so, the vacuum could, in principle, decay in a rare event, with a bubble of a different vacuum expanding at the speed of light.",
+   "file": "seg_07_02_91690f07ce.wav"
+  },
+  {
+   "start": 360.12375,
+   "end": 370.73579166666667,
+   "text": "The uncertainties in the calculation are large, and the timescale is enormously long, far beyond the age of the universe so far.",
+   "file": "seg_07_03_a3280275ce.wav"
+  },
+  {
+   "start": 372.3357916666667,
+   "end": 375.318875,
+   "text": "There is no evidence that it will happen.",
+   "file": "seg_07_04_627b8a0099.wav"
+  },
+  {
+   "start": 379.478875,
+   "end": 383.5794583333333,
+   "text": "Over still longer times, matter itself may change.",
+   "file": "seg_08_00_8583686119.wav"
+  },
+  {
+   "start": 385.17945833333334,
+   "end": 392.9370416666667,
+   "text": "Some theories predict that protons are not perfectly stable, and decay with a very long half-life.",
+   "file": "seg_08_01_ff20a147ed.wav"
+  },
+  {
+   "start": 394.53704166666665,
+   "end": 405.8045833333333,
+   "text": "Experiments such as Super-Kamiokande have searched for such decays and found none, setting a lower limit of more than ten to the thirty-fourth years.",
+   "file": "seg_08_02_404deabc04.wav"
+  },
+  {
+   "start": 407.40458333333333,
+   "end": 414.091375,
+   "text": "If protons are stable, matter in the form of cold remnants could last for far longer.",
+   "file": "seg_08_03_5602505ebc.wav"
+  },
+  {
+   "start": 415.691375,
+   "end": 419.779875,
+   "text": "This is an open question in particle physics.",
+   "file": "seg_08_04_310e3e2223.wav"
+  },
+  {
+   "start": 423.939875,
+   "end": 431.95579166666664,
+   "text": "These future predictions rest on the same laws that explain the past, but over enormous spans of time.",
+   "file": "seg_09_00_6eca92598f.wav"
+  },
+  {
+   "start": 433.55579166666666,
+   "end": 442.9739583333333,
+   "text": "Some are well founded and others, especially those that depend on the nature of dark energy or on new physics, are not.",
+   "file": "seg_09_01_374721b67a.wav"
+  },
+  {
+   "start": 444.57395833333334,
+   "end": 450.16316666666665,
+   "text": "It is fitting, perhaps, that the story of the universe ends with questions.",
+   "file": "seg_09_02_120ea77019.wav"
+  },
+  {
+   "start": 451.7631666666667,
+   "end": 455.99895833333335,
+   "text": "In the final chapter, we look at the longest night of all.",
+   "file": "seg_09_03_83819f35d6.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.893625,
+   "end": 51.084833333333336,
+   "vis": [
+    "sun future red giant",
+    "sun evolution illustration",
+    "future sun red giant earth"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 51.084833333333336,
+   "end": 97.18391666666666,
+   "vis": [
+    "red giant sun earth fate",
+    "sun red giant 5 billion years",
+    "solar future planets"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 97.18391666666666,
+   "end": 150.4465,
+   "vis": [
+    "milky way andromeda collision",
+    "andromeda merger simulation",
+    "local group future"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 150.4465,
+   "end": 196.67908333333332,
+   "vis": [
+    "white dwarf cooling",
+    "black dwarf",
+    "stellar remnant"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 196.67908333333332,
+   "end": 242.68820833333334,
+   "vis": [
+    "accelerating expansion future",
+    "dark energy future universe",
+    "cosmic horizon galaxies disappearing"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 242.68820833333334,
+   "end": 286.4132916666667,
+   "vis": [
+    "heat death universe",
+    "big freeze diagram",
+    "entropy universe far future"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 286.4132916666667,
+   "end": 334.9605833333333,
+   "vis": [
+    "big rip illustration",
+    "phantom dark energy",
+    "big rip universe"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 334.9605833333333,
+   "end": 379.478875,
+   "vis": [
+    "false vacuum decay",
+    "vacuum stability higgs",
+    "vacuum bubble illustration"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 379.478875,
+   "end": 423.939875,
+   "vis": [
+    "proton decay",
+    "proton lifetime experiment",
+    "super kamiokande detector"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 423.939875,
+   "end": 455.99895833333335,
+   "vis": [
+    "night sky stars future calm",
+    "distant stars fading",
+    "stars dark sky"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.893625
+ ],
+ "duration": 458.6,
+ "frames": 13758,
+ "pause_scale": 1.6,
+ "speech_seconds": 359.4653333333333,
+ "words": 779,
+ "wpm_effective": 104.30583285477522
+}

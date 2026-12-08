@@ -1,0 +1,595 @@
+{
+ "chapter": 1,
+ "title": "Night and the Question",
+ "sentences": [
+  {
+   "start": 4.0,
+   "end": 6.341541666666667,
+   "text": "This is RestoraScience.",
+   "file": "intro_0"
+  },
+  {
+   "start": 7.341541666666667,
+   "end": 15.360083333333334,
+   "text": "Tonight, we travel through the entire history of the universe, from its first moments to its distant future.",
+   "file": "intro_1"
+  },
+  {
+   "start": 16.360083333333332,
+   "end": 20.281166666666667,
+   "text": "Settle in, and let the stars come slowly into view.",
+   "file": "intro_2"
+  },
+  {
+   "start": 25.981166666666667,
+   "end": 28.717583333333334,
+   "text": "Chapter One. Night and the Question.",
+   "file": "title"
+  },
+  {
+   "start": 31.517583333333334,
+   "end": 34.327041666666666,
+   "text": "Tonight, you do not need to do anything.",
+   "file": "seg_00_00_890a54160f.wav"
+  },
+  {
+   "start": 35.17704166666667,
+   "end": 40.85508333333333,
+   "text": "Let your eyes close when they wish, and let the voice carry on in the background.",
+   "file": "seg_00_01_36c9317293.wav"
+  },
+  {
+   "start": 41.705083333333334,
+   "end": 51.95333333333333,
+   "text": "We are going to travel through the whole story of the universe, from its earliest moments to its most distant future, slowly, and with care.",
+   "file": "seg_00_02_c0502641a0.wav"
+  },
+  {
+   "start": 52.803333333333335,
+   "end": 56.56225,
+   "text": "Where something is well established, we will say so.",
+   "file": "seg_00_03_abdffabc11.wav"
+  },
+  {
+   "start": 57.41225,
+   "end": 61.154916666666665,
+   "text": "Where it is a hypothesis, we will say that too.",
+   "file": "seg_00_04_d893773b26.wav"
+  },
+  {
+   "start": 62.00491666666667,
+   "end": 66.43529166666667,
+   "text": "The universe is large, and our knowledge of it is partial.",
+   "file": "seg_00_05_54a77c63b1.wav"
+  },
+  {
+   "start": 67.28529166666667,
+   "end": 70.66129166666667,
+   "text": "That is part of what makes the story worth telling.",
+   "file": "seg_00_06_f9641ca30e.wav"
+  },
+  {
+   "start": 72.87129166666666,
+   "end": 76.35741666666667,
+   "text": "Begin with something simple: the night sky.",
+   "file": "seg_01_00_e4acce60bf.wav"
+  },
+  {
+   "start": 77.20741666666666,
+   "end": 87.95416666666667,
+   "text": "Every point of light you can see without a telescope is a star in our own galaxy, the Milky Way, or in a few cases a nearby galaxy.",
+   "file": "seg_01_01_dff981e85c.wav"
+  },
+  {
+   "start": 88.80416666666666,
+   "end": 93.9665,
+   "text": "Under a dark sky, a patient eye can count a few thousand stars.",
+   "file": "seg_01_02_927d23aa0d.wav"
+  },
+  {
+   "start": 94.8165,
+   "end": 101.38641666666666,
+   "text": "The light from each one has been travelling for years, or for centuries, before it reached you.",
+   "file": "seg_01_03_3a1f288aac.wav"
+  },
+  {
+   "start": 102.23641666666667,
+   "end": 106.44595833333334,
+   "text": "So when you look at a star, you do not see it as it is now.",
+   "file": "seg_01_04_b2e4166015.wav"
+  },
+  {
+   "start": 107.29595833333333,
+   "end": 110.60979166666667,
+   "text": "You see it as it was when that light set out.",
+   "file": "seg_01_05_85278962fe.wav"
+  },
+  {
+   "start": 112.81979166666666,
+   "end": 115.3495,
+   "text": "Light is fast, but not instant.",
+   "file": "seg_02_00_738ee71802.wav"
+  },
+  {
+   "start": 116.1995,
+   "end": 121.58908333333333,
+   "text": "It travels at about three hundred thousand kilometres every second.",
+   "file": "seg_02_01_b7b641b20b.wav"
+  },
+  {
+   "start": 122.43908333333333,
+   "end": 128.67929166666667,
+   "text": "It takes a little over a second to reach us from the Moon, and about eight minutes from the Sun.",
+   "file": "seg_02_02_fcced76dbf.wav"
+  },
+  {
+   "start": 129.52929166666667,
+   "end": 137.31666666666666,
+   "text": "Light from the nearest other star system, Alpha Centauri, takes a little over four years to arrive.",
+   "file": "seg_02_03_91fcf3caf8.wav"
+  },
+  {
+   "start": 138.16666666666666,
+   "end": 141.71091666666666,
+   "text": "This gives astronomers a remarkable tool.",
+   "file": "seg_02_04_cb6b483a6c.wav"
+  },
+  {
+   "start": 142.56091666666666,
+   "end": 147.49066666666667,
+   "text": "The farther away something is, the further back in time we see it.",
+   "file": "seg_02_05_d98ce1a9c7.wav"
+  },
+  {
+   "start": 148.34066666666666,
+   "end": 154.67233333333334,
+   "text": "A telescope is, in that sense, a time machine that runs in only one direction.",
+   "file": "seg_02_06_5424168b15.wav"
+  },
+  {
+   "start": 156.88233333333332,
+   "end": 165.75329166666666,
+   "text": "On a clear, dark night, away from city lights, you may be able to see a faint smudge in the constellation Andromeda.",
+   "file": "seg_03_00_34b803a732.wav"
+  },
+  {
+   "start": 166.60329166666668,
+   "end": 176.981625,
+   "text": "That smudge is the Andromeda galaxy, a great spiral of perhaps a trillion stars, about two and a half million light-years away.",
+   "file": "seg_03_01_3456cc17da.wav"
+  },
+  {
+   "start": 177.831625,
+   "end": 186.12283333333335,
+   "text": "The light now entering your eyes left it two and a half million years ago, long before modern humans existed.",
+   "file": "seg_03_02_7d7ddc2bea.wav"
+  },
+  {
+   "start": 186.97283333333334,
+   "end": 191.96483333333333,
+   "text": "You are looking at the past, across a distance too large to picture.",
+   "file": "seg_03_03_3cb2199f7a.wav"
+  },
+  {
+   "start": 194.17483333333334,
+   "end": 196.630125,
+   "text": "Telescopes can look much further.",
+   "file": "seg_04_00_2cd4492bc0.wav"
+  },
+  {
+   "start": 197.480125,
+   "end": 210.93729166666665,
+   "text": "In nineteen ninety-five, the Hubble Space Telescope was pointed at a patch of sky about the width of a grain of sand held at arm's length, and left to gather light for ten days.",
+   "file": "seg_04_01_a220131d20.wav"
+  },
+  {
+   "start": 211.78729166666668,
+   "end": 217.13970833333335,
+   "text": "It revealed around three thousand galaxies in a place that looked empty.",
+   "file": "seg_04_02_f231ee4832.wav"
+  },
+  {
+   "start": 217.98970833333334,
+   "end": 220.72133333333332,
+   "text": "Later images went deeper still.",
+   "file": "seg_04_03_7ffd1b4325.wav"
+  },
+  {
+   "start": 221.57133333333334,
+   "end": 233.64654166666668,
+   "text": "In two thousand and twenty-two, the James Webb Space Telescope released a deep image of galaxies whose light had travelled for most of the age of the universe.",
+   "file": "seg_04_04_6e5ffb6e1d.wav"
+  },
+  {
+   "start": 234.49654166666667,
+   "end": 240.29141666666666,
+   "text": "Some of those galaxies are seen as they were more than thirteen billion years ago.",
+   "file": "seg_04_05_b4c203b888.wav"
+  },
+  {
+   "start": 242.50141666666667,
+   "end": 245.33995833333333,
+   "text": "That raises a natural question.",
+   "file": "seg_05_00_6e0e6b860e.wav"
+  },
+  {
+   "start": 246.18995833333332,
+   "end": 249.38258333333334,
+   "text": "How far back can we see, and how far out?",
+   "file": "seg_05_01_9ad8289573.wav"
+  },
+  {
+   "start": 250.23258333333334,
+   "end": 256.789375,
+   "text": "Astronomers estimate that the universe is about thirteen point eight billion years old.",
+   "file": "seg_05_02_8f919a61a0.wav"
+  },
+  {
+   "start": 257.639375,
+   "end": 270.13675,
+   "text": "They reach this number by several independent methods, including measurements of the oldest stars and detailed measurements of the faint glow left from the early universe.",
+   "file": "seg_05_03_5277bbfbed.wav"
+  },
+  {
+   "start": 270.98675,
+   "end": 276.7145,
+   "text": "The observable universe is the part from which light has had time to reach us.",
+   "file": "seg_05_04_588857cf23.wav"
+  },
+  {
+   "start": 277.5645,
+   "end": 293.115375,
+   "text": "Because space itself has expanded while that light travelled, the observable universe is now about ninety-three billion light-years across, even though it is only about thirteen point eight billion years old.",
+   "file": "seg_05_05_a34cf5fa51.wav"
+  },
+  {
+   "start": 295.325375,
+   "end": 298.94395833333334,
+   "text": "At this point it is worth pausing on a subtle point.",
+   "file": "seg_06_00_fffeb113ba.wav"
+  },
+  {
+   "start": 299.7939583333333,
+   "end": 303.9683333333333,
+   "text": "Beyond what we can observe, the universe may continue.",
+   "file": "seg_06_01_fc13c5b8a7.wav"
+  },
+  {
+   "start": 304.8183333333333,
+   "end": 307.74554166666667,
+   "text": "It may be vast, or it may be infinite.",
+   "file": "seg_06_02_245f774793.wav"
+  },
+  {
+   "start": 308.5955416666667,
+   "end": 310.0955,
+   "text": "We do not know.",
+   "file": "seg_06_03_1c9f09a72a.wav"
+  },
+  {
+   "start": 310.9455,
+   "end": 321.133,
+   "text": "The word universe, when scientists use it carefully, often means the observable universe, the region we can in principle study.",
+   "file": "seg_06_04_1c6f68381a.wav"
+  },
+  {
+   "start": 321.983,
+   "end": 330.26329166666665,
+   "text": "Everything we say tonight about its history comes from that region, and from the laws of physics we have tested within it.",
+   "file": "seg_06_05_82ad034e06.wav"
+  },
+  {
+   "start": 332.4732916666667,
+   "end": 334.89275,
+   "text": "How do we come to know such things?",
+   "file": "seg_07_00_2f1c88b9a4.wav"
+  },
+  {
+   "start": 335.74275,
+   "end": 341.7925416666667,
+   "text": "Not by any single clever idea, but by many kinds of evidence that agree.",
+   "file": "seg_07_01_318502fc65.wav"
+  },
+  {
+   "start": 342.64254166666666,
+   "end": 347.8495,
+   "text": "Astronomers measure the brightness and colour of stars and galaxies.",
+   "file": "seg_07_02_a27a9904f4.wav"
+  },
+  {
+   "start": 348.6995,
+   "end": 357.43608333333333,
+   "text": "They split light into its spectrum, which reveals the chemical elements within and the speed at which an object moves.",
+   "file": "seg_07_03_e6d453e8e1.wav"
+  },
+  {
+   "start": 358.28608333333335,
+   "end": 364.590875,
+   "text": "They detect radio waves, infrared light, X-rays and gravitational waves.",
+   "file": "seg_07_04_479e457dae.wav"
+  },
+  {
+   "start": 365.440875,
+   "end": 375.0272083333333,
+   "text": "They compare these observations with theories, and where theory and observation disagree, they take the disagreement seriously.",
+   "file": "seg_07_05_d2366b9170.wav"
+  },
+  {
+   "start": 375.87720833333333,
+   "end": 379.43445833333334,
+   "text": "Over time, a coherent picture has built up.",
+   "file": "seg_07_06_fee8712c84.wav"
+  },
+  {
+   "start": 381.6444583333333,
+   "end": 384.73633333333333,
+   "text": "That picture, in outline, goes like this.",
+   "file": "seg_08_00_3a8902c0aa.wav"
+  },
+  {
+   "start": 385.58633333333336,
+   "end": 392.3407916666667,
+   "text": "The universe began in a hot, dense state and has been expanding and cooling ever since.",
+   "file": "seg_08_01_8256070f68.wav"
+  },
+  {
+   "start": 393.19079166666666,
+   "end": 398.6260833333333,
+   "text": "In its first moments, the forces and particles we know today took shape.",
+   "file": "seg_08_02_ffec039bd6.wav"
+  },
+  {
+   "start": 399.47608333333335,
+   "end": 404.382375,
+   "text": "Within the first few minutes, the lightest atomic nuclei formed.",
+   "file": "seg_08_03_0108b24705.wav"
+  },
+  {
+   "start": 405.232375,
+   "end": 411.0957916666667,
+   "text": "After a few hundred thousand years, atoms formed and light could travel freely.",
+   "file": "seg_08_04_4b9714e195.wav"
+  },
+  {
+   "start": 411.94579166666665,
+   "end": 416.44554166666666,
+   "text": "Gravity gathered matter into the first stars and galaxies.",
+   "file": "seg_08_05_7135701a40.wav"
+  },
+  {
+   "start": 417.2955416666667,
+   "end": 419.9524583333333,
+   "text": "Stars forged heavier elements.",
+   "file": "seg_08_06_02e2ae533e.wav"
+  },
+  {
+   "start": 420.80245833333333,
+   "end": 427.0991666666667,
+   "text": "Some of those elements gathered into planets, and on at least one planet, life began.",
+   "file": "seg_08_07_f655a869b0.wav"
+  },
+  {
+   "start": 429.30916666666667,
+   "end": 432.08145833333333,
+   "text": "We will follow that sequence in order.",
+   "file": "seg_09_00_bf0c7a4690.wav"
+  },
+  {
+   "start": 432.93145833333335,
+   "end": 441.93945833333333,
+   "text": "We will begin with the expansion of the universe, then go back to the earliest moments we can describe with any confidence.",
+   "file": "seg_09_01_7e737443d0.wav"
+  },
+  {
+   "start": 442.78945833333336,
+   "end": 448.66429166666666,
+   "text": "We will watch light first break free, and wait through the long dark that followed.",
+   "file": "seg_09_02_8ec65e34a5.wav"
+  },
+  {
+   "start": 449.5142916666667,
+   "end": 457.87483333333336,
+   "text": "We will see the first stars ignite, the first galaxies grow, and the great web of cosmic structure take shape.",
+   "file": "seg_09_03_df486b02ca.wav"
+  },
+  {
+   "start": 458.7248333333333,
+   "end": 469.49291666666664,
+   "text": "Then we will come home, to the birth of the Sun, the making of the Earth, the beginning of life, and the slow arrival of people who wondered about all this.",
+   "file": "seg_09_04_955042a817.wav"
+  },
+  {
+   "start": 471.7029166666667,
+   "end": 473.77708333333334,
+   "text": "And then we will look forward.",
+   "file": "seg_10_00_135174eb5e.wav"
+  },
+  {
+   "start": 474.62708333333336,
+   "end": 486.36508333333336,
+   "text": "Scientists have models for how the Sun will change, how our galaxy will merge with its neighbour, and how the universe might evolve over trillions of years.",
+   "file": "seg_10_01_1587f11287.wav"
+  },
+  {
+   "start": 487.2150833333333,
+   "end": 489.86566666666664,
+   "text": "Some of these are firm predictions.",
+   "file": "seg_10_02_8268aefc5a.wav"
+  },
+  {
+   "start": 490.71566666666666,
+   "end": 493.9959583333333,
+   "text": "Others depend on facts we do not yet know.",
+   "file": "seg_10_03_7493f5522d.wav"
+  },
+  {
+   "start": 494.84595833333333,
+   "end": 501.571875,
+   "text": "We will be careful to separate the two, and we will end in the quiet that may lie far ahead.",
+   "file": "seg_10_04_47e8abaaa2.wav"
+  },
+  {
+   "start": 503.781875,
+   "end": 506.69741666666664,
+   "text": "Before we begin, take a slow breath.",
+   "file": "seg_11_00_c91f736a2b.wav"
+  },
+  {
+   "start": 507.54741666666666,
+   "end": 510.45395833333333,
+   "text": "Nothing in this story has to be rushed.",
+   "file": "seg_11_01_6d8469f6d4.wav"
+  },
+  {
+   "start": 511.30395833333336,
+   "end": 516.5242083333334,
+   "text": "It is a story told in billions of years, and we have the whole night.",
+   "file": "seg_11_02_bf6c16f29e.wav"
+  },
+  {
+   "start": 517.3742083333333,
+   "end": 531.2719166666667,
+   "text": "Let the first chapter end where the story itself begins, with a question that people have asked for as long as there have been people to ask: where did everything come from, and how did it become this?",
+   "file": "seg_11_03_b9a247faab.wav"
+  },
+  {
+   "start": 532.1219166666667,
+   "end": 537.3644166666667,
+   "text": "Let us start by finding out how we know that the universe is expanding.",
+   "file": "seg_11_04_ee11b0a862.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 31.517583333333334,
+   "end": 72.87129166666666,
+   "vis": [
+    "night sky milky way",
+    "milky way over observatory",
+    "starry night sky eso"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 72.87129166666666,
+   "end": 112.81979166666666,
+   "vis": [
+    "stars night sky long exposure",
+    "star trails observatory",
+    "night sky stars"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 112.81979166666666,
+   "end": 156.88233333333332,
+   "vis": [
+    "speed of light diagram",
+    "light travel time earth sun",
+    "sun and earth illustration"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 156.88233333333332,
+   "end": 194.17483333333334,
+   "vis": [
+    "andromeda galaxy",
+    "andromeda galaxy hubble",
+    "nearest large galaxy"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 194.17483333333334,
+   "end": 242.50141666666667,
+   "vis": [
+    "hubble deep field",
+    "webb deep field galaxies",
+    "deep field thousands of galaxies"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 242.50141666666667,
+   "end": 295.325375,
+   "vis": [
+    "observable universe diagram",
+    "cosmic microwave background map",
+    "universe scale logarithmic"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 295.325375,
+   "end": 332.4732916666667,
+   "vis": [
+    "expanding universe illustration",
+    "galaxies moving apart",
+    "cosmic expansion diagram"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 332.4732916666667,
+   "end": 381.6444583333333,
+   "vis": [
+    "nasa scientist telescope",
+    "observatory mirror",
+    "telescope mirror segments"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 381.6444583333333,
+   "end": 429.30916666666667,
+   "vis": [
+    "cosmic timeline diagram",
+    "history of the universe timeline",
+    "big bang timeline illustration"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 429.30916666666667,
+   "end": 471.7029166666667,
+   "vis": [
+    "earth from space",
+    "blue marble earth",
+    "earth rising moon"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 471.7029166666667,
+   "end": 503.781875,
+   "vis": [
+    "stars and galaxies far future",
+    "distant galaxies fading",
+    "dark universe illustration"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 503.781875,
+   "end": 537.3644166666667,
+   "vis": [
+    "night sky milky way rising",
+    "milky way arch",
+    "stars over mountains"
+   ]
+  }
+ ],
+ "intro_end": 23.781166666666667,
+ "card": [
+  23.781166666666667,
+  31.517583333333334
+ ],
+ "duration": 539.9666666666667,
+ "frames": 16199,
+ "pause_scale": 0.85,
+ "speech_seconds": 430.53683333333333,
+ "words": 1038,
+ "wpm_effective": 123.12027257262656
+}

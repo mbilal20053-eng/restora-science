@@ -1,0 +1,644 @@
+[
+ {
+  "id": "U01-01",
+  "ch": 1,
+  "claim": "Age of the universe about 13.8 billion years (Planck 2018: 13.787 Gyr).",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/1807.06209",
+   "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe"
+  ],
+  "keys": [
+   "13\\.8",
+   "(billion|Gyr)"
+  ]
+ },
+ {
+  "id": "U01-02",
+  "ch": 1,
+  "claim": "The observable universe is about 93 billion light-years across.",
+  "status": "Model-based (standard cosmology)",
+  "urls": [
+   "https://science.nasa.gov/universe/overview/",
+   "https://en.wikipedia.org/wiki/Observable_universe"
+  ],
+  "keys": [
+   "93 billion",
+   "light"
+  ]
+ },
+ {
+  "id": "U01-03",
+  "ch": 1,
+  "claim": "Light from the Sun takes about 8 minutes; from the Moon about 1.3 seconds.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Speed_of_light"
+  ],
+  "keys": [
+   "(8 minutes|499)",
+   "(Sun|Earth)"
+  ]
+ },
+ {
+  "id": "U02-01",
+  "ch": 2,
+  "claim": "Leavitt found the Cepheid period-luminosity relation (1908/1912).",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt"
+  ],
+  "keys": [
+   "period",
+   "(luminosity|brightness)"
+  ]
+ },
+ {
+  "id": "U02-02",
+  "ch": 2,
+  "claim": "Hubble (1929) found galaxy recession velocity increases with distance; Lemaitre (1927) derived it earlier.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Hubble%27s_law"
+  ],
+  "keys": [
+   "1929",
+   "Lema"
+  ]
+ },
+ {
+  "id": "U02-03",
+  "ch": 2,
+  "claim": "Planck 2018: H0 = 67.4 +/- 0.5 km/s/Mpc.",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/1807.06209"
+  ],
+  "keys": [
+   "67\\.4",
+   "0\\.5"
+  ]
+ },
+ {
+  "id": "U02-04",
+  "ch": 2,
+  "claim": "SH0ES local measurement of H0 near 73 km/s/Mpc; tension with the early universe value.",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/2112.04510",
+   "https://arxiv.org/abs/2401.04773"
+  ],
+  "keys": [
+   "73",
+   "(Hubble|H_0|H0)"
+  ]
+ },
+ {
+  "id": "U03-01",
+  "ch": 3,
+  "claim": "Penzias and Wilson discovered the microwave background in 1965.",
+  "status": "Established",
+  "urls": [
+   "https://www.nobelprize.org/prizes/physics/1978/summary/",
+   "https://www.nobelprize.org/prizes/physics/1978/press-release/"
+  ],
+  "keys": [
+   "(microwave|radiation)",
+   "(Penzias|Wilson)"
+  ]
+ },
+ {
+  "id": "U03-02",
+  "ch": 3,
+  "claim": "Higgs boson discovery announced in 2012 at CERN.",
+  "status": "Established",
+  "urls": [
+   "https://home.cern/science/physics/higgs-boson",
+   "https://www.nobelprize.org/prizes/physics/2013/press-release/"
+  ],
+  "keys": [
+   "2012",
+   "Higgs"
+  ]
+ },
+ {
+  "id": "U04-01",
+  "ch": 4,
+  "claim": "Guth proposed inflation in 1981; Planck gives spectral index n_s = 0.965 +/- 0.004.",
+  "status": "Model-based (standard cosmology)",
+  "urls": [
+   "https://arxiv.org/abs/1807.06209",
+   "https://en.wikipedia.org/wiki/Cosmic_inflation"
+  ],
+  "keys": [
+   "0\\.96[0-9]",
+   "(spectral index|n_s)"
+  ]
+ },
+ {
+  "id": "U04-02",
+  "ch": 4,
+  "claim": "BICEP2 2014 claim was explained by galactic dust (BICEP2/Keck/Planck joint analysis).",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/1502.00612"
+  ],
+  "keys": [
+   "dust",
+   "(B-mode|BICEP2|Planck)"
+  ]
+ },
+ {
+  "id": "U05-01",
+  "ch": 5,
+  "claim": "Sakharov conditions (1967) for matter-antimatter asymmetry; the asymmetry is unexplained.",
+  "status": "Hypothesis / debated",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Baryon_asymmetry",
+   "https://home.cern/science/physics/matter-antimatter-asymmetry-problem"
+  ],
+  "keys": [
+   "(Sakharov|asymmetry)",
+   "(matter|baryon)"
+  ]
+ },
+ {
+  "id": "U05-02",
+  "ch": 5,
+  "claim": "Standard model composition: about 5% ordinary matter, 27% dark matter, 68% dark energy.",
+  "status": "Model-based (standard cosmology)",
+  "urls": [
+   "https://science.nasa.gov/dark-matter/",
+   "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe"
+  ],
+  "keys": [
+   "(68|69)",
+   "(27|26\\.8|dark matter)"
+  ]
+ },
+ {
+  "id": "U06-01",
+  "ch": 6,
+  "claim": "Big Bang nucleosynthesis makes about 24-25% helium by mass; lithium problem unresolved.",
+  "status": "Model-based (standard cosmology)",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis",
+   "https://en.wikipedia.org/wiki/Cosmological_lithium_problem"
+  ],
+  "keys": [
+   "(24|25)\\s?%|0\\.2[45]",
+   "(helium|lithium)"
+  ]
+ },
+ {
+  "id": "U07-01",
+  "ch": 7,
+  "claim": "Recombination at about 380,000 years; CMB temperature now 2.725 K.",
+  "status": "Established",
+  "urls": [
+   "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_and_the_cosmic_microwave_background",
+   "https://en.wikipedia.org/wiki/Cosmic_microwave_background"
+  ],
+  "keys": [
+   "380[ ,]?000",
+   "(2\\.7|2\\.725)"
+  ]
+ },
+ {
+  "id": "U07-02",
+  "ch": 7,
+  "claim": "COBE (1992) measured a blackbody spectrum; Mather and Smoot Nobel Prize 2006.",
+  "status": "Established",
+  "urls": [
+   "https://www.nobelprize.org/prizes/physics/2006/press-release/",
+   "https://www.nobelprize.org/prizes/physics/2006/summary/"
+  ],
+  "keys": [
+   "(Mather|Smoot)",
+   "(black body|blackbody|microwave)"
+  ]
+ },
+ {
+  "id": "U08-01",
+  "ch": 8,
+  "claim": "Zwicky 1933 and Rubin-Ford 1970s: evidence for dark matter; Bullet Cluster lensing (Clowe 2006).",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/astro-ph/0608407"
+  ],
+  "keys": [
+   "(dark matter|lensing)",
+   "(Bullet|cluster)"
+  ]
+ },
+ {
+  "id": "U08-02",
+  "ch": 8,
+  "claim": "EDGES reported an unexpected 21 cm absorption in 2018, not confirmed by SARAS 3.",
+  "status": "Hypothesis / debated",
+  "urls": [
+   "https://en.wikipedia.org/wiki/EDGES"
+  ],
+  "keys": [
+   "(EDGES|21)",
+   "(absorption|SARAS)"
+  ]
+ },
+ {
+  "id": "U09-01",
+  "ch": 9,
+  "claim": "JADES-GS-z14-0 at z about 14.3, with oxygen detected (ALMA); about 290 Myr after the Big Bang.",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/2405.18485",
+   "https://arxiv.org/abs/2409.20549"
+  ],
+  "keys": [
+   "(14\\.|z=14)",
+   "(JADES|galaxy)"
+  ]
+ },
+ {
+  "id": "U09-02",
+  "ch": 9,
+  "claim": "Reionisation largely complete by about one billion years after the Big Bang.",
+  "status": "Model-based (standard cosmology)",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Reionization"
+  ],
+  "keys": [
+   "(billion|Gyr)",
+   "(reioni[sz]ation)"
+  ]
+ },
+ {
+  "id": "U10-01",
+  "ch": 10,
+  "claim": "Webb first deep field (SMACS 0723) released 12 July 2022.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/missions/webb/",
+   "https://esawebb.org/images/weic2207a/"
+  ],
+  "keys": [
+   "(July 12|12 July|2022)",
+   "(SMACS|deep field)"
+  ]
+ },
+ {
+  "id": "U11-01",
+  "ch": 11,
+  "claim": "EHT imaged M87* (2019) and Sgr A* (2022); Genzel and Ghez Nobel 2020.",
+  "status": "Established",
+  "urls": [
+   "https://www.nobelprize.org/prizes/physics/2020/press-release/",
+   "https://eventhorizontelescope.org/"
+  ],
+  "keys": [
+   "(Genzel|Ghez|Event Horizon)",
+   "(black hole|supermassive)"
+  ]
+ },
+ {
+  "id": "U11-02",
+  "ch": 11,
+  "claim": "LIGO first detected gravitational waves in September 2015 (GW150914); Nobel 2017.",
+  "status": "Established",
+  "urls": [
+   "https://www.nobelprize.org/prizes/physics/2017/press-release/",
+   "https://www.ligo.caltech.edu/page/press-release-gw150914"
+  ],
+  "keys": [
+   "(2015|gravitational wave)",
+   "(black hole|LIGO)"
+  ]
+ },
+ {
+  "id": "U12-01",
+  "ch": 12,
+  "claim": "Great Wall discovered 1989; DESI and Euclid map the large-scale structure.",
+  "status": "Established",
+  "urls": [
+   "https://www.cosmos.esa.int/web/euclid",
+   "https://www.desi.lbl.gov/"
+  ],
+  "keys": [
+   "(Euclid|DESI)",
+   "(galax|dark)"
+  ]
+ },
+ {
+  "id": "U12-02",
+  "ch": 12,
+  "claim": "Accelerating expansion discovered 1998 by two supernova teams; Nobel 2011.",
+  "status": "Established",
+  "urls": [
+   "https://www.nobelprize.org/prizes/physics/2011/press-release/",
+   "https://www.nobelprize.org/prizes/physics/2011/popular-information/"
+  ],
+  "keys": [
+   "(accelerat|expansion)",
+   "(supernova)"
+  ]
+ },
+ {
+  "id": "U13-01",
+  "ch": 13,
+  "claim": "Chandrasekhar limit about 1.4 solar masses (1930).",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Chandrasekhar_limit"
+  ],
+  "keys": [
+   "1\\.4",
+   "(solar mass|Sun)"
+  ]
+ },
+ {
+  "id": "U13-02",
+  "ch": 13,
+  "claim": "SN 1987A neutrinos were detected (Kamiokande-II, IMB).",
+  "status": "Established",
+  "urls": [
+   "https://www.nobelprize.org/prizes/physics/2002/popular-information/",
+   "https://en.wikipedia.org/wiki/SN_1987A"
+  ],
+  "keys": [
+   "(neutrino)",
+   "(1987|Kamiokande)"
+  ]
+ },
+ {
+  "id": "U14-01",
+  "ch": 14,
+  "claim": "B2FH (1957) described stellar nucleosynthesis; Fowler Nobel 1983.",
+  "status": "Established",
+  "urls": [
+   "https://www.nobelprize.org/prizes/physics/1983/summary/",
+   "https://www.nobelprize.org/prizes/physics/1983/press-release/"
+  ],
+  "keys": [
+   "(Fowler|nucle)",
+   "(element|stars)"
+  ]
+ },
+ {
+  "id": "U14-02",
+  "ch": 14,
+  "claim": "GW170817 kilonova showed r-process heavy elements.",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/1710.05836",
+   "https://www.ligo.caltech.edu/page/press-release-gw170817"
+  ],
+  "keys": [
+   "(neutron star|kilonova)",
+   "(gravitational|merger)"
+  ]
+ },
+ {
+  "id": "U15-01",
+  "ch": 15,
+  "claim": "Gaia-Enceladus-Sausage merger 8-11 Gyr ago (Helmi 2018; Belokurov 2018).",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/1806.06038",
+   "https://arxiv.org/abs/1805.00453"
+  ],
+  "keys": [
+   "(merger|accretion|Enceladus|Sausage)",
+   "(Gyr|billion)"
+  ]
+ },
+ {
+  "id": "U15-02",
+  "ch": 15,
+  "claim": "Sun is about 8 kpc (26,000 ly) from the galactic centre; orbital period about 230 Myr.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Milky_Way"
+  ],
+  "keys": [
+   "(26,000|27,000|8\\.1|8 kpc)",
+   "(light-year|kpc)"
+  ]
+ },
+ {
+  "id": "U16-01",
+  "ch": 16,
+  "claim": "Oldest solids (CAIs) date to 4.567 billion years.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Age_of_the_Earth",
+   "https://en.wikipedia.org/wiki/Calcium%E2%80%93aluminium-rich_inclusion"
+  ],
+  "keys": [
+   "4\\.56[0-9]",
+   "(billion|Ga)"
+  ]
+ },
+ {
+  "id": "U16-02",
+  "ch": 16,
+  "claim": "PDS 70 b imaged forming in its disc (2018).",
+  "status": "Established",
+  "urls": [
+   "https://arxiv.org/abs/1807.10073",
+   "https://www.eso.org/public/news/eso1821/"
+  ],
+  "keys": [
+   "PDS ?70",
+   "(planet|disc|disk)"
+  ]
+ },
+ {
+  "id": "U17-01",
+  "ch": 17,
+  "claim": "More than 6,000 confirmed exoplanets; first around a Sun-like star in 1995 (Mayor and Queloz; Nobel 2019).",
+  "status": "Established",
+  "urls": [
+   "https://www.nobelprize.org/prizes/physics/2019/press-release/",
+   "https://exoplanets.nasa.gov/discovery/exoplanet-catalog/"
+  ],
+  "keys": [
+   "(exoplanet|51 Pegasi|Mayor)",
+   "(star|planet)"
+  ]
+ },
+ {
+  "id": "U17-02",
+  "ch": 17,
+  "claim": "New Horizons flew past Pluto (2015) and Arrokoth (2019).",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/mission/new-horizons/"
+  ],
+  "keys": [
+   "(Pluto|Arrokoth)",
+   "(2015|2019)"
+  ]
+ },
+ {
+  "id": "U18-01",
+  "ch": 18,
+  "claim": "Jack Hills zircons up to about 4.4 billion years old (Wilde 2001; Valley 2014).",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Jack_Hills",
+   "https://arxiv.org/abs/1405.4570"
+  ],
+  "keys": [
+   "4\\.4",
+   "(zircon)"
+  ]
+ },
+ {
+  "id": "U19-01",
+  "ch": 19,
+  "claim": "Miller-Urey experiment 1953; OSIRIS-REx Bennu samples contain amino acids.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Miller%E2%80%93Urey_experiment",
+   "https://www.nasa.gov/missions/osiris-rex/"
+  ],
+  "keys": [
+   "(amino acid)",
+   "(Miller|Bennu|OSIRIS)"
+  ]
+ },
+ {
+  "id": "U19-02",
+  "ch": 19,
+  "claim": "Oldest stromatolites about 3.5 billion years (Pilbara).",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Stromatolite"
+  ],
+  "keys": [
+   "3\\.[45]",
+   "(billion)"
+  ]
+ },
+ {
+  "id": "U20-01",
+  "ch": 20,
+  "claim": "Great Oxidation Event about 2.4 billion years ago.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Great_Oxidation_Event"
+  ],
+  "keys": [
+   "2\\.4",
+   "(billion)"
+  ]
+ },
+ {
+  "id": "U20-02",
+  "ch": 20,
+  "claim": "Chicxulub impact 66 million years ago; end-Permian extinction about 252 million years ago.",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Chicxulub_crater",
+   "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event"
+  ],
+  "keys": [
+   "(66|252)",
+   "(million)"
+  ]
+ },
+ {
+  "id": "U21-01",
+  "ch": 21,
+  "claim": "Oldest Homo sapiens fossils at Jebel Irhoud about 300,000 years (Hublin 2017).",
+  "status": "Established",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Jebel_Irhoud"
+  ],
+  "keys": [
+   "(300,000|315)",
+   "(Homo sapiens|Irhoud)"
+  ]
+ },
+ {
+  "id": "U21-02",
+  "ch": 21,
+  "claim": "Svante Paabo Nobel Prize 2022 for ancient DNA and Denisovans.",
+  "status": "Established",
+  "urls": [
+   "https://www.nobelprize.org/prizes/medicine/2022/press-release/"
+  ],
+  "keys": [
+   "(P..bo)",
+   "(Denisova|Neanderthal|extinct)"
+  ]
+ },
+ {
+  "id": "U22-01",
+  "ch": 22,
+  "claim": "DESI DR2 (2025): preference for evolving dark energy of 2.8-4.2 sigma.",
+  "status": "Hypothesis / debated",
+  "urls": [
+   "https://arxiv.org/abs/2503.14738"
+  ],
+  "keys": [
+   "(2\\.8|3\\.8|4\\.2)",
+   "(dark energy|sigma)"
+  ]
+ },
+ {
+  "id": "U22-02",
+  "ch": 22,
+  "claim": "Roman Space Telescope launched 30 Aug 2026; Rubin LSST began 2026.",
+  "status": "Established",
+  "urls": [
+   "https://science.nasa.gov/mission/roman-space-telescope/",
+   "https://rubinobservatory.org/"
+  ],
+  "keys": [
+   "(Roman|Rubin)",
+   "(2026|launch)"
+  ]
+ },
+ {
+  "id": "U23-01",
+  "ch": 23,
+  "claim": "Sun brightens about 10% per billion years; red giant in about 5 billion years.",
+  "status": "Model-based (standard cosmology)",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Sun",
+   "https://science.nasa.gov/sun/facts/"
+  ],
+  "keys": [
+   "(5 billion|five billion|4\\.5)",
+   "(red giant|hydrogen)"
+  ]
+ },
+ {
+  "id": "U23-02",
+  "ch": 23,
+  "claim": "Milky Way-Andromeda merger in about 4-5 Gyr is not certain (Sawala 2025: about 50% within 10 Gyr).",
+  "status": "Hypothesis / debated",
+  "urls": [
+   "https://www.nature.com/articles/s41550-024-02328-2",
+   "https://science.nasa.gov/missions/hubble/nasas-hubble-shows-milky-way-is-destined-for-head-on-collision/"
+  ],
+  "keys": [
+   "(Andromeda)",
+   "(merge|collision)"
+  ]
+ },
+ {
+  "id": "U24-01",
+  "ch": 24,
+  "claim": "Hawking radiation (1974); Penrose Nobel 2020.",
+  "status": "Model-based (standard cosmology)",
+  "urls": [
+   "https://www.nobelprize.org/prizes/physics/2020/press-release/",
+   "https://en.wikipedia.org/wiki/Hawking_radiation"
+  ],
+  "keys": [
+   "(Penrose|Hawking)",
+   "(black hole|radiation)"
+  ]
+ }
+]

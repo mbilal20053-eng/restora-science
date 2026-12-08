@@ -1,0 +1,82 @@
+ch01 1800/19080 6.5 fps
+ch01 3600/19080 9.4 fps
+ch01 5400/19080 10.3 fps
+ch01 7200/19080 11.1 fps
+ch01 9000/19080 11.0 fps
+ch01 10800/19080 11.2 fps
+ch01 12600/19080 11.2 fps
+ch01 14400/19080 11.8 fps
+ch01 16200/19080 12.2 fps
+ch01 18000/19080 12.4 fps
+DONE ch01 held_frames=66 19080 frames in 25.4 min
+ch02 1800/18320 10.3 fps
+ch02 3600/18320 9.1 fps
+ch02 5400/18320 8.3 fps
+ch02 7200/18320 9.4 fps
+ch02 9000/18320 10.2 fps
+ch02 10800/18320 10.6 fps
+ch02 12600/18320 10.9 fps
+ch02 14400/18320 11.2 fps
+ch02 16200/18320 11.4 fps
+ch02 18000/18320 11.2 fps
+DONE ch02 held_frames=66 18320 frames in 27.1 min
+ch03 1800/19080 13.6 fps
+ch03 3600/19080 14.2 fps
+ch03 5400/19080 13.7 fps
+ch03 7200/19080 13.0 fps
+ch03 9000/19080 12.9 fps
+ch03 10800/19080 12.7 fps
+ch03 12600/19080 13.0 fps
+ch03 14400/19080 13.4 fps
+ch03 16200/19080 13.5 fps
+ch03 18000/19080 9.8 fps
+DONE ch03 held_frames=99 19080 frames in 32.2 min
+ch04 1800/19080 9.9 fps
+ch04 3600/19080 11.4 fps
+ch04 5400/19080 11.7 fps
+ch04 7200/19080 1.2 fps
+ch04 9000/19080 1.4 fps
+ch04 10800/19080 1.7 fps
+ch04 12600/19080 2.0 fps
+ch04 14400/19080 2.2 fps
+ch04 16200/19080 2.4 fps
+ch04 18000/19080 2.6 fps
+DONE ch04 held_frames=132 19080 frames in 116.1 min
+ch05 1800/18741 7.4 fps
+ch05 3600/18741 9.1 fps
+ch05 5400/18741 9.6 fps
+ch05 7200/18741 8.7 fps
+ch05 9000/18741 8.8 fps
+ch05 10800/18741 9.2 fps
+ch05 12600/18741 9.7 fps
+ch05 14400/18741 10.0 fps
+ch05 16200/18741 10.4 fps
+ch05 18000/18741 10.5 fps
+DONE ch05 held_frames=165 18741 frames in 29.5 min
+ch06 1800/17861 13.1 fps
+ch06 3600/17861 12.1 fps
+ch06 5400/17861 11.7 fps
+ch06 7200/17861 10.3 fps
+ch06 9000/17861 9.7 fps
+ch06 10800/17861 8.8 fps
+ch06 12600/17861 7.9 fps
+ch06 14400/17861 8.0 fps
+ch06 16200/17861 7.6 fps
+DONE ch06 held_frames=165 17861 frames in 43.0 min
+[in#0/rawvideo @ 000002e2f838b380] Error during demuxing: Cannot allocate memory
+Traceback (most recent call last):
+  File "C:\Users\Ali Huzaifa\Desktop\youtube-channel\RestoraScience\_pipeline_v02\render.py", line 301, in <module>
+    render(n, force)
+  File "C:\Users\Ali Huzaifa\Desktop\youtube-channel\RestoraScience\_pipeline_v02\render.py", line 266, in render
+    for img in frames(edl):
+               ^^^^^^^^^^^
+  File "C:\Users\Ali Huzaifa\Desktop\youtube-channel\RestoraScience\_pipeline_v02\render.py", line 229, in frames
+    img = cur.frame(i, ctx)
+          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ali Huzaifa\Desktop\youtube-channel\RestoraScience\_pipeline_v02\render.py", line 183, in frame
+    img = self.src.frame(i).copy()
+          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ali Huzaifa\Desktop\youtube-channel\RestoraScience\_pipeline_v02\render.py", line 94, in frame
+    out = self.bg.copy()
+          ^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 5.93 MiB for an array with shape (1080, 1920, 3) and data type uint8

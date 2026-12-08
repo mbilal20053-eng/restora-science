@@ -1,0 +1,553 @@
+{
+ "chapter": 1,
+ "title": "Moonrise",
+ "sentences": [
+  {
+   "start": 4.0,
+   "end": 6.341541666666667,
+   "text": "This is RestoraScience.",
+   "file": "intro_0"
+  },
+  {
+   "start": 7.341541666666667,
+   "end": 18.227291666666666,
+   "text": "Tonight, we take a slow journey across the surface of the Moon, from its bright highlands and dark seas to the quiet places where people once walked.",
+   "file": "intro_1"
+  },
+  {
+   "start": 19.227291666666666,
+   "end": 23.019375,
+   "text": "Settle in, and let the Moon rise slowly into view.",
+   "file": "intro_2"
+  },
+  {
+   "start": 28.719375,
+   "end": 30.89775,
+   "text": "Chapter One. Moonrise.",
+   "file": "title"
+  },
+  {
+   "start": 33.69775,
+   "end": 38.185291666666664,
+   "text": "Low in the east, a pale light gathers above the horizon.",
+   "file": "seg_00_00_f39d178f5d.wav"
+  },
+  {
+   "start": 40.062666666666665,
+   "end": 48.24729166666667,
+   "text": "The Moon rises slowly, larger than it seems it should be, coloured amber by the thick air near the ground.",
+   "file": "seg_00_01_8abb556e4b.wav"
+  },
+  {
+   "start": 50.12466666666667,
+   "end": 57.24095833333333,
+   "text": "Within an hour it climbs higher, whitens, and seems to shrink, although nothing about it has changed.",
+   "file": "seg_00_02_0389de9858.wav"
+  },
+  {
+   "start": 59.11833333333333,
+   "end": 65.34883333333333,
+   "text": "The large Moon near the horizon is an illusion of the mind, not of the sky.",
+   "file": "seg_00_03_bc816070e1.wav"
+  },
+  {
+   "start": 67.22620833333333,
+   "end": 72.697,
+   "text": "Measured carefully, the rising Moon is no wider than the Moon overhead.",
+   "file": "seg_00_04_11cce2c1f5.wav"
+  },
+  {
+   "start": 74.574375,
+   "end": 79.58016666666667,
+   "text": "Tonight we will follow that light, slowly, all the way to the surface.",
+   "file": "seg_00_05_1a36a39afe.wav"
+  },
+  {
+   "start": 84.46133333333333,
+   "end": 93.95058333333333,
+   "text": "The Moon is about three thousand four hundred and seventy-four kilometres across, a little more than a quarter of the width of the Earth.",
+   "file": "seg_01_00_6b2a76677f.wav"
+  },
+  {
+   "start": 95.82795833333333,
+   "end": 102.48920833333334,
+   "text": "On average it travels about three hundred and eighty-four thousand kilometres away from us.",
+   "file": "seg_01_01_5eb3858229.wav"
+  },
+  {
+   "start": 104.36658333333334,
+   "end": 110.99154166666666,
+   "text": "Light reflected from its surface takes about one and a quarter seconds to reach our eyes.",
+   "file": "seg_01_02_cb5a71123b.wav"
+  },
+  {
+   "start": 112.86891666666666,
+   "end": 118.99325,
+   "text": "About thirty planets the size of the Earth could fit in the gap between the two worlds.",
+   "file": "seg_01_03_9c219d02fe.wav"
+  },
+  {
+   "start": 120.870625,
+   "end": 129.98129166666666,
+   "text": "Even so, among the large moons of the solar system, ours is unusually big compared with the planet it circles.",
+   "file": "seg_01_04_811dfd6b0f.wav"
+  },
+  {
+   "start": 134.86245833333334,
+   "end": 138.84745833333332,
+   "text": "The Moon's path around us is not a perfect circle.",
+   "file": "seg_02_00_25f3fd68f2.wav"
+  },
+  {
+   "start": 140.72483333333332,
+   "end": 153.44929166666665,
+   "text": "Its distance changes through each orbit, from about three hundred and sixty-three thousand kilometres at its closest to about four hundred and five thousand at its farthest.",
+   "file": "seg_02_01_0379d389e7.wav"
+  },
+  {
+   "start": 155.32666666666665,
+   "end": 164.4645,
+   "text": "A full Moon near the closest point appears more than a tenth wider than one near the farthest, and noticeably brighter.",
+   "file": "seg_02_02_b4e81e61cd.wav"
+  },
+  {
+   "start": 166.341875,
+   "end": 169.62879166666667,
+   "text": "Newspapers sometimes call it a supermoon.",
+   "file": "seg_02_03_a8259a50cd.wav"
+  },
+  {
+   "start": 171.50616666666667,
+   "end": 178.38420833333333,
+   "text": "Yet without two photographs side by side, the difference is surprisingly hard to notice.",
+   "file": "seg_02_04_6c9d66b958.wav"
+  },
+  {
+   "start": 180.26158333333333,
+   "end": 184.85716666666667,
+   "text": "The Moon's slow changes are easier to measure than to see.",
+   "file": "seg_02_05_626cff237a.wav"
+  },
+  {
+   "start": 189.73833333333334,
+   "end": 192.00854166666667,
+   "text": "Each night it changes shape.",
+   "file": "seg_03_00_f6c0588463.wav"
+  },
+  {
+   "start": 193.88591666666667,
+   "end": 202.63358333333332,
+   "text": "Half of the Moon is always lit by the Sun, but as it travels around the Earth we see different portions of that lit half.",
+   "file": "seg_03_01_495ec048cf.wav"
+  },
+  {
+   "start": 204.51095833333332,
+   "end": 215.661125,
+   "text": "A thin crescent appears in the evening sky after the new Moon, grows to a half-lit first quarter, swells into a full Moon, then wanes again.",
+   "file": "seg_03_02_b3d5cb6bbb.wav"
+  },
+  {
+   "start": 217.5385,
+   "end": 222.93304166666667,
+   "text": "One complete cycle of phases takes about twenty-nine and a half days.",
+   "file": "seg_03_03_1c9cb124f7.wav"
+  },
+  {
+   "start": 224.81041666666667,
+   "end": 233.33320833333335,
+   "text": "The word month comes from the Moon, and for much of human history this slow rhythm was a calendar hung in the sky.",
+   "file": "seg_03_04_f7a63ba2ff.wav"
+  },
+  {
+   "start": 238.214375,
+   "end": 247.60491666666667,
+   "text": "Look closely at a young crescent and you may see the rest of the disc glowing faintly, a grey ghost held in the bright curve.",
+   "file": "seg_04_00_de2eff99ac.wav"
+  },
+  {
+   "start": 249.48229166666667,
+   "end": 251.26575,
+   "text": "This is earthshine.",
+   "file": "seg_04_01_7daba0073a.wav"
+  },
+  {
+   "start": 253.143125,
+   "end": 262.40366666666665,
+   "text": "Sunlight strikes the Earth, reflects from clouds, oceans and ice, travels out to the Moon, and returns to us once more.",
+   "file": "seg_04_02_928e5dbcaf.wav"
+  },
+  {
+   "start": 264.2810416666667,
+   "end": 271.91879166666666,
+   "text": "In the early fifteen hundreds, Leonardo da Vinci wrote down this explanation in one of his notebooks.",
+   "file": "seg_04_03_fc64969c9b.wav"
+  },
+  {
+   "start": 273.7961666666667,
+   "end": 280.92220833333334,
+   "text": "On the Moon, standing in that ashen light, you would see the Earth hanging nearly full in a black sky.",
+   "file": "seg_04_04_f74cd1bf7c.wav"
+  },
+  {
+   "start": 285.803375,
+   "end": 289.36333333333334,
+   "text": "There is something curious about the face we see.",
+   "file": "seg_05_00_d51a4927f1.wav"
+  },
+  {
+   "start": 291.2407083333333,
+   "end": 301.47108333333335,
+   "text": "The same features always look back at us: the dark patches, the bright southern highlands, the rayed crater near the bottom of the disc.",
+   "file": "seg_05_01_aeb44907cc.wav"
+  },
+  {
+   "start": 303.3484583333333,
+   "end": 312.0684166666667,
+   "text": "The Moon does turn, but it turns once for every trip around the Earth, so the same hemisphere stays pointed our way.",
+   "file": "seg_05_02_91876d86eb.wav"
+  },
+  {
+   "start": 313.94579166666665,
+   "end": 321.882375,
+   "text": "This is called synchronous rotation, the result of tidal forces acting over a very long time.",
+   "file": "seg_05_03_9c8b0dbff4.wav"
+  },
+  {
+   "start": 323.75975,
+   "end": 335.155375,
+   "text": "Because the orbit is slightly elliptical and tilted, the Moon seems to rock gently, and over time we glimpse about fifty-nine percent of its surface.",
+   "file": "seg_05_04_8e9809407a.wav"
+  },
+  {
+   "start": 340.03654166666666,
+   "end": 344.537875,
+   "text": "The dark shapes on the Moon's face have been read in many ways.",
+   "file": "seg_06_00_61a7285873.wav"
+  },
+  {
+   "start": 346.41525,
+   "end": 354.66704166666665,
+   "text": "Some cultures saw a face, others a rabbit, a woman carrying wood, or a figure with a bundle on its back.",
+   "file": "seg_06_01_c531bb1ad9.wav"
+  },
+  {
+   "start": 356.5444166666667,
+   "end": 367.33275,
+   "text": "To astronomers, the dark regions are called maria, from the Latin word for seas, because early observers thought they might hold water.",
+   "file": "seg_06_02_20b16f6ee9.wav"
+  },
+  {
+   "start": 369.210125,
+   "end": 370.6965833333333,
+   "text": "They hold none.",
+   "file": "seg_06_03_43b0464f5d.wav"
+  },
+  {
+   "start": 372.57395833333334,
+   "end": 379.80466666666666,
+   "text": "They are vast plains of ancient volcanic rock, darker than the brighter highlands around them.",
+   "file": "seg_06_04_658993a16f.wav"
+  },
+  {
+   "start": 381.6820416666667,
+   "end": 388.23591666666664,
+   "text": "The patterns that inspired so many stories are a map of the Moon's own deep history.",
+   "file": "seg_06_05_99be1e1a0d.wav"
+  },
+  {
+   "start": 393.1170833333333,
+   "end": 403.53841666666665,
+   "text": "In the summer of sixteen hundred and nine, the English astronomer Thomas Harriot turned a small telescope toward the Moon and drew what he saw.",
+   "file": "seg_07_00_db8f93afc6.wav"
+  },
+  {
+   "start": 405.4157916666667,
+   "end": 411.61245833333334,
+   "text": "A few months later, in Italy, Galileo Galilei made his own observations.",
+   "file": "seg_07_01_e094b1f07b.wav"
+  },
+  {
+   "start": 413.4898333333333,
+   "end": 425.5785833333333,
+   "text": "In March sixteen hundred and ten he published sketches showing a rough terminator, the line between day and night, broken by bright peaks standing in darkness.",
+   "file": "seg_07_02_1508879bb2.wav"
+  },
+  {
+   "start": 427.45595833333334,
+   "end": 434.126,
+   "text": "He reasoned that these were mountains, catching the morning sun before the valleys around them.",
+   "file": "seg_07_03_c2d539fb6a.wav"
+  },
+  {
+   "start": 436.003375,
+   "end": 438.69629166666664,
+   "text": "The Moon was not a perfect sphere.",
+   "file": "seg_07_04_d8e6287b1f.wav"
+  },
+  {
+   "start": 440.57366666666667,
+   "end": 443.06025,
+   "text": "It was a world with a landscape.",
+   "file": "seg_07_05_d33fbbf927.wav"
+  },
+  {
+   "start": 447.94141666666667,
+   "end": 452.8258333333333,
+   "text": "That line between light and shadow is still the best place to look.",
+   "file": "seg_08_00_b10ccc7bcb.wav"
+  },
+  {
+   "start": 454.70320833333335,
+   "end": 463.02133333333336,
+   "text": "Near the terminator, the Sun stands low in the lunar sky, and every rise and hollow throws a long shadow.",
+   "file": "seg_08_01_5a9edd89a2.wav"
+  },
+  {
+   "start": 464.89870833333333,
+   "end": 473.74025,
+   "text": "Craters appear as deep bowls, mountain ranges cast pointed silhouettes, and the plains reveal faint wrinkles.",
+   "file": "seg_08_02_3978b78adb.wav"
+  },
+  {
+   "start": 475.617625,
+   "end": 484.543375,
+   "text": "Under a full Moon, by contrast, the Sun shines straight down, the shadows vanish, and the surface looks flat and bright.",
+   "file": "seg_08_03_473542aa59.wav"
+  },
+  {
+   "start": 486.42075,
+   "end": 491.897875,
+   "text": "Many observers find a half-lit Moon far more beautiful than a full one.",
+   "file": "seg_08_04_04d6735627.wav"
+  },
+  {
+   "start": 496.77904166666667,
+   "end": 500.81829166666665,
+   "text": "Moonlight is simply sunlight, borrowed and returned.",
+   "file": "seg_09_00_4ea1400b66.wav"
+  },
+  {
+   "start": 502.6956666666667,
+   "end": 509.767625,
+   "text": "Even at its brightest, the full Moon is roughly four hundred thousand times fainter than the Sun.",
+   "file": "seg_09_01_0b6cc815e7.wav"
+  },
+  {
+   "start": 511.645,
+   "end": 515.1999583333334,
+   "text": "Under its light, our eyes change how they work.",
+   "file": "seg_09_02_16980365be.wav"
+  },
+  {
+   "start": 517.0773333333333,
+   "end": 529.01075,
+   "text": "The cells that see colour fade into the background, and the cells that see in dim light take over, so a moonlit garden turns to silver, grey and deep blue.",
+   "file": "seg_09_03_b88db1161e.wav"
+  },
+  {
+   "start": 530.888125,
+   "end": 534.8245416666666,
+   "text": "Moonlit landscapes feel calm partly for this reason.",
+   "file": "seg_09_04_5a05e9821b.wav"
+  },
+  {
+   "start": 536.7019166666666,
+   "end": 540.182875,
+   "text": "The world becomes simpler, softer, and quiet.",
+   "file": "seg_09_05_43d045b7cc.wav"
+  },
+  {
+   "start": 545.0640416666666,
+   "end": 549.1422083333333,
+   "text": "Today the Moon has been mapped in astonishing detail.",
+   "file": "seg_10_00_fbdc7d8de4.wav"
+  },
+  {
+   "start": 551.0195833333333,
+   "end": 566.99825,
+   "text": "Since two thousand and nine, NASA's Lunar Reconnaissance Orbiter has circled it, photographing the surface with cameras that can show objects a metre or two across, and measuring its shape with a laser altimeter.",
+   "file": "seg_10_01_e2b94ee17f.wav"
+  },
+  {
+   "start": 568.875625,
+   "end": 577.3485833333333,
+   "text": "Its global maps have revealed the heights of mountains, the depths of craters, and the coldest places on the Moon.",
+   "file": "seg_10_02_baf01fe9a4.wav"
+  },
+  {
+   "start": 579.2259583333333,
+   "end": 586.7572916666667,
+   "text": "Many of the views you will see tonight are built from that patient survey, assembled orbit after orbit.",
+   "file": "seg_10_03_2833a5de64.wav"
+  },
+  {
+   "start": 591.6384583333333,
+   "end": 593.3499583333333,
+   "text": "So let us set out.",
+   "file": "seg_11_00_a825c30679.wav"
+  },
+  {
+   "start": 595.2273333333334,
+   "end": 609.1669583333334,
+   "text": "We will begin with the Moon's birth, cross its bright highlands and dark seas, descend into craters and along ancient lava channels, and visit the quiet valleys where people once walked.",
+   "file": "seg_11_01_ceb049eb0d.wav"
+  },
+  {
+   "start": 611.0443333333334,
+   "end": 618.8522916666667,
+   "text": "We will travel to the far side, which never faces the Earth, and into the shadowed craters near the poles.",
+   "file": "seg_11_02_cf37249f69.wav"
+  },
+  {
+   "start": 620.7296666666666,
+   "end": 622.4767916666667,
+   "text": "There is no hurry.",
+   "file": "seg_11_03_154889a1a6.wav"
+  },
+  {
+   "start": 624.3541666666666,
+   "end": 628.10375,
+   "text": "The Moon has waited more than four billion years.",
+   "file": "seg_11_04_4033cbbf6a.wav"
+  },
+  {
+   "start": 629.981125,
+   "end": 633.3999166666666,
+   "text": "It can wait a little longer while we drift toward it.",
+   "file": "seg_11_05_13168b845e.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 33.69775,
+   "end": 84.46133333333333,
+   "vis": [
+    "moon rising over horizon",
+    "full moon over observatory",
+    "moonrise landscape"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 84.46133333333333,
+   "end": 134.86245833333334,
+   "vis": [
+    "full moon nasa lro",
+    "earth and moon scale",
+    "moon globe rotating"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 134.86245833333334,
+   "end": 189.73833333333334,
+   "vis": [
+    "full moon perigee apogee comparison",
+    "supermoon",
+    "moon size comparison"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 189.73833333333334,
+   "end": 238.214375,
+   "vis": [
+    "moon phases diagram",
+    "crescent moon",
+    "moon phases sequence"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 238.214375,
+   "end": 285.803375,
+   "vis": [
+    "earthshine crescent moon",
+    "crescent moon earthshine eso",
+    "thin crescent moon twilight"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 285.803375,
+   "end": 340.03654166666666,
+   "vis": [
+    "moon near side full",
+    "tidally locked moon diagram",
+    "moon libration animation"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 340.03654166666666,
+   "end": 393.1170833333333,
+   "vis": [
+    "moon mare man in the moon",
+    "full moon detail",
+    "maria highlands contrast"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 393.1170833333333,
+   "end": 447.94141666666667,
+   "vis": [
+    "galileo moon drawings",
+    "harriot moon drawing",
+    "telescope moon observation"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 447.94141666666667,
+   "end": 496.77904166666667,
+   "vis": [
+    "moon terminator craters",
+    "first quarter moon terminator",
+    "shadows crater rims moon"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 496.77904166666667,
+   "end": 545.0640416666666,
+   "vis": [
+    "moonlit landscape night",
+    "moonlight over mountains",
+    "night sky moon glow"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 545.0640416666666,
+   "end": 591.6384583333333,
+   "vis": [
+    "lunar reconnaissance orbiter",
+    "lro spacecraft moon",
+    "moon mosaic lroc"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 591.6384583333333,
+   "end": 633.3999166666666,
+   "vis": [
+    "moon over paranal",
+    "moon setting over sea",
+    "moon night sky clouds"
+   ]
+  }
+ ],
+ "intro_end": 26.519375,
+ "card": [
+  26.519375,
+  33.69775
+ ],
+ "duration": 636.0,
+ "frames": 19080,
+ "pause_scale": 1.877374897875817,
+ "speech_seconds": 446.50845833333335,
+ "words": 1046,
+ "wpm_effective": 104.65194806421967
+}

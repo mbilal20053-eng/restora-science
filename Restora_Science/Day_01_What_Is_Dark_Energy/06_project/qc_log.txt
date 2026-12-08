@@ -1,0 +1,29 @@
+PASS Resolution 1080x1920 :: 1080x1920
+PASS 30 fps constant :: r=30/1 avg=30/1 frames=1650
+PASS Duration 53-57 s :: 55.000 s
+PASS H.264 High yuv420p :: h264 High yuv420p
+PASS AAC 48 kHz stereo :: aac 48000 Hz 2 ch 189 kb/s (encoder target 192)
+PASS Fast start (index before media) :: moov atom precedes mdat
+PASS Full decode without errors :: no errors
+PASS No unintended black frames :: black intervals (intended fades only): [(0.0, 0.0666667), (54.866667, 54.966667)]
+PASS No frozen picture :: freeze detections (>=0.5 s): []
+PASS No audio dropouts :: silences below -50 dB for >=1 s: []
+PASS Loudness about -14 LUFS :: -14.0 LUFS, LRA 2.2 LU
+PASS True peak <= -1.0 dBTP, no clipping :: -4.4 dBTP, 0 full-scale samples
+PASS Caption words identical to clean script :: 100 script words
+PASS 3-5 words per caption :: 26 cues, 3-5 words
+PASS Cues ordered, no overlap :: 
+PASS Script length 95-105 words :: 100 words
+PASS Every caption renders :: 26/26
+PASS Side margins at least 100 px :: text spans x=135..948 of 1080
+PASS Captions within lower-middle zone (about 62-72%) :: text spans y=1191..1386 = 62.0%..72.2%
+PASS 14-16 distinct images, none repeated :: 15 shots
+PASS New visual every 3-4 s :: shot lengths 3.03-3.97 s, mean 3.67 s
+PASS Media deliverables exist :: 11 files
+PASS Thumbnail 1280x720 under 2 MB :: (1280, 720), 1.13 MB
+PASS Shorts cover 1080x1920 :: (1080, 1920), 2.02 MB
+PASS Narration about 110 words a minute :: 113.9 wpm including pauses
+PASS Pauses 0.4-0.8 s :: 0.527-0.8 s
+PASS Ambient bed 28-32 dB below voice :: -29.0 dB (loudness difference)
+
+27/27 checks passed

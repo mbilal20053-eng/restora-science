@@ -1,0 +1,518 @@
+{
+ "chapter": 12,
+ "title": "Returning to the Moon",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.045791666666666,
+   "text": "Chapter Twelve. Returning to the Moon.",
+   "file": "title"
+  },
+  {
+   "start": 7.845791666666667,
+   "end": 13.196333333333333,
+   "text": "After Apollo, people did not return to the Moon for a very long time.",
+   "file": "seg_00_00_45b88f036a.wav"
+  },
+  {
+   "start": 14.8468125,
+   "end": 24.7521875,
+   "text": "Robotic missions continued to visit, mapping and measuring, but for more than five decades no one went back beyond Earth orbit.",
+   "file": "seg_00_01_f015d5a33f.wav"
+  },
+  {
+   "start": 26.402666666666665,
+   "end": 40.61241666666667,
+   "text": "Then, in November two thousand and twenty-two, NASA's Space Launch System rocket carried an uncrewed Orion spacecraft around the Moon and back, on a test flight called Artemis one.",
+   "file": "seg_00_02_bea40b0740.wav"
+  },
+  {
+   "start": 42.26289583333333,
+   "end": 50.726979166666666,
+   "text": "Its cameras looked back at the Earth from farther away than any spacecraft built to carry people had ever travelled.",
+   "file": "seg_00_03_b0a612b0d5.wav"
+  },
+  {
+   "start": 55.01825,
+   "end": 68.47508333333333,
+   "text": "Orion swung low over the lunar surface, then out into a wide orbit, before returning home and splashing down in the Pacific Ocean in December two thousand and twenty-two.",
+   "file": "seg_01_00_c377422b6d.wav"
+  },
+  {
+   "start": 70.1255625,
+   "end": 77.9331875,
+   "text": "The mission tested the heat shield, the life support systems, and the long journey between the two worlds.",
+   "file": "seg_01_01_6a752b1644.wav"
+  },
+  {
+   "start": 79.58366666666667,
+   "end": 83.954125,
+   "text": "It was a rehearsal for the next flight, which would carry a crew.",
+   "file": "seg_01_02_59adfc70f6.wav"
+  },
+  {
+   "start": 88.24539583333333,
+   "end": 96.9153125,
+   "text": "On the first of April two thousand and twenty-six, Artemis two lifted off from Kennedy Space Center in Florida.",
+   "file": "seg_02_00_ac3f48d94c.wav"
+  },
+  {
+   "start": 98.56579166666667,
+   "end": 110.15975,
+   "text": "Its crew, Reid Wiseman, Victor Glover, Christina Koch and Jeremy Hansen, became the first people to travel to the Moon since nineteen seventy-two.",
+   "file": "seg_02_01_1fbc60e79f.wav"
+  },
+  {
+   "start": 111.81022916666667,
+   "end": 122.18635416666666,
+   "text": "Victor Glover was the first person of colour, Christina Koch the first woman, and Jeremy Hansen the first Canadian to make the journey.",
+   "file": "seg_02_02_b6c902ffce.wav"
+  },
+  {
+   "start": 123.83683333333333,
+   "end": 129.96366666666665,
+   "text": "They flew around the Moon and travelled farther from the Earth than any humans before them.",
+   "file": "seg_02_03_22d4f13452.wav"
+  },
+  {
+   "start": 134.2549375,
+   "end": 144.89710416666668,
+   "text": "On their journey around the Moon, the crew described craters and basins, photographed the far side and the setting Earth, and reflected on the view.",
+   "file": "seg_03_00_3f318cc272.wav"
+  },
+  {
+   "start": 146.54758333333334,
+   "end": 152.9155,
+   "text": "On the tenth of April, Orion splashed down in the Pacific Ocean off California.",
+   "file": "seg_03_01_c668c14808.wav"
+  },
+  {
+   "start": 154.56597916666666,
+   "end": 156.64577083333333,
+   "text": "The mission did not land.",
+   "file": "seg_03_02_95e16de293.wav"
+  },
+  {
+   "start": 158.29625,
+   "end": 165.63279166666666,
+   "text": "It was a test of the spacecraft with people aboard, and a step toward the next stage of the programme.",
+   "file": "seg_03_03_af64559c8f.wav"
+  },
+  {
+   "start": 169.9240625,
+   "end": 177.8050625,
+   "text": "The plans for that next stage have changed over time, as plans for space exploration often do.",
+   "file": "seg_04_00_a00995f9a0.wav"
+  },
+  {
+   "start": 179.45554166666668,
+   "end": 195.87933333333334,
+   "text": "In two thousand and twenty-six, NASA announced that Artemis three would become a test flight in Earth orbit, practising the meeting of Orion with commercial lunar landers being built by SpaceX and Blue Origin.",
+   "file": "seg_04_01_84d847310d.wav"
+  },
+  {
+   "start": 197.5298125,
+   "end": 209.2911875,
+   "text": "As of late two thousand and twenty-six, the first crewed landing of the programme was planned for a later mission, aiming for the region near the Moon's south pole.",
+   "file": "seg_04_02_1c7a3504e3.wav"
+  },
+  {
+   "start": 213.58245833333334,
+   "end": 221.67641666666665,
+   "text": "Alongside these crewed flights, smaller robotic landers have been sent by companies and by nations.",
+   "file": "seg_05_00_e0fa90aea9.wav"
+  },
+  {
+   "start": 223.32689583333334,
+   "end": 226.3086875,
+   "text": "Some have succeeded and some have not.",
+   "file": "seg_05_01_00a0d84fbd.wav"
+  },
+  {
+   "start": 227.95916666666668,
+   "end": 239.49145833333333,
+   "text": "Landing on the Moon remains difficult: there is no air to slow a falling spacecraft, the ground is uneven, and the shadows can confuse cameras.",
+   "file": "seg_05_02_8033589e18.wav"
+  },
+  {
+   "start": 241.1419375,
+   "end": 243.49764583333334,
+   "text": "Each attempt teaches something.",
+   "file": "seg_05_03_9ac689dcd5.wav"
+  },
+  {
+   "start": 245.148125,
+   "end": 255.223375,
+   "text": "Firefly's Blue Ghost landed upright in the Sea of Crises in March two thousand and twenty-five, and completed its planned mission.",
+   "file": "seg_05_04_76d44205c8.wav"
+  },
+  {
+   "start": 259.51464583333336,
+   "end": 262.56039583333336,
+   "text": "Other nations have reached the surface too.",
+   "file": "seg_06_00_ca4934b6ee.wav"
+  },
+  {
+   "start": 264.210875,
+   "end": 279.72020833333335,
+   "text": "Japan's SLIM lander, in January two thousand and twenty-four, touched down within about a hundred metres of its target, a demonstration of precise landing, even though it came to rest on its nose.",
+   "file": "seg_06_01_376b0c3215.wav"
+  },
+  {
+   "start": 281.3706875,
+   "end": 288.94727083333333,
+   "text": "India's Chandrayaan three landed near the south polar region in two thousand and twenty-three.",
+   "file": "seg_06_02_0e87bb0c29.wav"
+  },
+  {
+   "start": 290.59775,
+   "end": 300.20141666666666,
+   "text": "China has landed several times, including the first landing on the far side and two missions that returned samples to Earth.",
+   "file": "seg_06_03_6df35846d8.wav"
+  },
+  {
+   "start": 304.4926875,
+   "end": 309.4108958333333,
+   "text": "Through all of this, the Lunar Reconnaissance Orbiter has kept circling.",
+   "file": "seg_07_00_a420154940.wav"
+  },
+  {
+   "start": 311.061375,
+   "end": 324.6652916666667,
+   "text": "Launched in two thousand and nine, it has spent well over a decade mapping the surface, photographing landing sites old and new, and measuring the temperature and shape of the Moon.",
+   "file": "seg_07_01_32366df0d6.wav"
+  },
+  {
+   "start": 326.3157708333333,
+   "end": 330.3366041666667,
+   "text": "Many of the pictures in this journey came from its cameras.",
+   "file": "seg_07_02_00a9d61ed8.wav"
+  },
+  {
+   "start": 331.9870833333333,
+   "end": 342.409,
+   "text": "It has photographed the debris of failed landings and the shadows of successful ones, a quiet witness to a new era of exploration.",
+   "file": "seg_07_03_0a5d73d4f9.wav"
+  },
+  {
+   "start": 346.7002708333333,
+   "end": 350.11189583333334,
+   "text": "Its images have also helped solve mysteries.",
+   "file": "seg_08_00_686bc8fcd6.wav"
+  },
+  {
+   "start": 351.762375,
+   "end": 359.52666666666664,
+   "text": "In two thousand and nineteen, India's Chandrayaan two lander, Vikram, crashed during its descent.",
+   "file": "seg_08_01_49de7485ba.wav"
+  },
+  {
+   "start": 361.1771458333333,
+   "end": 372.3678541666667,
+   "text": "An engineer in India, studying the orbiter's publicly released images, spotted a small patch of debris and sent his finding to NASA.",
+   "file": "seg_08_02_8a33a15809.wav"
+  },
+  {
+   "start": 374.0183333333333,
+   "end": 376.445375,
+   "text": "The orbiter's team confirmed it.",
+   "file": "seg_08_03_a401cd8a0b.wav"
+  },
+  {
+   "start": 378.09585416666664,
+   "end": 390.68772916666666,
+   "text": "The images were freely available to anyone, and a careful amateur, comparing pictures taken before and after, helped find a lost spacecraft on another world.",
+   "file": "seg_08_04_5b26c3c413.wav"
+  },
+  {
+   "start": 394.979,
+   "end": 396.73604166666667,
+   "text": "What might come next?",
+   "file": "seg_09_00_6cdde1794f.wav"
+  },
+  {
+   "start": 398.38652083333335,
+   "end": 409.43114583333335,
+   "text": "NASA and its partners have described plans for repeated visits, longer stays, and equipment that could one day draw water from polar ice.",
+   "file": "seg_09_01_e2a04dfa07.wav"
+  },
+  {
+   "start": 411.081625,
+   "end": 428.87258333333335,
+   "text": "Scientists hope to study the ice in the shadowed craters, gather rocks from the far side's ancient basins, place radio telescopes where Earth's noise cannot reach, and set up seismometers to listen to the Moon's interior again.",
+   "file": "seg_09_02_6450c72e1a.wav"
+  },
+  {
+   "start": 430.5230625,
+   "end": 433.2060625,
+   "text": "These are plans, not promises.",
+   "file": "seg_09_03_34d7e1ca2d.wav"
+  },
+  {
+   "start": 434.85654166666666,
+   "end": 436.6125,
+   "text": "Timelines shift.",
+   "file": "seg_09_04_62f0c30ca2.wav"
+  },
+  {
+   "start": 438.26297916666664,
+   "end": 445.2265625,
+   "text": "But the reasons for going are the same as they were in the age of Apollo: to learn, and to see.",
+   "file": "seg_09_05_44c32d94d6.wav"
+  },
+  {
+   "start": 449.51783333333333,
+   "end": 451.32691666666665,
+   "text": "Who owns the Moon?",
+   "file": "seg_10_00_f59582b4db.wav"
+  },
+  {
+   "start": 452.97739583333333,
+   "end": 461.8473125,
+   "text": "Since the Outer Space Treaty of nineteen sixty-seven, nations have agreed that no country can claim it as its own.",
+   "file": "seg_10_01_6e5c59b265.wav"
+  },
+  {
+   "start": 463.49779166666667,
+   "end": 468.80579166666666,
+   "text": "The Moon and other bodies are meant to be explored for the benefit of all.",
+   "file": "seg_10_02_c988fbf3b6.wav"
+  },
+  {
+   "start": 470.45627083333335,
+   "end": 483.3174375,
+   "text": "More recently, dozens of countries have signed the Artemis Accords, a set of principles for peaceful cooperation, transparency, and sharing scientific data.",
+   "file": "seg_10_03_ffe79317bd.wav"
+  },
+  {
+   "start": 484.96791666666667,
+   "end": 492.61745833333333,
+   "text": "As more missions head to the same few places near the poles, such agreements matter more, not less.",
+   "file": "seg_10_04_f9bced45b4.wav"
+  },
+  {
+   "start": 496.90872916666666,
+   "end": 502.66485416666666,
+   "text": "The footprints from Apollo are still there, sharp at the edges in the grey soil.",
+   "file": "seg_11_00_fe33684883.wav"
+  },
+  {
+   "start": 504.31533333333334,
+   "end": 509.3659583333333,
+   "text": "With no wind to erase them, they could last for a very long time.",
+   "file": "seg_11_01_79a719b435.wav"
+  },
+  {
+   "start": 511.0164375,
+   "end": 521.7897708333334,
+   "text": "Somewhere on the plains of the Moon, the flags have bleached in the sunlight, and the instruments sit silent beside the lunar module descent stages.",
+   "file": "seg_11_02_734b567bed.wav"
+  },
+  {
+   "start": 523.44025,
+   "end": 533.0759583333333,
+   "text": "One day, perhaps, people will walk past them again, careful not to disturb the oldest footprints made by anyone on another world.",
+   "file": "seg_11_03_070f2d2601.wav"
+  },
+  {
+   "start": 537.3672291666667,
+   "end": 540.0721458333334,
+   "text": "And so our journey comes to its end.",
+   "file": "seg_12_00_44896339ce.wav"
+  },
+  {
+   "start": 541.722625,
+   "end": 558.6984166666666,
+   "text": "We have crossed the bright highlands and the dark seas, followed lava channels and mountain ranges, stood in the valleys of the last explorers, travelled around to the hidden far side, and into the shadowed craters at the pole.",
+   "file": "seg_12_01_73841e3bd8.wav"
+  },
+  {
+   "start": 560.3488958333334,
+   "end": 564.6084375,
+   "text": "We have watched a lunar day, and waited through a lunar night.",
+   "file": "seg_12_02_8c30c849b4.wav"
+  },
+  {
+   "start": 566.2589166666667,
+   "end": 575.6661666666666,
+   "text": "The Moon is still where it has always been, turning its familiar face toward us, moving a few centimetres farther away each year.",
+   "file": "seg_12_03_f7c14b6dc2.wav"
+  },
+  {
+   "start": 579.9574375,
+   "end": 590.7588125,
+   "text": "Tonight, it may be rising over a quiet street, or setting behind hills, or hidden behind clouds, its light still finding its way down.",
+   "file": "seg_13_00_8a3fa16a27.wav"
+  },
+  {
+   "start": 592.4092916666667,
+   "end": 602.2136666666667,
+   "text": "Whatever its phase, it is the same world we have travelled across: old, silent, patient, and full of stories written in stone.",
+   "file": "seg_13_01_de06b5a56f.wav"
+  },
+  {
+   "start": 603.8641458333333,
+   "end": 606.1979375,
+   "text": "Thank you for travelling with us.",
+   "file": "seg_13_02_c2559f8de4.wav"
+  },
+  {
+   "start": 607.8484166666667,
+   "end": 609.9997083333334,
+   "text": "Rest well, and goodnight.",
+   "file": "seg_13_03_2cbea39f5e.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.845791666666667,
+   "end": 55.01825,
+   "vis": [
+    "artemis i launch sls",
+    "sls rocket launch night",
+    "artemis i orion moon"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 55.01825,
+   "end": 88.24539583333333,
+   "vis": [
+    "artemis i orion moon flyby",
+    "orion camera moon close",
+    "artemis i earth distant"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 88.24539583333333,
+   "end": 134.2549375,
+   "vis": [
+    "artemis ii crew",
+    "artemis ii launch",
+    "artemis ii orion"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 134.2549375,
+   "end": 169.9240625,
+   "vis": [
+    "artemis ii earthset",
+    "artemis ii moon photo",
+    "artemis ii splashdown"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 169.9240625,
+   "end": 213.58245833333334,
+   "vis": [
+    "artemis iii lander human landing system",
+    "starship human landing system",
+    "blue moon lander"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 213.58245833333334,
+   "end": 259.51464583333336,
+   "vis": [
+    "clps lander",
+    "blue ghost lander moon",
+    "commercial lunar payload services"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 259.51464583333336,
+   "end": 304.4926875,
+   "vis": [
+    "slim lander moon",
+    "slim jaxa lro",
+    "chandrayaan 3 vikram lro"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 304.4926875,
+   "end": 346.7002708333333,
+   "vis": [
+    "lunar reconnaissance orbiter moon",
+    "lro anniversary",
+    "lro spacecraft orbit illustration"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 346.7002708333333,
+   "end": 394.979,
+   "vis": [
+    "vikram crash debris lro",
+    "chandrayaan 2 impact site",
+    "lro debris field"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 394.979,
+   "end": 449.51783333333333,
+   "vis": [
+    "lunar base concept",
+    "artemis base camp illustration",
+    "astronaut moon south pole illustration"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 449.51783333333333,
+   "end": 496.90872916666666,
+   "vis": [
+    "outer space treaty",
+    "artemis accords signing",
+    "flags nations space"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 496.90872916666666,
+   "end": 537.3672291666667,
+   "vis": [
+    "apollo footprint lunar soil",
+    "apollo 11 bootprint",
+    "footprints moon lro"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 537.3672291666667,
+   "end": 579.9574375,
+   "vis": [
+    "full moon setting dawn",
+    "moon setting over mountains",
+    "moon over sea dawn"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 579.9574375,
+   "end": 609.9997083333334,
+   "vis": [
+    "moon over earth horizon space station",
+    "moon through earth atmosphere",
+    "moon crescent night sky"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.845791666666667
+ ],
+ "duration": 636.0,
+ "frames": 19080,
+ "pause_scale": 1.650486992385786,
+ "speech_seconds": 472.09583333333336,
+ "words": 1050,
+ "wpm_effective": 104.6244128888973
+}

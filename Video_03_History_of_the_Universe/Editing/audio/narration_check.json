@@ -1,0 +1,376 @@
+[
+ {
+  "chapter": 1,
+  "sentences": 76,
+  "script_words_normalised": 1067,
+  "transcript_match": 0.9859,
+  "sentences_below_80pct": [
+   {
+    "at": 4.0,
+    "match": 0.67,
+    "script": "This is RestoraScience.",
+    "heard": "this is restora science"
+   },
+   {
+    "at": 116.2,
+    "match": 0.75,
+    "script": "It travels at about three hundred thousand kilometres every second.",
+    "heard": "it travels at about 300 000 kilometers every second"
+   }
+  ]
+ },
+ {
+  "chapter": 2,
+  "sentences": 49,
+  "script_words_normalised": 829,
+  "transcript_match": 0.9783,
+  "sentences_below_80pct": []
+ },
+ {
+  "chapter": 3,
+  "sentences": 47,
+  "script_words_normalised": 781,
+  "transcript_match": 0.9898,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.6,
+    "script": "Chapter Three. The First Instants.",
+    "heard": "chapter 3 the first instance imagine"
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "sentences": 50,
+  "script_words_normalised": 787,
+  "transcript_match": 0.9174,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.67,
+    "script": "Chapter Four. Inflation.",
+    "heard": "chapter 4 inflation"
+   },
+   {
+    "at": 81.6,
+    "match": 0.0,
+    "script": "Similar ideas had been explored by Alexei Starobinsky in the Soviet Union, and the theory was refined by Andrei Linde and by Andreas Albrecht and Paul Steinhardt.",
+    "heard": ""
+   },
+   {
+    "at": 227.0,
+    "match": 0.0,
+    "script": "Measurements by the Wilkinson Microwave Anisotropy Probe, and then by the Planck satellite, found just such a pattern.",
+    "heard": ""
+   },
+   {
+    "at": 416.5,
+    "match": 0.47,
+    "script": "The universe is very smooth, nearly flat, and seeded with nearly scale-invariant density ripples.",
+    "heard": "the universe is very smooth nearly flat"
+   },
+   {
+    "at": 425.7,
+    "match": 0.58,
+    "script": "Inflation explains all of these, and simple models fit the data well.",
+    "heard": "and and simple models fit the data well"
+   }
+  ]
+ },
+ {
+  "chapter": 5,
+  "sentences": 55,
+  "script_words_normalised": 875,
+  "transcript_match": 0.9851,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.6,
+    "script": "Chapter Five. The Primordial Soup.",
+    "heard": "chapter 5 the promordial soup"
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "sentences": 48,
+  "script_words_normalised": 733,
+  "transcript_match": 0.9795,
+  "sentences_below_80pct": [
+   {
+    "at": 121.6,
+    "match": 0.71,
+    "script": "This is sometimes called the deuterium bottleneck.",
+    "heard": "this is sometimes called the euterium botanec"
+   }
+  ]
+ },
+ {
+  "chapter": 7,
+  "sentences": 44,
+  "script_words_normalised": 720,
+  "transcript_match": 0.9611,
+  "sentences_below_80pct": [
+   {
+    "at": 120.0,
+    "match": 0.58,
+    "script": "It turned out to match a perfect blackbody curve, as predicted for the afterglow of a hot early universe, better than any laboratory measurement.",
+    "heard": "it turned out to match a perfect blackbody curve as predicted for the afterglow"
+   },
+   {
+    "at": 132.9,
+    "match": 0.79,
+    "script": "COBE also found the first faint temperature variations, at the level of about one part in a hundred thousand.",
+    "heard": "afterglow of a bob also found the first faint temperature variations at the level of about one part in 100 000"
+   }
+  ]
+ },
+ {
+  "chapter": 8,
+  "sentences": 48,
+  "script_words_normalised": 771,
+  "transcript_match": 0.9637,
+  "sentences_below_80pct": [
+   {
+    "at": 90.0,
+    "match": 0.76,
+    "script": "Without dark matter, calculations suggest that there would not have been enough time for galaxies to form.",
+    "heard": "without dark matter calculations suggest that there would not have been enough time"
+   },
+   {
+    "at": 447.3,
+    "match": 0.38,
+    "script": "Over tens of millions of years, tiny differences in density became deeper wells, and the first gas began to fall inward.",
+    "heard": "over tens of millions of years tiny differences"
+   }
+  ]
+ },
+ {
+  "chapter": 9,
+  "sentences": 44,
+  "script_words_normalised": 777,
+  "transcript_match": 0.9717,
+  "sentences_below_80pct": []
+ },
+ {
+  "chapter": 10,
+  "sentences": 47,
+  "script_words_normalised": 729,
+  "transcript_match": 0.9616,
+  "sentences_below_80pct": [
+   {
+    "at": 417.7,
+    "match": 0.59,
+    "script": "By about a billion years after the Big Bang, the universe contained a growing number of galaxies, glowing with newly made stars, and surrounded by ionised gas.",
+    "heard": "by about a billion years after the big bang the universe contained a growing number of"
+   }
+  ]
+ },
+ {
+  "chapter": 11,
+  "sentences": 43,
+  "script_words_normalised": 768,
+  "transcript_match": 0.9701,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.75,
+    "script": "Chapter Eleven. Black Holes.",
+    "heard": "chapter 11 black holes near"
+   }
+  ]
+ },
+ {
+  "chapter": 12,
+  "sentences": 43,
+  "script_words_normalised": 766,
+  "transcript_match": 0.9739,
+  "sentences_below_80pct": [
+   {
+    "at": 115.1,
+    "match": 0.79,
+    "script": "The European Space Agency's Euclid mission, launched in two thousand and twenty-three, is mapping the shapes and distances of billions of galaxies across a third of the sky, and the first part of its first large data release was published in two thousand and twenty-six.",
+    "heard": "the european space agencys euclid mission launched in 2023 is mapping the shapes and distances of billions of galaxies across a third of the sky and the first part of its"
+   }
+  ]
+ },
+ {
+  "chapter": 13,
+  "sentences": 46,
+  "script_words_normalised": 774,
+  "transcript_match": 0.9677,
+  "sentences_below_80pct": [
+   {
+    "at": 152.4,
+    "match": 0.52,
+    "script": "The Hertzsprung–Russell diagram plots them by temperature and luminosity, and shows that a star's mass largely determines where it lies.",
+    "heard": "the hertzsprung russel diagram plots them by temperature and luminosity and shows"
+   }
+  ]
+ },
+ {
+  "chapter": 14,
+  "sentences": 45,
+  "script_words_normalised": 723,
+  "transcript_match": 0.964,
+  "sentences_below_80pct": [
+   {
+    "at": 366.2,
+    "match": 0.68,
+    "script": "It is a scientifically accurate statement that the atoms in your body, apart from hydrogen, were made in stars.",
+    "heard": "is a scientifically accurate statement that the atoms in your body apart from"
+   },
+   {
+    "at": 376.6,
+    "match": 0.33,
+    "script": "The hydrogen was made in the Big Bang itself.",
+    "heard": "from hydrogen bang itself"
+   }
+  ]
+ },
+ {
+  "chapter": 15,
+  "sentences": 32,
+  "script_words_normalised": 647,
+  "transcript_match": 0.9397,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.6,
+    "script": "Chapter Fifteen. The Milky Way.",
+    "heard": "15 the milky way"
+   },
+   {
+    "at": 22.1,
+    "match": 0.64,
+    "script": "Our Sun lies in the disc, roughly twenty-six thousand light-years from the centre, in a minor spiral arm called the Orion Spur.",
+    "heard": "our sun lies in the disk roughly 26 000 light years from the center in a minor spiral"
+   }
+  ]
+ },
+ {
+  "chapter": 16,
+  "sentences": 38,
+  "script_words_normalised": 649,
+  "transcript_match": 0.9692,
+  "sentences_below_80pct": [
+   {
+    "at": 364.3,
+    "match": 0.75,
+    "script": "The stage was set.",
+    "heard": "stage was set"
+   }
+  ]
+ },
+ {
+  "chapter": 17,
+  "sentences": 42,
+  "script_words_normalised": 735,
+  "transcript_match": 0.9605,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.75,
+    "script": "Chapter Seventeen. The Planets.",
+    "heard": "chapter 17 the planets"
+   }
+  ]
+ },
+ {
+  "chapter": 18,
+  "sentences": 41,
+  "script_words_normalised": 687,
+  "transcript_match": 0.9461,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.0,
+    "script": "Chapter Eighteen. A Young Earth.",
+    "heard": ""
+   },
+   {
+    "at": 267.1,
+    "match": 0.5,
+    "script": "What is clear is that Earth was struck often in its early history, and that large impacts may have temporarily boiled away its oceans.",
+    "heard": "what and that large impacts may have temporarily boiled away its oceans"
+   }
+  ]
+ },
+ {
+  "chapter": 19,
+  "sentences": 45,
+  "script_words_normalised": 762,
+  "transcript_match": 0.9764,
+  "sentences_below_80pct": []
+ },
+ {
+  "chapter": 20,
+  "sentences": 43,
+  "script_words_normalised": 682,
+  "transcript_match": 0.9619,
+  "sentences_below_80pct": [
+   {
+    "at": 2.2,
+    "match": 0.6,
+    "script": "Chapter Twenty. A Living Planet.",
+    "heard": "20 a living planet"
+   },
+   {
+    "at": 383.8,
+    "match": 0.64,
+    "script": "Dinosaurs dominated land for around a hundred and sixty million years.",
+    "heard": "dinosaurs dominated land for around 160 million years"
+   }
+  ]
+ },
+ {
+  "chapter": 21,
+  "sentences": 47,
+  "script_words_normalised": 767,
+  "transcript_match": 0.9518,
+  "sentences_below_80pct": [
+   {
+    "at": 369.4,
+    "match": 0.78,
+    "script": "Writing was invented in Mesopotamia about five thousand years ago.",
+    "heard": "riding was invented in mesopotamia about 5 000 years ago"
+   }
+  ]
+ },
+ {
+  "chapter": 22,
+  "sentences": 54,
+  "script_words_normalised": 759,
+  "transcript_match": 0.9684,
+  "sentences_below_80pct": [
+   {
+    "at": 231.4,
+    "match": 0.33,
+    "script": "The Vera C.",
+    "heard": "the vira sea"
+   }
+  ]
+ },
+ {
+  "chapter": 23,
+  "sentences": 43,
+  "script_words_normalised": 785,
+  "transcript_match": 0.9707,
+  "sentences_below_80pct": []
+ },
+ {
+  "chapter": 24,
+  "sentences": 46,
+  "script_words_normalised": 760,
+  "transcript_match": 0.9882,
+  "sentences_below_80pct": [
+   {
+    "at": 442.2,
+    "match": 0.75,
+    "script": "Rest well, and goodnight.",
+    "heard": "rest well and good night"
+   }
+  ]
+ }
+]

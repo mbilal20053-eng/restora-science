@@ -1,0 +1,654 @@
+{
+ "chapter": 9,
+ "title": "What Dark Energy Might Be",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.204291666666666,
+   "text": "Chapter Nine. What Dark Energy Might Be.",
+   "file": "title"
+  },
+  {
+   "start": 8.004291666666667,
+   "end": 11.743833333333333,
+   "text": "Dark energy is easy to name and hard to picture.",
+   "file": "seg_00_00_7bbebaf178.wav"
+  },
+  {
+   "start": 12.338833333333334,
+   "end": 17.512333333333334,
+   "text": "We have never caught a sample of it, and it seems unlikely that we ever could.",
+   "file": "seg_00_01_3e3b124d8c.wav"
+  },
+  {
+   "start": 18.107333333333333,
+   "end": 25.562083333333334,
+   "text": "Everything we know comes from its influence on the expansion of the universe, and on the growth of structures within it.",
+   "file": "seg_00_02_dede804711.wav"
+  },
+  {
+   "start": 26.157083333333333,
+   "end": 35.246875,
+   "text": "From that influence, though, we can say something about the properties it must have, and use them to sort the ideas that have been proposed.",
+   "file": "seg_00_03_11b3c8a1b9.wav"
+  },
+  {
+   "start": 36.776875,
+   "end": 39.8135,
+   "text": "The oldest idea belongs to Einstein.",
+   "file": "seg_01_00_989d4f5c1e.wav"
+  },
+  {
+   "start": 40.4085,
+   "end": 46.29604166666667,
+   "text": "In nineteen seventeen, he applied general relativity to the universe as a whole.",
+   "file": "seg_01_01_2b4de15188.wav"
+  },
+  {
+   "start": 46.891041666666666,
+   "end": 56.434666666666665,
+   "text": "Believing, as most people then did, that the cosmos was static, he added a term to his equations that could counterbalance gravity.",
+   "file": "seg_01_02_a2d753f557.wav"
+  },
+  {
+   "start": 57.029666666666664,
+   "end": 62.256125,
+   "text": "It is called the cosmological constant, written with the Greek letter Lambda.",
+   "file": "seg_01_03_4cf0fecbee.wav"
+  },
+  {
+   "start": 62.851125,
+   "end": 71.21475,
+   "text": "The balance he achieved was unstable, and once the expansion of the universe was established, he abandoned the term.",
+   "file": "seg_01_04_cbc68a695c.wav"
+  },
+  {
+   "start": 71.80975,
+   "end": 75.0115,
+   "text": "Mathematically, however, nothing forbids it.",
+   "file": "seg_01_05_d81d614522.wav"
+  },
+  {
+   "start": 75.6065,
+   "end": 81.65491666666667,
+   "text": "After nineteen ninety-eight, it returned as the leading explanation for acceleration.",
+   "file": "seg_01_06_1a4d3345e9.wav"
+  },
+  {
+   "start": 83.18491666666667,
+   "end": 89.24375,
+   "text": "A cosmological constant behaves like an energy belonging to space itself.",
+   "file": "seg_02_00_2b76e80a45.wav"
+  },
+  {
+   "start": 89.83875,
+   "end": 97.12425,
+   "text": "As the universe expands, matter thins out, because the same particles occupy a larger volume.",
+   "file": "seg_02_01_4aa5da6ccd.wav"
+  },
+  {
+   "start": 97.71925,
+   "end": 101.37104166666667,
+   "text": "The density of this constant energy does not thin.",
+   "file": "seg_02_02_3f98050fe5.wav"
+  },
+  {
+   "start": 101.96604166666667,
+   "end": 106.98745833333334,
+   "text": "Each new cubic metre of space carries the same amount as every other.",
+   "file": "seg_02_03_27539bb2b9.wav"
+  },
+  {
+   "start": 107.58245833333334,
+   "end": 112.74670833333333,
+   "text": "In the early universe, matter was far denser, so its gravity dominated.",
+   "file": "seg_02_04_e5facc8136.wav"
+  },
+  {
+   "start": 113.34170833333333,
+   "end": 121.04875,
+   "text": "As matter became diluted, the constant component came to prevail, and the expansion began to accelerate.",
+   "file": "seg_02_05_e4561ade19.wav"
+  },
+  {
+   "start": 122.57875,
+   "end": 125.12416666666667,
+   "text": "The quantity involved is minute.",
+   "file": "seg_03_00_06465760a7.wav"
+  },
+  {
+   "start": 125.58383333333333,
+   "end": 134.85270833333334,
+   "text": "Averaged over space, the dark energy density is equivalent to the mass of only a few hydrogen atoms in each cubic metre.",
+   "file": "seg_03_01_2fa3db9cd5.wav"
+  },
+  {
+   "start": 135.44770833333334,
+   "end": 144.56420833333334,
+   "text": "Within a laboratory, a planet, or even a galaxy, its effect is overwhelmed by ordinary gravity and the other forces.",
+   "file": "seg_03_02_de05d87627.wav"
+  },
+  {
+   "start": 145.15920833333334,
+   "end": 149.65404166666667,
+   "text": "It matters because space is so very large and mostly empty.",
+   "file": "seg_03_03_ecd99fd828.wav"
+  },
+  {
+   "start": 150.24904166666667,
+   "end": 156.53070833333334,
+   "text": "Across billions of light-years, something exceedingly faint can govern the fate of everything.",
+   "file": "seg_03_04_7c559e1eca.wav"
+  },
+  {
+   "start": 158.06070833333334,
+   "end": 160.0155,
+   "text": "How can an energy push?",
+   "file": "seg_04_00_3c01acef0a.wav"
+  },
+  {
+   "start": 160.6105,
+   "end": 166.41041666666666,
+   "text": "In general relativity, pressure as well as mass and energy influences gravity.",
+   "file": "seg_04_01_35bbb14b73.wav"
+  },
+  {
+   "start": 167.00541666666666,
+   "end": 175.05141666666665,
+   "text": "A substance with strong enough negative pressure, something like a tension, has a repulsive effect on the expansion.",
+   "file": "seg_04_02_4adfb797eb.wav"
+  },
+  {
+   "start": 175.64641666666665,
+   "end": 185.43095833333334,
+   "text": "Cosmologists describe this with a number called the equation of state, written w, which is the ratio of pressure to energy density.",
+   "file": "seg_04_03_6ff1f2b7b7.wav"
+  },
+  {
+   "start": 186.02595833333334,
+   "end": 190.826,
+   "text": "Acceleration requires w to be below minus one third.",
+   "file": "seg_04_04_5f7a51ca93.wav"
+  },
+  {
+   "start": 191.421,
+   "end": 199.70979166666666,
+   "text": "A true cosmological constant has w exactly equal to minus one, at all times and in all places.",
+   "file": "seg_04_05_24b29116c5.wav"
+  },
+  {
+   "start": 200.30479166666666,
+   "end": 206.203125,
+   "text": "Testing that prediction is now a central goal of observational cosmology.",
+   "file": "seg_04_06_6888727fd1.wav"
+  },
+  {
+   "start": 207.733125,
+   "end": 211.91716666666667,
+   "text": "Quantum physics seems, at first, to offer a natural source.",
+   "file": "seg_05_00_8277164864.wav"
+  },
+  {
+   "start": 212.51216666666667,
+   "end": 217.67175,
+   "text": "In quantum field theory, even empty space is not a simple nothing.",
+   "file": "seg_05_01_5c84d65e21.wav"
+  },
+  {
+   "start": 218.26675,
+   "end": 222.749625,
+   "text": "Fields fluctuate, and these fluctuations should carry energy.",
+   "file": "seg_05_02_7b1940dac5.wav"
+  },
+  {
+   "start": 223.344625,
+   "end": 225.586125,
+   "text": "The difficulty is the amount.",
+   "file": "seg_05_03_592bdd1ec0.wav"
+  },
+  {
+   "start": 226.181125,
+   "end": 238.38616666666667,
+   "text": "Straightforward estimates exceed the value inferred from astronomy by an enormous factor, in the most often quoted version by about one hundred and twenty powers of ten.",
+   "file": "seg_05_04_4490437a15.wav"
+  },
+  {
+   "start": 238.98116666666667,
+   "end": 246.68833333333333,
+   "text": "The precise figure depends on the assumptions, and other approaches give smaller but still vast mismatches.",
+   "file": "seg_05_05_da8d57d4e4.wav"
+  },
+  {
+   "start": 247.28333333333333,
+   "end": 255.57895833333333,
+   "text": "This is called the cosmological constant problem, and it remains one of the deepest unsolved questions in physics.",
+   "file": "seg_05_06_7043868c98.wav"
+  },
+  {
+   "start": 257.1089583333333,
+   "end": 259.0450833333333,
+   "text": "There is a second oddity.",
+   "file": "seg_06_00_04a2d3ee1a.wav"
+  },
+  {
+   "start": 259.64008333333334,
+   "end": 267.32416666666666,
+   "text": "Matter's density has fallen dramatically over cosmic history, while a constant energy has stayed the same.",
+   "file": "seg_06_01_bd1d55945d.wav"
+  },
+  {
+   "start": 267.9191666666667,
+   "end": 274.095,
+   "text": "Yet today, when we happen to be observing, the two are within a factor of a few of one another.",
+   "file": "seg_06_02_0c69fd9651.wav"
+  },
+  {
+   "start": 274.69,
+   "end": 278.0755,
+   "text": "This is sometimes called the coincidence problem.",
+   "file": "seg_06_03_6217171e37.wav"
+  },
+  {
+   "start": 278.6705,
+   "end": 285.017,
+   "text": "It may be nothing more than chance, or it may be hinting at a connection we have not recognised.",
+   "file": "seg_06_04_623cd99655.wav"
+  },
+  {
+   "start": 286.547,
+   "end": 301.77929166666667,
+   "text": "In nineteen eighty-seven, before acceleration had been observed, Steven Weinberg noted that if the cosmological constant were very much larger, galaxies could never have formed, and there would be nobody to measure it.",
+   "file": "seg_07_00_81b83c37f1.wav"
+  },
+  {
+   "start": 302.3742916666667,
+   "end": 313.45620833333334,
+   "text": "If there exist many regions of the universe, or many universes, with different values, then observers would naturally find themselves where the value is small.",
+   "file": "seg_07_01_60626856af.wav"
+  },
+  {
+   "start": 314.0512083333333,
+   "end": 318.2020416666667,
+   "text": "His reasoning anticipated a nonzero constant.",
+   "file": "seg_07_02_6e463d6397.wav"
+  },
+  {
+   "start": 318.79704166666664,
+   "end": 329.51416666666665,
+   "text": "But it rests on the existence of such an ensemble, which has not been demonstrated, and scientists disagree about whether this counts as an explanation.",
+   "file": "seg_07_03_357577c083.wav"
+  },
+  {
+   "start": 331.0441666666667,
+   "end": 335.6098333333333,
+   "text": "A different possibility is that dark energy is not constant.",
+   "file": "seg_08_00_5c3d364212.wav"
+  },
+  {
+   "start": 336.20483333333334,
+   "end": 344.20091666666667,
+   "text": "Perhaps it is a field spread through space, slowly changing over time, an idea often called quintessence.",
+   "file": "seg_08_01_5b05193403.wav"
+  },
+  {
+   "start": 344.79591666666664,
+   "end": 356.968125,
+   "text": "Models of this kind were explored by Bharat Ratra and James Peebles in nineteen eighty-eight, and later by Robert Caldwell, Rahul Dave, and Paul Steinhardt, among others.",
+   "file": "seg_08_02_672cc01fea.wav"
+  },
+  {
+   "start": 357.563125,
+   "end": 362.01658333333336,
+   "text": "In such theories, w differs from minus one and can vary.",
+   "file": "seg_08_03_c75d92a934.wav"
+  },
+  {
+   "start": 362.61158333333333,
+   "end": 373.79879166666666,
+   "text": "More exotic proposals, sometimes called phantom energy, allow w to fall below minus one, though they raise serious theoretical difficulties.",
+   "file": "seg_08_04_e81ad43f90.wav"
+  },
+  {
+   "start": 375.3287916666667,
+   "end": 378.7384166666667,
+   "text": "Or perhaps the missing piece is gravity itself.",
+   "file": "seg_09_00_ade5bb8d83.wav"
+  },
+  {
+   "start": 379.33341666666666,
+   "end": 390.342,
+   "text": "General relativity has passed demanding tests in the solar system and among compact stars, but it might behave differently across cosmic distances.",
+   "file": "seg_09_01_f3730d40ad.wav"
+  },
+  {
+   "start": 390.937,
+   "end": 394.1884166666667,
+   "text": "Many modified theories have been proposed.",
+   "file": "seg_09_02_cc9e78ab13.wav"
+  },
+  {
+   "start": 394.78341666666665,
+   "end": 409.730875,
+   "text": "In two thousand and seventeen, gravitational waves and light arrived from a merger of two neutron stars at almost the same moment, showing that gravitational waves travel at essentially the speed of light.",
+   "file": "seg_09_03_2a6d9f545e.wav"
+  },
+  {
+   "start": 410.325875,
+   "end": 414.95866666666666,
+   "text": "That observation ruled out a number of alternatives, though not all.",
+   "file": "seg_09_04_71896f80e4.wav"
+  },
+  {
+   "start": 415.5536666666667,
+   "end": 423.10108333333335,
+   "text": "To distinguish the rest, astronomers compare the history of expansion with the pace at which structures grew.",
+   "file": "seg_09_05_70bf31e835.wav"
+  },
+  {
+   "start": 424.6310833333333,
+   "end": 435.61333333333334,
+   "text": "The newest chapter of this story began with the Dark Energy Spectroscopic Instrument, known as DESI, mounted on a telescope at Kitt Peak in Arizona.",
+   "file": "seg_10_00_bb4fd4d880.wav"
+  },
+  {
+   "start": 436.2083333333333,
+   "end": 445.72470833333335,
+   "text": "Thousands of small robotic positioners aim optical fibres at individual galaxies and quasars, collecting their spectra.",
+   "file": "seg_10_01_dd92e7b077.wav"
+  },
+  {
+   "start": 446.3197083333333,
+   "end": 457.5197083333333,
+   "text": "From the resulting three-dimensional map, researchers measure the acoustic ruler at many different epochs, and so trace the expansion across billions of years.",
+   "file": "seg_10_02_883107b489.wav"
+  },
+  {
+   "start": 459.04970833333334,
+   "end": 468.335125,
+   "text": "In March two thousand and twenty-five, the collaboration reported results using more than fourteen million galaxies and quasars.",
+   "file": "seg_11_00_f9d273f7f7.wav"
+  },
+  {
+   "start": 468.930125,
+   "end": 475.31008333333335,
+   "text": "On their own, these measurements are broadly compatible with the standard model, with some tension.",
+   "file": "seg_11_01_811ea94698.wav"
+  },
+  {
+   "start": 475.9050833333333,
+   "end": 489.54220833333335,
+   "text": "Combined with the microwave background and with supernova samples, they favored a dark energy that changes over time, appearing stronger several billion years ago and weakening more recently.",
+   "file": "seg_11_02_aaeba614b5.wav"
+  },
+  {
+   "start": 490.1372083333333,
+   "end": 500.4647083333333,
+   "text": "The statistical strength of that preference ranged from about two point eight to four point two sigma, depending mainly on which supernovae were included.",
+   "file": "seg_11_03_9890721ccb.wav"
+  },
+  {
+   "start": 502.01975,
+   "end": 507.95283333333333,
+   "text": "Sigma measures how surprising a result would be if the standard model were correct.",
+   "file": "seg_12_00_746edf9266.wav"
+  },
+  {
+   "start": 508.54783333333336,
+   "end": 513.2720833333333,
+   "text": "Physicists usually ask for five before announcing a discovery.",
+   "file": "seg_12_01_c546d95eb8.wav"
+  },
+  {
+   "start": 513.8670833333333,
+   "end": 519.482375,
+   "text": "Even strong statistics cannot protect against a hidden systematic error.",
+   "file": "seg_12_02_b3a5496735.wav"
+  },
+  {
+   "start": 520.077375,
+   "end": 528.717375,
+   "text": "Later in two thousand and twenty-five, the Dark Energy Survey team released an improved calibration of its supernovae.",
+   "file": "seg_12_03_575c03e6ef.wav"
+  },
+  {
+   "start": 529.3737916666666,
+   "end": 539.3460833333334,
+   "text": "With the revised sample, the headline preference in the same kind of combination fell from about four point two to about three point two sigma.",
+   "file": "seg_12_04_458f59d2b9.wav"
+  },
+  {
+   "start": 539.9410833333334,
+   "end": 545.9439583333333,
+   "text": "Other groups, using different statistical methods, find the evidence weaker or stronger.",
+   "file": "seg_12_05_4bdbe2fdb3.wav"
+  },
+  {
+   "start": 547.4739583333334,
+   "end": 549.61075,
+   "text": "So the fair summary is this.",
+   "file": "seg_13_00_f6b1f4798d.wav"
+  },
+  {
+   "start": 550.20575,
+   "end": 559.0164583333334,
+   "text": "There is an intriguing hint that dark energy may evolve, taken seriously by many researchers, and not yet established.",
+   "file": "seg_13_01_b3e4bc88e8.wav"
+  },
+  {
+   "start": 559.6114583333333,
+   "end": 572.006125,
+   "text": "DESI completed its planned five-year survey in April two thousand and twenty-six, with more than forty-seven million galaxies and quasars, and has continued observing.",
+   "file": "seg_13_02_62264a0395.wav"
+  },
+  {
+   "start": 572.601125,
+   "end": 578.238875,
+   "text": "Analyses using the full set are expected from two thousand and twenty-seven.",
+   "file": "seg_13_03_3e873af548.wav"
+  },
+  {
+   "start": 578.833875,
+   "end": 586.3286666666667,
+   "text": "They could strengthen the signal, weaken it, or reveal an unrecognised problem in one of the datasets.",
+   "file": "seg_13_04_892c7f6165.wav"
+  },
+  {
+   "start": 587.8586666666666,
+   "end": 591.79325,
+   "text": "Each possibility carries a different long-term future.",
+   "file": "seg_14_00_ee277247d5.wav"
+  },
+  {
+   "start": 592.38825,
+   "end": 597.1280833333333,
+   "text": "A true constant means accelerating expansion indefinitely.",
+   "file": "seg_14_01_fc399bdc30.wav"
+  },
+  {
+   "start": 597.7230833333333,
+   "end": 602.1755,
+   "text": "A fading dark energy could allow the acceleration to ease.",
+   "file": "seg_14_02_c47de25c73.wav"
+  },
+  {
+   "start": 602.7705,
+   "end": 615.744625,
+   "text": "A phantom form that grew without limit could, in theory, eventually pull apart galaxies, stars, and atoms, a scenario called the Big Rip, for which there is no good evidence.",
+   "file": "seg_14_03_4266a5118e.wav"
+  },
+  {
+   "start": 616.339625,
+   "end": 622.519125,
+   "text": "Honest forecasts about the distant future depend on knowing what dark energy is.",
+   "file": "seg_14_04_0ca8533ae0.wav"
+  },
+  {
+   "start": 623.114125,
+   "end": 629.8365416666667,
+   "text": "To learn more, we need to look at how matter has arranged itself across the largest scales we can map.",
+   "file": "seg_14_05_bd214e6b3f.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 8.004291666666667,
+   "end": 36.776875,
+   "vis": [
+    "deep space dark void",
+    "universe expansion visualization",
+    "dark energy illustration"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 36.776875,
+   "end": 83.18491666666667,
+   "vis": [
+    "einstein blackboard",
+    "einstein 1920s",
+    "cosmological constant equation"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 83.18491666666667,
+   "end": 122.57875,
+   "vis": [
+    "expanding space grid illustration",
+    "vacuum energy illustration",
+    "space time grid"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 122.57875,
+   "end": 158.06070833333334,
+   "vis": [
+    "intergalactic space",
+    "cosmic void illustration",
+    "dark sky deep"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 158.06070833333334,
+   "end": 207.733125,
+   "vis": [
+    "negative pressure illustration",
+    "physics equation chalkboard",
+    "universe acceleration graphic"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 207.733125,
+   "end": 257.1089583333333,
+   "vis": [
+    "quantum fluctuations visualization",
+    "quantum vacuum",
+    "particle physics fields illustration"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 257.1089583333333,
+   "end": 286.547,
+   "vis": [
+    "universe composition timeline",
+    "matter dark energy densities graph",
+    "cosmic evolution"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 286.547,
+   "end": 331.0441666666667,
+   "vis": [
+    "multiverse illustration",
+    "many universes concept",
+    "steven weinberg physicist"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 331.0441666666667,
+   "end": 375.3287916666667,
+   "vis": [
+    "scalar field illustration",
+    "quintessence dark energy",
+    "early universe field"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 375.3287916666667,
+   "end": 424.6310833333333,
+   "vis": [
+    "modified gravity illustration",
+    "gravitational waves neutron star merger",
+    "kilonova 2017"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 424.6310833333333,
+   "end": 459.04970833333334,
+   "vis": [
+    "desi instrument kitt peak",
+    "dark energy spectroscopic instrument",
+    "desi map universe"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 459.04970833333334,
+   "end": 502.01975,
+   "vis": [
+    "desi galaxy map slice",
+    "desi universe map",
+    "large scale structure survey"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 502.01975,
+   "end": 547.4739583333334,
+   "vis": [
+    "statistics gaussian",
+    "cosmology contour plot",
+    "data analysis astronomy"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 547.4739583333334,
+   "end": 587.8586666666666,
+   "vis": [
+    "desi telescope mayall",
+    "kitt peak mayall telescope night",
+    "observatory stars arizona"
+   ]
+  },
+  {
+   "index": 14,
+   "start": 587.8586666666666,
+   "end": 629.8365416666667,
+   "vis": [
+    "big rip illustration",
+    "future universe fate",
+    "galaxy fading distant future"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  8.004291666666667
+ ],
+ "duration": 632.4666666666667,
+ "frames": 18974,
+ "pause_scale": 0.85,
+ "speech_seconds": 561.73725,
+ "words": 1238,
+ "wpm_effective": 119.45343780416664
+}

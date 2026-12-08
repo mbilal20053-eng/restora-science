@@ -1,0 +1,390 @@
+{
+ "chapter": 3,
+ "title": "The First Instants",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.843541666666667,
+   "text": "Chapter Three. The First Instants.",
+   "file": "title"
+  },
+  {
+   "start": 7.643541666666667,
+   "end": 11.904375,
+   "text": "Imagine running the expansion of the universe backward.",
+   "file": "seg_00_00_727013998d.wav"
+  },
+  {
+   "start": 13.504375,
+   "end": 20.651041666666668,
+   "text": "Galaxies move closer together, the spaces between them shrink, and everything becomes denser.",
+   "file": "seg_00_01_846dfae146.wav"
+  },
+  {
+   "start": 22.251041666666666,
+   "end": 28.74475,
+   "text": "Long before the galaxies, the matter that would form them would have been spread out almost smoothly.",
+   "file": "seg_00_02_f78e1b8a8f.wav"
+  },
+  {
+   "start": 30.34475,
+   "end": 35.804875,
+   "text": "Go back further, and the universe is hot enough that atoms cannot exist.",
+   "file": "seg_00_03_e38c2cff1f.wav"
+  },
+  {
+   "start": 37.404875,
+   "end": 44.68304166666667,
+   "text": "Go back further still, and the temperature is so high that even atomic nuclei are torn apart.",
+   "file": "seg_00_04_9bfd38539e.wav"
+  },
+  {
+   "start": 46.28304166666667,
+   "end": 50.208375,
+   "text": "This is the picture that gave us the name the Big Bang.",
+   "file": "seg_00_05_fdfcbc6c10.wav"
+  },
+  {
+   "start": 54.368375,
+   "end": 57.38016666666667,
+   "text": "The name itself has a curious history.",
+   "file": "seg_01_00_b8d04d613b.wav"
+  },
+  {
+   "start": 58.98016666666667,
+   "end": 74.42333333333333,
+   "text": "In nineteen forty-nine, the astronomer Fred Hoyle used the phrase on a radio programme, while describing a rival picture in which the universe was in a steady state, with matter continuously created.",
+   "file": "seg_01_01_5e1c68ffc7.wav"
+  },
+  {
+   "start": 76.02333333333333,
+   "end": 82.57266666666666,
+   "text": "Hoyle did not accept the hot beginning, and the name is often said to have been meant lightly.",
+   "file": "seg_01_02_b52e45a830.wav"
+  },
+  {
+   "start": 84.17266666666667,
+   "end": 86.73208333333334,
+   "text": "It stuck, but it can be misleading.",
+   "file": "seg_01_03_90f0ce1fbf.wav"
+  },
+  {
+   "start": 88.33208333333333,
+   "end": 93.451875,
+   "text": "The Big Bang was not an explosion at one place in an empty space.",
+   "file": "seg_01_04_10946534b8.wav"
+  },
+  {
+   "start": 95.051875,
+   "end": 100.128375,
+   "text": "It was the rapid expansion of space itself, everywhere at once.",
+   "file": "seg_01_05_e2b134b432.wav"
+  },
+  {
+   "start": 104.288375,
+   "end": 109.20754166666667,
+   "text": "Two of the strongest pieces of evidence came in the nineteen sixties.",
+   "file": "seg_02_00_b0be29aa57.wav"
+  },
+  {
+   "start": 110.80754166666667,
+   "end": 124.35420833333333,
+   "text": "First, in nineteen sixty-five, Arno Penzias and Robert Wilson at Bell Laboratories found a faint microwave hiss coming equally from every direction in the sky.",
+   "file": "seg_02_01_22c6081d97.wav"
+  },
+  {
+   "start": 125.95420833333333,
+   "end": 134.46966666666665,
+   "text": "They had tried to find and remove a source of noise in their antenna, even clearing out pigeons, without success.",
+   "file": "seg_02_02_55d17470cf.wav"
+  },
+  {
+   "start": 136.06966666666668,
+   "end": 143.973,
+   "text": "Nearby, a group at Princeton had predicted that the hot early universe would leave behind just such a glow.",
+   "file": "seg_02_03_469be5a34c.wav"
+  },
+  {
+   "start": 145.573,
+   "end": 150.964625,
+   "text": "This is the cosmic microwave background, and we will return to it.",
+   "file": "seg_02_04_1edb00e64b.wav"
+  },
+  {
+   "start": 152.564625,
+   "end": 158.945125,
+   "text": "The second line of evidence is the abundance of light elements, which we will meet shortly.",
+   "file": "seg_02_05_898c6bb624.wav"
+  },
+  {
+   "start": 163.105125,
+   "end": 166.01154166666666,
+   "text": "What can we say about the earliest moments?",
+   "file": "seg_03_00_a9258fa99d.wav"
+  },
+  {
+   "start": 167.61154166666665,
+   "end": 183.61279166666668,
+   "text": "Physicists use the known laws of particle physics, tested in laboratories and in accelerators such as the Large Hadron Collider, to describe the universe when it was a tiny fraction of a second old.",
+   "file": "seg_03_01_0c27390e0d.wav"
+  },
+  {
+   "start": 185.21279166666667,
+   "end": 195.464625,
+   "text": "At around a ten-trillionth of a second, the conditions are roughly those that particle accelerators can recreate in small volumes.",
+   "file": "seg_03_02_2edcbbf0e9.wav"
+  },
+  {
+   "start": 197.064625,
+   "end": 200.60095833333332,
+   "text": "Our knowledge there rests on real experiments.",
+   "file": "seg_03_03_1a1fa042ed.wav"
+  },
+  {
+   "start": 202.20095833333335,
+   "end": 206.57266666666666,
+   "text": "Earlier than that, we are increasingly dependent on theory.",
+   "file": "seg_03_04_f4d0135db5.wav"
+  },
+  {
+   "start": 210.73266666666666,
+   "end": 226.05345833333334,
+   "text": "At the very earliest times, perhaps before about ten to the minus forty-three seconds, called the Planck time, the densities and energies would have been so extreme that quantum effects of gravity would matter.",
+   "file": "seg_04_00_e13bd202f3.wav"
+  },
+  {
+   "start": 227.65345833333333,
+   "end": 232.240625,
+   "text": "We do not currently have a tested theory of quantum gravity.",
+   "file": "seg_04_01_63e2aa6d8a.wav"
+  },
+  {
+   "start": 233.840625,
+   "end": 242.68420833333334,
+   "text": "That means we cannot say what happened at the earliest instant, or whether it makes sense to talk about a beginning of time.",
+   "file": "seg_04_02_926ff841c3.wav"
+  },
+  {
+   "start": 244.28420833333334,
+   "end": 247.97570833333333,
+   "text": "It is honest to say that this question is open.",
+   "file": "seg_04_03_739783e62d.wav"
+  },
+  {
+   "start": 249.57570833333332,
+   "end": 256.24395833333335,
+   "text": "The Big Bang model describes what happened after that point, and it does so remarkably well.",
+   "file": "seg_04_04_aa31b288a0.wav"
+  },
+  {
+   "start": 260.4039583333333,
+   "end": 269.16116666666665,
+   "text": "In the model, the universe at very early times was filled with a hot, dense mixture of particles and radiation.",
+   "file": "seg_05_00_f47a452b5a.wav"
+  },
+  {
+   "start": 270.76116666666667,
+   "end": 283.179875,
+   "text": "As it expanded and cooled, the fundamental forces of nature, which may have been unified at the highest energies, separated into the distinct forces we know.",
+   "file": "seg_05_01_19661b34c2.wav"
+  },
+  {
+   "start": 284.779875,
+   "end": 292.1205,
+   "text": "These are gravity, electromagnetism, the strong nuclear force and the weak nuclear force.",
+   "file": "seg_05_02_748706baf0.wav"
+  },
+  {
+   "start": 293.7205,
+   "end": 300.09004166666665,
+   "text": "Whether they were truly unified at some early stage is partly a hypothesis.",
+   "file": "seg_05_03_e813ccd273.wav"
+  },
+  {
+   "start": 301.6900416666667,
+   "end": 309.15108333333336,
+   "text": "The unification of the electromagnetic and weak forces, however, is confirmed by experiment.",
+   "file": "seg_05_04_352a98841f.wav"
+  },
+  {
+   "start": 313.31108333333333,
+   "end": 317.38779166666666,
+   "text": "The Large Hadron Collider at CERN gives us a glimpse.",
+   "file": "seg_06_00_9417f924a8.wav"
+  },
+  {
+   "start": 318.9877916666667,
+   "end": 330.7492916666667,
+   "text": "In two thousand and twelve, its experiments announced the discovery of the Higgs boson, a particle linked to the field that gives other particles their mass.",
+   "file": "seg_06_01_1266e93124.wav"
+  },
+  {
+   "start": 332.34929166666666,
+   "end": 346.21520833333335,
+   "text": "By colliding heavy ions, the collider also produces for a tiny moment a state called a quark–gluon plasma, a hot soup of the building blocks of protons and neutrons.",
+   "file": "seg_06_02_0e18fbf177.wav"
+  },
+  {
+   "start": 347.8152083333333,
+   "end": 354.9164166666667,
+   "text": "This is thought to resemble the state of the whole universe when it was a few millionths of a second old.",
+   "file": "seg_06_03_0caa40cf27.wav"
+  },
+  {
+   "start": 359.07641666666666,
+   "end": 365.02054166666665,
+   "text": "Another important idea is that the early universe was remarkably smooth.",
+   "file": "seg_07_00_ebfcac2e18.wav"
+  },
+  {
+   "start": 366.62054166666667,
+   "end": 378.044375,
+   "text": "Measurements of the cosmic microwave background show that the temperature in different directions is the same to about one part in a hundred thousand.",
+   "file": "seg_07_01_d1aa7550a6.wav"
+  },
+  {
+   "start": 379.644375,
+   "end": 389.19216666666665,
+   "text": "That uniformity is surprising, and so is the fact that the geometry of space appears to be almost exactly flat.",
+   "file": "seg_07_02_abbaf7d8c7.wav"
+  },
+  {
+   "start": 390.7921666666667,
+   "end": 404.07,
+   "text": "These two puzzles, called the horizon problem and the flatness problem, were part of the motivation for a theory of cosmic inflation, which is the subject of the next chapter.",
+   "file": "seg_07_03_3e746a24df.wav"
+  },
+  {
+   "start": 408.23,
+   "end": 411.5162916666667,
+   "text": "So here is what we can say with confidence.",
+   "file": "seg_08_00_bc99255454.wav"
+  },
+  {
+   "start": 413.11629166666665,
+   "end": 419.8754166666667,
+   "text": "The universe was once much hotter and denser, and it has expanded and cooled ever since.",
+   "file": "seg_08_01_e6fbd745c6.wav"
+  },
+  {
+   "start": 421.47541666666666,
+   "end": 430.0167916666667,
+   "text": "The evidence includes the expansion itself, the microwave background and the abundances of the light elements.",
+   "file": "seg_08_02_b2a1fae3be.wav"
+  },
+  {
+   "start": 431.61679166666664,
+   "end": 437.48895833333336,
+   "text": "What came before, or what lies at the very earliest moment, is still unknown.",
+   "file": "seg_08_03_24a61b88cd.wav"
+  },
+  {
+   "start": 439.0889583333333,
+   "end": 447.926625,
+   "text": "For now, we step into the first fraction of a second, and ask how the universe could have grown so smooth and so large.",
+   "file": "seg_08_04_f16c02b512.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.643541666666667,
+   "end": 54.368375,
+   "vis": [
+    "big bang illustration",
+    "big bang timeline",
+    "early universe illustration"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 54.368375,
+   "end": 104.288375,
+   "vis": [
+    "fred hoyle",
+    "big bang name origin",
+    "radio broadcast 1949"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 104.288375,
+   "end": 163.105125,
+   "vis": [
+    "cosmic microwave background",
+    "planck cmb map",
+    "microwave background sky"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 163.105125,
+   "end": 210.73266666666666,
+   "vis": [
+    "early universe temperature diagram",
+    "hot dense plasma illustration",
+    "particle soup early universe"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 210.73266666666666,
+   "end": 260.4039583333333,
+   "vis": [
+    "planck epoch diagram",
+    "quantum gravity illustration",
+    "physics limits early universe"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 260.4039583333333,
+   "end": 313.31108333333333,
+   "vis": [
+    "forces of nature unification diagram",
+    "four fundamental forces",
+    "electroweak unification"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 313.31108333333333,
+   "end": 359.07641666666666,
+   "vis": [
+    "large hadron collider",
+    "cern accelerator",
+    "particle collision event"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 359.07641666666666,
+   "end": 408.23,
+   "vis": [
+    "expanding universe rate diagram",
+    "cosmic expansion early universe",
+    "universe growing diagram"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 408.23,
+   "end": 447.926625,
+   "vis": [
+    "night sky stars calm",
+    "stars sleeping",
+    "quiet universe"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.643541666666667
+ ],
+ "duration": 450.53333333333336,
+ "frames": 13516,
+ "pause_scale": 1.6,
+ "speech_seconds": 347.80308333333335,
+ "words": 780,
+ "wpm_effective": 106.29524906040565
+}

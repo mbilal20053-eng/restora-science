@@ -1,0 +1,370 @@
+{
+ "chapter": 17,
+ "title": "The Planets",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.889958333333333,
+   "text": "Chapter Seventeen. The Planets.",
+   "file": "title"
+  },
+  {
+   "start": 7.689958333333333,
+   "end": 16.159291666666668,
+   "text": "Within the disc, planetesimals collided and merged, growing into planetary embryos, and then into planets.",
+   "file": "seg_00_00_06d67d7365.wav"
+  },
+  {
+   "start": 17.759291666666666,
+   "end": 23.265125,
+   "text": "In the inner Solar System, this happened over tens of millions of years.",
+   "file": "seg_00_01_1e6cb04957.wav"
+  },
+  {
+   "start": 24.865125,
+   "end": 29.695833333333333,
+   "text": "Mercury, Venus, Earth and Mars were built from rock and metal.",
+   "file": "seg_00_02_2757e03c7d.wav"
+  },
+  {
+   "start": 31.295833333333334,
+   "end": 36.37970833333333,
+   "text": "The process was violent, with collisions between large bodies.",
+   "file": "seg_00_03_0767ed5419.wav"
+  },
+  {
+   "start": 37.979708333333335,
+   "end": 50.41470833333333,
+   "text": "In the outer Solar System, the cores of the giant planets grew rapidly enough to capture gas from the disc, becoming Jupiter, Saturn, Uranus and Neptune.",
+   "file": "seg_00_04_b057e4a4e0.wav"
+  },
+  {
+   "start": 54.574708333333334,
+   "end": 65.818375,
+   "text": "Jupiter, the largest planet, has more than three hundred times the mass of the Earth, and more than twice the mass of all the other planets combined.",
+   "file": "seg_01_00_9ff7cb261f.wav"
+  },
+  {
+   "start": 67.418375,
+   "end": 74.66170833333334,
+   "text": "It probably formed first, within a few million years, while there was still gas in the disc to collect.",
+   "file": "seg_01_01_56c83b8118.wav"
+  },
+  {
+   "start": 76.26170833333333,
+   "end": 79.7485,
+   "text": "Its gravity then shaped the region around it.",
+   "file": "seg_01_02_0d95c2bcc8.wav"
+  },
+  {
+   "start": 81.3485,
+   "end": 97.06770833333333,
+   "text": "NASA's Juno spacecraft, which has been orbiting Jupiter since two thousand and sixteen, has found that its interior is complex, with a diffuse core that may be partly mixed with the surrounding hydrogen.",
+   "file": "seg_01_03_45ea8004ac.wav"
+  },
+  {
+   "start": 101.22770833333334,
+   "end": 105.294375,
+   "text": "Saturn, with its extensive rings, is slightly smaller.",
+   "file": "seg_02_00_95dbd1a36e.wav"
+  },
+  {
+   "start": 106.894375,
+   "end": 117.982375,
+   "text": "Its rings are mostly water ice, and are thought to be much younger than the planet, possibly only a hundred million years old, though this is debated.",
+   "file": "seg_02_01_57afee63c4.wav"
+  },
+  {
+   "start": 119.582375,
+   "end": 128.33129166666666,
+   "text": "Beyond are Uranus and Neptune, which have much smaller envelopes of gas and are sometimes called ice giants.",
+   "file": "seg_02_02_3fa57bbd78.wav"
+  },
+  {
+   "start": 129.93129166666668,
+   "end": 136.56375,
+   "text": "They were visited only by Voyager Two, in nineteen eighty-six and nineteen eighty-nine.",
+   "file": "seg_02_03_4fe7a64672.wav"
+  },
+  {
+   "start": 140.72375,
+   "end": 144.80904166666667,
+   "text": "The planets did not necessarily form where they are now.",
+   "file": "seg_03_00_63f157d2f9.wav"
+  },
+  {
+   "start": 146.40904166666667,
+   "end": 158.788875,
+   "text": "Models such as the Nice model, developed in two thousand and five and named after the French city where it was created, suggest that the giant planets moved.",
+   "file": "seg_03_01_a02bc47013.wav"
+  },
+  {
+   "start": 160.388875,
+   "end": 170.15320833333334,
+   "text": "An early dynamical instability may have shifted their orbits, scattering small bodies, and reshaping the outer Solar System.",
+   "file": "seg_03_02_2d5e65986d.wav"
+  },
+  {
+   "start": 171.75320833333333,
+   "end": 181.53816666666665,
+   "text": "Another model, the Grand Tack, proposes that Jupiter moved inward and then outward, which may help explain why Mars is small.",
+   "file": "seg_03_03_2ecb642e7d.wav"
+  },
+  {
+   "start": 183.13816666666668,
+   "end": 185.91416666666666,
+   "text": "These ideas are still being tested.",
+   "file": "seg_03_04_b7ee01365c.wav"
+  },
+  {
+   "start": 190.07416666666666,
+   "end": 202.62704166666666,
+   "text": "Between Mars and Jupiter lies the asteroid belt, made of material that never formed a planet, probably due to the strong gravitational influence of Jupiter.",
+   "file": "seg_04_00_fbe784dc80.wav"
+  },
+  {
+   "start": 204.22704166666668,
+   "end": 212.08766666666668,
+   "text": "The largest object, Ceres, is a dwarf planet about nine hundred and forty kilometres across.",
+   "file": "seg_04_01_370977bf89.wav"
+  },
+  {
+   "start": 213.68766666666667,
+   "end": 218.10325,
+   "text": "NASA's Dawn mission visited both Vesta and Ceres.",
+   "file": "seg_04_02_7d83ba1fdc.wav"
+  },
+  {
+   "start": 219.70325,
+   "end": 227.61570833333334,
+   "text": "Asteroids are leftover building blocks, and their study tells us about conditions in the early disc.",
+   "file": "seg_04_03_f36ba74edb.wav"
+  },
+  {
+   "start": 229.21570833333334,
+   "end": 234.01216666666667,
+   "text": "Most meteorites that fall to Earth come from the asteroid belt.",
+   "file": "seg_04_04_dda1041478.wav"
+  },
+  {
+   "start": 238.17216666666667,
+   "end": 244.95016666666666,
+   "text": "Beyond Neptune is the Kuiper belt, a vast ring of icy bodies, including Pluto.",
+   "file": "seg_05_00_b5bc90295d.wav"
+  },
+  {
+   "start": 246.55016666666666,
+   "end": 260.89683333333335,
+   "text": "In two thousand and fifteen, NASA's New Horizons spacecraft flew past Pluto and found mountains of water ice, vast plains of nitrogen ice, and a thin hazy atmosphere.",
+   "file": "seg_05_01_4edbf35481.wav"
+  },
+  {
+   "start": 262.4968333333333,
+   "end": 279.90108333333336,
+   "text": "In two thousand and nineteen it flew past a smaller body now called Arrokoth, a snowman-shaped object that appears to have formed from gentle collisions of two smaller objects, a clue to how planetesimals grew.",
+   "file": "seg_05_02_958e6236d3.wav"
+  },
+  {
+   "start": 284.06108333333333,
+   "end": 298.19925,
+   "text": "Far beyond, the Oort cloud is thought to be a spherical shell of icy bodies, extending perhaps a light-year or more from the Sun, though no object in it has been directly observed.",
+   "file": "seg_06_00_5fc5c0e1c2.wav"
+  },
+  {
+   "start": 299.79925,
+   "end": 304.40075,
+   "text": "Comets from there occasionally fall into the inner Solar System.",
+   "file": "seg_06_01_9e54b7ef27.wav"
+  },
+  {
+   "start": 306.00075,
+   "end": 320.77191666666664,
+   "text": "The European Space Agency's Rosetta mission, which orbited comet sixty-seven P for two years, found that comets are made of ice and dust, and contain organic molecules.",
+   "file": "seg_06_02_e7e4ec1bea.wav"
+  },
+  {
+   "start": 324.93191666666667,
+   "end": 336.2676666666667,
+   "text": "About fifty to a hundred million years after the Sun formed, the young Earth was struck by a body about the size of Mars, in a giant impact.",
+   "file": "seg_07_00_074705a3f2.wav"
+  },
+  {
+   "start": 337.86766666666665,
+   "end": 343.55154166666665,
+   "text": "The debris from the collision formed a disc in orbit, from which the Moon gathered.",
+   "file": "seg_07_01_440c45bc09.wav"
+  },
+  {
+   "start": 345.1515416666667,
+   "end": 352.8102083333333,
+   "text": "This is the leading explanation for the Moon's origin, and it matches many features of lunar rocks.",
+   "file": "seg_07_02_7fbe416f3c.wav"
+  },
+  {
+   "start": 354.41020833333334,
+   "end": 360.85575,
+   "text": "We told this story in more detail in another documentary, and we will not repeat it.",
+   "file": "seg_07_03_ae3b73fdd1.wav"
+  },
+  {
+   "start": 362.45575,
+   "end": 366.24075,
+   "text": "The impact also affected Earth's spin and tilt.",
+   "file": "seg_07_04_444e61f014.wav"
+  },
+  {
+   "start": 370.40075,
+   "end": 373.67575,
+   "text": "The Solar System is not the only one.",
+   "file": "seg_08_00_a1480e7558.wav"
+  },
+  {
+   "start": 375.27575,
+   "end": 389.9202916666667,
+   "text": "Since the discovery of the first planet around a Sun-like star in nineteen ninety-five, by Michel Mayor and Didier Queloz, astronomers have confirmed more than six thousand exoplanets.",
+   "file": "seg_08_01_71de15f5be.wav"
+  },
+  {
+   "start": 391.52029166666665,
+   "end": 406.05691666666667,
+   "text": "They are surprisingly varied, including hot Jupiters that orbit very close to their stars, and many planets between the sizes of Earth and Neptune, which our Solar System does not have.",
+   "file": "seg_08_02_960c779618.wav"
+  },
+  {
+   "start": 407.6569166666667,
+   "end": 410.95441666666665,
+   "text": "Our system is one example among many.",
+   "file": "seg_08_03_eb70387d8c.wav"
+  },
+  {
+   "start": 415.11441666666667,
+   "end": 422.508875,
+   "text": "So the Solar System took form in a few tens of millions of years, from a disc around a young star.",
+   "file": "seg_09_00_29c1ac5f0a.wav"
+  },
+  {
+   "start": 424.108875,
+   "end": 433.78820833333333,
+   "text": "It has four rocky planets, four giant planets, countless smaller bodies, and a long history of migration and collision.",
+   "file": "seg_09_01_6b1d44b943.wav"
+  },
+  {
+   "start": 435.38820833333335,
+   "end": 442.26845833333334,
+   "text": "In the next chapter, we turn our attention to the third planet, and to its first billion years.",
+   "file": "seg_09_02_80424cf3d1.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.689958333333333,
+   "end": 54.574708333333334,
+   "vis": [
+    "solar system planets",
+    "solar system nasa",
+    "planets lineup"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 54.574708333333334,
+   "end": 101.22770833333334,
+   "vis": [
+    "jupiter",
+    "jupiter juno",
+    "jupiter great red spot"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 101.22770833333334,
+   "end": 140.72375,
+   "vis": [
+    "saturn rings",
+    "saturn cassini",
+    "saturn hexagon"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 140.72375,
+   "end": 190.07416666666666,
+   "vis": [
+    "nice model planet migration",
+    "grand tack",
+    "planetary migration diagram"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 190.07416666666666,
+   "end": 238.17216666666667,
+   "vis": [
+    "asteroid belt",
+    "ceres dawn",
+    "asteroid vesta dawn"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 238.17216666666667,
+   "end": 284.06108333333333,
+   "vis": [
+    "kuiper belt pluto",
+    "new horizons pluto",
+    "arrokoth new horizons"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 284.06108333333333,
+   "end": 324.93191666666667,
+   "vis": [
+    "oort cloud diagram",
+    "comet halley",
+    "comet 67p rosetta"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 324.93191666666667,
+   "end": 370.40075,
+   "vis": [
+    "earth moon formation giant impact",
+    "theia impact",
+    "moon formation simulation"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 370.40075,
+   "end": 415.11441666666667,
+   "vis": [
+    "exoplanets webb",
+    "kepler exoplanet",
+    "exoplanet system trappist 1"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 415.11441666666667,
+   "end": 442.26845833333334,
+   "vis": [
+    "night sky planets alignment calm",
+    "planets over horizon",
+    "venus jupiter night sky"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.689958333333333
+ ],
+ "duration": 444.9,
+ "frames": 13347,
+ "pause_scale": 1.6,
+ "speech_seconds": 347.5385,
+ "words": 748,
+ "wpm_effective": 103.27248126633047
+}

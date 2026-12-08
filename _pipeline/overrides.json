@@ -1,0 +1,636 @@
+{
+ "94": {
+  "fit": true
+ },
+ "96": {
+  "fit": true
+ },
+ "240": {
+  "fit": true
+ },
+ "181": {
+  "fit": true
+ },
+ "241": {
+  "fit": true
+ },
+ "184": {
+  "fit": true
+ },
+ "183": {
+  "fit": true
+ },
+ "186": {
+  "fit": true
+ },
+ "187": {
+  "fit": true
+ },
+ "188": {
+  "fit": true
+ },
+ "182": {
+  "fit": true
+ },
+ "253": {
+  "fit": true
+ },
+ "252": {
+  "fit": true
+ },
+ "257": {
+  "fit": true
+ },
+ "259": {
+  "fit": true
+ },
+ "26": {
+  "fit": true,
+  "type": "Illustration"
+ },
+ "264": {
+  "fit": true
+ },
+ "570": {
+  "fit": true,
+  "type": "Observation with mass or gas overlay"
+ },
+ "515": {
+  "fit": true,
+  "type": "Observation with mass or gas overlay"
+ },
+ "484": {
+  "fit": true
+ },
+ "157": {
+  "fit": true
+ },
+ "156": {
+  "fit": true,
+  "caption": "Planck map of the cosmic microwave background, with features under study"
+ },
+ "540": {
+  "fit": true
+ },
+ "538": {
+  "fit": true
+ },
+ "593": {
+  "fit": true
+ },
+ "551": {
+  "fit": true
+ },
+ "626": {
+  "fit": true,
+  "type": "Artist’s impression"
+ },
+ "546": {
+  "fit": true
+ },
+ "136": {
+  "fit": true,
+  "type": "Observation with mass or gas overlay"
+ },
+ "550": {
+  "fit": true
+ },
+ "142": {
+  "fit": true
+ },
+ "566": {
+  "fit": true
+ },
+ "646": {
+  "fit": true
+ },
+ "645": {
+  "fit": true
+ },
+ "431": {
+  "fit": true
+ },
+ "667": {
+  "fit": true
+ },
+ "669": {
+  "fit": true
+ },
+ "749": {
+  "fit": true
+ },
+ "751": {
+  "fit": true
+ },
+ "782": {
+  "fit": true
+ },
+ "792": {
+  "fit": true
+ },
+ "725": {
+  "fit": true
+ },
+ "726": {
+  "fit": true
+ },
+ "766": {
+  "fit": true
+ },
+ "764": {
+  "fit": true
+ },
+ "769": {
+  "fit": true
+ },
+ "767": {
+  "fit": true
+ },
+ "262": {
+  "fit": true
+ },
+ "765": {
+  "fit": true
+ },
+ "768": {
+  "fit": true
+ },
+ "805": {
+  "fit": true
+ },
+ "836": {
+  "fit": true
+ },
+ "842": {
+  "fit": true
+ },
+ "833": {
+  "fit": true
+ },
+ "910": {
+  "fit": true
+ },
+ "921": {
+  "fit": true
+ },
+ "928": {
+  "fit": true
+ },
+ "926": {
+  "fit": true
+ },
+ "935": {
+  "fit": true,
+  "type": "Data map"
+ },
+ "936": {
+  "fit": true,
+  "type": "Data map"
+ },
+ "969": {
+  "fit": true
+ },
+ "988": {
+  "fit": true
+ },
+ "990": {
+  "fit": true
+ },
+ "957": {
+  "fit": true,
+  "type": "Visualisation of observations",
+  "caption": "The Hyperion proto-supercluster compared with a massive galaxy cluster"
+ },
+ "489": {
+  "fit": true,
+  "type": "Data map"
+ },
+ "1040": {
+  "fit": true
+ },
+ "671": {
+  "fit": true,
+  "caption": "Distances of known microlensing planets across the Milky Way"
+ },
+ "1148": {
+  "fit": true
+ },
+ "835": {
+  "fit": true
+ },
+ "230": {
+  "fit": true,
+  "type": "Illustration"
+ },
+ "714": {
+  "fit": true
+ },
+ "1023": {
+  "fit": true
+ },
+ "1359": {
+  "fit": true,
+  "caption": "ESO and CERN cooperation graphic"
+ },
+ "603": {
+  "fit": true
+ },
+ "158": {
+  "fit": true
+ },
+ "155": {
+  "fit": true
+ },
+ "486": {
+  "fit": true
+ },
+ "488": {
+  "fit": true,
+  "caption": "Planck all-sky map of matter, inferred from the microwave background"
+ },
+ "491": {
+  "fit": true
+ },
+ "743": {
+  "fit": true
+ },
+ "433": {
+  "fit": true
+ },
+ "189": {
+  "fit": true
+ },
+ "623": {
+  "fit": true
+ },
+ "1088": {
+  "fit": true
+ },
+ "672": {
+  "type": "Artist’s impression"
+ },
+ "1139": {
+  "type": "Artist’s impression",
+  "caption": "A possible Milky Way–Andromeda encounter, 3.75 billion years ahead"
+ },
+ "1141": {
+  "type": "Artist’s impression",
+  "caption": "A possible Milky Way–Andromeda encounter, 4 billion years ahead"
+ },
+ "1144": {
+  "type": "Artist’s impression",
+  "caption": "A possible merged galaxy, 7 billion years ahead"
+ },
+ "718": {
+  "type": "Artist’s impression"
+ },
+ "713": {
+  "type": "Artist’s impression"
+ },
+ "753": {
+  "type": "Artist’s impression"
+ },
+ "1087": {
+  "type": "Artist’s impression"
+ },
+ "723": {
+  "type": "Artist’s impression"
+ },
+ "981": {
+  "type": "Artist’s impression"
+ },
+ "886": {
+  "type": "Artist’s impression"
+ },
+ "314": {
+  "type": "Illustration"
+ },
+ "640": {
+  "type": "Illustration"
+ },
+ "461": {
+  "type": "Observation with mass or gas overlay"
+ },
+ "465": {
+  "type": ""
+ },
+ "480": {
+  "type": "Observation with mass or gas overlay",
+  "caption": "A massive cluster weighed by lensing (mass shown in blue)"
+ },
+ "460": {
+  "type": "Observation with mass or gas overlay"
+ },
+ "516": {
+  "type": "Observation with mass or gas overlay"
+ },
+ "517": {
+  "type": "Observation with mass or gas overlay"
+ },
+ "518": {
+  "type": "Observation with mass or gas overlay"
+ },
+ "519": {
+  "type": "Observation with mass or gas overlay"
+ },
+ "571": {
+  "type": "Observation with mass or gas overlay"
+ },
+ "568": {
+  "type": "Observation with mass or gas overlay"
+ },
+ "134": {
+  "type": "Observation with mass or gas overlay"
+ },
+ "135": {
+  "type": "Observation with mass or gas overlay"
+ },
+ "521": {
+  "type": "Observation with mass or gas overlay"
+ },
+ "636": {
+  "type": "Observation with mass or gas overlay"
+ },
+ "859": {
+  "type": "Data map"
+ },
+ "860": {
+  "type": "Data map"
+ },
+ "864": {
+  "type": "Data map"
+ },
+ "865": {
+  "type": "Data map"
+ },
+ "956": {
+  "type": "Visualisation of observations"
+ },
+ "862": {
+  "type": "Artistic composite"
+ },
+ "478": {
+  "type": "",
+  "caption": "Hot gas in the Perseus cluster (processed Chandra X-ray data)"
+ },
+ "475": {
+  "type": "",
+  "caption": "Merging hot gas in galaxy cluster Abell 2125, seen by Chandra"
+ },
+ "42": {
+  "type": "",
+  "caption": "Chandra’s first X-ray image of the centre of Andromeda"
+ },
+ "457": {
+  "type": "",
+  "caption": "Faint intracluster starlight in Abell 2744"
+ },
+ "514": {
+  "type": ""
+ },
+ "970": {
+  "type": ""
+ },
+ "40": {
+  "type": ""
+ },
+ "1183": {
+  "type": "Computer simulation",
+  "ss": 4.4,
+  "se": 20.2
+ },
+ "1286": {
+  "type": "Computer simulation",
+  "caption": "Flight through a simulated cosmic web"
+ },
+ "1295": {
+  "type": "Computer simulation",
+  "caption": "Simulation of an early galaxy forming (MACS1149-JD1)",
+  "se": 30.5
+ },
+ "1229": {
+  "type": "Computer simulation",
+  "caption": "Simulation of gas around two spiralling supermassive black holes"
+ },
+ "1431": {
+  "type": "Computer simulation",
+  "ss": 4.4,
+  "se": 34.0
+ },
+ "1435": {
+  "type": "Computer simulation"
+ },
+ "1448": {
+  "type": "Artist’s impression",
+  "caption": "The cosmic web, in an artist’s rendering of a simulation",
+  "ss": 0.0,
+  "se": 9.5
+ },
+ "1445": {
+  "type": "Artist’s impression",
+  "ss": 4.4,
+  "se": 26.6
+ },
+ "1455": {
+  "caption": "A NASA supercomputer used for scientific simulations"
+ },
+ "1270": {
+  "type": "Data map"
+ },
+ "1271": {
+  "type": "Data map"
+ },
+ "1268": {
+  "type": "Data map"
+ },
+ "1320": {
+  "type": "Animation"
+ },
+ "1407": {
+  "type": "Animation"
+ },
+ "9001": {
+  "fit": true
+ },
+ "9002": {
+  "fit": true
+ },
+ "9003": {
+  "fit": true
+ },
+ "9004": {
+  "fit": true
+ },
+ "110": {
+  "caption": "A galaxy seen across several kinds of light"
+ },
+ "317": {
+  "caption": "Solar system montage from spacecraft images",
+  "type": "Montage"
+ },
+ "332": {
+  "caption": "Neptune, seen by Voyager 2"
+ },
+ "171": {
+  "caption": "Exhibit about Edwin Hubble at NASA Kennedy"
+ },
+ "38": {
+  "caption": "The Andromeda galaxy"
+ },
+ "482": {
+  "caption": "Bullet Cluster: hot gas in pink, lensing mass in blue",
+  "type": ""
+ },
+ "682": {
+  "caption": "Alpha Magnetic Spectrometer particle detector on the Space Station"
+ },
+ "1383": {
+  "caption": "Alpha Magnetic Spectrometer being prepared at NASA Kennedy"
+ },
+ "1008": {
+  "caption": "Roman observatory in a clean room at NASA Goddard"
+ },
+ "1406": {
+  "caption": "Roman observatory in a clean room at NASA Goddard"
+ },
+ "1010": {
+  "caption": "Engineers with Roman at NASA Goddard"
+ },
+ "786": {
+  "caption": "The Milky Way above an ESO observatory in Chile"
+ },
+ "1130": {
+  "caption": "The night sky from the International Space Station"
+ },
+ "1133": {
+  "caption": "The night sky from the International Space Station"
+ },
+ "1124": {
+  "caption": "The night sky from the International Space Station"
+ },
+ "1131": {
+  "caption": "Night view from the International Space Station"
+ },
+ "1128": {
+  "caption": "Night view from the International Space Station"
+ },
+ "1135": {
+  "caption": "Night view from the International Space Station"
+ },
+ "1119": {
+  "caption": "Night view from the International Space Station"
+ },
+ "1080": {
+  "caption": "LISA Pathfinder, a precursor test mission for LISA"
+ },
+ "1401": {
+  "caption": "Roman (then called WFIRST), concept rendering"
+ },
+ "209": {
+  "caption": "Supernova 1987A region in the Large Magellanic Cloud"
+ },
+ "1175": {
+  "type": "Animation"
+ },
+ "1176": {
+  "type": "Animation",
+  "ss": 4.4,
+  "se": 32.4
+ },
+ "1214": {
+  "type": "Animation",
+  "ss": 6.0,
+  "se": 11.4
+ },
+ "1213": {
+  "type": "Animation"
+ },
+ "1242": {
+  "type": "Animation",
+  "ss": 1.2
+ },
+ "1278": {
+  "type": "Animation",
+  "ss": 4.4,
+  "se": 36.6
+ },
+ "1292": {
+  "type": "Artist’s impression",
+  "ss": 4.4,
+  "se": 15.6
+ },
+ "140": {
+  "type": "Observation with mass or gas overlay"
+ },
+ "1441": {
+  "type": "Observation with mass or gas overlay",
+  "ss": 4.4,
+  "se": 15.4
+ },
+ "355": {
+  "caption": "Spiral galaxy Messier 83"
+ },
+ "399": {
+  "caption": "Evening sky over Paranal Observatory"
+ },
+ "995": {
+  "caption": "Nancy Grace Roman visiting the Webb telescope at NASA Goddard"
+ },
+ "993": {
+  "caption": "Nancy Grace Roman visiting the Webb telescope at NASA Goddard"
+ },
+ "992": {
+  "caption": "Nancy Grace Roman visiting the Webb telescope at NASA Goddard"
+ },
+ "1305": {
+  "caption": "Roman during launch preparations"
+ },
+ "1304": {
+  "caption": "Roman arriving for launch processing at NASA Kennedy"
+ },
+ "1145": {
+  "caption": "Galaxies in a Webb survey field (CEERS)"
+ },
+ "380": {
+  "caption": "The Whirlpool Galaxy, M51"
+ },
+ "1157": {
+  "ss": 4.4,
+  "se": 25.0
+ },
+ "1168": {
+  "ss": 4.4,
+  "se": 31.4
+ },
+ "1166": {
+  "drop": true
+ },
+ "1185": {
+  "ss": 29.0,
+  "se": 40.4
+ },
+ "1159": {
+  "ss": 4.4,
+  "se": 25.4
+ },
+ "1191": {
+  "ss": 4.4,
+  "se": 31.6
+ },
+ "1212": {
+  "ss": 4.4,
+  "se": 13.2
+ },
+ "1163": {
+  "ss": 4.4,
+  "se": 25.6
+ },
+ "1202": {
+  "ss": 5.5,
+  "se": 18.5
+ },
+ "1261": {
+  "ss": 0.0,
+  "se": 11.0
+ }
+}

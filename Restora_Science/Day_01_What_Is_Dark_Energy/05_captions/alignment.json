@@ -1,0 +1,1443 @@
+{
+ "report": {
+  "recogniser": "faster-whisper small.en (timing only)",
+  "script_words": 100,
+  "words_matched_by_recogniser": 100,
+  "unmatched_words": [],
+  "recognised_text": "Most of the universe is something we cannot see Astronomers expected gravity to slow the expansion of space But in 1998 two teams watched distant exploding stars Their light was fainter than expected They sat farther away The expansion was not slowing It was speeding up We call it dark energy It makes up roughly 68 percent of the universe's energy Yet no one knows what it truly is Perhaps it is energy woven into empty space or something that slowly changes or a sign our theory of gravity is incomplete and still in the dark distant galaxies drift apart",
+  "cues": 26,
+  "words_per_cue": [
+   4,
+   5,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   4,
+   5,
+   4,
+   5,
+   4,
+   3,
+   3,
+   4,
+   4,
+   4,
+   4,
+   5,
+   5,
+   4,
+   5,
+   4
+  ],
+  "max_sentence_start_offset_s": 0.0,
+  "median_sentence_start_offset_s": 0.0
+ },
+ "cues": [
+  {
+   "text": "Most of the universe",
+   "words": 4,
+   "speech_start": 0.45,
+   "speech_end": 1.46,
+   "start": 0.37,
+   "end": 1.38,
+   "lines": [
+    "Most of the universe"
+   ]
+  },
+  {
+   "text": "is something we cannot see.",
+   "words": 5,
+   "speech_start": 1.46,
+   "speech_end": 3.5000000000000004,
+   "start": 1.38,
+   "end": 3.9500000000000006,
+   "lines": [
+    "is something",
+    "we cannot see."
+   ]
+  },
+  {
+   "text": "Astronomers expected gravity",
+   "words": 3,
+   "speech_start": 4.552,
+   "speech_end": 6.5219999999999985,
+   "start": 4.4719999999999995,
+   "end": 6.441999999999999,
+   "lines": [
+    "Astronomers",
+    "expected gravity"
+   ]
+  },
+  {
+   "text": "to slow the",
+   "words": 3,
+   "speech_start": 6.521999999999999,
+   "speech_end": 7.481999999999999,
+   "start": 6.441999999999999,
+   "end": 7.401999999999999,
+   "lines": [
+    "to slow the"
+   ]
+  },
+  {
+   "text": "expansion of space.",
+   "words": 3,
+   "speech_start": 7.481999999999999,
+   "speech_end": 8.681999999999999,
+   "start": 7.401999999999999,
+   "end": 9.131999999999998,
+   "lines": [
+    "expansion of space."
+   ]
+  },
+  {
+   "text": "But in 1998,",
+   "words": 3,
+   "speech_start": 9.702,
+   "speech_end": 11.091999999999999,
+   "start": 9.622,
+   "end": 11.712,
+   "lines": [
+    "But in 1998,"
+   ]
+  },
+  {
+   "text": "two teams watched",
+   "words": 3,
+   "speech_start": 11.792,
+   "speech_end": 12.771999999999998,
+   "start": 11.712,
+   "end": 12.692,
+   "lines": [
+    "two teams watched"
+   ]
+  },
+  {
+   "text": "distant exploding stars.",
+   "words": 3,
+   "speech_start": 12.772,
+   "speech_end": 14.471999999999998,
+   "start": 12.692,
+   "end": 14.921999999999997,
+   "lines": [
+    "distant",
+    "exploding stars."
+   ]
+  },
+  {
+   "text": "Their light was",
+   "words": 3,
+   "speech_start": 15.52,
+   "speech_end": 16.330000000000002,
+   "start": 15.44,
+   "end": 16.25,
+   "lines": [
+    "Their light was"
+   ]
+  },
+  {
+   "text": "fainter than expected.",
+   "words": 3,
+   "speech_start": 16.33,
+   "speech_end": 17.950000000000003,
+   "start": 16.25,
+   "end": 18.643,
+   "lines": [
+    "fainter than",
+    "expected."
+   ]
+  },
+  {
+   "text": "They sat farther away.",
+   "words": 4,
+   "speech_start": 18.723,
+   "speech_end": 20.192999999999998,
+   "start": 18.643,
+   "end": 20.932000000000002,
+   "lines": [
+    "They sat",
+    "farther away."
+   ]
+  },
+  {
+   "text": "The expansion was not slowing.",
+   "words": 5,
+   "speech_start": 21.012,
+   "speech_end": 23.142000000000003,
+   "start": 20.932000000000002,
+   "end": 23.853,
+   "lines": [
+    "The expansion",
+    "was not slowing."
+   ]
+  },
+  {
+   "text": "It was speeding up.",
+   "words": 4,
+   "speech_start": 23.933,
+   "speech_end": 25.263,
+   "start": 23.853,
+   "end": 25.713,
+   "lines": [
+    "It was speeding up."
+   ]
+  },
+  {
+   "text": "We call it dark energy.",
+   "words": 5,
+   "speech_start": 26.157,
+   "speech_end": 27.907,
+   "start": 26.077,
+   "end": 28.357,
+   "lines": [
+    "We call it",
+    "dark energy."
+   ]
+  },
+  {
+   "text": "It makes up roughly",
+   "words": 4,
+   "speech_start": 28.867,
+   "speech_end": 29.957,
+   "start": 28.787000000000003,
+   "end": 29.877000000000002,
+   "lines": [
+    "It makes up roughly"
+   ]
+  },
+  {
+   "text": "68 percent of",
+   "words": 3,
+   "speech_start": 29.957,
+   "speech_end": 31.777,
+   "start": 29.877000000000002,
+   "end": 31.697000000000003,
+   "lines": [
+    "68 percent of"
+   ]
+  },
+  {
+   "text": "the universe's energy.",
+   "words": 3,
+   "speech_start": 31.777,
+   "speech_end": 33.077000000000005,
+   "start": 31.697000000000003,
+   "end": 33.52700000000001,
+   "lines": [
+    "the universe's",
+    "energy."
+   ]
+  },
+  {
+   "text": "Yet no one knows",
+   "words": 4,
+   "speech_start": 34.095,
+   "speech_end": 35.144999999999996,
+   "start": 34.015,
+   "end": 35.065000000000005,
+   "lines": [
+    "Yet no one knows"
+   ]
+  },
+  {
+   "text": "what it truly is.",
+   "words": 4,
+   "speech_start": 35.145,
+   "speech_end": 36.685,
+   "start": 35.065000000000005,
+   "end": 37.377,
+   "lines": [
+    "what it truly is."
+   ]
+  },
+  {
+   "text": "Perhaps it is energy",
+   "words": 4,
+   "speech_start": 37.457,
+   "speech_end": 38.847,
+   "start": 37.377,
+   "end": 38.767,
+   "lines": [
+    "Perhaps it is energy"
+   ]
+  },
+  {
+   "text": "woven into empty space.",
+   "words": 4,
+   "speech_start": 38.847,
+   "speech_end": 40.647000000000006,
+   "start": 38.767,
+   "end": 41.09700000000001,
+   "lines": [
+    "woven into",
+    "empty space."
+   ]
+  },
+  {
+   "text": "Or something that slowly changes.",
+   "words": 5,
+   "speech_start": 41.662,
+   "speech_end": 43.812000000000005,
+   "start": 41.582,
+   "end": 44.26200000000001,
+   "lines": [
+    "Or something that",
+    "slowly changes."
+   ]
+  },
+  {
+   "text": "Or a sign our theory",
+   "words": 5,
+   "speech_start": 44.859,
+   "speech_end": 46.06900000000001,
+   "start": 44.779,
+   "end": 45.989000000000004,
+   "lines": [
+    "Or a sign our theory"
+   ]
+  },
+  {
+   "text": "of gravity is incomplete.",
+   "words": 4,
+   "speech_start": 46.069,
+   "speech_end": 48.149,
+   "start": 45.989000000000004,
+   "end": 48.599000000000004,
+   "lines": [
+    "of gravity is",
+    "incomplete."
+   ]
+  },
+  {
+   "text": "And still, in the dark,",
+   "words": 5,
+   "speech_start": 49.289,
+   "speech_end": 50.639,
+   "start": 49.209,
+   "end": 50.559000000000005,
+   "lines": [
+    "And still,",
+    "in the dark,"
+   ]
+  },
+  {
+   "text": "distant galaxies drift apart.",
+   "words": 4,
+   "speech_start": 50.639,
+   "speech_end": 52.879000000000005,
+   "start": 50.559000000000005,
+   "end": 53.879000000000005,
+   "lines": [
+    "distant galaxies",
+    "drift apart."
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "Most",
+   "line": 0,
+   "chunk": [
+    0,
+    0
+   ],
+   "start": 0.45,
+   "end": 0.76,
+   "matched": true
+  },
+  {
+   "w": "of",
+   "line": 0,
+   "chunk": [
+    0,
+    0
+   ],
+   "start": 0.76,
+   "end": 0.94,
+   "matched": true
+  },
+  {
+   "w": "the",
+   "line": 0,
+   "chunk": [
+    0,
+    0
+   ],
+   "start": 0.94,
+   "end": 1.04,
+   "matched": true
+  },
+  {
+   "w": "universe",
+   "line": 0,
+   "chunk": [
+    0,
+    0
+   ],
+   "start": 1.04,
+   "end": 1.46,
+   "matched": true
+  },
+  {
+   "w": "is",
+   "line": 0,
+   "chunk": [
+    0,
+    1
+   ],
+   "start": 1.46,
+   "end": 1.9400000000000002,
+   "matched": true
+  },
+  {
+   "w": "something",
+   "line": 0,
+   "chunk": [
+    0,
+    1
+   ],
+   "start": 1.9400000000000002,
+   "end": 2.2800000000000002,
+   "matched": true
+  },
+  {
+   "w": "we",
+   "line": 0,
+   "chunk": [
+    0,
+    1
+   ],
+   "start": 2.2800000000000002,
+   "end": 2.64,
+   "matched": true
+  },
+  {
+   "w": "cannot",
+   "line": 0,
+   "chunk": [
+    0,
+    1
+   ],
+   "start": 2.6399999999999997,
+   "end": 2.98,
+   "matched": true
+  },
+  {
+   "w": "see.",
+   "line": 0,
+   "chunk": [
+    0,
+    1
+   ],
+   "start": 2.9800000000000004,
+   "end": 3.5000000000000004,
+   "matched": true
+  },
+  {
+   "w": "Astronomers",
+   "line": 1,
+   "chunk": [
+    1,
+    0
+   ],
+   "start": 4.552,
+   "end": 5.341999999999999,
+   "matched": true
+  },
+  {
+   "w": "expected",
+   "line": 1,
+   "chunk": [
+    1,
+    0
+   ],
+   "start": 5.341999999999999,
+   "end": 5.841999999999999,
+   "matched": true
+  },
+  {
+   "w": "gravity",
+   "line": 1,
+   "chunk": [
+    1,
+    0
+   ],
+   "start": 5.841999999999999,
+   "end": 6.5219999999999985,
+   "matched": true
+  },
+  {
+   "w": "to",
+   "line": 1,
+   "chunk": [
+    1,
+    1
+   ],
+   "start": 6.521999999999999,
+   "end": 6.962,
+   "matched": true
+  },
+  {
+   "w": "slow",
+   "line": 1,
+   "chunk": [
+    1,
+    1
+   ],
+   "start": 6.962,
+   "end": 7.282,
+   "matched": true
+  },
+  {
+   "w": "the",
+   "line": 1,
+   "chunk": [
+    1,
+    1
+   ],
+   "start": 7.281999999999999,
+   "end": 7.481999999999999,
+   "matched": true
+  },
+  {
+   "w": "expansion",
+   "line": 1,
+   "chunk": [
+    1,
+    2
+   ],
+   "start": 7.481999999999999,
+   "end": 8.021999999999998,
+   "matched": true
+  },
+  {
+   "w": "of",
+   "line": 1,
+   "chunk": [
+    1,
+    2
+   ],
+   "start": 8.021999999999998,
+   "end": 8.341999999999999,
+   "matched": true
+  },
+  {
+   "w": "space.",
+   "line": 1,
+   "chunk": [
+    1,
+    2
+   ],
+   "start": 8.341999999999999,
+   "end": 8.681999999999999,
+   "matched": true
+  },
+  {
+   "w": "But",
+   "line": 2,
+   "chunk": [
+    2,
+    0
+   ],
+   "start": 9.702,
+   "end": 9.831999999999999,
+   "matched": true
+  },
+  {
+   "w": "in",
+   "line": 2,
+   "chunk": [
+    2,
+    0
+   ],
+   "start": 9.831999999999999,
+   "end": 9.972,
+   "matched": true
+  },
+  {
+   "w": "1998,",
+   "line": 2,
+   "chunk": [
+    2,
+    0
+   ],
+   "start": 9.972,
+   "end": 11.091999999999999,
+   "matched": true
+  },
+  {
+   "w": "two",
+   "line": 2,
+   "chunk": [
+    2,
+    1
+   ],
+   "start": 11.792,
+   "end": 11.892,
+   "matched": true
+  },
+  {
+   "w": "teams",
+   "line": 2,
+   "chunk": [
+    2,
+    1
+   ],
+   "start": 11.892,
+   "end": 12.331999999999999,
+   "matched": true
+  },
+  {
+   "w": "watched",
+   "line": 2,
+   "chunk": [
+    2,
+    1
+   ],
+   "start": 12.331999999999999,
+   "end": 12.771999999999998,
+   "matched": true
+  },
+  {
+   "w": "distant",
+   "line": 2,
+   "chunk": [
+    2,
+    2
+   ],
+   "start": 12.772,
+   "end": 13.312,
+   "matched": true
+  },
+  {
+   "w": "exploding",
+   "line": 2,
+   "chunk": [
+    2,
+    2
+   ],
+   "start": 13.312,
+   "end": 13.911999999999999,
+   "matched": true
+  },
+  {
+   "w": "stars.",
+   "line": 2,
+   "chunk": [
+    2,
+    2
+   ],
+   "start": 13.911999999999999,
+   "end": 14.471999999999998,
+   "matched": true
+  },
+  {
+   "w": "Their",
+   "line": 3,
+   "chunk": [
+    3,
+    0
+   ],
+   "start": 15.52,
+   "end": 15.75,
+   "matched": true
+  },
+  {
+   "w": "light",
+   "line": 3,
+   "chunk": [
+    3,
+    0
+   ],
+   "start": 15.75,
+   "end": 16.07,
+   "matched": true
+  },
+  {
+   "w": "was",
+   "line": 3,
+   "chunk": [
+    3,
+    0
+   ],
+   "start": 16.07,
+   "end": 16.330000000000002,
+   "matched": true
+  },
+  {
+   "w": "fainter",
+   "line": 3,
+   "chunk": [
+    3,
+    1
+   ],
+   "start": 16.33,
+   "end": 16.93,
+   "matched": true
+  },
+  {
+   "w": "than",
+   "line": 3,
+   "chunk": [
+    3,
+    1
+   ],
+   "start": 16.93,
+   "end": 17.21,
+   "matched": true
+  },
+  {
+   "w": "expected.",
+   "line": 3,
+   "chunk": [
+    3,
+    1
+   ],
+   "start": 17.21,
+   "end": 17.950000000000003,
+   "matched": true
+  },
+  {
+   "w": "They",
+   "line": 4,
+   "chunk": [
+    4,
+    0
+   ],
+   "start": 18.723,
+   "end": 18.933,
+   "matched": true
+  },
+  {
+   "w": "sat",
+   "line": 4,
+   "chunk": [
+    4,
+    0
+   ],
+   "start": 18.933,
+   "end": 19.233,
+   "matched": true
+  },
+  {
+   "w": "farther",
+   "line": 4,
+   "chunk": [
+    4,
+    0
+   ],
+   "start": 19.233,
+   "end": 19.653000000000002,
+   "matched": true
+  },
+  {
+   "w": "away.",
+   "line": 4,
+   "chunk": [
+    4,
+    0
+   ],
+   "start": 19.653,
+   "end": 20.192999999999998,
+   "matched": true
+  },
+  {
+   "w": "The",
+   "line": 5,
+   "chunk": [
+    5,
+    0
+   ],
+   "start": 21.012,
+   "end": 21.202,
+   "matched": true
+  },
+  {
+   "w": "expansion",
+   "line": 5,
+   "chunk": [
+    5,
+    0
+   ],
+   "start": 21.202,
+   "end": 21.742,
+   "matched": true
+  },
+  {
+   "w": "was",
+   "line": 5,
+   "chunk": [
+    5,
+    0
+   ],
+   "start": 21.742,
+   "end": 22.162000000000003,
+   "matched": true
+  },
+  {
+   "w": "not",
+   "line": 5,
+   "chunk": [
+    5,
+    0
+   ],
+   "start": 22.162000000000003,
+   "end": 22.482000000000003,
+   "matched": true
+  },
+  {
+   "w": "slowing.",
+   "line": 5,
+   "chunk": [
+    5,
+    0
+   ],
+   "start": 22.482000000000003,
+   "end": 23.142000000000003,
+   "matched": true
+  },
+  {
+   "w": "It",
+   "line": 6,
+   "chunk": [
+    6,
+    0
+   ],
+   "start": 23.933,
+   "end": 24.103,
+   "matched": true
+  },
+  {
+   "w": "was",
+   "line": 6,
+   "chunk": [
+    6,
+    0
+   ],
+   "start": 24.103,
+   "end": 24.283,
+   "matched": true
+  },
+  {
+   "w": "speeding",
+   "line": 6,
+   "chunk": [
+    6,
+    0
+   ],
+   "start": 24.283,
+   "end": 24.743000000000002,
+   "matched": true
+  },
+  {
+   "w": "up.",
+   "line": 6,
+   "chunk": [
+    6,
+    0
+   ],
+   "start": 24.743000000000002,
+   "end": 25.263,
+   "matched": true
+  },
+  {
+   "w": "We",
+   "line": 7,
+   "chunk": [
+    7,
+    0
+   ],
+   "start": 26.157,
+   "end": 26.307000000000002,
+   "matched": true
+  },
+  {
+   "w": "call",
+   "line": 7,
+   "chunk": [
+    7,
+    0
+   ],
+   "start": 26.307000000000002,
+   "end": 26.607000000000003,
+   "matched": true
+  },
+  {
+   "w": "it",
+   "line": 7,
+   "chunk": [
+    7,
+    0
+   ],
+   "start": 26.607000000000003,
+   "end": 26.807000000000002,
+   "matched": true
+  },
+  {
+   "w": "dark",
+   "line": 7,
+   "chunk": [
+    7,
+    0
+   ],
+   "start": 26.807000000000002,
+   "end": 27.227000000000004,
+   "matched": true
+  },
+  {
+   "w": "energy.",
+   "line": 7,
+   "chunk": [
+    7,
+    0
+   ],
+   "start": 27.227,
+   "end": 27.907,
+   "matched": true
+  },
+  {
+   "w": "It",
+   "line": 8,
+   "chunk": [
+    8,
+    0
+   ],
+   "start": 28.867,
+   "end": 29.017000000000003,
+   "matched": true
+  },
+  {
+   "w": "makes",
+   "line": 8,
+   "chunk": [
+    8,
+    0
+   ],
+   "start": 29.017000000000003,
+   "end": 29.237000000000002,
+   "matched": true
+  },
+  {
+   "w": "up",
+   "line": 8,
+   "chunk": [
+    8,
+    0
+   ],
+   "start": 29.237000000000002,
+   "end": 29.437,
+   "matched": true
+  },
+  {
+   "w": "roughly",
+   "line": 8,
+   "chunk": [
+    8,
+    0
+   ],
+   "start": 29.437,
+   "end": 29.957,
+   "matched": true
+  },
+  {
+   "w": "68",
+   "line": 8,
+   "chunk": [
+    8,
+    1
+   ],
+   "start": 29.957,
+   "end": 30.817,
+   "matched": true
+  },
+  {
+   "w": "percent",
+   "line": 8,
+   "chunk": [
+    8,
+    1
+   ],
+   "start": 30.817000000000004,
+   "end": 31.357000000000003,
+   "matched": true
+  },
+  {
+   "w": "of",
+   "line": 8,
+   "chunk": [
+    8,
+    1
+   ],
+   "start": 31.357000000000003,
+   "end": 31.777,
+   "matched": true
+  },
+  {
+   "w": "the",
+   "line": 8,
+   "chunk": [
+    8,
+    2
+   ],
+   "start": 31.777,
+   "end": 31.897000000000002,
+   "matched": true
+  },
+  {
+   "w": "universe's",
+   "line": 8,
+   "chunk": [
+    8,
+    2
+   ],
+   "start": 31.897000000000002,
+   "end": 32.537,
+   "matched": true
+  },
+  {
+   "w": "energy.",
+   "line": 8,
+   "chunk": [
+    8,
+    2
+   ],
+   "start": 32.537000000000006,
+   "end": 33.077000000000005,
+   "matched": true
+  },
+  {
+   "w": "Yet",
+   "line": 9,
+   "chunk": [
+    9,
+    0
+   ],
+   "start": 34.095,
+   "end": 34.285000000000004,
+   "matched": true
+  },
+  {
+   "w": "no",
+   "line": 9,
+   "chunk": [
+    9,
+    0
+   ],
+   "start": 34.285000000000004,
+   "end": 34.545,
+   "matched": true
+  },
+  {
+   "w": "one",
+   "line": 9,
+   "chunk": [
+    9,
+    0
+   ],
+   "start": 34.545,
+   "end": 34.805,
+   "matched": true
+  },
+  {
+   "w": "knows",
+   "line": 9,
+   "chunk": [
+    9,
+    0
+   ],
+   "start": 34.805,
+   "end": 35.144999999999996,
+   "matched": true
+  },
+  {
+   "w": "what",
+   "line": 9,
+   "chunk": [
+    9,
+    1
+   ],
+   "start": 35.145,
+   "end": 35.525000000000006,
+   "matched": true
+  },
+  {
+   "w": "it",
+   "line": 9,
+   "chunk": [
+    9,
+    1
+   ],
+   "start": 35.525,
+   "end": 35.685,
+   "matched": true
+  },
+  {
+   "w": "truly",
+   "line": 9,
+   "chunk": [
+    9,
+    1
+   ],
+   "start": 35.685,
+   "end": 36.045,
+   "matched": true
+  },
+  {
+   "w": "is.",
+   "line": 9,
+   "chunk": [
+    9,
+    1
+   ],
+   "start": 36.045,
+   "end": 36.685,
+   "matched": true
+  },
+  {
+   "w": "Perhaps",
+   "line": 10,
+   "chunk": [
+    10,
+    0
+   ],
+   "start": 37.457,
+   "end": 37.807,
+   "matched": true
+  },
+  {
+   "w": "it",
+   "line": 10,
+   "chunk": [
+    10,
+    0
+   ],
+   "start": 37.807,
+   "end": 38.087,
+   "matched": true
+  },
+  {
+   "w": "is",
+   "line": 10,
+   "chunk": [
+    10,
+    0
+   ],
+   "start": 38.087,
+   "end": 38.307,
+   "matched": true
+  },
+  {
+   "w": "energy",
+   "line": 10,
+   "chunk": [
+    10,
+    0
+   ],
+   "start": 38.307,
+   "end": 38.847,
+   "matched": true
+  },
+  {
+   "w": "woven",
+   "line": 10,
+   "chunk": [
+    10,
+    1
+   ],
+   "start": 38.847,
+   "end": 39.267,
+   "matched": true
+  },
+  {
+   "w": "into",
+   "line": 10,
+   "chunk": [
+    10,
+    1
+   ],
+   "start": 39.267,
+   "end": 39.727000000000004,
+   "matched": true
+  },
+  {
+   "w": "empty",
+   "line": 10,
+   "chunk": [
+    10,
+    1
+   ],
+   "start": 39.727000000000004,
+   "end": 40.147000000000006,
+   "matched": true
+  },
+  {
+   "w": "space.",
+   "line": 10,
+   "chunk": [
+    10,
+    1
+   ],
+   "start": 40.147000000000006,
+   "end": 40.647000000000006,
+   "matched": true
+  },
+  {
+   "w": "Or",
+   "line": 11,
+   "chunk": [
+    11,
+    0
+   ],
+   "start": 41.662,
+   "end": 41.852000000000004,
+   "matched": true
+  },
+  {
+   "w": "something",
+   "line": 11,
+   "chunk": [
+    11,
+    0
+   ],
+   "start": 41.852000000000004,
+   "end": 42.332,
+   "matched": true
+  },
+  {
+   "w": "that",
+   "line": 11,
+   "chunk": [
+    11,
+    0
+   ],
+   "start": 42.332,
+   "end": 42.652,
+   "matched": true
+  },
+  {
+   "w": "slowly",
+   "line": 11,
+   "chunk": [
+    11,
+    0
+   ],
+   "start": 42.652,
+   "end": 43.112,
+   "matched": true
+  },
+  {
+   "w": "changes.",
+   "line": 11,
+   "chunk": [
+    11,
+    0
+   ],
+   "start": 43.112,
+   "end": 43.812000000000005,
+   "matched": true
+  },
+  {
+   "w": "Or",
+   "line": 12,
+   "chunk": [
+    12,
+    0
+   ],
+   "start": 44.859,
+   "end": 45.04900000000001,
+   "matched": true
+  },
+  {
+   "w": "a",
+   "line": 12,
+   "chunk": [
+    12,
+    0
+   ],
+   "start": 45.04900000000001,
+   "end": 45.18900000000001,
+   "matched": true
+  },
+  {
+   "w": "sign",
+   "line": 12,
+   "chunk": [
+    12,
+    0
+   ],
+   "start": 45.189,
+   "end": 45.509,
+   "matched": true
+  },
+  {
+   "w": "our",
+   "line": 12,
+   "chunk": [
+    12,
+    0
+   ],
+   "start": 45.509,
+   "end": 45.729,
+   "matched": true
+  },
+  {
+   "w": "theory",
+   "line": 12,
+   "chunk": [
+    12,
+    0
+   ],
+   "start": 45.729000000000006,
+   "end": 46.06900000000001,
+   "matched": true
+  },
+  {
+   "w": "of",
+   "line": 12,
+   "chunk": [
+    12,
+    1
+   ],
+   "start": 46.069,
+   "end": 46.349000000000004,
+   "matched": true
+  },
+  {
+   "w": "gravity",
+   "line": 12,
+   "chunk": [
+    12,
+    1
+   ],
+   "start": 46.349000000000004,
+   "end": 46.829,
+   "matched": true
+  },
+  {
+   "w": "is",
+   "line": 12,
+   "chunk": [
+    12,
+    1
+   ],
+   "start": 46.829,
+   "end": 47.329,
+   "matched": true
+  },
+  {
+   "w": "incomplete.",
+   "line": 12,
+   "chunk": [
+    12,
+    1
+   ],
+   "start": 47.329,
+   "end": 48.149,
+   "matched": true
+  },
+  {
+   "w": "And",
+   "line": 13,
+   "chunk": [
+    13,
+    0
+   ],
+   "start": 49.289,
+   "end": 49.479000000000006,
+   "matched": true
+  },
+  {
+   "w": "still,",
+   "line": 13,
+   "chunk": [
+    13,
+    0
+   ],
+   "start": 49.479000000000006,
+   "end": 49.79900000000001,
+   "matched": true
+  },
+  {
+   "w": "in",
+   "line": 13,
+   "chunk": [
+    13,
+    0
+   ],
+   "start": 49.799,
+   "end": 50.079,
+   "matched": true
+  },
+  {
+   "w": "the",
+   "line": 13,
+   "chunk": [
+    13,
+    0
+   ],
+   "start": 50.079,
+   "end": 50.219,
+   "matched": true
+  },
+  {
+   "w": "dark,",
+   "line": 13,
+   "chunk": [
+    13,
+    0
+   ],
+   "start": 50.219,
+   "end": 50.639,
+   "matched": true
+  },
+  {
+   "w": "distant",
+   "line": 13,
+   "chunk": [
+    13,
+    1
+   ],
+   "start": 50.639,
+   "end": 51.159000000000006,
+   "matched": true
+  },
+  {
+   "w": "galaxies",
+   "line": 13,
+   "chunk": [
+    13,
+    1
+   ],
+   "start": 51.159000000000006,
+   "end": 51.879000000000005,
+   "matched": true
+  },
+  {
+   "w": "drift",
+   "line": 13,
+   "chunk": [
+    13,
+    1
+   ],
+   "start": 51.879000000000005,
+   "end": 52.319,
+   "matched": true
+  },
+  {
+   "w": "apart.",
+   "line": 13,
+   "chunk": [
+    13,
+    1
+   ],
+   "start": 52.319,
+   "end": 52.879000000000005,
+   "matched": true
+  }
+ ]
+}

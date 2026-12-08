@@ -1,0 +1,400 @@
+{
+ "chapter": 10,
+ "title": "The First Galaxies",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.0317083333333334,
+   "text": "Chapter Ten. The First Galaxies.",
+   "file": "title"
+  },
+  {
+   "start": 7.831708333333333,
+   "end": 16.809875,
+   "text": "In July two thousand and twenty-two, the world saw the first full-color images from the James Webb Space Telescope.",
+   "file": "seg_00_00_9e57c657e1.wav"
+  },
+  {
+   "start": 18.409875,
+   "end": 31.988958333333333,
+   "text": "One of them, a view of the galaxy cluster SMACS 0723, showed thousands of galaxies, including faint ones seen as they were more than thirteen billion years ago.",
+   "file": "seg_00_01_08a27e574e.wav"
+  },
+  {
+   "start": 33.58895833333333,
+   "end": 41.21904166666667,
+   "text": "The cluster's gravity acts as a lens, bending and magnifying the light of galaxies behind it.",
+   "file": "seg_00_02_49d7cdeea0.wav"
+  },
+  {
+   "start": 42.819041666666664,
+   "end": 49.79075,
+   "text": "The image is a reminder that looking out into the universe is also looking back in time.",
+   "file": "seg_00_03_7276c73fac.wav"
+  },
+  {
+   "start": 53.95075,
+   "end": 60.683375,
+   "text": "Before Webb, the Hubble Space Telescope had been revealing early galaxies for decades.",
+   "file": "seg_01_00_1578cc0ee3.wav"
+  },
+  {
+   "start": 62.283375,
+   "end": 73.71566666666666,
+   "text": "In the Hubble Ultra Deep Field, small, faint, irregular galaxies fill the frame, many of them seen less than a billion years after the Big Bang.",
+   "file": "seg_01_01_e5b6758379.wav"
+  },
+  {
+   "start": 75.31566666666667,
+   "end": 80.8435,
+   "text": "Compared with the grand spirals nearby, they are smaller and more chaotic.",
+   "file": "seg_01_02_af740edbf9.wav"
+  },
+  {
+   "start": 82.4435,
+   "end": 87.79633333333334,
+   "text": "They are the building blocks from which larger galaxies would later assemble.",
+   "file": "seg_01_03_0bab91a15c.wav"
+  },
+  {
+   "start": 91.95633333333333,
+   "end": 94.06504166666667,
+   "text": "How do galaxies form?",
+   "file": "seg_02_00_f8a5a936b7.wav"
+  },
+  {
+   "start": 95.66504166666667,
+   "end": 103.74008333333333,
+   "text": "In the standard picture, dark matter halos, which grew from the initial ripples, pulled in ordinary gas.",
+   "file": "seg_02_01_c9c7bd29cd.wav"
+  },
+  {
+   "start": 105.34008333333334,
+   "end": 111.48495833333334,
+   "text": "The gas cooled and settled into a rotating disc, and began to form stars.",
+   "file": "seg_02_02_4ee2365b1a.wav"
+  },
+  {
+   "start": 113.08495833333333,
+   "end": 120.52158333333334,
+   "text": "Small halos formed first, and merged to form larger ones, in a hierarchical process.",
+   "file": "seg_02_03_b5789a04d4.wav"
+  },
+  {
+   "start": 122.12158333333333,
+   "end": 133.87625,
+   "text": "This picture is supported by large computer simulations such as Illustris and EAGLE, which can reproduce many properties of galaxies we see today.",
+   "file": "seg_02_04_f92bd27016.wav"
+  },
+  {
+   "start": 138.03625,
+   "end": 144.21679166666667,
+   "text": "Mergers were common in the early universe, when galaxies were closer together.",
+   "file": "seg_03_00_11207050e3.wav"
+  },
+  {
+   "start": 145.81679166666666,
+   "end": 152.99883333333332,
+   "text": "When two galaxies collide, the stars rarely hit one another, since they are so far apart.",
+   "file": "seg_03_01_77ff2fcbe0.wav"
+  },
+  {
+   "start": 154.59883333333335,
+   "end": 160.68995833333332,
+   "text": "But the gas clouds do, and they are compressed, triggering bursts of star formation.",
+   "file": "seg_03_02_bf4557741a.wav"
+  },
+  {
+   "start": 162.28995833333335,
+   "end": 167.72770833333334,
+   "text": "In time, the merging galaxies settle into a single, larger system.",
+   "file": "seg_03_03_1760ab3845.wav"
+  },
+  {
+   "start": 169.32770833333333,
+   "end": 178.92054166666668,
+   "text": "Elliptical galaxies are thought to be the result of such mergers, whereas spiral discs formed in quieter circumstances.",
+   "file": "seg_03_04_a6f9c97327.wav"
+  },
+  {
+   "start": 183.08054166666668,
+   "end": 188.32758333333334,
+   "text": "One surprise from Webb is how many bright, early galaxies there are.",
+   "file": "seg_04_00_d7bddb6711.wav"
+  },
+  {
+   "start": 189.92758333333333,
+   "end": 195.11204166666667,
+   "text": "Before launch, models predicted only a few at redshifts above ten.",
+   "file": "seg_04_01_6ff3b35503.wav"
+  },
+  {
+   "start": 196.71204166666666,
+   "end": 202.43991666666668,
+   "text": "Webb found more than expected, some apparently very luminous and massive.",
+   "file": "seg_04_02_94380831df.wav"
+  },
+  {
+   "start": 204.03991666666667,
+   "end": 215.24091666666666,
+   "text": "Some of the first reports suggested masses that would challenge the standard model, but follow-up observations have lowered many of those estimates.",
+   "file": "seg_04_03_9ee643f49a.wav"
+  },
+  {
+   "start": 216.84091666666666,
+   "end": 233.36329166666667,
+   "text": "At present, most researchers believe the observations can be reconciled with the standard model, through efficient star formation, bursty star formation, or errors in mass estimates, but the debate continues.",
+   "file": "seg_04_04_3409ba752a.wav"
+  },
+  {
+   "start": 237.52329166666667,
+   "end": 245.84329166666666,
+   "text": "Webb has also found a population of compact red objects at early times, nicknamed little red dots.",
+   "file": "seg_05_00_b09c95238c.wav"
+  },
+  {
+   "start": 247.44329166666665,
+   "end": 249.86941666666667,
+   "text": "Their nature is not settled.",
+   "file": "seg_05_01_d92385b22d.wav"
+  },
+  {
+   "start": 251.46941666666666,
+   "end": 259.3240833333333,
+   "text": "Some may contain growing black holes, others may be dense clusters of stars, and some may be a mix.",
+   "file": "seg_05_02_a3acfc84cc.wav"
+  },
+  {
+   "start": 260.92408333333333,
+   "end": 272.23829166666667,
+   "text": "They are a good example of a field where the data are new and the interpretation is still being worked out, which makes it an exciting area of research.",
+   "file": "seg_05_03_e424535292.wav"
+  },
+  {
+   "start": 276.3982916666667,
+   "end": 279.05629166666665,
+   "text": "Galaxies come in different shapes.",
+   "file": "seg_06_00_bdff5c54b7.wav"
+  },
+  {
+   "start": 280.6562916666667,
+   "end": 286.4519583333333,
+   "text": "Spiral galaxies, such as ours, have flat rotating discs with arms.",
+   "file": "seg_06_01_04df4ebab9.wav"
+  },
+  {
+   "start": 288.05195833333335,
+   "end": 292.95216666666664,
+   "text": "Elliptical galaxies are smooth and rounder, with older stars.",
+   "file": "seg_06_02_50294700c0.wav"
+  },
+  {
+   "start": 294.55216666666666,
+   "end": 298.5515,
+   "text": "Irregular galaxies have no regular structure.",
+   "file": "seg_06_03_48713f8bc2.wav"
+  },
+  {
+   "start": 300.1515,
+   "end": 303.536125,
+   "text": "The proportions change over cosmic time.",
+   "file": "seg_06_04_6140cc9d3b.wav"
+  },
+  {
+   "start": 305.136125,
+   "end": 308.84458333333333,
+   "text": "Early on, most galaxies were small and irregular.",
+   "file": "seg_06_05_7765406907.wav"
+  },
+  {
+   "start": 310.44458333333336,
+   "end": 324.34520833333335,
+   "text": "Mature spiral discs became common some billions of years later, and the most massive elliptical galaxies assembled their stars early, though their final structure formed later.",
+   "file": "seg_06_06_378c45e71b.wav"
+  },
+  {
+   "start": 328.5052083333333,
+   "end": 334.91433333333333,
+   "text": "Astronomers have measured how fast the universe has formed stars throughout its history.",
+   "file": "seg_07_00_1994de3c7e.wav"
+  },
+  {
+   "start": 336.51433333333335,
+   "end": 348.1623333333333,
+   "text": "The rate rose from the earliest times, reached a peak about ten billion years ago, an era sometimes called cosmic noon, and has declined since.",
+   "file": "seg_07_01_d78fec1370.wav"
+  },
+  {
+   "start": 349.76233333333334,
+   "end": 355.39341666666667,
+   "text": "Today, the universe forms stars at only a small fraction of its peak rate.",
+   "file": "seg_07_02_730bba04ac.wav"
+  },
+  {
+   "start": 356.9934166666667,
+   "end": 368.0985416666667,
+   "text": "In that sense, the universe has already passed the busiest time of its life, and most of the stars that will ever form have already formed, though not all.",
+   "file": "seg_07_03_ffe586d753.wav"
+  },
+  {
+   "start": 372.25854166666664,
+   "end": 376.674375,
+   "text": "Gravitational lensing helps us see the early galaxies.",
+   "file": "seg_08_00_afee1ee200.wav"
+  },
+  {
+   "start": 378.274375,
+   "end": 388.226125,
+   "text": "Massive galaxy clusters bend the light of more distant ones, magnifying them, sometimes by factors of tens or more.",
+   "file": "seg_08_01_3ac2770f1b.wav"
+  },
+  {
+   "start": 389.826125,
+   "end": 395.687625,
+   "text": "Hubble's Frontier Fields programme used this effect, and Webb continues it.",
+   "file": "seg_08_02_724ad8373e.wav"
+  },
+  {
+   "start": 397.287625,
+   "end": 404.046375,
+   "text": "Individual lensed stars, seen at nearly the earliest times, have even been detected.",
+   "file": "seg_08_03_3fcfd196fa.wav"
+  },
+  {
+   "start": 405.646375,
+   "end": 413.560625,
+   "text": "One star, nicknamed Earendel, was seen as it was about nine hundred million years after the Big Bang.",
+   "file": "seg_08_04_8763f6ab6e.wav"
+  },
+  {
+   "start": 417.720625,
+   "end": 430.74225,
+   "text": "By about a billion years after the Big Bang, the universe contained a growing number of galaxies, glowing with newly made stars, and surrounded by ionised gas.",
+   "file": "seg_09_00_a1672d5034.wav"
+  },
+  {
+   "start": 432.34225,
+   "end": 438.1202083333333,
+   "text": "Their light, stretched by the expansion of space, is the light Webb now collects.",
+   "file": "seg_09_01_08c5092a2f.wav"
+  },
+  {
+   "start": 439.72020833333335,
+   "end": 449.379875,
+   "text": "In the next chapter, we look at something extraordinary in the centres of many of these galaxies: black holes of enormous mass.",
+   "file": "seg_09_02_3cb210a39c.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.831708333333333,
+   "end": 53.95075,
+   "vis": [
+    "webb deep field smacs 0723",
+    "webb first deep field",
+    "galaxy cluster lensing webb"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 53.95075,
+   "end": 91.95633333333333,
+   "vis": [
+    "hubble ultra deep field",
+    "hubble xdf",
+    "hubble deep field galaxies"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 91.95633333333333,
+   "end": 138.03625,
+   "vis": [
+    "dark matter halo simulation",
+    "galaxy formation simulation",
+    "illustris simulation"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 138.03625,
+   "end": 183.08054166666668,
+   "vis": [
+    "galaxy merger",
+    "antennae galaxies",
+    "colliding galaxies hubble"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 183.08054166666668,
+   "end": 237.52329166666667,
+   "vis": [
+    "webb bright early galaxies",
+    "jades early galaxies",
+    "cosmic dawn webb galaxies"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 237.52329166666667,
+   "end": 276.3982916666667,
+   "vis": [
+    "little red dots webb",
+    "webb compact red galaxies",
+    "agn early universe webb"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 276.3982916666667,
+   "end": 328.5052083333333,
+   "vis": [
+    "galaxy types hubble tuning fork",
+    "spiral elliptical irregular galaxies",
+    "galaxy morphology"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 328.5052083333333,
+   "end": 372.25854166666664,
+   "vis": [
+    "peak star formation cosmic noon",
+    "star formation history universe",
+    "madau plot"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 372.25854166666664,
+   "end": 417.720625,
+   "vis": [
+    "hubble space telescope galaxy cluster",
+    "abell 2744 pandora cluster",
+    "lensed galaxy arc"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 417.720625,
+   "end": 449.379875,
+   "vis": [
+    "night sky galaxies quiet",
+    "distant galaxies calm",
+    "galaxies dark background"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.831708333333333
+ ],
+ "duration": 452.0,
+ "frames": 13560,
+ "pause_scale": 1.6,
+ "speech_seconds": 346.5081666666667,
+ "words": 726,
+ "wpm_effective": 98.65288384921388
+}

@@ -1,0 +1,634 @@
+{
+ "chapter": 3,
+ "title": "Galaxies That Spin Too Fast",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.4863333333333335,
+   "text": "Chapter Three. Galaxies That Spin Too Fast.",
+   "file": "title"
+  },
+  {
+   "start": 8.286333333333333,
+   "end": 11.208083333333333,
+   "text": "Gravity keeps a simple kind of bookkeeping.",
+   "file": "seg_00_00_8c572fce6e.wav"
+  },
+  {
+   "start": 11.803083333333333,
+   "end": 21.809375,
+   "text": "If you know how fast something is orbiting, and how far it is from the center of its orbit, you can work out how much mass lies inside that orbit.",
+   "file": "seg_00_01_4b5710a499.wav"
+  },
+  {
+   "start": 22.404375,
+   "end": 25.06929166666667,
+   "text": "This is how astronomers weigh the Sun.",
+   "file": "seg_00_02_886e69b27f.wav"
+  },
+  {
+   "start": 25.664291666666667,
+   "end": 31.831125,
+   "text": "Mercury, close in, races along at around forty-seven kilometres per second.",
+   "file": "seg_00_03_bf440422ad.wav"
+  },
+  {
+   "start": 32.426125,
+   "end": 34.722875,
+   "text": "Earth travels at about thirty.",
+   "file": "seg_00_04_a384ea93e0.wav"
+  },
+  {
+   "start": 35.317875,
+   "end": 40.437375,
+   "text": "Neptune, far out in the cold, moves at only about five and a half.",
+   "file": "seg_00_05_823e94d9b1.wav"
+  },
+  {
+   "start": 41.032375,
+   "end": 48.76620833333333,
+   "text": "Nearly all the mass of the solar system is concentrated at the center, so speeds fall steadily with distance.",
+   "file": "seg_00_06_8857692221.wav"
+  },
+  {
+   "start": 50.29620833333333,
+   "end": 55.65108333333333,
+   "text": "This follows from the laws Isaac Newton set out in the seventeenth century.",
+   "file": "seg_01_00_3f160fb23a.wav"
+  },
+  {
+   "start": 56.24608333333333,
+   "end": 61.96508333333333,
+   "text": "Move four times farther from a central mass, and orbital speed drops by half.",
+   "file": "seg_01_01_e83b3b3cc4.wav"
+  },
+  {
+   "start": 62.56008333333333,
+   "end": 68.34454166666667,
+   "text": "The rule lets astronomers ask a pointed question of any rotating system.",
+   "file": "seg_01_02_be09ae6e1d.wav"
+  },
+  {
+   "start": 68.93954166666667,
+   "end": 71.749125,
+   "text": "Does the motion match the matter we can see?",
+   "file": "seg_01_03_26bdaa89e8.wav"
+  },
+  {
+   "start": 73.279125,
+   "end": 77.0295,
+   "text": "A spiral galaxy is a natural place to ask it.",
+   "file": "seg_02_00_347806eb0c.wav"
+  },
+  {
+   "start": 77.6245,
+   "end": 84.22366666666667,
+   "text": "Its light is brightest toward the middle, where stars crowd together, and fades toward the edges.",
+   "file": "seg_02_01_aed39e3e3b.wav"
+  },
+  {
+   "start": 84.81866666666667,
+   "end": 91.28108333333333,
+   "text": "If light were a fair guide to mass, most of the galaxy's matter would sit in the inner regions.",
+   "file": "seg_02_02_60f1e46fb9.wav"
+  },
+  {
+   "start": 91.87608333333333,
+   "end": 101.906,
+   "text": "Stars and gas far outside that bright core should behave something like the outer planets, orbiting more and more slowly as we go farther out.",
+   "file": "seg_02_03_312ca20b3b.wav"
+  },
+  {
+   "start": 102.501,
+   "end": 109.213,
+   "text": "A graph of speed against distance, called a rotation curve, should climb at first and then decline.",
+   "file": "seg_02_04_fee282a09b.wav"
+  },
+  {
+   "start": 110.743,
+   "end": 114.521875,
+   "text": "Measuring such a curve relies on the Doppler effect.",
+   "file": "seg_03_00_6b2d891fd1.wav"
+  },
+  {
+   "start": 115.116875,
+   "end": 121.44779166666666,
+   "text": "In a galaxy tilted to our view, one side swings toward us while the other swings away.",
+   "file": "seg_03_01_ced88e229a.wav"
+  },
+  {
+   "start": 122.04279166666667,
+   "end": 129.830875,
+   "text": "Light from the approaching side is shifted slightly toward the blue, and light from the receding side toward the red.",
+   "file": "seg_03_02_80c7ba54cb.wav"
+  },
+  {
+   "start": 130.425875,
+   "end": 137.83120833333334,
+   "text": "By placing a spectrograph across different parts of the disk, astronomers can read the speed at each distance.",
+   "file": "seg_03_03_fdfe1fad58.wav"
+  },
+  {
+   "start": 138.42620833333334,
+   "end": 145.410125,
+   "text": "For faint outer regions, with older instruments, a single usable spectrum could take many hours.",
+   "file": "seg_03_04_1330c2d7e2.wav"
+  },
+  {
+   "start": 146.940125,
+   "end": 150.118375,
+   "text": "There had been early hints that something was amiss.",
+   "file": "seg_04_00_7368ffa614.wav"
+  },
+  {
+   "start": 150.713375,
+   "end": 164.411,
+   "text": "In the nineteen thirties, the Dutch astronomer Jan Oort studied how stars move up and down through the disk of the Milky Way, and suggested that more mass was needed than the visible stars supplied.",
+   "file": "seg_04_01_37e4756ebe.wav"
+  },
+  {
+   "start": 165.006,
+   "end": 169.51675,
+   "text": "Later work showed that much of that local shortfall could be revised.",
+   "file": "seg_04_02_f64c54dd5a.wav"
+  },
+  {
+   "start": 170.11175,
+   "end": 180.59329166666666,
+   "text": "In nineteen thirty-three, Fritz Zwicky found galaxies in a distant cluster moving far too quickly, a result we will return to in the next chapter.",
+   "file": "seg_04_03_2bbc2b6d03.wav"
+  },
+  {
+   "start": 181.18829166666666,
+   "end": 190.937625,
+   "text": "In nineteen thirty-nine, Horace Babcock measured the rotation of Andromeda and found surprisingly high speeds in its outer parts.",
+   "file": "seg_04_04_ed8c205f60.wav"
+  },
+  {
+   "start": 191.532625,
+   "end": 195.42808333333332,
+   "text": "None of these changed the direction of the field at the time.",
+   "file": "seg_04_05_d609959bac.wav"
+  },
+  {
+   "start": 196.95808333333332,
+   "end": 202.31275,
+   "text": "The scientist most closely associated with the turning point is Vera Rubin.",
+   "file": "seg_05_00_be6138d274.wav"
+  },
+  {
+   "start": 202.90775,
+   "end": 213.50620833333332,
+   "text": "Born in Philadelphia in nineteen twenty-eight and raised partly in Washington, she became fascinated by the stars watching them from her bedroom window.",
+   "file": "seg_05_01_256b265a19.wav"
+  },
+  {
+   "start": 214.10120833333335,
+   "end": 225.80133333333333,
+   "text": "She studied at Vassar College and Cornell, and earned her doctorate at Georgetown University while raising young children, in a profession that often excluded women.",
+   "file": "seg_05_02_b1bc8d6e72.wav"
+  },
+  {
+   "start": 226.39633333333333,
+   "end": 234.21029166666668,
+   "text": "In nineteen sixty-five she became the first woman officially permitted to observe at Palomar Observatory.",
+   "file": "seg_05_03_aebe2717fe.wav"
+  },
+  {
+   "start": 235.74029166666668,
+   "end": 244.91383333333334,
+   "text": "In nineteen sixty-five, Rubin joined the Department of Terrestrial Magnetism at the Carnegie Institution in Washington.",
+   "file": "seg_06_00_5062a39b98.wav"
+  },
+  {
+   "start": 245.50883333333334,
+   "end": 255.73175,
+   "text": "There she began a long collaboration with Kent Ford, an instrument builder who had developed a sensitive spectrograph using an electronic image tube.",
+   "file": "seg_06_01_6f0a33c743.wav"
+  },
+  {
+   "start": 256.32675,
+   "end": 267.1580833333333,
+   "text": "It recorded faint light far more efficiently than a photographic plate alone, bringing regions well away from a galaxy's bright center within reach.",
+   "file": "seg_06_02_81b52c3c00.wav"
+  },
+  {
+   "start": 268.68808333333334,
+   "end": 271.754875,
+   "text": "Their first major target was Andromeda.",
+   "file": "seg_07_00_015a65c90a.wav"
+  },
+  {
+   "start": 272.349875,
+   "end": 281.1922916666667,
+   "text": "In nineteen seventy, Rubin and Ford published velocities for dozens of glowing clouds of gas spread across the galaxy.",
+   "file": "seg_07_01_3e1905b10a.wav"
+  },
+  {
+   "start": 281.78729166666665,
+   "end": 289.55129166666666,
+   "text": "These regions, lit by hot young stars, produce sharp emission lines that make excellent markers of motion.",
+   "file": "seg_07_02_28bb1543fa.wav"
+  },
+  {
+   "start": 290.1462916666667,
+   "end": 299.71429166666667,
+   "text": "As far out as the measurements reached, the speeds did not fall away in the manner one would expect if the galaxy's mass followed its light.",
+   "file": "seg_07_03_94f92eec77.wav"
+  },
+  {
+   "start": 301.24429166666664,
+   "end": 306.01120833333334,
+   "text": "Optical light ends where the stars thin out, but galaxies do not.",
+   "file": "seg_08_00_63774c501c.wav"
+  },
+  {
+   "start": 306.6062083333333,
+   "end": 316.0634166666667,
+   "text": "Cool hydrogen gas often extends much farther, and it emits a faint radio signal with a wavelength of twenty-one centimetres.",
+   "file": "seg_08_01_4695a8a632.wav"
+  },
+  {
+   "start": 316.65841666666665,
+   "end": 330.32729166666667,
+   "text": "Predicted in the nineteen forties and first detected from our galaxy in nineteen fifty-one, this signal allowed radio astronomers to keep tracing rotation long after visible light had faded.",
+   "file": "seg_08_02_b1b046a367.wav"
+  },
+  {
+   "start": 330.9222916666667,
+   "end": 337.54879166666666,
+   "text": "Morton Roberts and colleagues showed that Andromeda's curve stayed high into these outer reaches.",
+   "file": "seg_08_03_b47d0c5a9c.wav"
+  },
+  {
+   "start": 338.1437916666667,
+   "end": 351.20729166666666,
+   "text": "In the nineteen seventies, Albert Bosma, in his doctoral work in the Netherlands, mapped hydrogen in a set of galaxies and found the same extended, level behavior again and again.",
+   "file": "seg_08_04_504a564408.wav"
+  },
+  {
+   "start": 352.7372916666667,
+   "end": 358.457375,
+   "text": "Rubin, Ford, and Norbert Thonnard then turned to a wider sample of spirals.",
+   "file": "seg_09_00_3ceb98672e.wav"
+  },
+  {
+   "start": 359.052375,
+   "end": 367.365125,
+   "text": "By nineteen eighty they had reported on twenty-one galaxies of a particular type, ranging from small to enormous.",
+   "file": "seg_09_01_4361465330.wav"
+  },
+  {
+   "start": 367.960125,
+   "end": 373.0217083333333,
+   "text": "Their curves rose and then, broadly, stayed flat or kept climbing slightly.",
+   "file": "seg_09_02_f240112158.wav"
+  },
+  {
+   "start": 373.61670833333335,
+   "end": 376.33304166666665,
+   "text": "One galaxy might have been an oddity.",
+   "file": "seg_09_03_d54d5ba9a9.wav"
+  },
+  {
+   "start": 376.9280416666667,
+   "end": 382.64320833333335,
+   "text": "A consistent pattern across many was a statement about how galaxies are built.",
+   "file": "seg_09_04_d9544aea69.wav"
+  },
+  {
+   "start": 384.1732083333333,
+   "end": 386.77675,
+   "text": "Consider what a flat curve implies.",
+   "file": "seg_10_00_71c71d7771.wav"
+  },
+  {
+   "start": 387.37175,
+   "end": 394.81266666666664,
+   "text": "If speed stays constant while distance doubles, then the mass enclosed within the orbit must also double.",
+   "file": "seg_10_01_9bd8d46568.wav"
+  },
+  {
+   "start": 395.40766666666667,
+   "end": 401.45504166666666,
+   "text": "Each step outward adds more gravitating material, even where there is very little light.",
+   "file": "seg_10_02_d1cd3a98a6.wav"
+  },
+  {
+   "start": 402.0500416666667,
+   "end": 411.3183333333333,
+   "text": "The conclusion is that the visible disk sits inside something larger and more massive, extending well beyond the last bright stars.",
+   "file": "seg_10_03_2ac15a2dc4.wav"
+  },
+  {
+   "start": 411.91333333333336,
+   "end": 414.147125,
+   "text": "Astronomers call this a halo.",
+   "file": "seg_10_04_03386317d0.wav"
+  },
+  {
+   "start": 415.677125,
+   "end": 420.4037916666667,
+   "text": "The idea of massive halos was also arriving from theory.",
+   "file": "seg_11_00_88b3fbdf3a.wav"
+  },
+  {
+   "start": 420.99879166666665,
+   "end": 437.020125,
+   "text": "In the early nineteen seventies, Jeremiah Ostriker and James Peebles used computer calculations to show that a thin, rotating disk of stars on its own tends to become unstable, buckling into a bar-like shape.",
+   "file": "seg_11_01_36f4f6ee0b.wav"
+  },
+  {
+   "start": 437.615125,
+   "end": 442.2915,
+   "text": "Surrounding it with a massive, rounder halo helped keep it intact.",
+   "file": "seg_11_02_13a35902c1.wav"
+  },
+  {
+   "start": 442.8865,
+   "end": 460.1451666666667,
+   "text": "In nineteen seventy-four, two groups, one led by Jaan Einasto in Estonia and another including Ostriker, Peebles, and Amos Yahil, argued from several kinds of evidence that galaxies carry far more mass than their light suggests.",
+   "file": "seg_11_03_c6523abb5d.wav"
+  },
+  {
+   "start": 461.65383333333335,
+   "end": 465.0319166666667,
+   "text": "Our own galaxy takes part in the same pattern.",
+   "file": "seg_12_00_fd3be8e97f.wav"
+  },
+  {
+   "start": 465.62691666666666,
+   "end": 476.84825,
+   "text": "The Sun circles the center of the Milky Way at something over two hundred kilometres per second, completing one orbit in roughly two hundred and thirty million years.",
+   "file": "seg_12_01_6b85333d84.wav"
+  },
+  {
+   "start": 477.44325,
+   "end": 487.10404166666666,
+   "text": "The visible stars and gas inside our orbit supply much, but not all, of the pull required, and farther out the shortfall grows.",
+   "file": "seg_12_02_dadafa8e58.wav"
+  },
+  {
+   "start": 487.6990416666667,
+   "end": 500.6039583333333,
+   "text": "Recent measurements using the European Space Agency's Gaia spacecraft have prompted discussion about whether the Milky Way's curve begins to decline in its far outskirts.",
+   "file": "seg_12_03_14ecd81ce4.wav"
+  },
+  {
+   "start": 501.19895833333334,
+   "end": 509.3740833333333,
+   "text": "Those studies depend on assumptions about a galaxy that has been disturbed by neighbors, and the question remains open.",
+   "file": "seg_12_04_0855297063.wav"
+  },
+  {
+   "start": 510.90408333333335,
+   "end": 516.5663333333333,
+   "text": "The most direct reading is that galaxies contain a large amount of unseen matter.",
+   "file": "seg_13_00_5690714436.wav"
+  },
+  {
+   "start": 517.1613333333333,
+   "end": 520.7865,
+   "text": "It is not the only reading that has been proposed.",
+   "file": "seg_13_01_f42b0ee2bf.wav"
+  },
+  {
+   "start": 521.3815,
+   "end": 534.3006666666666,
+   "text": "In nineteen eighty-three, the Israeli physicist Mordehai Milgrom suggested that gravity, or the law of motion, behaves differently at extremely low accelerations.",
+   "file": "seg_13_02_045ad1d357.wav"
+  },
+  {
+   "start": 534.8956666666667,
+   "end": 552.3463333333333,
+   "text": "His proposal, known as modified Newtonian dynamics, or MOND, accounts for many galaxy rotation curves with notable economy, and it highlights tight regularities between visible matter and motion that any theory should explain.",
+   "file": "seg_13_03_5ee8af92fd.wav"
+  },
+  {
+   "start": 552.7493333333333,
+   "end": 562.9634583333333,
+   "text": "Most cosmologists nevertheless find that it struggles with other evidence, especially on larger scales, and it remains a minority position.",
+   "file": "seg_13_04_f5a909d776.wav"
+  },
+  {
+   "start": 564.4934583333334,
+   "end": 566.6456666666667,
+   "text": "It is worth being precise.",
+   "file": "seg_14_00_d3aa517fb6.wav"
+  },
+  {
+   "start": 567.2406666666667,
+   "end": 575.2193333333333,
+   "text": "Rotation curves show that visible matter acting under Newton's laws cannot explain the gravity in galaxies.",
+   "file": "seg_14_01_d4e2899811.wav"
+  },
+  {
+   "start": 575.8143333333334,
+   "end": 582.9201666666667,
+   "text": "They do not, by themselves, reveal what the extra ingredient is, or even prove that it is matter.",
+   "file": "seg_14_02_5244d82335.wav"
+  },
+  {
+   "start": 584.4501666666666,
+   "end": 597.0083333333333,
+   "text": "Rubin received the United States National Medal of Science in nineteen ninety-three, and spent much of her life encouraging others, particularly young women, to take up astronomy.",
+   "file": "seg_15_00_7ab1d52d5f.wav"
+  },
+  {
+   "start": 597.6033333333334,
+   "end": 600.8786666666666,
+   "text": "She died in December two thousand and sixteen.",
+   "file": "seg_15_01_082e25810e.wav"
+  },
+  {
+   "start": 601.4736666666666,
+   "end": 605.7363333333333,
+   "text": "A large new observatory in Chile now carries her name.",
+   "file": "seg_15_02_bfca7e950f.wav"
+  },
+  {
+   "start": 606.3313333333333,
+   "end": 612.8810416666666,
+   "text": "Her measurements helped move an uncomfortable idea from the margins to the center of science.",
+   "file": "seg_15_03_679713ebce.wav"
+  },
+  {
+   "start": 613.4760416666667,
+   "end": 622.4080416666667,
+   "text": "To test that idea, we should ask whether the universe tells the same story through methods that have nothing to do with spinning disks.",
+   "file": "seg_15_04_4e330a0ba1.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 8.286333333333333,
+   "end": 50.29620833333333,
+   "vis": [
+    "solar system planets",
+    "planet orbits nasa",
+    "sun planets montage"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 50.29620833333333,
+   "end": 73.279125,
+   "vis": [
+    "neptune voyager",
+    "newton gravity orbit",
+    "solar system illustration"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 73.279125,
+   "end": 110.743,
+   "vis": [
+    "spiral galaxy face on",
+    "pinwheel galaxy m101",
+    "whirlpool galaxy m51"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 110.743,
+   "end": 146.940125,
+   "vis": [
+    "doppler effect galaxy rotation",
+    "edge on spiral galaxy",
+    "sombrero galaxy"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 146.940125,
+   "end": 196.95808333333332,
+   "vis": [
+    "coma cluster galaxies",
+    "jan oort astronomer",
+    "milky way stars motion"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 196.95808333333332,
+   "end": 235.74029166666668,
+   "vis": [
+    "vera rubin",
+    "vera rubin astronomer telescope",
+    "rubin image tube spectrograph"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 235.74029166666668,
+   "end": 268.68808333333334,
+   "vis": [
+    "kent ford spectrograph",
+    "observatory telescope historic night",
+    "kitt peak observatory"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 268.68808333333334,
+   "end": 301.24429166666664,
+   "vis": [
+    "andromeda galaxy detail",
+    "andromeda galaxy ultraviolet",
+    "andromeda infrared"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 301.24429166666664,
+   "end": 352.7372916666667,
+   "vis": [
+    "radio telescope dish",
+    "hydrogen map galaxy radio",
+    "very large array"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 352.7372916666667,
+   "end": 384.1732083333333,
+   "vis": [
+    "spiral galaxies collection hubble",
+    "ngc spiral galaxy",
+    "galaxy mosaic types"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 384.1732083333333,
+   "end": 415.677125,
+   "vis": [
+    "galaxy rotation curve diagram",
+    "triangulum galaxy m33",
+    "spiral galaxy outer disk"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 415.677125,
+   "end": 461.65383333333335,
+   "vis": [
+    "dark matter halo simulation",
+    "dark matter halo galaxy illustration",
+    "galaxy simulation"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 461.65383333333335,
+   "end": 510.90408333333335,
+   "vis": [
+    "milky way galaxy illustration",
+    "sun position milky way",
+    "gaia milky way map"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 510.90408333333335,
+   "end": 564.4934583333334,
+   "vis": [
+    "low surface brightness galaxy",
+    "dwarf galaxy hubble",
+    "galaxy faint diffuse"
+   ]
+  },
+  {
+   "index": 14,
+   "start": 564.4934583333334,
+   "end": 584.4501666666666,
+   "vis": [
+    "dwarf galaxy",
+    "galaxy halo faint stars",
+    "spiral galaxy deep exposure"
+   ]
+  },
+  {
+   "index": 15,
+   "start": 584.4501666666666,
+   "end": 622.4080416666667,
+   "vis": [
+    "vera rubin portrait",
+    "rubin observatory chile",
+    "vera rubin observatory night"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  8.286333333333333
+ ],
+ "duration": 625.0333333333333,
+ "frames": 18751,
+ "pause_scale": 0.85,
+ "speech_seconds": 556.0667083333333,
+ "words": 1272,
+ "wpm_effective": 124.27504021495196
+}

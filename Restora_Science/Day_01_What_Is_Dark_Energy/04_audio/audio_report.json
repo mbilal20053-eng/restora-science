@@ -1,0 +1,37 @@
+{
+ "voice": "Kokoro-82M (Apache 2.0) stock voices am_onyx 55% + am_michael 45%",
+ "speed": 0.81,
+ "words": 100,
+ "speech_start_s": 0.45,
+ "speech_end_s": 53.123,
+ "pauses_s": [
+  0.8,
+  0.677,
+  0.677,
+  0.527,
+  0.527,
+  0.527,
+  0.677,
+  0.677,
+  0.8,
+  0.677,
+  0.677,
+  0.677,
+  0.8
+ ],
+ "wpm_including_pauses": 113.9,
+ "wpm_while_speaking": 136.5,
+ "voice_master": {
+  "integrated_lufs": -14.1,
+  "lra_lu": 2.2,
+  "true_peak_dbfs": -1.8
+ },
+ "voice_chain": "highpass=f=70,equalizer=f=150:t=o:w=1.1:g=2.5,deesser=i=0.35:m=0.5:f=0.5,acompressor=threshold=-22dB:ratio=2.5:attack=12:release=220:knee=4",
+ "bed_lufs": -43.09,
+ "bed_relative_to_voice_db": -29.0,
+ "final_mix": {
+  "integrated_lufs": -14.0,
+  "lra_lu": 2.2,
+  "true_peak_dbfs": -4.4
+ }
+}

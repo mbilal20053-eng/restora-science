@@ -1,0 +1,490 @@
+{
+ "chapter": 10,
+ "title": "A Day and a Night on the Moon",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.3855,
+   "text": "Chapter Ten. A Day and a Night on the Moon.",
+   "file": "title"
+  },
+  {
+   "start": 8.1855,
+   "end": 13.341708333333333,
+   "text": "Imagine standing on a plain near the Moon's equator just before dawn.",
+   "file": "seg_00_00_6195fc60f6.wav"
+  },
+  {
+   "start": 15.241708333333333,
+   "end": 22.374458333333333,
+   "text": "The sky is black, and the stars do not twinkle, because there is no air to disturb their light.",
+   "file": "seg_00_01_a36b267272.wav"
+  },
+  {
+   "start": 24.27445833333333,
+   "end": 28.574666666666666,
+   "text": "Then, at the horizon, a hard point of sunlight appears.",
+   "file": "seg_00_02_44b4c2315e.wav"
+  },
+  {
+   "start": 30.474666666666668,
+   "end": 35.479,
+   "text": "There is no colour in the sky, no slow brightening, no birdsong.",
+   "file": "seg_00_03_b83ccb63bb.wav"
+  },
+  {
+   "start": 37.379,
+   "end": 47.741125,
+   "text": "The Sun simply clears the edge of the world, and the ground in front of you is suddenly lit, while every pebble throws a long, sharp shadow.",
+   "file": "seg_00_04_f0b6deb6fb.wav"
+  },
+  {
+   "start": 52.681125,
+   "end": 55.20645833333333,
+   "text": "That morning lasts a long time.",
+   "file": "seg_01_00_7744f67715.wav"
+  },
+  {
+   "start": 57.106458333333336,
+   "end": 66.16591666666666,
+   "text": "Because the Moon turns once for every orbit, one full cycle of day and night takes about twenty-nine and a half Earth days.",
+   "file": "seg_01_01_56df3e7d9f.wav"
+  },
+  {
+   "start": 68.06591666666667,
+   "end": 77.018,
+   "text": "The Sun rises, crawls slowly up the sky for about a week, reaches its highest point, and takes another week to set.",
+   "file": "seg_01_02_1433a3bf7c.wav"
+  },
+  {
+   "start": 78.918,
+   "end": 81.68495833333333,
+   "text": "Then comes a night of about two weeks.",
+   "file": "seg_01_03_b60550e0d7.wav"
+  },
+  {
+   "start": 83.58495833333333,
+   "end": 97.05691666666667,
+   "text": "The line between day and night, the terminator, sweeps across the lunar surface at about fifteen kilometres per hour at the equator, roughly the pace of a gentle bicycle ride.",
+   "file": "seg_01_04_30ba14279f.wav"
+  },
+  {
+   "start": 101.99691666666666,
+   "end": 108.27070833333333,
+   "text": "Without air or oceans to spread the heat around, temperatures swing to extremes.",
+   "file": "seg_02_00_236facd645.wav"
+  },
+  {
+   "start": 110.17070833333334,
+   "end": 122.08725,
+   "text": "Measurements by the Diviner instrument show that the equator can reach about one hundred and twenty degrees Celsius in the middle of the lunar day, hotter than boiling water.",
+   "file": "seg_02_01_80632a9777.wav"
+  },
+  {
+   "start": 123.98725,
+   "end": 130.50975,
+   "text": "During the long night, the same ground falls to around minus one hundred and thirty degrees.",
+   "file": "seg_02_02_918f7d4da6.wav"
+  },
+  {
+   "start": 132.40975,
+   "end": 141.06920833333334,
+   "text": "The loose soil is an excellent insulator, so just below the surface, the temperature barely changes at all.",
+   "file": "seg_02_03_f42b70bdf8.wav"
+  },
+  {
+   "start": 146.00920833333333,
+   "end": 149.54495833333334,
+   "text": "The sky above remains black even at noon.",
+   "file": "seg_03_00_a621177928.wav"
+  },
+  {
+   "start": 151.44495833333335,
+   "end": 155.952875,
+   "text": "On Earth, air scatters sunlight and fills the sky with blue.",
+   "file": "seg_03_01_73d30b557e.wav"
+  },
+  {
+   "start": 157.852875,
+   "end": 163.506875,
+   "text": "On the Moon, the Sun shines like a searing white disc set against darkness.",
+   "file": "seg_03_02_ed68dccbb1.wav"
+  },
+  {
+   "start": 165.406875,
+   "end": 176.74675,
+   "text": "Astronauts' photographs show few stars in the sky, not because the stars were missing, but because their cameras were set for the brightly lit ground.",
+   "file": "seg_03_03_7c38ea91ee.wav"
+  },
+  {
+   "start": 178.64675,
+   "end": 183.36975,
+   "text": "To see stars, you would have to shade your eyes from the glare and wait.",
+   "file": "seg_03_04_2007dd770a.wav"
+  },
+  {
+   "start": 188.30975,
+   "end": 191.51141666666666,
+   "text": "The Moon is not entirely without gas.",
+   "file": "seg_04_00_85c3607724.wav"
+  },
+  {
+   "start": 193.41141666666667,
+   "end": 200.57979166666667,
+   "text": "Around it hangs an exosphere, so thin that its atoms almost never collide with one another.",
+   "file": "seg_04_01_5706d4667c.wav"
+  },
+  {
+   "start": 202.47979166666667,
+   "end": 211.82179166666666,
+   "text": "Helium, argon, sodium and other atoms are released from the surface by sunlight, the solar wind and small impacts.",
+   "file": "seg_04_02_8edaccc524.wav"
+  },
+  {
+   "start": 213.72179166666666,
+   "end": 227.27045833333332,
+   "text": "Between two thousand and thirteen and two thousand and fourteen, NASA's LADEE spacecraft orbited low over the Moon to study this tenuous envelope and the dust above the surface.",
+   "file": "seg_04_03_131bd19ecb.wav"
+  },
+  {
+   "start": 232.21045833333332,
+   "end": 235.40079166666666,
+   "text": "The lunar surface also collects the Sun.",
+   "file": "seg_05_00_096b938e5b.wav"
+  },
+  {
+   "start": 237.30079166666667,
+   "end": 245.24491666666665,
+   "text": "Particles from the solar wind strike the bare ground and lodge in the outermost layers of the soil grains.",
+   "file": "seg_05_01_49494b2d38.wav"
+  },
+  {
+   "start": 247.14491666666666,
+   "end": 259.42970833333334,
+   "text": "Apollo eleven carried a simple experiment to catch them: a sheet of aluminium foil, hung on a pole and facing the Sun, then rolled up and brought home.",
+   "file": "seg_05_02_4392b71590.wav"
+  },
+  {
+   "start": 261.3297083333333,
+   "end": 264.962,
+   "text": "Swiss scientists measured the gases trapped in it.",
+   "file": "seg_05_03_add216d3cb.wav"
+  },
+  {
+   "start": 266.862,
+   "end": 274.95479166666667,
+   "text": "Later crews repeated the experiment, and lunar soil itself turned out to be an archive of the Sun's history.",
+   "file": "seg_05_04_0c4d0ba64f.wav"
+  },
+  {
+   "start": 279.89479166666666,
+   "end": 283.11445833333335,
+   "text": "Lunar dust is unlike dust on Earth.",
+   "file": "seg_06_00_030239b89e.wav"
+  },
+  {
+   "start": 285.0144583333333,
+   "end": 294.714375,
+   "text": "With no wind or water to round off the grains, they remain sharp and jagged, many fragments of glass and broken rock.",
+   "file": "seg_06_01_d971c5fc2a.wav"
+  },
+  {
+   "start": 296.614375,
+   "end": 310.35920833333336,
+   "text": "They clung to everything the Apollo crews touched, scratched visors, clogged equipment, and drifted into the lunar module, where astronauts said it smelled a little like spent gunpowder.",
+   "file": "seg_06_02_e9bdc13b39.wav"
+  },
+  {
+   "start": 312.25920833333333,
+   "end": 319.634125,
+   "text": "Handling this dust is one of the practical challenges for anyone planning to stay longer on the Moon.",
+   "file": "seg_06_03_7624fc0199.wav"
+  },
+  {
+   "start": 324.574125,
+   "end": 336.236375,
+   "text": "Without a thick atmosphere or a global magnetic field, the surface is exposed to radiation from the Sun and from distant cosmic sources.",
+   "file": "seg_07_00_a98cd4d4ef.wav"
+  },
+  {
+   "start": 338.136375,
+   "end": 353.17629166666666,
+   "text": "In two thousand and nineteen, an instrument on the Chang'e four lander measured the dose on the far side, and found it to be roughly two to three times the dose inside the International Space Station.",
+   "file": "seg_07_01_0e91427109.wav"
+  },
+  {
+   "start": 355.0762916666667,
+   "end": 363.43179166666664,
+   "text": "For future explorers, longer stays will mean thicker shelters, perhaps built under the lunar soil itself.",
+   "file": "seg_07_02_8c7bdde3d9.wav"
+  },
+  {
+   "start": 368.37179166666664,
+   "end": 371.5593333333333,
+   "text": "The Moon is also not completely still.",
+   "file": "seg_08_00_7b05196e70.wav"
+  },
+  {
+   "start": 373.45933333333335,
+   "end": 382.7529166666667,
+   "text": "Seismometers left by Apollo crews recorded moonquakes from nineteen sixty-nine until nineteen seventy-seven.",
+   "file": "seg_08_01_34830b9374.wav"
+  },
+  {
+   "start": 384.65291666666667,
+   "end": 392.16225,
+   "text": "Most were weak and came from deep inside the Moon, often in step with the tides raised by the Earth.",
+   "file": "seg_08_02_a7c69978dc.wav"
+  },
+  {
+   "start": 394.06225,
+   "end": 400.4195833333333,
+   "text": "Others came from meteorite impacts or from the daily heating and cooling of the crust.",
+   "file": "seg_08_03_6647e6335e.wav"
+  },
+  {
+   "start": 402.31958333333336,
+   "end": 411.807625,
+   "text": "A few were shallow and stronger, and because the dry, cold Moon rings almost like a bell, some lasted for many minutes.",
+   "file": "seg_08_04_479ed17768.wav"
+  },
+  {
+   "start": 416.747625,
+   "end": 421.74441666666667,
+   "text": "Some of those quakes may be linked to a slow change in the Moon itself.",
+   "file": "seg_09_00_1fa370e58e.wav"
+  },
+  {
+   "start": 423.64441666666664,
+   "end": 438.64166666666665,
+   "text": "As the interior has cooled over billions of years, the Moon has contracted, its diameter shrinking by about fifty metres over the last several hundred million years, according to one estimate.",
+   "file": "seg_09_01_d78321cacd.wav"
+  },
+  {
+   "start": 440.5416666666667,
+   "end": 452.54316666666665,
+   "text": "Like the skin of a drying grape, the crust has wrinkled into small cliffs called lobate scarps, found by the Lunar Reconnaissance Orbiter all over the Moon.",
+   "file": "seg_09_02_2bcd583ff4.wav"
+  },
+  {
+   "start": 454.4431666666667,
+   "end": 458.34,
+   "text": "Some appear very young, and some may still be active.",
+   "file": "seg_09_03_cf796e2920.wav"
+  },
+  {
+   "start": 463.28,
+   "end": 467.702,
+   "text": "Few spacecraft have watched a lunar sunset from the surface.",
+   "file": "seg_10_00_2d6570db61.wav"
+  },
+  {
+   "start": 469.602,
+   "end": 483.34233333333333,
+   "text": "In March two thousand and twenty-five, the commercial lander Blue Ghost, built by Firefly Aerospace, touched down in the Sea of Crises and operated through a full lunar day.",
+   "file": "seg_10_01_70f01c5e1b.wav"
+  },
+  {
+   "start": 485.2423333333333,
+   "end": 494.53616666666665,
+   "text": "As its day ended, it photographed the Sun sinking toward the horizon, and kept working for a few hours into the lunar night.",
+   "file": "seg_10_02_ee3903d74d.wav"
+  },
+  {
+   "start": 496.4361666666667,
+   "end": 505.7305416666667,
+   "text": "Blue Ghost also watched the Earth eclipse the Sun, a lunar view of what we on Earth saw as a total eclipse of the Moon.",
+   "file": "seg_10_03_66fcb3c025.wav"
+  },
+  {
+   "start": 510.6705416666667,
+   "end": 512.99975,
+   "text": "Then the lunar night begins.",
+   "file": "seg_11_00_f340e9b3fd.wav"
+  },
+  {
+   "start": 514.89975,
+   "end": 519.1115416666667,
+   "text": "For two weeks, the ground slowly loses its heat to space.",
+   "file": "seg_11_01_cb12cdb3b5.wav"
+  },
+  {
+   "start": 521.0115416666666,
+   "end": 532.6378333333333,
+   "text": "If you stood on the near side, the Earth would hang in the black sky, moving very little from night to night, going through its own phases opposite to the Moon's.",
+   "file": "seg_11_02_f7741bff7a.wav"
+  },
+  {
+   "start": 534.5378333333333,
+   "end": 547.180625,
+   "text": "At midnight on the Moon, the Earth would be full, nearly four times wider than the full Moon appears to us, and its blue light would fall softly across the grey plains.",
+   "file": "seg_11_03_83bb8f5af7.wav"
+  },
+  {
+   "start": 552.120625,
+   "end": 558.6260416666667,
+   "text": "In that earthlight, the craters and boulders would show faintly, the shadows soft and pale.",
+   "file": "seg_12_00_b1e3f373a2.wav"
+  },
+  {
+   "start": 560.5260416666666,
+   "end": 569.3533333333334,
+   "text": "Nothing would move, apart from the slow turning of the stars and the clouds sliding across the face of the Earth above.",
+   "file": "seg_12_01_cfc509de19.wav"
+  },
+  {
+   "start": 571.2533333333333,
+   "end": 574.3472916666667,
+   "text": "This is the night we are travelling through.",
+   "file": "seg_12_02_7ce0ad03a6.wav"
+  },
+  {
+   "start": 576.2472916666667,
+   "end": 581.8985416666667,
+   "text": "Long, cold, and very quiet, waiting for the next sunrise, two weeks away.",
+   "file": "seg_12_03_30b21d5322.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 8.1855,
+   "end": 52.681125,
+   "vis": [
+    "lunar sunrise",
+    "sun over lunar horizon",
+    "moon surface sunrise"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 52.681125,
+   "end": 101.99691666666666,
+   "vis": [
+    "lunar day length diagram",
+    "moon rotation sun angle",
+    "moon terminator moving"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 101.99691666666666,
+   "end": 146.00920833333333,
+   "vis": [
+    "diviner temperature map moon",
+    "lunar surface temperature",
+    "moon thermal map day night"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 146.00920833333333,
+   "end": 188.30975,
+   "vis": [
+    "apollo astronaut black sky",
+    "lunar surface black sky stars",
+    "earth over lunar horizon"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 188.30975,
+   "end": 232.21045833333332,
+   "vis": [
+    "ladee spacecraft",
+    "lunar exosphere",
+    "moon horizon glow"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 232.21045833333332,
+   "end": 279.89479166666666,
+   "vis": [
+    "apollo 11 solar wind experiment",
+    "solar wind composition foil",
+    "apollo aluminium foil"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 279.89479166666666,
+   "end": 324.574125,
+   "vis": [
+    "lunar dust apollo suit",
+    "apollo dusty spacesuit",
+    "regolith grains microscope"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 324.574125,
+   "end": 368.37179166666664,
+   "vis": [
+    "cosmic rays moon radiation",
+    "change 4 radiation",
+    "space radiation illustration"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 368.37179166666664,
+   "end": 416.747625,
+   "vis": [
+    "apollo seismometer",
+    "moonquake",
+    "passive seismic experiment"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 416.747625,
+   "end": 463.28,
+   "vis": [
+    "lobate scarp moon lro",
+    "thrust fault moon",
+    "lunar scarp"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 463.28,
+   "end": 510.6705416666667,
+   "vis": [
+    "blue ghost lander sunset moon",
+    "blue ghost mare crisium",
+    "lunar sunset from surface"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 510.6705416666667,
+   "end": 552.120625,
+   "vis": [
+    "lunar night earthshine surface",
+    "moon night earth in sky",
+    "night lunar landscape"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 552.120625,
+   "end": 581.8985416666667,
+   "vis": [
+    "earth over moon horizon",
+    "full earth from moon",
+    "earthlit lunar surface"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  8.1855
+ ],
+ "duration": 584.5,
+ "frames": 17535,
+ "pause_scale": 1.9,
+ "speech_seconds": 432.7330416666667,
+ "words": 1004,
+ "wpm_effective": 105.00022768351164
+}

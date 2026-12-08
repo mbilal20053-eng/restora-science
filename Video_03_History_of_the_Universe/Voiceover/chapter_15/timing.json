@@ -1,0 +1,300 @@
+{
+ "chapter": 15,
+ "title": "The Milky Way",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.815666666666667,
+   "text": "Chapter Fifteen. The Milky Way.",
+   "file": "title"
+  },
+  {
+   "start": 7.615666666666667,
+   "end": 20.522583333333333,
+   "text": "We live in a barred spiral galaxy, a flat disc of stars, gas and dust about a hundred thousand light-years across, with a central bulge and a bar of stars.",
+   "file": "seg_00_00_b8194237be.wav"
+  },
+  {
+   "start": 22.122583333333335,
+   "end": 32.237125,
+   "text": "Our Sun lies in the disc, roughly twenty-six thousand light-years from the centre, in a minor spiral arm called the Orion Spur.",
+   "file": "seg_00_01_2ecd465d87.wav"
+  },
+  {
+   "start": 33.837125,
+   "end": 46.352041666666665,
+   "text": "The galaxy contains somewhere between a hundred billion and four hundred billion stars, and we cannot count them exactly, because most of the disc is hidden by dust.",
+   "file": "seg_00_02_17b861489b.wav"
+  },
+  {
+   "start": 50.51204166666667,
+   "end": 56.187583333333336,
+   "text": "From Earth, we see the disc edge-on, as a luminous band across the sky.",
+   "file": "seg_01_00_1bd181bc3a.wav"
+  },
+  {
+   "start": 57.78758333333333,
+   "end": 65.71204166666666,
+   "text": "The dark lanes along it are not gaps but clouds of dust, absorbing the light of the stars behind them.",
+   "file": "seg_01_01_04c152a4f6.wav"
+  },
+  {
+   "start": 67.31204166666667,
+   "end": 74.15066666666667,
+   "text": "Ancient peoples told stories about this band, and the name Milky Way comes from a Greek myth.",
+   "file": "seg_01_02_741997d16d.wav"
+  },
+  {
+   "start": 75.75066666666666,
+   "end": 84.725875,
+   "text": "In sixteen hundred and ten, Galileo turned his telescope to it and found that it was made of countless faint stars.",
+   "file": "seg_01_03_8bb2dc93a0.wav"
+  },
+  {
+   "start": 88.885875,
+   "end": 98.50395833333333,
+   "text": "Our best map of the galaxy comes from the European Space Agency's Gaia spacecraft, launched in two thousand and thirteen.",
+   "file": "seg_02_00_69f7f2a5c0.wav"
+  },
+  {
+   "start": 100.10395833333334,
+   "end": 112.89316666666667,
+   "text": "It measured the positions, distances and motions of nearly two billion stars with unprecedented accuracy, and its catalogues continue to produce discoveries.",
+   "file": "seg_02_01_43acda7704.wav"
+  },
+  {
+   "start": 114.49316666666667,
+   "end": 126.3835,
+   "text": "Gaia showed, for example, that the galactic disc is warped and rippled, and that stars move in patterns left by past encounters with other galaxies.",
+   "file": "seg_02_02_1361c64b0b.wav"
+  },
+  {
+   "start": 130.5435,
+   "end": 144.67091666666667,
+   "text": "Around the disc lies a roughly spherical halo, containing old stars and about a hundred and fifty globular clusters, which are dense balls of hundreds of thousands of stars.",
+   "file": "seg_03_00_c7809989d0.wav"
+  },
+  {
+   "start": 146.27091666666666,
+   "end": 150.68141666666668,
+   "text": "The oldest of these are around thirteen billion years old.",
+   "file": "seg_03_01_54d68623f1.wav"
+  },
+  {
+   "start": 152.28141666666667,
+   "end": 160.28908333333334,
+   "text": "Within the halo there are streams of stars that have been torn from small galaxies falling into the Milky Way.",
+   "file": "seg_03_02_5ca48bf216.wav"
+  },
+  {
+   "start": 161.88908333333333,
+   "end": 169.32483333333334,
+   "text": "These are fossil records of mergers, which Gaia and other surveys are now mapping in detail.",
+   "file": "seg_03_03_eae355def5.wav"
+  },
+  {
+   "start": 173.48483333333334,
+   "end": 179.36079166666667,
+   "text": "One of the most important discoveries from Gaia concerns a past collision.",
+   "file": "seg_04_00_1025cbebcb.wav"
+  },
+  {
+   "start": 180.96079166666667,
+   "end": 192.73645833333333,
+   "text": "About eight to eleven billion years ago, our young galaxy merged with a smaller galaxy, now called Gaia–Enceladus, or the Gaia–Sausage.",
+   "file": "seg_04_01_9452995ee8.wav"
+  },
+  {
+   "start": 194.33645833333333,
+   "end": 197.98491666666666,
+   "text": "Many of the stars in the inner halo came from it.",
+   "file": "seg_04_02_ceec6af9ee.wav"
+  },
+  {
+   "start": 199.58491666666666,
+   "end": 202.04008333333334,
+   "text": "It is one of several mergers.",
+   "file": "seg_04_03_58c1a034ab.wav"
+  },
+  {
+   "start": 203.64008333333334,
+   "end": 214.38795833333333,
+   "text": "The Milky Way is built, in part, from galaxies it has swallowed, and it is still doing so with the Sagittarius dwarf galaxy and others.",
+   "file": "seg_04_04_20526666cc.wav"
+  },
+  {
+   "start": 218.54795833333333,
+   "end": 223.84158333333335,
+   "text": "Orbiting the Milky Way are dozens of small satellite galaxies.",
+   "file": "seg_05_00_af0cd3473f.wav"
+  },
+  {
+   "start": 225.44158333333334,
+   "end": 239.54833333333335,
+   "text": "The most prominent are the Large and Small Magellanic Clouds, visible to the naked eye from the Southern Hemisphere, about a hundred and sixty thousand and two hundred thousand light-years away.",
+   "file": "seg_05_01_5b6b9a7d13.wav"
+  },
+  {
+   "start": 241.14833333333334,
+   "end": 252.8735,
+   "text": "They are believed to be on their first or second approach to the Milky Way, and the stream of gas trailing behind them stretches across a large part of the sky.",
+   "file": "seg_05_02_a71a7e742d.wav"
+  },
+  {
+   "start": 257.0335,
+   "end": 270.100125,
+   "text": "The visible disc is surrounded by a much larger halo of dark matter, which accounts for most of the galaxy's mass, about a trillion times the mass of the Sun in total.",
+   "file": "seg_06_00_6190c66209.wav"
+  },
+  {
+   "start": 271.700125,
+   "end": 277.75879166666664,
+   "text": "This is why the rotation of the galaxy continues to be fast at the edges.",
+   "file": "seg_06_01_3c8b183179.wav"
+  },
+  {
+   "start": 279.35879166666666,
+   "end": 292.12083333333334,
+   "text": "The nature of this dark matter remains unknown, and efforts to map its distribution, using stellar streams and the motions of satellite galaxies, continue.",
+   "file": "seg_06_02_ba70bd5cac.wav"
+  },
+  {
+   "start": 296.2808333333333,
+   "end": 310.09833333333336,
+   "text": "The Sun and its planets orbit the centre of the galaxy at a speed of about two hundred and thirty kilometres per second, and take roughly two hundred and thirty million years to complete one orbit.",
+   "file": "seg_07_00_b50bcd55c7.wav"
+  },
+  {
+   "start": 311.6983333333333,
+   "end": 317.27845833333333,
+   "text": "In the lifetime of the Sun, it has made about twenty trips around the galaxy.",
+   "file": "seg_07_01_87bd0abad8.wav"
+  },
+  {
+   "start": 318.87845833333336,
+   "end": 334.168125,
+   "text": "Our location, in a quiet region with relatively few violent events, is thought by some to be favourable to life, an idea known as the galactic habitable zone, though it is debated.",
+   "file": "seg_07_02_c8274e3fca.wav"
+  },
+  {
+   "start": 338.328125,
+   "end": 345.2535833333333,
+   "text": "So this is our galaxy, built from small pieces and enriched by generations of stars.",
+   "file": "seg_08_00_5bd3472842.wav"
+  },
+  {
+   "start": 346.85358333333335,
+   "end": 357.96279166666665,
+   "text": "It was in one quiet region of this galaxy, about four and a half billion years ago, that a cloud of gas began to collapse and form the Sun.",
+   "file": "seg_08_01_848d25d390.wav"
+  },
+  {
+   "start": 359.56279166666667,
+   "end": 365.4225833333333,
+   "text": "In the next chapters, we follow that cloud, and the beginning of the Solar System.",
+   "file": "seg_08_02_d17137defc.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.615666666666667,
+   "end": 50.51204166666667,
+   "vis": [
+    "milky way galaxy illustration",
+    "milky way structure diagram",
+    "milky way spiral arms"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 50.51204166666667,
+   "end": 88.885875,
+   "vis": [
+    "milky way night sky",
+    "milky way dark lane",
+    "milky way band observatory"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 88.885875,
+   "end": 130.5435,
+   "vis": [
+    "gaia spacecraft map",
+    "gaia milky way map",
+    "gaia data release"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 130.5435,
+   "end": 173.48483333333334,
+   "vis": [
+    "galactic halo globular clusters",
+    "globular cluster hubble",
+    "omega centauri"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 173.48483333333334,
+   "end": 218.54795833333333,
+   "vis": [
+    "gaia enceladus merger",
+    "milky way merger history",
+    "galactic archaeology"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 218.54795833333333,
+   "end": 257.0335,
+   "vis": [
+    "magellanic clouds",
+    "large magellanic cloud",
+    "small magellanic cloud"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 257.0335,
+   "end": 296.2808333333333,
+   "vis": [
+    "dark matter halo milky way",
+    "galaxy rotation curve milky way",
+    "milky way dark matter map"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 296.2808333333333,
+   "end": 338.328125,
+   "vis": [
+    "sun orbit galaxy",
+    "solar system galactic orbit",
+    "sun position milky way"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 338.328125,
+   "end": 365.4225833333333,
+   "vis": [
+    "night sky milky way arch calm",
+    "milky way over landscape",
+    "stars arch"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.615666666666667
+ ],
+ "duration": 368.03333333333336,
+ "frames": 11041,
+ "pause_scale": 1.6,
+ "speech_seconds": 289.32691666666665,
+ "words": 654,
+ "wpm_effective": 109.66808681497913
+}

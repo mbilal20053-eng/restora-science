@@ -1,0 +1,418 @@
+{
+ "chapter": 4,
+ "title": "Inflation",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.56725,
+   "text": "Chapter Four. Inflation.",
+   "file": "title"
+  },
+  {
+   "start": 7.36725,
+   "end": 12.167958333333333,
+   "text": "Two puzzles troubled cosmologists in the nineteen seventies.",
+   "file": "seg_00_00_e85bd236fd.wav"
+  },
+  {
+   "start": 13.767958333333333,
+   "end": 16.83470833333333,
+   "text": "The first is the horizon problem.",
+   "file": "seg_00_01_73377a0f7f.wav"
+  },
+  {
+   "start": 18.434708333333333,
+   "end": 35.101416666666665,
+   "text": "Opposite sides of the sky have almost exactly the same temperature in the cosmic microwave background, yet there has not been enough time since the Big Bang for them to have exchanged any signal, even at the speed of light.",
+   "file": "seg_00_02_813f7331d3.wav"
+  },
+  {
+   "start": 36.70141666666667,
+   "end": 39.23866666666667,
+   "text": "How did they come to match so well?",
+   "file": "seg_00_03_75a62fdba2.wav"
+  },
+  {
+   "start": 40.83866666666667,
+   "end": 43.781083333333335,
+   "text": "The second is the flatness problem.",
+   "file": "seg_00_04_f1c336585b.wav"
+  },
+  {
+   "start": 45.381083333333336,
+   "end": 55.09925,
+   "text": "The geometry of space turns out to be almost perfectly flat, which seems to require a very finely tuned starting condition.",
+   "file": "seg_00_05_0fc900d71e.wav"
+  },
+  {
+   "start": 59.25925,
+   "end": 65.41029166666667,
+   "text": "In nineteen eighty-one, the American physicist Alan Guth proposed a way out.",
+   "file": "seg_01_00_50f814713a.wav"
+  },
+  {
+   "start": 67.01029166666666,
+   "end": 79.98095833333333,
+   "text": "Suppose that in the first tiny fraction of a second, the universe went through a brief period of extremely rapid, accelerating expansion, which he called inflation.",
+   "file": "seg_01_01_363a8ea526.wav"
+  },
+  {
+   "start": 81.58095833333333,
+   "end": 95.27695833333334,
+   "text": "Similar ideas had been explored by Alexei Starobinsky in the Soviet Union, and the theory was refined by Andrei Linde and by Andreas Albrecht and Paul Steinhardt.",
+   "file": "seg_01_02_02d54d37ac.wav"
+  },
+  {
+   "start": 96.87695833333333,
+   "end": 109.093375,
+   "text": "In such a period, a region that had once been small enough to reach a uniform temperature would be stretched to a size larger than our entire observable universe.",
+   "file": "seg_01_03_08501596ee.wav"
+  },
+  {
+   "start": 113.253375,
+   "end": 118.16920833333333,
+   "text": "Inflation offers a natural explanation for both puzzles.",
+   "file": "seg_02_00_d502737547.wav"
+  },
+  {
+   "start": 119.76920833333334,
+   "end": 127.3445,
+   "text": "The stretching smooths out any early irregularities, so the temperature is nearly the same everywhere.",
+   "file": "seg_02_01_b6ef455957.wav"
+  },
+  {
+   "start": 128.9445,
+   "end": 138.604,
+   "text": "It also flattens any curvature of space, much as the surface of a balloon looks flatter and flatter as the balloon is blown up.",
+   "file": "seg_02_02_f8a1261f7e.wav"
+  },
+  {
+   "start": 140.204,
+   "end": 151.10808333333333,
+   "text": "The theory therefore predicts a universe that is nearly uniform and nearly flat, which is what observations of the microwave background show.",
+   "file": "seg_02_03_06606e9386.wav"
+  },
+  {
+   "start": 155.26808333333332,
+   "end": 158.78716666666668,
+   "text": "Inflation also predicts something more subtle.",
+   "file": "seg_03_00_541f67f804.wav"
+  },
+  {
+   "start": 160.38716666666667,
+   "end": 166.38195833333333,
+   "text": "Quantum physics tells us that fields have tiny unavoidable fluctuations.",
+   "file": "seg_03_01_cc4d0db04e.wav"
+  },
+  {
+   "start": 167.98195833333332,
+   "end": 179.81966666666668,
+   "text": "During inflation, those microscopic quantum ripples would have been stretched to astronomical scales and frozen in as small variations in density.",
+   "file": "seg_03_02_c264157b65.wav"
+  },
+  {
+   "start": 181.41966666666667,
+   "end": 185.5415,
+   "text": "These variations are the seeds of all later structure.",
+   "file": "seg_03_03_40c4362fa7.wav"
+  },
+  {
+   "start": 187.1415,
+   "end": 196.89716666666666,
+   "text": "Regions that were slightly denser would attract more matter over time and eventually become galaxies and clusters of galaxies.",
+   "file": "seg_03_04_238c0ee3d2.wav"
+  },
+  {
+   "start": 198.49716666666666,
+   "end": 206.87266666666667,
+   "text": "In that sense, the largest structures in the universe are thought to have grown from the smallest quantum fluctuations.",
+   "file": "seg_03_05_c03a052439.wav"
+  },
+  {
+   "start": 211.03266666666667,
+   "end": 213.43320833333334,
+   "text": "This prediction can be tested.",
+   "file": "seg_04_00_035e99cd73.wav"
+  },
+  {
+   "start": 215.03320833333333,
+   "end": 225.443875,
+   "text": "The ripples should leave a characteristic pattern in the microwave background, with nearly equal strength on all scales, but with a slight tilt.",
+   "file": "seg_04_01_f1ef057f0a.wav"
+  },
+  {
+   "start": 227.043875,
+   "end": 236.17729166666666,
+   "text": "Measurements by the Wilkinson Microwave Anisotropy Probe, and then by the Planck satellite, found just such a pattern.",
+   "file": "seg_04_02_8ef1f95c88.wav"
+  },
+  {
+   "start": 237.77729166666666,
+   "end": 250.35270833333334,
+   "text": "The spectral index, a number that measures the tilt, came out near zero point nine six five, slightly below one, in agreement with simple inflation models.",
+   "file": "seg_04_03_6fb5e3d178.wav"
+  },
+  {
+   "start": 251.95270833333333,
+   "end": 259.03545833333334,
+   "text": "This is strong support for the general idea, though it does not single out one specific model.",
+   "file": "seg_04_04_fb9e0472e0.wav"
+  },
+  {
+   "start": 263.1954583333333,
+   "end": 271.69458333333336,
+   "text": "Inflation also predicts that it would have created primordial gravitational waves, ripples in space itself.",
+   "file": "seg_05_00_3c16c195f3.wav"
+  },
+  {
+   "start": 273.2945833333333,
+   "end": 281.452625,
+   "text": "They would leave a particular twisting pattern, called B-mode polarization, in the microwave background.",
+   "file": "seg_05_01_bcf4013f24.wav"
+  },
+  {
+   "start": 283.052625,
+   "end": 289.428875,
+   "text": "In two thousand and fourteen, the BICEP2 team announced what looked like a detection.",
+   "file": "seg_05_02_7d1e9a061d.wav"
+  },
+  {
+   "start": 291.028875,
+   "end": 299.42583333333334,
+   "text": "Further analysis, combined with data from Planck, showed that dust in our own galaxy could account for the signal.",
+   "file": "seg_05_03_29041a34f3.wav"
+  },
+  {
+   "start": 301.0258333333333,
+   "end": 309.0685,
+   "text": "No primordial gravitational waves have yet been detected, and several experiments continue the search.",
+   "file": "seg_05_04_ee0298de67.wav"
+  },
+  {
+   "start": 313.2285,
+   "end": 315.2103333333333,
+   "text": "What drove inflation?",
+   "file": "seg_06_00_69408dd4c2.wav"
+  },
+  {
+   "start": 316.81033333333335,
+   "end": 326.9130416666667,
+   "text": "Many models propose a hypothetical field, sometimes called the inflaton, that held a great deal of energy for a brief time.",
+   "file": "seg_06_01_ad6ef73e68.wav"
+  },
+  {
+   "start": 328.51304166666665,
+   "end": 337.6417916666667,
+   "text": "When it decayed, the energy turned into a hot mixture of particles and radiation, in a stage often called reheating.",
+   "file": "seg_06_02_dcce82c9e0.wav"
+  },
+  {
+   "start": 339.24179166666664,
+   "end": 344.7884583333333,
+   "text": "This is the point at which the hot Big Bang, in the usual sense, would begin.",
+   "file": "seg_06_03_7c2caa142d.wav"
+  },
+  {
+   "start": 346.38845833333335,
+   "end": 356.06154166666664,
+   "text": "We have not identified the inflaton, and the physics at these energies lies far beyond anything accelerators can test.",
+   "file": "seg_06_04_ce8ca3d2cb.wav"
+  },
+  {
+   "start": 360.22154166666667,
+   "end": 364.4198333333333,
+   "text": "Some versions of inflation have a further consequence.",
+   "file": "seg_07_00_368583b36a.wav"
+  },
+  {
+   "start": 366.01983333333334,
+   "end": 376.3462916666667,
+   "text": "In eternal inflation, inflation might continue in some places while ending in others, creating separate regions like bubbles.",
+   "file": "seg_07_01_580670ceb5.wav"
+  },
+  {
+   "start": 377.94629166666664,
+   "end": 381.65316666666666,
+   "text": "This is sometimes described as a multiverse.",
+   "file": "seg_07_02_367b68ccfa.wav"
+  },
+  {
+   "start": 383.2531666666667,
+   "end": 391.2685416666667,
+   "text": "It is a speculative extension of the theory and is, at least for now, impossible to test directly.",
+   "file": "seg_07_03_7b12779658.wav"
+  },
+  {
+   "start": 392.86854166666666,
+   "end": 399.47083333333336,
+   "text": "Many physicists find it intriguing, and others regard it as going beyond science.",
+   "file": "seg_07_04_ae9477a26c.wav"
+  },
+  {
+   "start": 401.0708333333333,
+   "end": 406.91654166666666,
+   "text": "It is fair to present it as a possibility and not as an established fact.",
+   "file": "seg_07_05_f596394d1e.wav"
+  },
+  {
+   "start": 411.0765416666667,
+   "end": 414.88779166666666,
+   "text": "It is worth being clear about what is established here.",
+   "file": "seg_08_00_180d88cd1e.wav"
+  },
+  {
+   "start": 416.4877916666667,
+   "end": 424.09816666666666,
+   "text": "The universe is very smooth, nearly flat, and seeded with nearly scale-invariant density ripples.",
+   "file": "seg_08_01_87e565ff21.wav"
+  },
+  {
+   "start": 425.6981666666667,
+   "end": 431.43541666666664,
+   "text": "Inflation explains all of these, and simple models fit the data well.",
+   "file": "seg_08_02_aa1f2b190c.wav"
+  },
+  {
+   "start": 433.03541666666666,
+   "end": 439.42741666666666,
+   "text": "But there are alternatives, and no direct signal of inflation itself has been found.",
+   "file": "seg_08_03_a7cf7d607f.wav"
+  },
+  {
+   "start": 441.0274166666667,
+   "end": 449.2662916666667,
+   "text": "Inflation is best described as a well-motivated and successful framework, not yet a proven fact.",
+   "file": "seg_08_04_1b3dc15e02.wav"
+  },
+  {
+   "start": 453.42629166666666,
+   "end": 467.49275,
+   "text": "So in the first sliver of a second, the universe may have been stretched by an enormous factor and then filled with a hot, nearly uniform sea of energy, dotted with the faintest ripples.",
+   "file": "seg_09_00_f7a78fd44b.wav"
+  },
+  {
+   "start": 469.09275,
+   "end": 474.40179166666667,
+   "text": "From those ripples, over billions of years, everything we see would grow.",
+   "file": "seg_09_01_a7b322eb17.wav"
+  },
+  {
+   "start": 476.0017916666667,
+   "end": 483.99466666666666,
+   "text": "In the next chapter, we follow that hot sea as it cools, and watch the building blocks of matter appear.",
+   "file": "seg_09_02_a1eb059475.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.36725,
+   "end": 59.25925,
+   "vis": [
+    "cosmic inflation illustration",
+    "inflation universe expansion",
+    "early universe quantum fluctuations"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 59.25925,
+   "end": 113.253375,
+   "vis": [
+    "alan guth inflation",
+    "andrei linde inflation",
+    "alexei starobinsky"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 113.253375,
+   "end": 155.26808333333332,
+   "vis": [
+    "flat universe geometry",
+    "curvature of space diagram",
+    "omega geometry universe"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 155.26808333333332,
+   "end": 211.03266666666667,
+   "vis": [
+    "quantum fluctuations inflation",
+    "primordial fluctuations cosmic microwave",
+    "density perturbations illustration"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 211.03266666666667,
+   "end": 263.1954583333333,
+   "vis": [
+    "cosmic microwave background power spectrum",
+    "planck acoustic peaks",
+    "cmb temperature fluctuations"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 263.1954583333333,
+   "end": 313.2285,
+   "vis": [
+    "gravitational waves primordial b modes",
+    "bicep2 polarization",
+    "cmb polarization"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 313.2285,
+   "end": 360.22154166666667,
+   "vis": [
+    "inflaton field potential diagram",
+    "scalar field illustration",
+    "inflation model graph"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 360.22154166666667,
+   "end": 411.0765416666667,
+   "vis": [
+    "multiverse eternal inflation illustration",
+    "bubble universes diagram",
+    "inflation multiverse"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 411.0765416666667,
+   "end": 453.42629166666666,
+   "vis": [
+    "cosmic timeline early seconds",
+    "early universe timeline",
+    "universe evolution diagram"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 453.42629166666666,
+   "end": 483.99466666666666,
+   "vis": [
+    "stars and nebula calm",
+    "quiet night sky stars",
+    "stars over water"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.36725
+ ],
+ "duration": 486.6,
+ "frames": 14598,
+ "pause_scale": 1.6,
+ "speech_seconds": 376.7874166666667,
+ "words": 790,
+ "wpm_effective": 99.44874831476508
+}

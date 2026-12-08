@@ -1,0 +1,630 @@
+{
+ "chapter": 7,
+ "title": "Supernovae as Cosmic Rulers",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.9325833333333335,
+   "text": "Chapter Seven. Supernovae as Cosmic Rulers.",
+   "file": "title"
+  },
+  {
+   "start": 8.729666666666667,
+   "end": 16.25175,
+   "text": "Every so often, in a distant galaxy, a single point of light appears where nothing notable was before.",
+   "file": "seg_00_00_02b0c1d216.wav"
+  },
+  {
+   "start": 16.91525,
+   "end": 24.063791666666667,
+   "text": "Over a couple of weeks it grows brighter, until it can rival the combined glow of billions of stars.",
+   "file": "seg_00_01_b69b7f43c3.wav"
+  },
+  {
+   "start": 24.727291666666666,
+   "end": 27.210166666666666,
+   "text": "Then, over months, it fades away.",
+   "file": "seg_00_02_a011d763f9.wav"
+  },
+  {
+   "start": 27.873666666666665,
+   "end": 38.54333333333334,
+   "text": "This is a supernova, the violent end of a star, and one particular variety has become among the most valuable measuring tools in all of astronomy.",
+   "file": "seg_00_03_2c733d6427.wav"
+  },
+  {
+   "start": 40.24947916666667,
+   "end": 43.73727083333333,
+   "text": "People have recorded such new stars for centuries.",
+   "file": "seg_01_00_eb51bd0577.wav"
+  },
+  {
+   "start": 44.40077083333333,
+   "end": 52.3794375,
+   "text": "Observers in China, the Arab world, and elsewhere described a brilliant one in the year one thousand and six.",
+   "file": "seg_01_01_e253b787e7.wav"
+  },
+  {
+   "start": 53.0429375,
+   "end": 67.22839583333334,
+   "text": "In fifteen seventy-two, the Danish astronomer Tycho Brahe carefully showed that a new star in Cassiopeia lay far beyond the Moon, challenging the old belief that the heavens never changed.",
+   "file": "seg_01_02_3106200ea0.wav"
+  },
+  {
+   "start": 67.89189583333334,
+   "end": 73.17185416666666,
+   "text": "Another appeared in sixteen hundred and four, studied by Johannes Kepler.",
+   "file": "seg_01_03_974de9575e.wav"
+  },
+  {
+   "start": 73.78847916666666,
+   "end": 78.63097916666666,
+   "text": "Today, expanding clouds of glowing debris mark the sites of both.",
+   "file": "seg_01_04_776da52f31.wav"
+  },
+  {
+   "start": 80.337125,
+   "end": 90.87579166666667,
+   "text": "In the nineteen thirties, Walter Baade and Fritz Zwicky distinguished these immense outbursts from ordinary novae and popularised the name supernova.",
+   "file": "seg_02_00_58fc5a25f2.wav"
+  },
+  {
+   "start": 91.60329166666666,
+   "end": 94.95125,
+   "text": "Astronomers later sorted them by their spectra.",
+   "file": "seg_02_01_a62d29107b.wav"
+  },
+  {
+   "start": 95.61475,
+   "end": 98.65958333333333,
+   "text": "Some come from the collapse of massive stars.",
+   "file": "seg_02_02_9af5114c71.wav"
+  },
+  {
+   "start": 99.32308333333333,
+   "end": 103.30454166666667,
+   "text": "The variety called Type Ia has a different origin.",
+   "file": "seg_02_03_fea2b2c375.wav"
+  },
+  {
+   "start": 103.649,
+   "end": 115.52804166666667,
+   "text": "It involves a white dwarf, the compact remnant left behind by a star like the Sun, packing roughly a star's worth of mass into a sphere about the size of the Earth.",
+   "file": "seg_02_04_8271d1f184.wav"
+  },
+  {
+   "start": 117.2341875,
+   "end": 120.19202083333333,
+   "text": "A white dwarf on its own simply cools.",
+   "file": "seg_03_00_10c946565a.wav"
+  },
+  {
+   "start": 120.85552083333333,
+   "end": 127.98085416666666,
+   "text": "In a close pair, however, it can gain material from a companion, or merge with another white dwarf.",
+   "file": "seg_03_01_f4555e0844.wav"
+  },
+  {
+   "start": 128.64435416666666,
+   "end": 142.41610416666666,
+   "text": "There is a ceiling to the mass such a star can support, about one point four times that of the Sun, known as the Chandrasekhar limit, after the physicist Subrahmanyan Chandrasekhar.",
+   "file": "seg_03_02_6585813608.wav"
+  },
+  {
+   "start": 143.07960416666666,
+   "end": 152.38489583333333,
+   "text": "Under the right conditions, carbon and oxygen inside the star ignite in a runaway nuclear reaction that tears it apart.",
+   "file": "seg_03_03_cd8d7448b9.wav"
+  },
+  {
+   "start": 153.04839583333333,
+   "end": 156.99552083333333,
+   "text": "Researchers still debate which routes lead to the explosion.",
+   "file": "seg_03_04_ba743ffcff.wav"
+  },
+  {
+   "start": 157.65902083333333,
+   "end": 165.1553125,
+   "text": "Evidence suggests that some detonate below the limit, triggered by a first blast in an outer layer of helium.",
+   "file": "seg_03_05_65fab01da0.wav"
+  },
+  {
+   "start": 166.86145833333333,
+   "end": 171.78320833333333,
+   "text": "The explosion forges large quantities of radioactive nickel.",
+   "file": "seg_04_00_cba7a0dce3.wav"
+  },
+  {
+   "start": 172.44670833333333,
+   "end": 181.35125,
+   "text": "As that nickel decays into cobalt, and the cobalt into stable iron, the energy released keeps the expanding debris shining.",
+   "file": "seg_04_01_0a953b431e.wav"
+  },
+  {
+   "start": 182.01475,
+   "end": 186.88029166666666,
+   "text": "The amount of nickel largely governs how bright the event becomes.",
+   "file": "seg_04_02_d3f91ae1ca.wav"
+  },
+  {
+   "start": 187.54379166666666,
+   "end": 199.646375,
+   "text": "At its peak, a typical Type Ia supernova can shine several billion times more intensely than the Sun, bright enough to be seen across much of the observable universe.",
+   "file": "seg_04_03_adaf0c8d08.wav"
+  },
+  {
+   "start": 199.92729166666666,
+   "end": 207.010375,
+   "text": "Much of the iron in your blood was made in stellar explosions, a good share of it in events like these.",
+   "file": "seg_04_04_be9d88edd4.wav"
+  },
+  {
+   "start": 208.71652083333333,
+   "end": 211.29822916666666,
+   "text": "Brightness is what makes them useful.",
+   "file": "seg_05_00_d6a15478c2.wav"
+  },
+  {
+   "start": 211.96172916666666,
+   "end": 217.4935625,
+   "text": "Imagine identical lamps placed at different distances down a long road.",
+   "file": "seg_05_01_84c1bd6a7e.wav"
+  },
+  {
+   "start": 218.1570625,
+   "end": 222.10122916666666,
+   "text": "The farther the lamp, the dimmer it appears, in a precise way.",
+   "file": "seg_05_02_9727938b7b.wav"
+  },
+  {
+   "start": 222.76472916666665,
+   "end": 227.06135416666666,
+   "text": "Double the distance, and the light reaching you falls to a quarter.",
+   "file": "seg_05_03_f985d3f6ba.wav"
+  },
+  {
+   "start": 227.72485416666666,
+   "end": 234.35485416666666,
+   "text": "If you know how luminous a lamp truly is, you can read its distance from its apparent faintness.",
+   "file": "seg_05_04_e6b8bc29aa.wav"
+  },
+  {
+   "start": 235.01835416666665,
+   "end": 238.5380625,
+   "text": "Astronomers call such objects standard candles.",
+   "file": "seg_05_05_43165811fb.wav"
+  },
+  {
+   "start": 240.24420833333335,
+   "end": 244.06895833333334,
+   "text": "Type Ia supernovae are not perfectly identical.",
+   "file": "seg_06_00_c3c26a6b16.wav"
+  },
+  {
+   "start": 244.86179166666668,
+   "end": 248.10266666666666,
+   "text": "Some are noticeably more powerful than others.",
+   "file": "seg_06_01_d9ec120f74.wav"
+  },
+  {
+   "start": 248.76616666666666,
+   "end": 254.07291666666666,
+   "text": "In nineteen ninety-three, Mark Phillips showed that the differences follow a pattern.",
+   "file": "seg_06_02_12533b2748.wav"
+  },
+  {
+   "start": 254.73641666666666,
+   "end": 260.8310416666667,
+   "text": "Brighter explosions rise and fade more slowly, while fainter ones evolve more quickly.",
+   "file": "seg_06_03_e97a868e95.wav"
+  },
+  {
+   "start": 261.4945416666667,
+   "end": 266.66695833333335,
+   "text": "Their color carries further information, partly about dust along the way.",
+   "file": "seg_06_04_0e570f13fe.wav"
+  },
+  {
+   "start": 267.33045833333335,
+   "end": 276.576625,
+   "text": "By measuring how each light curve changes over time and in several filters, astronomers can correct for much of the variation.",
+   "file": "seg_06_05_88560f6159.wav"
+  },
+  {
+   "start": 277.240125,
+   "end": 288.20545833333335,
+   "text": "A varied population becomes a set of standardisable candles, with typical distance uncertainties for a single good object of around seven percent.",
+   "file": "seg_06_06_1e3de142f1.wav"
+  },
+  {
+   "start": 289.9116041666667,
+   "end": 292.86522916666667,
+   "text": "Building that confidence took careful work.",
+   "file": "seg_07_00_4b438930ad.wav"
+  },
+  {
+   "start": 293.52872916666666,
+   "end": 309.75652083333335,
+   "text": "In the late nineteen eighties and nineties, astronomers in Chile, in a collaboration between the University of Chile and the Cerro Tololo observatory, gathered well-measured light curves of relatively nearby supernovae.",
+   "file": "seg_07_01_1646426672.wav"
+  },
+  {
+   "start": 310.27352083333335,
+   "end": 320.82589583333333,
+   "text": "These provided the reference sample showing how reliable the corrections could be, and the yardstick against which more distant explosions would later be compared.",
+   "file": "seg_07_02_5ac1f4d9b8.wav"
+  },
+  {
+   "start": 322.53204166666666,
+   "end": 325.77,
+   "text": "Still, a standard candle needs calibration.",
+   "file": "seg_08_00_46f0a449ea.wav"
+  },
+  {
+   "start": 326.4335,
+   "end": 333.9433333333333,
+   "text": "We must know the true brightness of at least some examples, and that requires another way to find their distances.",
+   "file": "seg_08_01_75c6147736.wav"
+  },
+  {
+   "start": 334.6068333333333,
+   "end": 339.42404166666665,
+   "text": "Astronomers build a sequence often called the cosmic distance ladder.",
+   "file": "seg_08_02_64839eb0ed.wav"
+  },
+  {
+   "start": 340.08754166666665,
+   "end": 342.7744583333333,
+   "text": "The first rung uses geometry.",
+   "file": "seg_08_03_6a353113a7.wav"
+  },
+  {
+   "start": 343.4379583333333,
+   "end": 351.76883333333336,
+   "text": "As Earth circles the Sun, nearby stars appear to shift slightly against more remote ones, an effect called parallax.",
+   "file": "seg_08_04_31f3dc5816.wav"
+  },
+  {
+   "start": 352.43233333333336,
+   "end": 355.3310416666667,
+   "text": "The smaller the shift, the greater the distance.",
+   "file": "seg_08_05_b8f7676f5a.wav"
+  },
+  {
+   "start": 355.9945416666667,
+   "end": 363.90995833333335,
+   "text": "The European Gaia mission has measured parallaxes for well over a billion stars with remarkable precision.",
+   "file": "seg_08_06_37f46145d8.wav"
+  },
+  {
+   "start": 365.6161041666667,
+   "end": 376.4878958333333,
+   "text": "On the second rung, Cepheid variable stars, calibrated using parallax and a few other geometric methods, are identified in other galaxies.",
+   "file": "seg_09_00_020f355a59.wav"
+  },
+  {
+   "start": 377.1513958333333,
+   "end": 390.9149791666667,
+   "text": "Astronomers also use the brightest red giant stars, which reach a characteristic luminosity before a sudden change in their cores, and certain carbon-rich stars, as independent checks.",
+   "file": "seg_09_01_4c321051ac.wav"
+  },
+  {
+   "start": 391.5784791666667,
+   "end": 399.42397916666664,
+   "text": "The James Webb Space Telescope has helped separate these stars from their crowded surroundings in infrared light.",
+   "file": "seg_09_02_12da1fb8e5.wav"
+  },
+  {
+   "start": 401.130125,
+   "end": 409.68645833333335,
+   "text": "The third rung comes from galaxies close enough for those stellar measurements that have also hosted a Type Ia supernova.",
+   "file": "seg_10_00_812de75084.wav"
+  },
+  {
+   "start": 410.09116666666665,
+   "end": 418.864,
+   "text": "Such pairs are precious, because in any one galaxy these explosions are rare, typically occurring less than once a century.",
+   "file": "seg_10_01_facff6e427.wav"
+  },
+  {
+   "start": 419.5275,
+   "end": 424.774375,
+   "text": "Each calibrating galaxy anchors the luminosity of the supernovae.",
+   "file": "seg_10_02_a69f662be1.wav"
+  },
+  {
+   "start": 425.40683333333334,
+   "end": 436.30745833333333,
+   "text": "Once that is done, the same kind of explosion can be used far beyond the reach of any individual star, carrying the scale billions of light-years outward.",
+   "file": "seg_10_03_53982b46df.wav"
+  },
+  {
+   "start": 438.01360416666665,
+   "end": 441.94927083333334,
+   "text": "Finding distant supernovae is a challenge of its own.",
+   "file": "seg_11_00_635d641c59.wav"
+  },
+  {
+   "start": 442.71352083333335,
+   "end": 445.63064583333335,
+   "text": "Nobody can predict where one will appear.",
+   "file": "seg_11_01_c384da1f02.wav"
+  },
+  {
+   "start": 446.29414583333335,
+   "end": 458.19814583333334,
+   "text": "Astronomers instead photograph the same large areas of sky repeatedly, often when the Moon is dark, and digitally subtract earlier images from newer ones.",
+   "file": "seg_11_02_813a5f303a.wav"
+  },
+  {
+   "start": 458.86164583333334,
+   "end": 461.2791875,
+   "text": "Anything that has changed stands out.",
+   "file": "seg_11_03_b03a87d837.wav"
+  },
+  {
+   "start": 461.9426875,
+   "end": 470.1724791666667,
+   "text": "Candidates must be sorted quickly from asteroids, variable stars, and other transients, and followed up with spectra.",
+   "file": "seg_11_04_708ac6d1bb.wav"
+  },
+  {
+   "start": 470.8359791666667,
+   "end": 480.9672708333333,
+   "text": "A characteristic absorption feature of silicon helps identify a Type Ia, and the spectrum or the host galaxy supplies its redshift.",
+   "file": "seg_11_05_fbccaa5170.wav"
+  },
+  {
+   "start": 482.67520833333333,
+   "end": 486.759875,
+   "text": "Each well-observed object therefore delivers two numbers.",
+   "file": "seg_12_00_8cdde5284f.wav"
+  },
+  {
+   "start": 487.423375,
+   "end": 493.96279166666665,
+   "text": "Its corrected brightness tells us distance, which relates to how long the light has been travelling.",
+   "file": "seg_12_01_7a86accbd9.wav"
+  },
+  {
+   "start": 494.62629166666665,
+   "end": 499.24370833333336,
+   "text": "Its redshift tells us how much the universe has stretched during that journey.",
+   "file": "seg_12_02_c5fa7718c7.wav"
+  },
+  {
+   "start": 499.90720833333336,
+   "end": 506.240875,
+   "text": "Plot many such pairs together, and the result traces the expansion history of the cosmos.",
+   "file": "seg_12_03_b08c30dcea.wav"
+  },
+  {
+   "start": 506.904375,
+   "end": 519.705,
+   "text": "Very distant supernovae even appear to unfold in slow motion, their light curves stretched by that same expansion, an effect measured precisely by the Dark Energy Survey.",
+   "file": "seg_12_04_f6bd41cfa2.wav"
+  },
+  {
+   "start": 521.4131041666667,
+   "end": 523.8672708333334,
+   "text": "The method demands vigilance.",
+   "file": "seg_13_00_c69cf086cf.wav"
+  },
+  {
+   "start": 524.5307708333333,
+   "end": 529.7820208333334,
+   "text": "Dust dims and reddens light, and its properties differ between galaxies.",
+   "file": "seg_13_01_e59f6d672d.wav"
+  },
+  {
+   "start": 530.4455208333334,
+   "end": 538.9486875,
+   "text": "Supernovae in different kinds of galaxies show small systematic differences in brightness after the usual corrections.",
+   "file": "seg_13_02_2718bb0ebc.wav"
+  },
+  {
+   "start": 539.6121875,
+   "end": 548.2265208333333,
+   "text": "Explosions long ago might differ subtly from those today, because the stars that produced them formed from different material.",
+   "file": "seg_13_03_62c59123bc.wav"
+  },
+  {
+   "start": 548.8900208333333,
+   "end": 554.3455625,
+   "text": "Calibrations from different telescopes must be matched to a fraction of a percent.",
+   "file": "seg_13_04_296080b14f.wav"
+  },
+  {
+   "start": 555.0090625,
+   "end": 563.5090625,
+   "text": "As samples have grown to thousands of objects, these effects, rather than simple counting, increasingly set the limits.",
+   "file": "seg_13_05_258f4e8763.wav"
+  },
+  {
+   "start": 565.2152083333333,
+   "end": 572.7269583333333,
+   "text": "Large modern collections combine data from many telescopes, and new surveys are adding to them rapidly.",
+   "file": "seg_14_00_1f015cd4a0.wav"
+  },
+  {
+   "start": 573.3904583333333,
+   "end": 584.1099166666667,
+   "text": "Facilities such as the Zwicky Transient Facility in California and the Vera Rubin Observatory in Chile scan wide areas again and again.",
+   "file": "seg_14_01_15e12f7eb3.wav"
+  },
+  {
+   "start": 584.7734166666667,
+   "end": 593.768125,
+   "text": "In the nineteen nineties, however, a few dozen distant examples, gathered with great effort, were enough to deliver a surprise.",
+   "file": "seg_14_02_0b25827729.wav"
+  },
+  {
+   "start": 594.431625,
+   "end": 600.40025,
+   "text": "Two teams set out to measure how quickly the expansion of the universe was slowing down.",
+   "file": "seg_14_03_455826c8d6.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 8.729666666666667,
+   "end": 40.24947916666667,
+   "vis": [
+    "supernova 1994d hubble galaxy",
+    "supernova in galaxy",
+    "bright supernova host galaxy"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 40.24947916666667,
+   "end": 80.337125,
+   "vis": [
+    "tycho supernova remnant",
+    "kepler supernova remnant",
+    "crab nebula"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 80.337125,
+   "end": 117.2341875,
+   "vis": [
+    "white dwarf binary star illustration",
+    "type ia supernova illustration",
+    "white dwarf accreting"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 117.2341875,
+   "end": 166.86145833333333,
+   "vis": [
+    "double white dwarf merger illustration",
+    "supernova remnant 0509-67.5",
+    "chandrasekhar"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 166.86145833333333,
+   "end": 208.71652083333333,
+   "vis": [
+    "supernova light curve",
+    "sn 2011fe pinwheel galaxy",
+    "supernova remnant iron"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 208.71652083333333,
+   "end": 240.24420833333335,
+   "vis": [
+    "standard candle illustration",
+    "cosmic distance candle",
+    "inverse square law light"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 240.24420833333335,
+   "end": 289.9116041666667,
+   "vis": [
+    "supernova light curves comparison",
+    "phillips relation",
+    "supernova spectrum"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 289.9116041666667,
+   "end": 322.53204166666666,
+   "vis": [
+    "cerro tololo observatory",
+    "calan tololo supernova",
+    "supernova survey telescope"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 322.53204166666666,
+   "end": 365.6161041666667,
+   "vis": [
+    "gaia spacecraft",
+    "gaia milky way sky map",
+    "parallax illustration"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 365.6161041666667,
+   "end": 401.130125,
+   "vis": [
+    "cepheid variable hubble galaxy ngc 4258",
+    "cepheid stars webb",
+    "red giant stars webb distance"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 401.130125,
+   "end": 438.01360416666665,
+   "vis": [
+    "supernova host galaxy hubble ngc",
+    "sn 2014j m82",
+    "galaxy with supernova arrow"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 438.01360416666665,
+   "end": 482.67520833333333,
+   "vis": [
+    "supernova discovery subtraction images",
+    "hubble supernova before after",
+    "deep field transient"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 482.67520833333333,
+   "end": 521.4131041666667,
+   "vis": [
+    "redshift distance supernova diagram",
+    "hubble diagram supernova",
+    "distant supernova hubble goods"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 521.4131041666667,
+   "end": 565.2152083333333,
+   "vis": [
+    "dust galaxy extinction hubble",
+    "dusty galaxy supernova",
+    "interstellar dust lanes"
+   ]
+  },
+  {
+   "index": 14,
+   "start": 565.2152083333333,
+   "end": 600.40025,
+   "vis": [
+    "rubin observatory telescope",
+    "zwicky transient facility",
+    "supernova deep space"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  8.729666666666667
+ ],
+ "duration": 603.0333333333333,
+ "frames": 18091,
+ "pause_scale": 0.9478540746195384,
+ "speech_seconds": 527.3110416666667,
+ "words": 1180,
+ "wpm_effective": 119.66117970768362
+}

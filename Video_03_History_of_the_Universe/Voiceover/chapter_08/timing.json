@@ -1,0 +1,406 @@
+{
+ "chapter": 8,
+ "title": "The Dark Ages",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.881583333333333,
+   "text": "Chapter Eight. The Dark Ages.",
+   "file": "title"
+  },
+  {
+   "start": 7.681583333333333,
+   "end": 17.158416666666668,
+   "text": "After recombination, the universe was filled with neutral hydrogen and helium gas, bathed in fading radiation.",
+   "file": "seg_00_00_b110ae6088.wav"
+  },
+  {
+   "start": 18.758416666666665,
+   "end": 26.454875,
+   "text": "There were no stars and no galaxies, and the glow of the early universe was shifting out of visible light.",
+   "file": "seg_00_01_c5e5a84026.wav"
+  },
+  {
+   "start": 28.054875,
+   "end": 34.19075,
+   "text": "For a period lasting some hundred million years or more, the universe was dark.",
+   "file": "seg_00_02_7cb817ab0d.wav"
+  },
+  {
+   "start": 35.79075,
+   "end": 40.31870833333333,
+   "text": "Cosmologists call this period the cosmic Dark Ages.",
+   "file": "seg_00_03_6430a5cd3e.wav"
+  },
+  {
+   "start": 41.918708333333335,
+   "end": 48.591791666666666,
+   "text": "It is a time for which we have almost no direct observations, but a good deal of theory.",
+   "file": "seg_00_04_ebe0ad367d.wav"
+  },
+  {
+   "start": 52.75179166666667,
+   "end": 57.345166666666664,
+   "text": "In this quiet period, an unseen process was at work.",
+   "file": "seg_01_00_1d8c914cc4.wav"
+  },
+  {
+   "start": 58.945166666666665,
+   "end": 67.81083333333333,
+   "text": "Dark matter, which does not interact with light, had begun to clump under its own gravity even before recombination.",
+   "file": "seg_01_01_6ebdb40610.wav"
+  },
+  {
+   "start": 69.41083333333333,
+   "end": 77.19070833333333,
+   "text": "The slightly denser regions, seeded by the quantum ripples of inflation, pulled in more material.",
+   "file": "seg_01_02_49668cf598.wav"
+  },
+  {
+   "start": 78.79070833333333,
+   "end": 88.37116666666667,
+   "text": "After recombination, ordinary gas could fall into the gravitational wells that dark matter had already begun to dig.",
+   "file": "seg_01_03_e69bf4ad2a.wav"
+  },
+  {
+   "start": 89.97116666666666,
+   "end": 97.75204166666667,
+   "text": "Without dark matter, calculations suggest that there would not have been enough time for galaxies to form.",
+   "file": "seg_01_04_65be49eaf6.wav"
+  },
+  {
+   "start": 101.91204166666667,
+   "end": 107.146375,
+   "text": "The evidence for dark matter is strong, though its nature is unknown.",
+   "file": "seg_02_00_7adce83e15.wav"
+  },
+  {
+   "start": 108.746375,
+   "end": 117.52204166666667,
+   "text": "In the nineteen seventies, Vera Rubin and Kent Ford measured how fast stars orbit in spiral galaxies.",
+   "file": "seg_02_01_912d712797.wav"
+  },
+  {
+   "start": 119.12204166666666,
+   "end": 125.777125,
+   "text": "The stars on the outskirts move much faster than the visible matter alone could explain.",
+   "file": "seg_02_02_31491bb367.wav"
+  },
+  {
+   "start": 127.377125,
+   "end": 137.89445833333335,
+   "text": "Gravitational lensing, the motion of galaxies in clusters, and the pattern of the microwave background all give consistent results.",
+   "file": "seg_02_03_c0f2960bbb.wav"
+  },
+  {
+   "start": 139.49445833333334,
+   "end": 145.71166666666667,
+   "text": "Together they show that dark matter outweighs ordinary matter by about five to one.",
+   "file": "seg_02_04_cf5fc77dac.wav"
+  },
+  {
+   "start": 149.87166666666667,
+   "end": 156.56945833333333,
+   "text": "One striking example is the Bullet Cluster, two galaxy clusters that have collided.",
+   "file": "seg_03_00_9f29ac1f47.wav"
+  },
+  {
+   "start": 158.16945833333332,
+   "end": 167.86375,
+   "text": "The hot gas in each cluster, seen in X-rays by the Chandra telescope, was slowed by the collision and lies in the middle.",
+   "file": "seg_03_01_387b194466.wav"
+  },
+  {
+   "start": 169.46375,
+   "end": 180.82541666666665,
+   "text": "But maps of the mass, derived from gravitational lensing, show most of the mass in two clumps that have passed straight through each other, offset from the gas.",
+   "file": "seg_03_02_288d227eba.wav"
+  },
+  {
+   "start": 182.42541666666668,
+   "end": 190.97091666666665,
+   "text": "This is difficult to explain without a form of matter that does not interact strongly with itself or with gas.",
+   "file": "seg_03_03_1a4f3e2e27.wav"
+  },
+  {
+   "start": 195.13091666666668,
+   "end": 196.68720833333333,
+   "text": "What might it be?",
+   "file": "seg_04_00_98bc136e4d.wav"
+  },
+  {
+   "start": 198.28720833333333,
+   "end": 206.39679166666667,
+   "text": "Candidates include weakly interacting massive particles, axions, and other hypothetical particles.",
+   "file": "seg_04_01_5b5f496c8c.wav"
+  },
+  {
+   "start": 207.99679166666667,
+   "end": 222.92220833333334,
+   "text": "Laboratory experiments such as LUX-ZEPLIN in South Dakota and XENONnT in Italy have searched for the rare collisions that a heavy particle might cause, and so far have seen none.",
+   "file": "seg_04_02_9cf4597677.wav"
+  },
+  {
+   "start": 224.52220833333334,
+   "end": 236.10554166666665,
+   "text": "Others consider modifications to gravity, such as modified Newtonian dynamics, though these have trouble explaining all the evidence at once.",
+   "file": "seg_04_03_f916b595dc.wav"
+  },
+  {
+   "start": 237.70554166666668,
+   "end": 242.09095833333333,
+   "text": "At present, dark matter remains an unsolved problem.",
+   "file": "seg_04_04_978215e2ac.wav"
+  },
+  {
+   "start": 246.25095833333333,
+   "end": 249.60104166666667,
+   "text": "How could we ever observe the Dark Ages?",
+   "file": "seg_05_00_e830efcf25.wav"
+  },
+  {
+   "start": 251.20104166666667,
+   "end": 264.37558333333334,
+   "text": "Neutral hydrogen atoms emit and absorb radio waves with a wavelength of twenty-one centimetres, as the spin of the electron flips relative to the proton.",
+   "file": "seg_05_01_ceb394b3cf.wav"
+  },
+  {
+   "start": 265.97558333333336,
+   "end": 276.24420833333335,
+   "text": "During the Dark Ages, this signal, redshifted to longer wavelengths by the expansion of space, would be a faint record of the gas.",
+   "file": "seg_05_02_b8340f8e6f.wav"
+  },
+  {
+   "start": 277.8442083333333,
+   "end": 288.53954166666665,
+   "text": "It is much too weak and too long in wavelength to detect from Earth's surface with ease, because of the ionosphere and human-made radio noise.",
+   "file": "seg_05_03_8a0b491b0e.wav"
+  },
+  {
+   "start": 292.6995416666667,
+   "end": 299.118875,
+   "text": "Several experiments look for the signal from the later epoch, when the first stars lit up.",
+   "file": "seg_06_00_abc6ec4098.wav"
+  },
+  {
+   "start": 300.718875,
+   "end": 312.42058333333335,
+   "text": "In two thousand and eighteen, the EDGES experiment in Western Australia reported an absorption feature that appeared to be stronger than expected.",
+   "file": "seg_06_01_f0482814b7.wav"
+  },
+  {
+   "start": 314.0205833333333,
+   "end": 318.25891666666666,
+   "text": "Other experiments, such as SARAS, have not confirmed it.",
+   "file": "seg_06_02_175c24402c.wav"
+  },
+  {
+   "start": 319.8589166666667,
+   "end": 330.3797916666667,
+   "text": "Instruments such as the Hydrogen Epoch of Reionization Array in South Africa, and the planned Square Kilometre Array, are searching.",
+   "file": "seg_06_03_13ee081046.wav"
+  },
+  {
+   "start": 331.97979166666664,
+   "end": 341.63104166666665,
+   "text": "A detection from the Dark Ages themselves might eventually need an instrument on the far side of the Moon, shielded from Earth.",
+   "file": "seg_06_04_e9341e4392.wav"
+  },
+  {
+   "start": 345.7910416666667,
+   "end": 348.91,
+   "text": "Meanwhile, the first structures were forming.",
+   "file": "seg_07_00_2618a6c900.wav"
+  },
+  {
+   "start": 350.51,
+   "end": 361.23833333333334,
+   "text": "In small clumps of dark matter, with masses of perhaps a few hundred thousand times that of the Sun, hydrogen gas gathered and cooled.",
+   "file": "seg_07_01_e2e2fdd6fe.wav"
+  },
+  {
+   "start": 362.8383333333333,
+   "end": 376.965625,
+   "text": "Because hydrogen and helium are poor at radiating heat away, only molecular hydrogen, a trace constituent, allowed the first gas clouds to cool enough to collapse further.",
+   "file": "seg_07_02_b291042538.wav"
+  },
+  {
+   "start": 378.565625,
+   "end": 387.42470833333334,
+   "text": "This is why the first stars are thought to have formed in such small clumps, at a few hundred million years after the Big Bang.",
+   "file": "seg_07_03_b9eed7dcd1.wav"
+  },
+  {
+   "start": 391.5847083333333,
+   "end": 396.856375,
+   "text": "The Dark Ages ended gradually, as the first stars switched on.",
+   "file": "seg_08_00_faf7610cfb.wav"
+  },
+  {
+   "start": 398.456375,
+   "end": 406.3070416666667,
+   "text": "Calculations suggest that this happened at around a hundred to two hundred million years after the Big Bang.",
+   "file": "seg_08_01_89af5a6f10.wav"
+  },
+  {
+   "start": 407.90704166666666,
+   "end": 414.4907083333333,
+   "text": "Until then, the universe contained only gas, dark matter, and fading radiation.",
+   "file": "seg_08_02_5299ea1f3f.wav"
+  },
+  {
+   "start": 416.09070833333334,
+   "end": 422.56804166666666,
+   "text": "It was calm and cold, with temperatures far below that of the surface of any star.",
+   "file": "seg_08_03_3a1ea02c4b.wav"
+  },
+  {
+   "start": 424.1680416666667,
+   "end": 428.32491666666664,
+   "text": "There was nothing to see, but everything was being prepared.",
+   "file": "seg_08_04_ec09108a88.wav"
+  },
+  {
+   "start": 432.48491666666666,
+   "end": 435.3908333333333,
+   "text": "Take a moment to rest in that darkness.",
+   "file": "seg_09_00_9fc5bdf012.wav"
+  },
+  {
+   "start": 436.99083333333334,
+   "end": 442.08616666666666,
+   "text": "It is the quietest chapter in the story, and perhaps the most hopeful.",
+   "file": "seg_09_01_6a018fd5bd.wav"
+  },
+  {
+   "start": 443.6861666666667,
+   "end": 445.656875,
+   "text": "Gravity was patient.",
+   "file": "seg_09_02_906500f867.wav"
+  },
+  {
+   "start": 447.256875,
+   "end": 457.1250416666667,
+   "text": "Over tens of millions of years, tiny differences in density became deeper wells, and the first gas began to fall inward.",
+   "file": "seg_09_03_7148934e12.wav"
+  },
+  {
+   "start": 458.72504166666664,
+   "end": 463.49716666666666,
+   "text": "In the next chapter, we reach the first stars, and the end of the dark.",
+   "file": "seg_09_04_00a1776207.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.681583333333333,
+   "end": 52.75179166666667,
+   "vis": [
+    "dark ages universe illustration",
+    "cosmic dark ages diagram",
+    "universe timeline dark ages"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 52.75179166666667,
+   "end": 101.91204166666667,
+   "vis": [
+    "dark matter filaments simulation",
+    "millennium simulation",
+    "cosmic web simulation early"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 101.91204166666667,
+   "end": 149.87166666666667,
+   "vis": [
+    "dark matter evidence galaxy rotation",
+    "vera rubin rotation curve",
+    "galaxy rotation curve"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 149.87166666666667,
+   "end": 195.13091666666668,
+   "vis": [
+    "bullet cluster",
+    "bullet cluster dark matter",
+    "chandra hubble bullet cluster"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 195.13091666666668,
+   "end": 246.25095833333333,
+   "vis": [
+    "dark matter candidates",
+    "wimp detection underground",
+    "lz xenon detector"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 246.25095833333333,
+   "end": 292.6995416666667,
+   "vis": [
+    "21 cm line hydrogen",
+    "hydrogen line radio telescope",
+    "hydrogen atom spin flip"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 292.6995416666667,
+   "end": 345.7910416666667,
+   "vis": [
+    "edges experiment 21cm",
+    "hera radio telescope",
+    "ska radio telescope array"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 345.7910416666667,
+   "end": 391.5847083333333,
+   "vis": [
+    "gas cloud collapse simulation",
+    "first structures forming",
+    "minihalo simulation"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 391.5847083333333,
+   "end": 432.48491666666666,
+   "vis": [
+    "universe expansion cooling",
+    "universe at 100 million years",
+    "cosmic timeline"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 432.48491666666666,
+   "end": 463.49716666666666,
+   "vis": [
+    "night sky stars quiet",
+    "stars peaceful",
+    "night sky calm stars"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.681583333333333
+ ],
+ "duration": 466.1,
+ "frames": 13983,
+ "pause_scale": 1.6,
+ "speech_seconds": 359.17558333333335,
+ "words": 768,
+ "wpm_effective": 101.09351607292935
+}

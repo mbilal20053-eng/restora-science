@@ -1,0 +1,532 @@
+{
+ "chapter": 3,
+ "title": "Highlands and Dark Seas",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.335708333333334,
+   "text": "Chapter Three. Highlands and Dark Seas.",
+   "file": "title"
+  },
+  {
+   "start": 8.135708333333334,
+   "end": 13.877875,
+   "text": "Seen from orbit, the near side of the Moon is a patchwork of two kinds of land.",
+   "file": "seg_00_00_ceb48581e1.wav"
+  },
+  {
+   "start": 15.74525,
+   "end": 20.994958333333333,
+   "text": "There are the bright, rugged highlands, crowded with overlapping craters.",
+   "file": "seg_00_01_68c08db8e6.wav"
+  },
+  {
+   "start": 22.862333333333332,
+   "end": 29.814208333333333,
+   "text": "And there are the smooth, dark plains of the maria, spreading across the face like spilled ink.",
+   "file": "seg_00_02_d09d8450be.wav"
+  },
+  {
+   "start": 31.681583333333332,
+   "end": 41.125458333333334,
+   "text": "Together the maria cover about a sixth of the Moon's surface, yet almost all of them lie on the side that faces the Earth.",
+   "file": "seg_00_03_4d8d08452e.wav"
+  },
+  {
+   "start": 42.99283333333333,
+   "end": 46.776916666666665,
+   "text": "They are what give the full Moon its familiar expression.",
+   "file": "seg_00_04_4c889cee5d.wav"
+  },
+  {
+   "start": 51.632104166666664,
+   "end": 55.4158125,
+   "text": "The names on the Moon's face are old and poetic.",
+   "file": "seg_01_00_0fdf421bfa.wav"
+  },
+  {
+   "start": 57.2831875,
+   "end": 78.42452083333333,
+   "text": "In sixteen hundred and fifty-one, the Jesuit astronomer Giovanni Battista Riccioli published a map, drawn with his colleague Francesco Maria Grimaldi, that named the craters after scholars and philosophers and the dark plains after weather and states of mind.",
+   "file": "seg_01_01_890599d183.wav"
+  },
+  {
+   "start": 80.29189583333333,
+   "end": 89.2916875,
+   "text": "So we have the Sea of Tranquillity, the Sea of Serenity, the Sea of Crises, the Bay of Rainbows, and the Ocean of Storms.",
+   "file": "seg_01_02_7e53cd359b.wav"
+  },
+  {
+   "start": 91.1590625,
+   "end": 94.4144375,
+   "text": "Many of these names are still in use today.",
+   "file": "seg_01_03_9b9b423bf9.wav"
+  },
+  {
+   "start": 99.269625,
+   "end": 103.039875,
+   "text": "Let us drift across the Sea of Tranquillity first.",
+   "file": "seg_02_00_0eeda81e14.wav"
+  },
+  {
+   "start": 104.90725,
+   "end": 115.13283333333334,
+   "text": "From above, it is a broad, smooth plain with a faint bluish tint in enhanced colour images, a sign of rock rich in titanium.",
+   "file": "seg_02_01_1d93e1b4c2.wav"
+  },
+  {
+   "start": 117.00020833333333,
+   "end": 125.6495,
+   "text": "Its surface is scattered with small craters and gentle ridges, but compared with the highlands it is quiet and open.",
+   "file": "seg_02_02_eab0c78877.wav"
+  },
+  {
+   "start": 127.516875,
+   "end": 132.38091666666668,
+   "text": "It was this smoothness that made it attractive for the first crewed landing.",
+   "file": "seg_02_03_011ee006d0.wav"
+  },
+  {
+   "start": 134.24829166666666,
+   "end": 142.507,
+   "text": "Somewhere on its south western edge lies a small patch of disturbed soil, the site of Tranquility Base.",
+   "file": "seg_02_04_a29b66ee5f.wav"
+  },
+  {
+   "start": 147.3621875,
+   "end": 155.50647916666668,
+   "text": "The rock of the maria is basalt, the same kind of dark volcanic rock found in Hawaii and Iceland.",
+   "file": "seg_03_00_15d6946bb1.wav"
+  },
+  {
+   "start": 157.37385416666666,
+   "end": 164.00927083333335,
+   "text": "Some lunar basalts are full of small holes, left by gas bubbles in the cooling lava.",
+   "file": "seg_03_01_713ed22c96.wav"
+  },
+  {
+   "start": 165.87664583333333,
+   "end": 178.16747916666668,
+   "text": "Unlike most volcanic rock on Earth, these lavas were extremely fluid, flowing great distances before they set, more like warm oil than thick honey.",
+   "file": "seg_03_02_200f32b20c.wav"
+  },
+  {
+   "start": 180.03485416666666,
+   "end": 182.8509375,
+   "text": "They did not build tall volcanoes.",
+   "file": "seg_03_03_6773394c19.wav"
+  },
+  {
+   "start": 184.7183125,
+   "end": 192.8283125,
+   "text": "Instead they poured out through cracks and spread into wide, level sheets, filling the lowest ground they could find.",
+   "file": "seg_03_04_92d67487c9.wav"
+  },
+  {
+   "start": 197.6835,
+   "end": 202.16895833333334,
+   "text": "The lowest ground lay inside enormous impact basins.",
+   "file": "seg_04_00_b89d0885b0.wav"
+  },
+  {
+   "start": 204.03633333333335,
+   "end": 212.975,
+   "text": "Long before the lava came, giant collisions had gouged out circular depressions hundreds of kilometres across.",
+   "file": "seg_04_01_c367c585f9.wav"
+  },
+  {
+   "start": 214.842375,
+   "end": 228.61304166666667,
+   "text": "The Sea of Rains, Mare Imbrium, fills one of the largest on the near side, more than a thousand kilometres wide, ringed by mountains that are the remains of its rim.",
+   "file": "seg_04_02_58ac164a4c.wav"
+  },
+  {
+   "start": 230.48041666666666,
+   "end": 232.581125,
+   "text": "The impacts came first.",
+   "file": "seg_04_03_1b39478df8.wav"
+  },
+  {
+   "start": 234.4485,
+   "end": 246.59625,
+   "text": "Then, over hundreds of millions of years, heat from deep within the Moon melted rock in the mantle, and lava rose to fill the basins, flow after flow.",
+   "file": "seg_04_04_016c40360e.wav"
+  },
+  {
+   "start": 251.4514375,
+   "end": 265.1596875,
+   "text": "On the eastern edge of the near side lies the Sea of Crises, a dark oval about five hundred and fifty kilometres across, set apart from the other seas like a separate pool.",
+   "file": "seg_05_00_d06c2dbb96.wav"
+  },
+  {
+   "start": 267.0270625,
+   "end": 276.8400208333333,
+   "text": "In nineteen seventy-six, the Soviet Luna twenty-four spacecraft landed there and returned a core of lunar soil to Earth.",
+   "file": "seg_05_01_1969334f8f.wav"
+  },
+  {
+   "start": 278.70739583333335,
+   "end": 288.0510625,
+   "text": "Nearly half a century later, in two thousand and twenty-five, a commercial American lander set down on the same plain.",
+   "file": "seg_05_02_c545fcfb3a.wav"
+  },
+  {
+   "start": 289.9184375,
+   "end": 296.70360416666665,
+   "text": "Through a small telescope, the Sea of Crises is one of the easiest seas to recognise.",
+   "file": "seg_05_03_b907f6d08b.wav"
+  },
+  {
+   "start": 301.55879166666665,
+   "end": 304.74266666666665,
+   "text": "Why are the seas mostly on the near side?",
+   "file": "seg_06_00_8c066e0710.wav"
+  },
+  {
+   "start": 306.6100416666667,
+   "end": 309.33008333333333,
+   "text": "Part of the answer lies in the crust.",
+   "file": "seg_06_01_5cd703d375.wav"
+  },
+  {
+   "start": 311.1974583333333,
+   "end": 322.4995416666667,
+   "text": "Gravity measurements show that the near side crust is, on average, thinner than the far side crust, so magma could reach the surface more easily.",
+   "file": "seg_06_02_350c0439ae.wav"
+  },
+  {
+   "start": 324.36691666666667,
+   "end": 334.916,
+   "text": "The near side also contains a region unusually rich in heat producing elements, which may have kept its interior warmer for longer.",
+   "file": "seg_06_03_12f6491696.wav"
+  },
+  {
+   "start": 336.783375,
+   "end": 345.9765,
+   "text": "Exactly how this lopsided arrangement came about, early in the Moon's history, is still an area of active research.",
+   "file": "seg_06_04_840e94f3ba.wav"
+  },
+  {
+   "start": 350.8316875,
+   "end": 353.7171041666667,
+   "text": "The seas hide something beneath them.",
+   "file": "seg_07_00_d99160fa17.wav"
+  },
+  {
+   "start": 355.58447916666665,
+   "end": 367.2173125,
+   "text": "In nineteen sixty-eight, engineers tracking spacecraft in orbit around the Moon noticed that the craft sped up slightly as they passed over certain maria.",
+   "file": "seg_07_01_a099550474.wav"
+  },
+  {
+   "start": 369.0846875,
+   "end": 381.21352083333335,
+   "text": "Beneath these seas lay concentrations of extra mass, nicknamed mascons, from dense lava and from the rebound of the crust after the great impacts.",
+   "file": "seg_07_02_4cf781113a.wav"
+  },
+  {
+   "start": 383.08089583333333,
+   "end": 390.23685416666666,
+   "text": "Mascons make lunar orbits uneven, and most low orbits around the Moon slowly decay.",
+   "file": "seg_07_03_b2e1abc5e0.wav"
+  },
+  {
+   "start": 392.10422916666664,
+   "end": 396.31572916666664,
+   "text": "Mission planners still have to take them into account today.",
+   "file": "seg_07_04_39ab38128c.wav"
+  },
+  {
+   "start": 401.17091666666664,
+   "end": 405.453875,
+   "text": "The largest of the dark plains is not called a sea at all.",
+   "file": "seg_08_00_23f2e72e58.wav"
+  },
+  {
+   "start": 407.32125,
+   "end": 418.99533333333335,
+   "text": "Oceanus Procellarum, the Ocean of Storms, sprawls across the western side of the near face for more than two and a half thousand kilometres.",
+   "file": "seg_08_01_6502812d98.wav"
+  },
+  {
+   "start": 420.86270833333333,
+   "end": 424.80533333333335,
+   "text": "Its lavas include some of the youngest on the Moon.",
+   "file": "seg_08_02_265d20b840.wav"
+  },
+  {
+   "start": 426.67270833333333,
+   "end": 434.64825,
+   "text": "Most mare basalts are three to nearly four billion years old, but some flows here appear far younger.",
+   "file": "seg_08_03_c41d306b86.wav"
+  },
+  {
+   "start": 436.515625,
+   "end": 452.5740833333333,
+   "text": "In two thousand and twenty, China's Chang'e five mission returned samples from this region that were about two billion years old, showing that volcanic activity continued later than many had expected.",
+   "file": "seg_08_04_12674defcc.wav"
+  },
+  {
+   "start": 457.4292708333333,
+   "end": 465.4326041666667,
+   "text": "Look closely at the seas and you will see long, low ridges winding across them, like folds in a blanket.",
+   "file": "seg_09_00_c29e1d0b4e.wav"
+  },
+  {
+   "start": 467.2999791666667,
+   "end": 469.6256041666667,
+   "text": "These are wrinkle ridges.",
+   "file": "seg_09_01_ce427f7400.wav"
+  },
+  {
+   "start": 471.49297916666666,
+   "end": 481.97739583333333,
+   "text": "As the thick lava layers cooled and their weight pressed down on the crust beneath, the surface was squeezed, and buckled into gentle rises.",
+   "file": "seg_09_02_bf8d6c17ce.wav"
+  },
+  {
+   "start": 483.8447708333333,
+   "end": 486.88139583333333,
+   "text": "Some run for hundreds of kilometres.",
+   "file": "seg_09_03_60ab3e50ac.wav"
+  },
+  {
+   "start": 488.7487708333333,
+   "end": 497.7564375,
+   "text": "Under a low Sun they appear as delicate lines of light and shadow, one of the subtlest beauties of the lunar landscape.",
+   "file": "seg_09_04_a44881fcc7.wav"
+  },
+  {
+   "start": 502.611625,
+   "end": 506.21408333333335,
+   "text": "Now rise out of the seas and into the highlands.",
+   "file": "seg_10_00_8be6a6dfad.wav"
+  },
+  {
+   "start": 508.08145833333333,
+   "end": 517.848125,
+   "text": "Here the ground is older, often more than four billion years, and almost every square kilometre has been struck many times.",
+   "file": "seg_10_01_613260d378.wav"
+  },
+  {
+   "start": 519.7155,
+   "end": 530.345375,
+   "text": "Craters overlap craters, their rims softened by later impacts, until the surface becomes a rolling terrain of hills and hollows.",
+   "file": "seg_10_02_01ab76ca8c.wav"
+  },
+  {
+   "start": 532.21275,
+   "end": 538.4042083333334,
+   "text": "The bright highland rock, rich in anorthosite, gives this land its pale colour.",
+   "file": "seg_10_03_63a1ba8e5e.wav"
+  },
+  {
+   "start": 540.2715833333333,
+   "end": 547.754875,
+   "text": "The southern part of the near side, around the great crater Tycho, is almost entirely highland.",
+   "file": "seg_10_04_c522549158.wav"
+  },
+  {
+   "start": 552.6100625,
+   "end": 557.9208125,
+   "text": "In carefully enhanced colour images, these differences come alive.",
+   "file": "seg_11_00_a8573ee8b7.wav"
+  },
+  {
+   "start": 559.7881875,
+   "end": 568.3300625,
+   "text": "The maria appear in shades of blue and orange, separating lavas rich in titanium from those with less.",
+   "file": "seg_11_01_ec2bad73d9.wav"
+  },
+  {
+   "start": 570.1974375,
+   "end": 573.0981875,
+   "text": "The highlands glow in paler tones.",
+   "file": "seg_11_02_c891bddbbd.wav"
+  },
+  {
+   "start": 574.9655625,
+   "end": 585.0719375,
+   "text": "The colours are exaggerated so that the human eye can see the variation, but each tint corresponds to real differences in the rock.",
+   "file": "seg_11_03_3531cf2041.wav"
+  },
+  {
+   "start": 586.9393125,
+   "end": 592.5532291666667,
+   "text": "A map of colour becomes a map of chemistry, and through it, a map of time.",
+   "file": "seg_11_04_fef5c7b40d.wav"
+  },
+  {
+   "start": 597.4084166666667,
+   "end": 601.612875,
+   "text": "So the bright and dark faces of the Moon tell a sequence.",
+   "file": "seg_12_00_a7e5c8adab.wav"
+  },
+  {
+   "start": 603.48025,
+   "end": 607.21025,
+   "text": "First, a pale crust floating on a magma ocean.",
+   "file": "seg_12_01_598ee39413.wav"
+  },
+  {
+   "start": 609.077625,
+   "end": 612.161875,
+   "text": "Then giant impacts carving basins.",
+   "file": "seg_12_02_450b3733c1.wav"
+  },
+  {
+   "start": 614.02925,
+   "end": 619.3125416666667,
+   "text": "Then, over a long time, dark lava rising quietly to fill them.",
+   "file": "seg_12_03_c4c12cb1ed.wav"
+  },
+  {
+   "start": 621.1799166666667,
+   "end": 633.39975,
+   "text": "When you look at the full Moon tonight, you are seeing that history from three hundred and eighty thousand kilometres away, written in the only two colours the Moon really has.",
+   "file": "seg_12_04_dfb3791708.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 8.135708333333334,
+   "end": 51.632104166666664,
+   "vis": [
+    "moon near side full lroc",
+    "full moon maria",
+    "moon map near side"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 51.632104166666664,
+   "end": 99.269625,
+   "vis": [
+    "riccioli moon map",
+    "historical lunar map",
+    "old moon chart"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 99.269625,
+   "end": 147.3621875,
+   "vis": [
+    "mare tranquillitatis",
+    "sea of tranquility lro",
+    "apollo 11 landing region orbit"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 147.3621875,
+   "end": 197.6835,
+   "vis": [
+    "lunar basalt sample",
+    "mare basalt rock",
+    "vesicular basalt apollo"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 197.6835,
+   "end": 251.4514375,
+   "vis": [
+    "mare imbrium",
+    "imbrium basin",
+    "sea of rains moon"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 251.4514375,
+   "end": 301.55879166666665,
+   "vis": [
+    "mare crisium",
+    "sea of crises moon",
+    "crisium basin lro"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 301.55879166666665,
+   "end": 350.8316875,
+   "vis": [
+    "moon crust thickness map",
+    "grail crust near side far side",
+    "moon topography lola"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 350.8316875,
+   "end": 401.17091666666664,
+   "vis": [
+    "mascon gravity map moon",
+    "grail gravity anomaly maria",
+    "lunar gravity map"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 401.17091666666664,
+   "end": 457.4292708333333,
+   "vis": [
+    "oceanus procellarum",
+    "ocean of storms moon",
+    "procellarum region lro"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 457.4292708333333,
+   "end": 502.611625,
+   "vis": [
+    "wrinkle ridges mare",
+    "mare serenitatis ridges",
+    "dorsa moon lro"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 502.611625,
+   "end": 552.6100625,
+   "vis": [
+    "lunar highlands lroc",
+    "southern highlands craters",
+    "moon highlands terrain"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 552.6100625,
+   "end": 597.4084166666667,
+   "vis": [
+    "moon color enhanced galileo",
+    "moon false color composition",
+    "moon mineral map"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 597.4084166666667,
+   "end": 633.39975,
+   "vis": [
+    "full moon over landscape night",
+    "moon over observatory night",
+    "quiet moonlit landscape"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  8.135708333333334
+ ],
+ "duration": 636.0,
+ "frames": 19080,
+ "pause_scale": 1.8673799261083739,
+ "speech_seconds": 473.63304166666666,
+ "words": 1057,
+ "wpm_effective": 101.42914956528031
+}

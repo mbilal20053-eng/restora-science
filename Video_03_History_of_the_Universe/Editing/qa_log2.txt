@@ -1,0 +1,163 @@
+1/7 container and streams
+2/7 full decode, black and frozen frame detection (reads every frame)
+3/7 audio decode, loudness, true peak, silences
+4/7 subtitle files
+5/7 independent subtitle timing check on the final audio
+6/7 visual reuse and near-duplicates
+7/7 inspection contact sheets from the final file
+{
+ "format": {
+  "duration_s": 11020.733333,
+  "size_bytes": 5041748109,
+  "video": "h264",
+  "profile": "High",
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "pix_fmt": "yuv420p",
+  "frames": 330622,
+  "video_duration_s": 11020.733333,
+  "audio": "aac",
+  "sample_rate": "48000",
+  "channels": 2,
+  "audio_duration_s": 11020.733333,
+  "chapters": [
+   "Chapter 1: Night and the Question",
+   "Chapter 2: An Expanding Universe",
+   "Chapter 3: The First Instants",
+   "Chapter 4: Inflation",
+   "Chapter 5: The Primordial Soup",
+   "Chapter 6: The First Three Minutes",
+   "Chapter 7: The First Light",
+   "Chapter 8: The Dark Ages",
+   "Chapter 9: The First Stars",
+   "Chapter 10: The First Galaxies",
+   "Chapter 11: Black Holes",
+   "Chapter 12: The Cosmic Web",
+   "Chapter 13: How Stars Live",
+   "Chapter 14: The Elements Are Forged",
+   "Chapter 15: The Milky Way",
+   "Chapter 16: A Cloud Collapses",
+   "Chapter 17: The Planets",
+   "Chapter 18: A Young Earth",
+   "Chapter 19: The Beginning of Life",
+   "Chapter 20: A Living Planet",
+   "Chapter 21: Humans",
+   "Chapter 22: The Universe Today",
+   "Chapter 23: The Far Future",
+   "Chapter 24: The Long Night"
+  ]
+ },
+ "decode_video": {
+  "exit_code": 0,
+  "error_lines": []
+ },
+ "audio": {
+  "exit_code": 0,
+  "integrated_lufs": -17.0,
+  "loudness_range_lu": 5.6,
+  "true_peak_dbfs": -2.8,
+  "silences_over_2s": []
+ },
+ "subtitles": {
+  "cues": 1962,
+  "overlaps": 0,
+  "non_positive": 0,
+  "past_end": 0,
+  "over_two_lines": 0,
+  "longest_line": 45,
+  "median_chars_per_second": 11.7,
+  "cues_over_21_cps": 1,
+  "vtt_cues": 1962
+ },
+ "subtitle_timing": {
+  "windows": [
+   {
+    "at_s": 220,
+    "cue_starts_checked": 8,
+    "median_abs_offset_s": 0.13
+   },
+   {
+    "at_s": 918,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.071
+   },
+   {
+    "at_s": 1616,
+    "cue_starts_checked": 5,
+    "median_abs_offset_s": 0.047
+   },
+   {
+    "at_s": 2314,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.093
+   },
+   {
+    "at_s": 3012,
+    "cue_starts_checked": 4,
+    "median_abs_offset_s": 0.665
+   },
+   {
+    "at_s": 3710,
+    "cue_starts_checked": 6,
+    "median_abs_offset_s": 0.005
+   },
+   {
+    "at_s": 4408,
+    "cue_starts_checked": 5,
+    "median_abs_offset_s": 0.112
+   },
+   {
+    "at_s": 5106,
+    "cue_starts_checked": 8,
+    "median_abs_offset_s": 0.438
+   },
+   {
+    "at_s": 5804,
+    "cue_starts_checked": 6,
+    "median_abs_offset_s": 0.536
+   },
+   {
+    "at_s": 6502,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.061
+   },
+   {
+    "at_s": 7200,
+    "cue_starts_checked": 5,
+    "median_abs_offset_s": 0.081
+   },
+   {
+    "at_s": 7898,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.508
+   },
+   {
+    "at_s": 8596,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.132
+   },
+   {
+    "at_s": 9294,
+    "cue_starts_checked": 6,
+    "median_abs_offset_s": 0.096
+   },
+   {
+    "at_s": 9992,
+    "cue_starts_checked": 7,
+    "median_abs_offset_s": 0.37
+   },
+   {
+    "at_s": 10690,
+    "cue_starts_checked": 6,
+    "median_abs_offset_s": 0.257
+   }
+  ],
+  "cue_starts_checked": 101,
+  "median_abs_offset_s": 0.132,
+  "p95_abs_offset_s": 0.83
+ }
+}
+black: 24 off-boundary: []
+frozen: 149 [{'start': 2544.566667, 'duration': 2.1, 'shot': 'ch6 image 1606'}, {'start': 2546.666667, 'duration': 2.866667, 'shot': 'ch6 image 1606'}, {'start': 2549.533333, 'duration': 2.6, 'shot': 'ch6 image 1606'}, {'start': 2552.133333, 'duration': 2.533333, 'shot': 'ch6 image 1606'}, {'start': 2554.666667, 'duration': 2.0, 'shot': 'ch6 image 1606'}, {'start': 3092.966667, 'duration': 2.0, 'shot': 'ch7 image 717'}, {'start': 3094.966667, 'duration': 2.0, 'shot': 'ch7 image 717'}, {'start': 3096.966667, 'duration': 2.0, 'shot': 'ch7 image 717'}, {'start': 3098.966667, 'duration': 2.0, 'shot': 'ch7 image 717'}, {'start': 3100.966667, 'duration': 2.0, 'shot': 'ch7 image 717'}, {'start': 3302.966667, 'duration': 2.733333, 'shot': 'ch7 image 914'}, {'start': 3305.7, 'duration': 2.366667, 'shot': 'ch7 image 914'}, {'start': 3308.066667, 'duration': 2.166667, 'shot': 'ch7 image 914'}, {'start': 3310.233333, 'duration': 2.066667, 'shot': 'ch7 image 914'}, {'start': 3326.966667, 'duration': 2.0, 'shot': 'ch7 image 914'}, {'start': 3328.966667, 'duration': 2.0, 'shot': 'ch7 image 914'}, {'start': 3330.966667, 'duration': 2.166667, 'shot': 'ch7 image 914'}, {'start': 3333.133333, 'duration': 2.266667, 'shot': 'ch7 image 914'}, {'start': 3335.4, 'duration': 2.366667, 'shot': 'ch7 image 914'}, {'start': 3814.333333, 'duration': 2.0, 'shot': 'ch8 image 497'}, {'start': 3816.333333, 'duration': 2.0, 'shot': 'ch8 image 497'}, {'start': 3818.333333, 'duration': 2.0, 'shot': 'ch8 image 497'}, {'start': 3820.333333, 'duration': 2.0, 'shot': 'ch8 image 497'}, {'start': 3822.333333, 'duration': 2.0, 'shot': 'ch8 image 497'}, {'start': 3824.333333, 'duration': 2.0, 'shot': 'ch8 image 497'}, {'start': 3826.333333, 'duration': 2.0, 'shot': 'ch8 image 497'}, {'start': 3828.333333, 'duration': 2.0, 'shot': 'ch8 image 497'}, {'start': 3830.333333, 'duration': 2.0, 'shot': 'ch8 image 497'}, {'start': 3832.333333, 'duration': 2.0, 'shot': 'ch8 image 497'}, {'start': 3834.333333, 'duration': 2.033333, 'shot': 'ch8 image 497'}]
+visuals: {"shots": 764, "unique": 764, "repeated_ids": [], "images": 764, "videos": 0, "diagrams": 0, "near_duplicate_pairs": [{"a": 168, "b": 170, "hash_bits_differing": 36, "correlation": 0.991, "chapters": [2, 2]}, {"a": 227, "b": 231, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [3, 3]}, {"a": 1607, "b": 865, "hash_bits_differing": 67, "correlation": 0.942, "chapters": [3, 4]}, {"a": 1607, "b": 866, "hash_bits_differing": 52, "correlation": 0.94, "chapters": [3, 6]}, {"a": 1607, "b": 868, "hash_bits_differing": 52, "correlation": 0.94, "chapters": [3, 15]}, {"a": 1607, "b": 1731, "hash_bits_differing": 56, "correlation": 0.939, "chapters": [3, 23]}, {"a": 242, "b": 596, "hash_bits_differing": 60, "correlation": 0.931, "chapters": [3, 12]}, {"a": 1655, "b": 1652, "hash_bits_differing": 26, "correlation": 0.867, "chapters": [4, 4]}, {"a": 860, "b": 863, "hash_bits_differing": 12, "correlation": 0.968, "chapters": [4, 5]}, {"a": 860, "b": 533, "hash_bits_differing": 27, "correlation": 0.867, "chapters": [4, 10]}, {"a": 865, "b": 866, "hash_bits_differing": 47, "correlation": 0.938, "chapters": [4, 6]}, {"a": 865, "b": 694, "hash_bits_differing": 74, "correlation": 0.936, "chapters": [4, 8]}, {"a": 865, "b": 858, "hash_bits_differing": 64, "correlation": 0.968, "chapters": [4, 15]}, {"a": 865, "b": 868, "hash_bits_differing": 55, "correlation": 0.947, "chapters": [4, 15]}, {"a": 865, "b": 1782, "hash_bits_differing": 67, "correlation": 0.951, "chapters": [4, 16]}, {"a": 865, "b": 1376, "hash_bits_differing": 66, "correlation": 0.934, "chapters": [4, 19]}, {"a": 865, "b": 1731, "hash_bits_differing": 49, "correlation": 0.953, "chapters": [4, 23]}, {"a": 909, "b": 910, "hash_bits_differing": 5, "correlation": 0.999, "chapters": [5, 5]}, {"a": 508, "b": 510, "hash_bits_differing": 24, "correlation": 0.99, "chapters": [5, 5]}, {"a": 508, "b": 515, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [5, 5]}, {"a": 510, "b": 515, "hash_bits_differing": 24, "correlation": 0.99, "chapters": [5, 5]}, {"a": 966, "b": 968, "hash_bits_differing": 0, "correlation": 1.0, "chapters": [5, 5]}, {"a": 295, "b": 296, "hash_bits_differing": 15, "correlation": 0.997, "chapters": [5, 5]}, {"a": 863, "b": 533, "hash_bits_differing": 25, "correlation": 0.905, "chapters": [5, 10]}, {"a": 866, "b": 312, "hash_bits_differing": 53, "correlation": 0.934, "chapters": [6, 8]}, {"a": 866, "b": 313, "hash_bits_differing": 53, "correlation": 0.935, "chapters": [6, 8]}, {"a": 866, "b": 533, "hash_bits_differing": 28, "correlation": 0.947, "chapters": [6, 10]}, {"a": 866, "b": 421, "hash_bits_differing": 45, "correlation": 0.937, "chapters": [6, 11]}, {"a": 866, "b": 629, "hash_bits_differing": 38, "correlation": 0.933, "chapters": [6, 12]}, {"a": 866, "b": 868, "hash_bits_differing": 42, "correlation": 0.96, "chapters": [6, 15]}, {"a": 866, "b": 1732, "hash_bits_differing": 48, "correlation": 0.934, "chapters": [6, 23]}, {"a": 866, "b": 1731, "hash_bits_differing": 40, "

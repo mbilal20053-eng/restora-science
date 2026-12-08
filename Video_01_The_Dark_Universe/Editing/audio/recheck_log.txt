@@ -1,0 +1,63 @@
+ch1 @4.0 match=0.57 dur=2.1s words=3
+  S: This is RestoraScience.
+  H: This is Restora Science.
+ch1 @245.0 match=1.00 dur=5.3s words=13
+  S: Most are too faint to count directly, so the true total remains uncertain.
+  H: Most are too faint to count directly, so the true total remains uncertain.
+ch1 @360.2 match=1.00 dur=2.0s words=5
+  S: The books did not balance.
+  H: The books did not balance.
+ch2 @153.6 match=1.00 dur=5.0s words=13
+  S: His figure was well short of the modern value, but the conclusion held.
+  H: His figure was well short of the modern value, but the conclusion held.
+ch2 @159.2 match=1.00 dur=2.5s words=5
+  S: The spiral was another galaxy.
+  H: The spiral was another galaxy.
+ch3 @35.3 match=1.00 dur=5.1s words=14
+  S: Neptune, far out in the cold, moves at only about five and a half.
+  H: Neptune, far out in the cold, moves at only about five and a half.
+ch3 @395.4 match=1.00 dur=6.0s words=14
+  S: Each step outward adds more gravitating material, even where there is very little light.
+  H: Each step outward adds more gravitating material, even where there is very little light.
+ch3 @584.5 match=1.00 dur=12.6s words=27
+  S: Rubin received the United States National Medal of Science in nineteen ninety-three, and spent much of her life encouraging others, particularly young women, to take up astronomy.
+  H: Rubin received the United States National Medal of Science in 1993 and spent much of her life encouraging others, particularly young women, to take up astronomy.
+ch4 @2.2 match=0.83 dur=2.8s words=6
+  S: Chapter Four. Evidence for Dark Matter.
+  H: Chapter 4, Evidence for Dark Matter
+ch4 @328.7 match=0.88 dur=12.7s words=28
+  S: In nineteen ninety-two, the team behind NASA's COBE satellite announced faint variations in temperature across the sky, at a level of about one part in a hundred thousand.
+  H: In 1992, the team behind NASA-COBE satellite announced faint variations in temperature across the sky, at a level of about one part in 100,000.
+ch5 @2.2 match=0.75 dur=2.9s words=4
+  S: Chapter Five. Gravitational Lensing.
+  H: Chapter 5, Gravitational Lensing
+ch6 @2.2 match=0.86 dur=2.9s words=7
+  S: Chapter Six. What Dark Matter Might Be.
+  H: Chapter 6, What Dark Matter Might Be
+ch6 @459.8 match=0.80 dur=9.4s words=19
+  S: In two thousand and fourteen, researchers reported an unexplained X-ray line near three and a half thousand electron volts.
+  H: In 2014, researchers reported an unexplained X-ray line near 3,500 electron volts.
+ch6 @497.8 match=1.00 dur=12.3s words=25
+  S: In the nineteen seventies, Stephen Hawking and Bernard Carr explored the possibility that dense regions in the very early universe collapsed into primordial black holes.
+  H: In the 1970s, Stephen Hawking and Bernard Carr explored the possibility that dense regions in the very early universe collapsed into primordial black holes.
+ch7 @2.2 match=0.83 dur=3.7s words=6
+  S: Chapter Seven. Supernovae as Cosmic Rulers.
+  H: Chapter 7 Supernovae as Cosmic Rulers
+ch7 @80.3 match=0.85 dur=10.5s words=21
+  S: In the nineteen thirties, Walter Baade and Fritz Zwicky distinguished these immense outbursts from ordinary novae and popularised the name supernova.
+  H: In the 1930s, Walter Bada and Fritz Zwicky distinguished these immense outbursts from ordinary Novi and popularized the name Supernova.
+ch8 @49.4 match=0.57 dur=3.3s words=7
+  S: Distant Type Ia supernovae offered a way.
+  H: Distant type 1, a supernovae offered away.
+ch9 @357.6 match=0.91 dur=4.5s words=11
+  S: In such theories, w differs from minus one and can vary.
+  H: In such theories, W differs from minus 1 and can vary.
+ch9 @559.6 match=1.00 dur=12.4s words=24
+  S: DESI completed its planned five-year survey in April two thousand and twenty-six, with more than forty-seven million galaxies and quasars, and has continued observing.
+  H: DESI completed its planned five-year survey in April 2026 with more than 47 million galaxies and quasars and has continued observing.
+ch12 @98.2 match=1.00 dur=7.8s words=17
+  S: The answer could emerge suddenly, from a repeatable signal in a detector, confirmed by an independent one.
+  H: The answer could emerge suddenly from a repeatable signal in a detector confirmed by an independent one.
+ch12 @444.9 match=1.00 dur=7.6s words=20
+  S: This forecast holds only if our description is right, and the evidence that might revise it is being collected now.
+  H: This forecast holds only if our description is right, and the evidence that might revise it is being collected now.

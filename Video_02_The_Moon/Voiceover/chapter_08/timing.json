@@ -1,0 +1,454 @@
+{
+ "chapter": 8,
+ "title": "The Far Side",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.605833333333333,
+   "text": "Chapter Eight. The Far Side.",
+   "file": "title"
+  },
+  {
+   "start": 7.405833333333334,
+   "end": 10.840583333333333,
+   "text": "Now we travel where no one on Earth can see.",
+   "file": "seg_00_00_9792ba7b3b.wav"
+  },
+  {
+   "start": 12.740583333333333,
+   "end": 18.396041666666665,
+   "text": "The far side of the Moon is the hemisphere that always faces away from us.",
+   "file": "seg_00_01_31b45e6da5.wav"
+  },
+  {
+   "start": 20.296041666666667,
+   "end": 24.842416666666665,
+   "text": "It is sometimes called the dark side, but it is not dark.",
+   "file": "seg_00_02_3e8fffa64e.wav"
+  },
+  {
+   "start": 26.742416666666667,
+   "end": 30.5275,
+   "text": "It receives just as much sunlight as the near side.",
+   "file": "seg_00_03_bb71b3d359.wav"
+  },
+  {
+   "start": 32.4275,
+   "end": 36.575833333333335,
+   "text": "When we see a new Moon, the far side is in full daylight.",
+   "file": "seg_00_04_9302fd44b0.wav"
+  },
+  {
+   "start": 38.475833333333334,
+   "end": 47.247708333333335,
+   "text": "It is hidden, not unlit, and for all of human history until the space age, its face was a complete mystery.",
+   "file": "seg_00_05_6baddbd0e1.wav"
+  },
+  {
+   "start": 52.18770833333333,
+   "end": 62.9445,
+   "text": "In October nineteen fifty-nine, the Soviet spacecraft Luna three swung behind the Moon and photographed the far side for the first time.",
+   "file": "seg_01_00_4ef364ee78.wav"
+  },
+  {
+   "start": 64.8445,
+   "end": 74.742375,
+   "text": "The pictures were faint and grainy, but they showed something surprising: very few of the dark seas that dominate the near side.",
+   "file": "seg_01_01_8c891ea1a6.wav"
+  },
+  {
+   "start": 76.642375,
+   "end": 78.83166666666666,
+   "text": "Later missions confirmed it.",
+   "file": "seg_01_02_e86b9577cf.wav"
+  },
+  {
+   "start": 80.73166666666667,
+   "end": 91.0595,
+   "text": "The far side is almost entirely bright, rugged highland, crowded with craters, with only a few small patches of dark lava.",
+   "file": "seg_01_03_d4f6a89fcd.wav"
+  },
+  {
+   "start": 92.9595,
+   "end": 96.912,
+   "text": "The two faces of the Moon are strikingly different.",
+   "file": "seg_01_04_13dba22a30.wav"
+  },
+  {
+   "start": 101.852,
+   "end": 110.57395833333334,
+   "text": "The first human eyes to see the far side belonged to the crew of Apollo eight, in December nineteen sixty-eight.",
+   "file": "seg_02_00_614f76b033.wav"
+  },
+  {
+   "start": 112.47395833333333,
+   "end": 124.15304166666667,
+   "text": "Later Apollo crews photographed it from orbit, and for long stretches of each orbit they were out of radio contact with Earth, alone behind the Moon.",
+   "file": "seg_02_01_e2cd10a182.wav"
+  },
+  {
+   "start": 126.05304166666667,
+   "end": 135.48741666666666,
+   "text": "Michael Collins, circling alone while Armstrong and Aldrin walked on the surface, later wrote that he did not feel lonely.",
+   "file": "seg_02_02_28fba4acd4.wav"
+  },
+  {
+   "start": 137.38741666666667,
+   "end": 142.83325,
+   "text": "He felt aware, he said, and content, and something close to exultation.",
+   "file": "seg_02_03_5c012a7fdb.wav"
+  },
+  {
+   "start": 147.77325,
+   "end": 150.47820833333333,
+   "text": "Why are the two sides so different?",
+   "file": "seg_03_00_ade883ed8f.wav"
+  },
+  {
+   "start": 152.37820833333333,
+   "end": 165.20704166666667,
+   "text": "One major reason seems to be the thickness of the crust, which is greater on the far side, so that rising magma had farther to travel and rarely reached the surface.",
+   "file": "seg_03_01_2d1e5114b3.wav"
+  },
+  {
+   "start": 167.10704166666667,
+   "end": 170.43279166666667,
+   "text": "How the asymmetry arose is still debated.",
+   "file": "seg_03_02_f9e6d23a69.wav"
+  },
+  {
+   "start": 172.33279166666668,
+   "end": 190.9815,
+   "text": "Ideas include uneven heating of the young Moon by the glowing Earth nearby, the effects of the giant South Pole–Aitken impact, and perhaps a second, smaller moon that once merged with ours and piled extra crust onto one side.",
+   "file": "seg_03_03_a3bf2ac01d.wav"
+  },
+  {
+   "start": 195.9215,
+   "end": 205.326875,
+   "text": "On the far side lies the largest clearly recognised impact structure on the Moon: the South Pole–Aitken basin.",
+   "file": "seg_04_00_92b1243191.wav"
+  },
+  {
+   "start": 207.226875,
+   "end": 219.42654166666668,
+   "text": "It stretches about two and a half thousand kilometres, from near the south pole toward the crater Aitken, and its floor lies several kilometres below its surroundings.",
+   "file": "seg_04_01_4ecf69435c.wav"
+  },
+  {
+   "start": 221.32654166666666,
+   "end": 229.37908333333334,
+   "text": "On a colour coded map of elevation, it appears as a vast, deep bruise across the southern far side.",
+   "file": "seg_04_02_6062cce803.wav"
+  },
+  {
+   "start": 231.27908333333335,
+   "end": 239.77591666666666,
+   "text": "It is among the oldest basins on the Moon, and the impact that formed it may have dug deep into the lunar interior.",
+   "file": "seg_04_03_d91382a856.wav"
+  },
+  {
+   "start": 244.71591666666666,
+   "end": 257.12720833333333,
+   "text": "The far side's landscape is crowded with names that honour scientists and explorers: Korolev, Hertzsprung, Gagarin, Tsiolkovskiy, Mendeleev.",
+   "file": "seg_05_00_fd91524f19.wav"
+  },
+  {
+   "start": 259.0272083333333,
+   "end": 269.69620833333335,
+   "text": "Tsiolkovskiy is one of the few far side craters whose floor is flooded with dark lava, a striking dark oval among bright hills.",
+   "file": "seg_05_01_4a1560c7c8.wav"
+  },
+  {
+   "start": 271.5962083333333,
+   "end": 278.9887083333333,
+   "text": "And near the centre of the far side lies the crater Daedalus, about ninety kilometres wide.",
+   "file": "seg_05_02_073a6fd5b1.wav"
+  },
+  {
+   "start": 280.88870833333334,
+   "end": 291.7649583333333,
+   "text": "Shielded from the radio noise of Earth by the entire body of the Moon, places like this have long been considered for future radio telescopes.",
+   "file": "seg_05_03_f462dececd.wav"
+  },
+  {
+   "start": 296.7049583333333,
+   "end": 308.235875,
+   "text": "One of the few dark seas on the far side is Mare Moscoviense, the Sea of Moscow, named after it was seen in the Luna three photographs.",
+   "file": "seg_06_00_90e1460564.wav"
+  },
+  {
+   "start": 310.135875,
+   "end": 318.45520833333336,
+   "text": "It is a small, nearly round patch of lava within an older basin, about three hundred kilometres across.",
+   "file": "seg_06_01_62a9620474.wav"
+  },
+  {
+   "start": 320.35520833333334,
+   "end": 334.459875,
+   "text": "Surrounded by bright highland crust on every side, it looks almost like an island of darkness, a reminder that even on the far side, lava sometimes found a way to the surface.",
+   "file": "seg_06_02_5bf158cd01.wav"
+  },
+  {
+   "start": 339.399875,
+   "end": 347.8859166666667,
+   "text": "For a long time, no spacecraft landed on the far side, because a lander there cannot speak directly to Earth.",
+   "file": "seg_07_00_21a12d2cad.wav"
+  },
+  {
+   "start": 349.78591666666665,
+   "end": 360.1899583333333,
+   "text": "In January two thousand and nineteen, China's Chang'e four mission solved that problem with a relay satellite placed beyond the Moon.",
+   "file": "seg_07_01_4c8b42352b.wav"
+  },
+  {
+   "start": 362.08995833333336,
+   "end": 372.74766666666665,
+   "text": "Chang'e four set down in the crater Von Kármán, inside the South Pole–Aitken basin, and released a small rover, Yutu two.",
+   "file": "seg_07_02_3732b16e47.wav"
+  },
+  {
+   "start": 374.6476666666667,
+   "end": 378.8495,
+   "text": "It was the first soft landing ever made on the far side.",
+   "file": "seg_07_03_2f639d5090.wav"
+  },
+  {
+   "start": 383.7895,
+   "end": 392.1617083333333,
+   "text": "Chang'e four carried several experiments, including a small sealed container with seeds and other living things.",
+   "file": "seg_08_00_82c0d517fc.wav"
+  },
+  {
+   "start": 394.06170833333334,
+   "end": 399.95370833333334,
+   "text": "Inside it, cotton seeds sprouted, the first plants to germinate on the Moon.",
+   "file": "seg_08_01_019654b169.wav"
+  },
+  {
+   "start": 401.8537083333333,
+   "end": 408.6922083333333,
+   "text": "The experiment ended after a short time as the lunar night set in and the temperature fell.",
+   "file": "seg_08_02_21c4ea416e.wav"
+  },
+  {
+   "start": 410.59220833333336,
+   "end": 424.28883333333334,
+   "text": "The small rover, Yutu two, continued to work for years, travelling slowly across the crater floor and studying the layers of soil and rock beneath its wheels with radar.",
+   "file": "seg_08_03_b966ceeb5b.wav"
+  },
+  {
+   "start": 429.22883333333334,
+   "end": 439.59866666666665,
+   "text": "Then, in June two thousand and twenty-four, China's Chang'e six landed in the Apollo crater, also within the great southern basin.",
+   "file": "seg_09_00_86cc27296f.wav"
+  },
+  {
+   "start": 441.4986666666667,
+   "end": 451.5410416666667,
+   "text": "It gathered nearly two kilograms of soil and rock and returned them to Earth, the first samples ever brought back from the far side.",
+   "file": "seg_09_01_3bf5376a23.wav"
+  },
+  {
+   "start": 453.44104166666665,
+   "end": 470.36558333333335,
+   "text": "Early studies of those samples found volcanic rock about two point eight billion years old, and older fragments too, showing that the far side, though thinly covered in lava, also had a long volcanic history.",
+   "file": "seg_09_02_66a5f22584.wav"
+  },
+  {
+   "start": 475.30558333333335,
+   "end": 483.87516666666664,
+   "text": "In April two thousand and twenty-six, people saw the far side again for the first time in more than half a century.",
+   "file": "seg_10_00_819b034009.wav"
+  },
+  {
+   "start": 485.7751666666667,
+   "end": 498.070375,
+   "text": "The four astronauts of Artemis two, Reid Wiseman, Victor Glover, Christina Koch and Jeremy Hansen, swung around the Moon in their Orion spacecraft.",
+   "file": "seg_10_01_fd93c0e825.wav"
+  },
+  {
+   "start": 499.970375,
+   "end": 512.5163333333334,
+   "text": "They looked down on regions that no human eye had seen directly, including parts of the Hertzsprung basin, and photographed the Earth setting behind the lunar horizon.",
+   "file": "seg_10_02_dfdc3137ed.wav"
+  },
+  {
+   "start": 517.4563333333333,
+   "end": 532.5123333333333,
+   "text": "During the flyby, the Sun passed behind the Moon from the crew's point of view, and they watched a solar eclipse from beyond the Moon, the faint glow of the Sun's outer atmosphere surrounding a black disc.",
+   "file": "seg_11_00_c70a8c9c31.wav"
+  },
+  {
+   "start": 534.4123333333333,
+   "end": 550.9094166666666,
+   "text": "Their photographs, taken through the spacecraft's windows, joined the long line of images that began with Luna three and Apollo eight: pictures of a hidden hemisphere, made by travellers who went around the corner to look.",
+   "file": "seg_11_01_cf357b623d.wav"
+  },
+  {
+   "start": 555.8494166666667,
+   "end": 559.0292916666667,
+   "text": "So the far side keeps its quiet difference.",
+   "file": "seg_12_00_a308c64506.wav"
+  },
+  {
+   "start": 560.9292916666667,
+   "end": 570.0660833333334,
+   "text": "It is a land of high, battered crust, ancient basins and few seas, turned forever away from the planet it circles.",
+   "file": "seg_12_01_d5a3e37475.wav"
+  },
+  {
+   "start": 571.9660833333334,
+   "end": 578.02625,
+   "text": "If you could stand there, near the middle of the far side, you would never see the Earth at all.",
+   "file": "seg_12_02_00150724ca.wav"
+  },
+  {
+   "start": 579.92625,
+   "end": 585.4797916666666,
+   "text": "Only stars, the Sun, and the slow procession of lunar days and nights.",
+   "file": "seg_12_03_20aba4824c.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.405833333333334,
+   "end": 52.18770833333333,
+   "vis": [
+    "moon far side lro",
+    "far side of the moon",
+    "moon farside globe"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 52.18770833333333,
+   "end": 101.852,
+   "vis": [
+    "luna 3 far side",
+    "first far side image",
+    "farside crater field"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 101.852,
+   "end": 147.77325,
+   "vis": [
+    "apollo 8 far side photograph",
+    "apollo far side crater",
+    "apollo 16 far side orbit"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 147.77325,
+   "end": 195.9215,
+   "vis": [
+    "moon crust thickness far side",
+    "grail crust thickness",
+    "moon gravity far side"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 195.9215,
+   "end": 244.71591666666666,
+   "vis": [
+    "south pole aitken basin",
+    "moon topography far side lola",
+    "spa basin elevation"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 244.71591666666666,
+   "end": 296.7049583333333,
+   "vis": [
+    "hertzsprung basin",
+    "far side crater korolev",
+    "daedalus crater"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 296.7049583333333,
+   "end": 339.399875,
+   "vis": [
+    "mare moscoviense",
+    "far side mare",
+    "moscoviense lro"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 339.399875,
+   "end": 383.7895,
+   "vis": [
+    "change 4 landing site lro",
+    "von karman crater",
+    "yutu 2 rover"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 383.7895,
+   "end": 429.22883333333334,
+   "vis": [
+    "change 4 cotton seed",
+    "yutu 2 tracks",
+    "change 4 lander"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 429.22883333333334,
+   "end": 475.30558333333335,
+   "vis": [
+    "change 6 landing site lro",
+    "far side sample return",
+    "apollo crater far side"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 475.30558333333335,
+   "end": 517.4563333333333,
+   "vis": [
+    "artemis ii moon far side photo",
+    "artemis ii earthset",
+    "orion window moon"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 517.4563333333333,
+   "end": 555.8494166666667,
+   "vis": [
+    "artemis ii eclipse from orion",
+    "artemis ii far side crescent",
+    "artemis ii crew window"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 555.8494166666667,
+   "end": 585.4797916666666,
+   "vis": [
+    "moon far side globe rotating",
+    "far side highlands lro",
+    "farside terminator"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.405833333333334
+ ],
+ "duration": 588.1,
+ "frames": 17643,
+ "pause_scale": 1.9,
+ "speech_seconds": 448.49395833333335,
+ "words": 1003,
+ "wpm_effective": 104.10432632791004
+}

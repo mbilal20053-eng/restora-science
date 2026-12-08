@@ -1,0 +1,376 @@
+{
+ "chapter": 11,
+ "title": "Black Holes",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.735416666666667,
+   "text": "Chapter Eleven. Black Holes.",
+   "file": "title"
+  },
+  {
+   "start": 7.535416666666666,
+   "end": 15.04125,
+   "text": "Near the centre of almost every large galaxy, astronomers find a supermassive black hole.",
+   "file": "seg_00_00_62e92ce531.wav"
+  },
+  {
+   "start": 16.64125,
+   "end": 27.5425,
+   "text": "A black hole is a region where gravity is so strong that nothing, not even light, can escape from inside a boundary called the event horizon.",
+   "file": "seg_00_01_0916c08ca7.wav"
+  },
+  {
+   "start": 29.1425,
+   "end": 40.68479166666667,
+   "text": "The idea arises from Einstein's general relativity, and its mathematics was first worked out by Karl Schwarzschild in nineteen sixteen.",
+   "file": "seg_00_02_121a5acbf9.wav"
+  },
+  {
+   "start": 42.28479166666666,
+   "end": 47.842375,
+   "text": "For a long time, black holes were thought of as theoretical curiosities.",
+   "file": "seg_00_03_cfd0f683ad.wav"
+  },
+  {
+   "start": 49.442375,
+   "end": 52.575583333333334,
+   "text": "The evidence now shows that they are real.",
+   "file": "seg_00_04_6c391c4d62.wav"
+  },
+  {
+   "start": 56.73558333333333,
+   "end": 63.857416666666666,
+   "text": "At the centre of our own Milky Way lies a compact object called Sagittarius A star.",
+   "file": "seg_01_00_0b34f1ba73.wav"
+  },
+  {
+   "start": 65.45741666666666,
+   "end": 70.101625,
+   "text": "For nearly thirty years, astronomers tracked stars orbiting it.",
+   "file": "seg_01_01_cad820ab23.wav"
+  },
+  {
+   "start": 71.701625,
+   "end": 80.80783333333333,
+   "text": "One star, called S2, completes an orbit in about sixteen years, passing within a few light-hours of the centre.",
+   "file": "seg_01_02_0e261b264b.wav"
+  },
+  {
+   "start": 82.40783333333333,
+   "end": 91.2825,
+   "text": "The orbits show that an object of about four million times the mass of the Sun is packed into a tiny region.",
+   "file": "seg_01_03_d2fbc61601.wav"
+  },
+  {
+   "start": 92.8825,
+   "end": 101.51141666666666,
+   "text": "For this work, Reinhard Genzel and Andrea Ghez shared the Nobel Prize in Physics in two thousand and twenty.",
+   "file": "seg_01_04_20da6739f3.wav"
+  },
+  {
+   "start": 105.67141666666667,
+   "end": 119.211375,
+   "text": "In April two thousand and nineteen, the Event Horizon Telescope collaboration released the first image of a black hole's shadow, in the galaxy Messier 87.",
+   "file": "seg_02_00_26961245b0.wav"
+  },
+  {
+   "start": 120.811375,
+   "end": 129.32325,
+   "text": "It showed a glowing ring of hot gas around a dark centre, about six and a half billion times the mass of the Sun.",
+   "file": "seg_02_01_9c8cc398a1.wav"
+  },
+  {
+   "start": 130.92325,
+   "end": 137.76875,
+   "text": "In two thousand and twenty-two, they released a similar image of Sagittarius A star.",
+   "file": "seg_02_02_1ed28bccaa.wav"
+  },
+  {
+   "start": 139.36875,
+   "end": 148.87795833333334,
+   "text": "The images match the predictions of general relativity, and they are among the most striking observations in modern astronomy.",
+   "file": "seg_02_03_4a34806ee4.wav"
+  },
+  {
+   "start": 153.03795833333334,
+   "end": 164.4005,
+   "text": "When gas falls toward a supermassive black hole, it forms a hot spinning disc, and can shine more brightly than all the stars in its galaxy.",
+   "file": "seg_03_00_925bf656da.wav"
+  },
+  {
+   "start": 166.0005,
+   "end": 175.53408333333334,
+   "text": "Such objects are called quasars, which were first discovered in the nineteen sixties as mysterious bright radio sources.",
+   "file": "seg_03_01_e91098ff0d.wav"
+  },
+  {
+   "start": 177.13408333333334,
+   "end": 184.27495833333333,
+   "text": "Their spectra were redshifted so much that they had to be very distant, and extremely luminous.",
+   "file": "seg_03_02_a9ddee9808.wav"
+  },
+  {
+   "start": 185.87495833333332,
+   "end": 195.53904166666666,
+   "text": "We now understand them as supermassive black holes that are actively feeding, and they can launch powerful jets of particles.",
+   "file": "seg_03_03_6db7eb12b2.wav"
+  },
+  {
+   "start": 199.69904166666666,
+   "end": 204.40704166666666,
+   "text": "One puzzle is how supermassive black holes grew so early.",
+   "file": "seg_04_00_a62d032da0.wav"
+  },
+  {
+   "start": 206.00704166666668,
+   "end": 215.9605,
+   "text": "Quasars have been found when the universe was less than a billion years old, containing black holes of a billion solar masses.",
+   "file": "seg_04_01_cb3064e1b5.wav"
+  },
+  {
+   "start": 217.5605,
+   "end": 225.26720833333334,
+   "text": "A black hole can only grow so fast, because the radiation from infalling matter pushes outward.",
+   "file": "seg_04_02_62e4750641.wav"
+  },
+  {
+   "start": 226.86720833333334,
+   "end": 238.09420833333334,
+   "text": "Explanations include the collapse of massive gas clouds into large seed black holes, rapid mergers, or periods of faster accretion.",
+   "file": "seg_04_03_49c6fdf764.wav"
+  },
+  {
+   "start": 239.69420833333334,
+   "end": 247.1575,
+   "text": "Webb has now found active black holes at even earlier times, and the question remains open.",
+   "file": "seg_04_04_e09e3b948d.wav"
+  },
+  {
+   "start": 251.3175,
+   "end": 255.27804166666667,
+   "text": "Black holes also form when massive stars die.",
+   "file": "seg_05_00_d04b51e066.wav"
+  },
+  {
+   "start": 256.87804166666666,
+   "end": 265.77454166666666,
+   "text": "When a star more than about twenty times the mass of the Sun exhausts its fuel, its core may collapse into a black hole.",
+   "file": "seg_05_01_aafd142bdc.wav"
+  },
+  {
+   "start": 267.3745416666667,
+   "end": 281.32366666666667,
+   "text": "Hundreds of such stellar-mass black holes are suspected in our galaxy, and a few dozen are confirmed in X-ray binaries, where a black hole pulls gas from a companion star.",
+   "file": "seg_05_02_cba8c1cd13.wav"
+  },
+  {
+   "start": 282.9236666666667,
+   "end": 288.8650416666667,
+   "text": "These are smaller, with masses of a few to a few tens of times that of the Sun.",
+   "file": "seg_05_03_1bc7e1c4d9.wav"
+  },
+  {
+   "start": 293.02504166666665,
+   "end": 315.1050416666667,
+   "text": "In September two thousand and fifteen, the LIGO detectors in the United States detected gravitational waves for the first time, ripples in space-time produced by two black holes, each about thirty times the mass of the Sun, merging about one point three billion light-years away.",
+   "file": "seg_06_00_8b45a349f5.wav"
+  },
+  {
+   "start": 316.70504166666666,
+   "end": 322.93041666666664,
+   "text": "This confirmed another prediction of general relativity, made a century earlier.",
+   "file": "seg_06_01_c1fe1ec562.wav"
+  },
+  {
+   "start": 324.53041666666667,
+   "end": 334.37975,
+   "text": "Since then, the LIGO, Virgo and KAGRA detectors have recorded hundreds of mergers of black holes and neutron stars.",
+   "file": "seg_06_02_34513c7a41.wav"
+  },
+  {
+   "start": 335.97975,
+   "end": 343.48408333333333,
+   "text": "Rainer Weiss, Barry Barish and Kip Thorne received the Nobel Prize in two thousand and seventeen.",
+   "file": "seg_06_03_d14ca4be0f.wav"
+  },
+  {
+   "start": 347.64408333333336,
+   "end": 351.89708333333334,
+   "text": "Black holes also influence the galaxies around them.",
+   "file": "seg_07_00_1b68ec5091.wav"
+  },
+  {
+   "start": 353.4970833333333,
+   "end": 361.96641666666665,
+   "text": "Jets and winds from an active black hole can heat the gas, blow it out, and slow the formation of new stars.",
+   "file": "seg_07_01_1483eaaab6.wav"
+  },
+  {
+   "start": 363.56641666666667,
+   "end": 365.53429166666666,
+   "text": "This is called feedback.",
+   "file": "seg_07_02_c2ed4adb34.wav"
+  },
+  {
+   "start": 367.1342916666667,
+   "end": 380.42175,
+   "text": "It appears to explain why the largest galaxies stopped forming stars long ago, and why the mass of a central black hole correlates with the properties of its host galaxy.",
+   "file": "seg_07_03_640e9f50a1.wav"
+  },
+  {
+   "start": 382.02175,
+   "end": 389.42429166666665,
+   "text": "How exactly the black hole and the galaxy influence one another remains an active area of study.",
+   "file": "seg_07_04_9cdee51178.wav"
+  },
+  {
+   "start": 393.5842916666667,
+   "end": 401.42020833333333,
+   "text": "The most extreme properties of black holes, such as what happens at the very centre, are not understood.",
+   "file": "seg_08_00_8af1a8b5b8.wav"
+  },
+  {
+   "start": 403.02020833333336,
+   "end": 417.5674583333333,
+   "text": "General relativity suggests a point of infinite density called a singularity, but most physicists expect that new physics, a theory of quantum gravity, will change this picture.",
+   "file": "seg_08_01_c560efc597.wav"
+  },
+  {
+   "start": 419.16745833333334,
+   "end": 423.4189583333333,
+   "text": "That makes black holes laboratories at the edge of our knowledge.",
+   "file": "seg_08_02_ed88594106.wav"
+  },
+  {
+   "start": 425.01895833333333,
+   "end": 432.71358333333336,
+   "text": "Everything we can observe of them, from outside the horizon, matches general relativity so far.",
+   "file": "seg_08_03_9c2d515818.wav"
+  },
+  {
+   "start": 436.87358333333333,
+   "end": 444.34095833333333,
+   "text": "So the centres of galaxies hold dark, immensely dense objects that shaped how galaxies grew.",
+   "file": "seg_09_00_1681a73e10.wav"
+  },
+  {
+   "start": 445.94095833333336,
+   "end": 457.95954166666667,
+   "text": "In the next chapter, we step back to see the grandest pattern of all, the way galaxies are arranged in a great cosmic web, spanning billions of light-years.",
+   "file": "seg_09_01_1b25d4f9f1.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.535416666666666,
+   "end": 56.73558333333333,
+   "vis": [
+    "black hole illustration",
+    "event horizon telescope m87",
+    "black hole accretion disc"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 56.73558333333333,
+   "end": 105.67141666666667,
+   "vis": [
+    "sagittarius a star orbits",
+    "stars orbiting galactic center",
+    "vlt gravity sagittarius a"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 105.67141666666667,
+   "end": 153.03795833333334,
+   "vis": [
+    "event horizon telescope sagittarius a star",
+    "m87 black hole image",
+    "eht first image"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 153.03795833333334,
+   "end": 199.69904166666666,
+   "vis": [
+    "quasar illustration",
+    "quasar 3c 273",
+    "active galactic nucleus jet"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 199.69904166666666,
+   "end": 251.3175,
+   "vis": [
+    "early black hole webb",
+    "distant quasar j0313",
+    "supermassive black hole early universe"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 251.3175,
+   "end": 293.02504166666665,
+   "vis": [
+    "stellar mass black hole",
+    "cygnus x 1",
+    "black hole binary x ray"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 293.02504166666665,
+   "end": 347.64408333333336,
+   "vis": [
+    "ligo detector",
+    "gravitational waves first detection",
+    "binary black hole merger simulation"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 347.64408333333336,
+   "end": 393.5842916666667,
+   "vis": [
+    "galaxy black hole feedback",
+    "agn jet galaxy cluster",
+    "black hole jet hubble"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 393.5842916666667,
+   "end": 436.87358333333333,
+   "vis": [
+    "black hole warped space",
+    "spacetime curvature black hole",
+    "gravitational lensing black hole"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 436.87358333333333,
+   "end": 457.95954166666667,
+   "vis": [
+    "night sky galaxy black hole calm",
+    "milky way center night",
+    "galactic center stars"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.535416666666666
+ ],
+ "duration": 460.56666666666666,
+ "frames": 13817,
+ "pause_scale": 1.6,
+ "speech_seconds": 361.784125,
+ "words": 777,
+ "wpm_effective": 103.50244894187229
+}

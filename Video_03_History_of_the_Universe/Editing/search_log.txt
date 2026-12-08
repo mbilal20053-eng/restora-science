@@ -1,0 +1,741 @@
+ch1 'nhwe:night sky milky way': 6 found, 6 new
+ch1 'nhwe:milky way over observatory': 6 found, 6 new
+ch1 'nhwe:starry night sky eso': 0 found, 0 new
+ch1 'nhwe:stars night sky long exposure': 2 found, 2 new
+ch1 'nhwe:star trails observatory': 3 found, 3 new
+ch1 'nhwe:night sky stars': 6 found, 5 new
+ch1 'nhwe:speed of light diagram': 0 found, 0 new
+ch1 'nhwe:light travel time earth sun': 6 found, 6 new
+ch1 'nhwe:sun and earth illustration': 6 found, 6 new
+ch1 'nhwe:andromeda galaxy': 17 found, 17 new
+ch1 'nhwe:andromeda galaxy hubble': 5 found, 5 new
+ch1 'nhwe:nearest large galaxy': 10 found, 8 new
+ch1 'nhwe:hubble deep field': 17 found, 17 new
+ch1 'nhwe:webb deep field galaxies': 0 found, 0 new
+ch1 'nhwe:deep field thousands of galaxies': 3 found, 3 new
+ch1 'nhwe:observable universe diagram': 2 found, 2 new
+ch1 'nhwe:cosmic microwave background map': 6 found, 6 new
+ch1 'nhwe:universe scale logarithmic': 0 found, 0 new
+ch1 'nhwe:expanding universe illustration': 5 found, 5 new
+ch1 'nhwe:galaxies moving apart': 2 found, 2 new
+ch1 'nhwe:cosmic expansion diagram': 0 found, 0 new
+ch1 'nhwe:nasa scientist telescope': 6 found, 6 new
+ch1 'nhwe:observatory mirror': 6 found, 6 new
+ch1 'nhwe:telescope mirror segments': 6 found, 6 new
+ch1 'nhwe:cosmic timeline diagram': 0 found, 0 new
+ch1 'nhwe:history of the universe timeline': 2 found, 2 new
+ch1 'nhwe:big bang timeline illustration': 0 found, 0 new
+ch1 'nhwe:earth from space': 8 found, 8 new
+ch1 'nhwe:blue marble earth': 6 found, 6 new
+ch1 'nhwe:earth rising moon': 6 found, 6 new
+ch1 'nhwe:stars and galaxies far future': 2 found, 2 new
+ch1 'nhwe:distant galaxies fading': 1 found, 1 new
+ch1 'nhwe:dark universe illustration': 6 found, 6 new
+ch1 'nhwe:night sky milky way rising': 1 found, 0 new
+ch1 'nhwe:milky way arch': 7 found, 7 new
+ch1 'nhwe:stars over mountains': 5 found, 5 new
+ch1: 160 new candidates
+ch2 'nhwe:henrietta leavitt': 2 found, 2 new
+ch2 'nhwe:cepheid variable stars': 14 found, 12 new
+ch2 'nhwe:harvard computers astronomers': 0 found, 0 new
+ch2 'nhwe:andromeda galaxy hubble': 5 found, 0 new
+ch2 'nhwe:edwin hubble 100 inch telescope': 0 found, 0 new
+ch2 'nhwe:mount wilson observatory': 0 found, 0 new
+ch2 'nhwe:spectrum redshift diagram': 0 found, 0 new
+ch2 'nhwe:galaxy spectrum absorption lines': 0 found, 0 new
+ch2 'nhwe:redshift illustration': 0 found, 0 new
+ch2 'nhwe:hubble law diagram': 0 found, 0 new
+ch2 'nhwe:galaxy distance versus velocity': 0 found, 0 new
+ch2 'nhwe:hubble diagram': 4 found, 3 new
+ch2 'nhwe:expanding space balloon analogy': 0 found, 0 new
+ch2 'nhwe:raisin bread analogy expansion': 0 found, 0 new
+ch2 'nhwe:expansion of space diagram': 0 found, 0 new
+ch2 'nhwe:einstein general relativity': 6 found, 6 new
+ch2 'nhwe:albert einstein portrait': 1 found, 1 new
+ch2 'nhwe:spacetime curvature illustration': 0 found, 0 new
+ch2 'nhwe:hubble space telescope': 21 found, 21 new
+ch2 'nhwe:hubble key project': 0 found, 0 new
+ch2 'nhwe:hubble constant measurement': 6 found, 6 new
+ch2 'nhwe:hubble tension chart': 0 found, 0 new
+ch2 'nhwe:supernova distance ladder': 0 found, 0 new
+ch2 'nhwe:sh0es webb cepheids': 0 found, 0 new
+ch2 'nhwe:galaxies receding illustration': 0 found, 0 new
+ch2 'nhwe:cosmic expansion timeline': 0 found, 0 new
+ch2 'nhwe:universe expansion history': 2 found, 2 new
+ch2 'nhwe:night sky stars': 6 found, 0 new
+ch2 'nhwe:milky way stars quiet': 0 found, 0 new
+ch2 'nhwe:stars peaceful': 6 found, 6 new
+ch2: 59 new candidates
+ch3 'nhwe:big bang illustration': 3 found, 2 new
+ch3 'nhwe:big bang timeline': 0 found, 0 new
+ch3 'nhwe:early universe illustration': 4 found, 2 new
+ch3 'nhwe:fred hoyle': 0 found, 0 new
+ch3 'nhwe:big bang name origin': 0 found, 0 new
+ch3 'nhwe:radio broadcast 1949': 0 found, 0 new
+ch3 'nhwe:cosmic microwave background': 14 found, 10 new
+ch3 'nhwe:planck cmb map': 0 found, 0 new
+ch3 'nhwe:microwave background sky': 6 found, 1 new
+ch3 'nhwe:early universe temperature diagram': 0 found, 0 new
+ch3 'nhwe:hot dense plasma illustration': 0 found, 0 new
+ch3 'nhwe:particle soup early universe': 0 found, 0 new
+ch3 'nhwe:planck epoch diagram': 0 found, 0 new
+ch3 'nhwe:quantum gravity illustration': 0 found, 0 new
+ch3 'nhwe:physics limits early universe': 0 found, 0 new
+ch3 'nhwe:forces of nature unification diagram': 0 found, 0 new
+ch3 'nhwe:four fundamental forces': 6 found, 6 new
+ch3 'nhwe:electroweak unification': 0 found, 0 new
+ch3 'nhwe:large hadron collider': 4 found, 4 new
+ch3 'nhwe:cern accelerator': 1 found, 0 new
+ch3 'nhwe:particle collision event': 0 found, 0 new
+ch3 'nhwe:expanding universe rate diagram': 0 found, 0 new
+ch3 'nhwe:cosmic expansion early universe': 2 found, 0 new
+ch3 'nhwe:universe growing diagram': 2 found, 2 new
+ch3 'nhwe:night sky stars calm': 0 found, 0 new
+ch3 'nhwe:stars sleeping': 1 found, 1 new
+ch3 'nhwe:quiet universe': 1 found, 1 new
+ch3: 29 new candidates
+ch4 'nhwe:cosmic inflation illustration': 0 found, 0 new
+ch4 'nhwe:inflation universe expansion': 0 found, 0 new
+ch4 'nhwe:early universe quantum fluctuations': 0 found, 0 new
+ch4 'nhwe:alan guth inflation': 0 found, 0 new
+ch4 'nhwe:andrei linde inflation': 0 found, 0 new
+ch4 'nhwe:alexei starobinsky': 0 found, 0 new
+ch4 'nhwe:flat universe geometry': 0 found, 0 new
+ch4 'nhwe:curvature of space diagram': 0 found, 0 new
+ch4 'nhwe:omega geometry universe': 0 found, 0 new
+ch4 'nhwe:quantum fluctuations inflation': 0 found, 0 new
+ch4 'nhwe:primordial fluctuations cosmic microwave': 6 found, 3 new
+ch4 'nhwe:density perturbations illustration': 0 found, 0 new
+ch4 'nhwe:cosmic microwave background power spectrum': 0 found, 0 new
+ch4 'nhwe:planck acoustic peaks': 0 found, 0 new
+ch4 'nhwe:cmb temperature fluctuations': 0 found, 0 new
+ch4 'nhwe:gravitational waves primordial b modes': 0 found, 0 new
+ch4 'nhwe:bicep2 polarization': 1 found, 1 new
+ch4 'nhwe:cmb polarization': 1 found, 0 new
+ch4 'nhwe:inflaton field potential diagram': 0 found, 0 new
+ch4 'nhwe:scalar field illustration': 0 found, 0 new
+ch4 'nhwe:inflation model graph': 0 found, 0 new
+ch4 'nhwe:multiverse eternal inflation illustration': 0 found, 0 new
+ch4 'nhwe:bubble universes diagram': 0 found, 0 new
+ch4 'nhwe:inflation multiverse': 0 found, 0 new
+ch4 'nhwe:cosmic timeline early seconds': 2 found, 0 new
+ch4 'nhwe:early universe timeline': 2 found, 0 new
+ch4 'nhwe:universe evolution diagram': 1 found, 0 new
+ch4 'nhwe:stars and nebula calm': 0 found, 0 new
+ch4 'nhwe:quiet night sky stars': 0 found, 0 new
+ch4 'nhwe:stars over water': 6 found, 6 new
+ch4: 10 new candidates
+ch5 'nhwe:quark gluon plasma': 0 found, 0 new
+ch5 'nhwe:early universe plasma illustration': 0 found, 0 new
+ch5 'nhwe:rhic collision plasma': 0 found, 0 new
+ch5 'nhwe:brookhaven rhic': 0 found, 0 new
+ch5 'nhwe:alice cern lead collisions': 0 found, 0 new
+ch5 'nhwe:heavy ion collision detector': 0 found, 0 new
+ch5 'nhwe:hadron formation diagram': 0 found, 0 new
+ch5 'nhwe:protons neutrons forming': 1 found, 1 new
+ch5 'nhwe:quark confinement illustration': 0 found, 0 new
+ch5 'nhwe:matter antimatter symmetry': 0 found, 0 new
+ch5 'nhwe:antimatter annihilation illustration': 0 found, 0 new
+ch5 'nhwe:cern antimatter': 0 found, 0 new
+ch5 'nhwe:sakharov conditions diagram': 0 found, 0 new
+ch5 'nhwe:baryon asymmetry': 0 found, 0 new
+ch5 'nhwe:cp violation diagram': 0 found, 0 new
+ch5 'nhwe:neutrino detector': 0 found, 0 new
+ch5 'nhwe:super kamiokande': 0 found, 0 new
+ch5 'nhwe:neutrino physics experiment': 0 found, 0 new
+ch5 'nhwe:electroweak symmetry breaking': 0 found, 0 new
+ch5 'nhwe:higgs boson cms': 0 found, 0 new
+ch5 'nhwe:higgs field illustration': 0 found, 0 new
+ch5 'nhwe:electron positron annihilation': 0 found, 0 new
+ch5 'nhwe:pair production illustration': 1 found, 1 new
+ch5 'nhwe:gamma ray pair production': 0 found, 0 new
+ch5 'nhwe:dark matter early universe': 6 found, 4 new
+ch5 'nhwe:dark matter candidates diagram': 0 found, 0 new
+ch5 'nhwe:wimp axion illustration': 0 found, 0 new
+ch5 'nhwe:universe composition pie chart': 0 found, 0 new
+ch5 'nhwe:dark matter dark energy ordinary matter': 0 found, 0 new
+ch5 'nhwe:planck cosmic recipe': 0 found, 0 new
+ch5 'nhwe:night sky stars calm': 0 found, 0 new
+ch5 'nhwe:quiet starfield': 0 found, 0 new
+ch5 'nhwe:stars night': 6 found, 2 new
+ch5: 8 new candidates
+ch6 'nhwe:big bang nucleosynthesis diagram': 0 found, 0 new
+ch6 'nhwe:light element abundance': 6 found, 5 new
+ch6 'nhwe:nucleosynthesis timeline': 0 found, 0 new
+ch6 'nhwe:neutron decay diagram': 0 found, 0 new
+ch6 'nhwe:free neutron decay': 0 found, 0 new
+ch6 'nhwe:neutron half life': 0 found, 0 new
+ch6 'nhwe:deuterium formation diagram': 0 found, 0 new
+ch6 'nhwe:deuterium nucleus': 0 found, 0 new
+ch6 'nhwe:nuclear fusion early universe': 0 found, 0 new
+ch6 'nhwe:helium nucleus formation': 0 found, 0 new
+ch6 'nhwe:helium 4 diagram': 0 found, 0 new
+ch6 'nhwe:nuclear fusion chain': 0 found, 0 new
+ch6 'nhwe:george gamow': 0 found, 0 new
+ch6 'nhwe:alpher bethe gamow paper': 0 found, 0 new
+ch6 'nhwe:ralph alpher': 0 found, 0 new
+ch6 'nhwe:helium abundance measurement': 0 found, 0 new
+ch6 'nhwe:primordial helium observation': 1 found, 0 new
+ch6 'nhwe:hii region spectrum': 0 found, 0 new
+ch6 'nhwe:lithium problem diagram': 0 found, 0 new
+ch6 'nhwe:metal poor stars lithium': 0 found, 0 new
+ch6 'nhwe:spite plateau': 0 found, 0 new
+ch6 'nhwe:baryon density planck': 0 found, 0 new
+ch6 'nhwe:ordinary matter fraction': 0 found, 0 new
+ch6 'nhwe:cosmic baryon density': 0 found, 0 new
+ch6 'nhwe:universe expanding hot plasma': 0 found, 0 new
+ch6 'nhwe:early universe glow': 6 found, 3 new
+ch6 'nhwe:hot plasma universe': 1 found, 1 new
+ch6 'nhwe:night sky quiet stars': 0 found, 0 new
+ch6 'nhwe:stars calm night': 0 found, 0 new
+ch6 'nhwe:stars drifting': 6 found, 6 new
+ch6: 15 new candidates
+ch7 'nhwe:recombination epoch diagram': 0 found, 0 new
+ch7 'nhwe:cosmic microwave background origin': 6 found, 0 new
+ch7 'nhwe:last scattering surface': 5 found, 5 new
+ch7 'nhwe:cosmic microwave background map': 6 found, 0 new
+ch7 'nhwe:planck cmb full sky': 0 found, 0 new
+ch7 'nhwe:microwave background anisotropy': 6 found, 0 new
+ch7 'nhwe:cobe satellite': 4 found, 1 new
+ch7 'nhwe:cobe spectrum blackbody': 0 found, 0 new
+ch7 'nhwe:john mather george smoot': 4 found, 4 new
+ch7 'nhwe:wmap satellite': 1 found, 0 new
+ch7 'nhwe:wmap cmb map': 0 found, 0 new
+ch7 'nhwe:wilkinson microwave anisotropy probe': 0 found, 0 new
+ch7 'nhwe:planck satellite': 8 found, 5 new
+ch7 'nhwe:planck cmb map 2013': 0 found, 0 new
+ch7 'nhwe:esa planck mission': 6 found, 2 new
+ch7 'nhwe:acoustic peaks cmb power spectrum': 0 found, 0 new
+ch7 'nhwe:baryon acoustic oscillations': 0 found, 0 new
+ch7 'nhwe:sound waves early universe': 1 found, 1 new
+ch7 'nhwe:cmb polarization': 1 found, 0 new
+ch7 'nhwe:cmb e mode polarization': 0 found, 0 new
+ch7 'nhwe:planck polarization map': 1 found, 1 new
+ch7 'nhwe:dipole anisotropy cmb': 0 found, 0 new
+ch7 'nhwe:motion through universe': 5 found, 5 new
+ch7 'nhwe:local group motion cmb': 0 found, 0 new
+ch7 'nhwe:baby picture universe': 1 found, 0 new
+ch7 'nhwe:universe at 380000 years': 0 found, 0 new
+ch7 'nhwe:cmb baby picture': 0 found, 0 new
+ch7 'nhwe:night sky stars calm': 0 found, 0 new
+ch7 'nhwe:stars dark sky': 6 found, 5 new
+ch7 'nhwe:quiet stars': 1 found, 1 new
+ch7: 30 new candidates
+ch8 'nhwe:dark ages universe illustration': 2 found, 0 new
+ch8 'nhwe:cosmic dark ages diagram': 0 found, 0 new
+ch8 'nhwe:universe timeline dark ages': 0 found, 0 new
+ch8 'nhwe:dark matter filaments simulation': 3 found, 3 new
+ch8 'nhwe:millennium simulation': 0 found, 0 new
+ch8 'nhwe:cosmic web simulation early': 0 found, 0 new
+ch8 'nhwe:dark matter evidence galaxy rotation': 0 found, 0 new
+ch8 'nhwe:vera rubin rotation curve': 0 found, 0 new
+ch8 'nhwe:galaxy rotation curve': 6 found, 6 new
+ch8 'nhwe:bullet cluster': 4 found, 4 new
+ch8 'nhwe:bullet cluster dark matter': 0 found, 0 new
+ch8 'nhwe:chandra hubble bullet cluster': 0 found, 0 new
+ch8 'nhwe:dark matter candidates': 0 found, 0 new
+ch8 'nhwe:wimp detection underground': 0 found, 0 new
+ch8 'nhwe:lz xenon detector': 0 found, 0 new
+ch8 'nhwe:21 cm line hydrogen': 0 found, 0 new
+ch8 'nhwe:hydrogen line radio telescope': 1 found, 0 new
+ch8 'nhwe:hydrogen atom spin flip': 0 found, 0 new
+ch8 'nhwe:edges experiment 21cm': 0 found, 0 new
+ch8 'nhwe:hera radio telescope': 0 found, 0 new
+ch8 'nhwe:ska radio telescope array': 0 found, 0 new
+ch8 'nhwe:gas cloud collapse simulation': 0 found, 0 new
+ch8 'nhwe:first structures forming': 6 found, 6 new
+ch8 'nhwe:minihalo simulation': 0 found, 0 new
+ch8 'nhwe:universe expansion cooling': 0 found, 0 new
+ch8 'nhwe:universe at 100 million years': 6 found, 6 new
+ch8 'nhwe:cosmic timeline': 3 found, 1 new
+ch8 'nhwe:night sky stars quiet': 0 found, 0 new
+ch8 'nhwe:stars peaceful': 6 found, 0 new
+ch8 'nhwe:night sky calm stars': 0 found, 0 new
+ch8: 26 new candidates
+ch9 'nhwe:first stars illustration': 6 found, 5 new
+ch9 'nhwe:population iii stars': 1 found, 1 new
+ch9 'nhwe:first stars artist concept': 6 found, 5 new
+ch9 'nhwe:star formation simulation': 3 found, 0 new
+ch9 'nhwe:gas cloud collapse': 6 found, 5 new
+ch9 'nhwe:protostar simulation': 0 found, 0 new
+ch9 'nhwe:massive star blue hot': 6 found, 5 new
+ch9 'nhwe:wolf rayet star': 6 found, 6 new
+ch9 'nhwe:hot blue star nebula': 6 found, 5 new
+ch9 'nhwe:reionization epoch diagram': 0 found, 0 new
+ch9 'nhwe:cosmic reionization': 2 found, 2 new
+ch9 'nhwe:epoch of reionization timeline': 0 found, 0 new
+ch9 'nhwe:gunn peterson trough quasar spectrum': 0 found, 0 new
+ch9 'nhwe:quasar absorption spectrum': 0 found, 0 new
+ch9 'nhwe:distant quasar spectrum': 2 found, 2 new
+ch9 'nhwe:james webb space telescope': 21 found, 21 new
+ch9 'nhwe:jwst mirror': 6 found, 6 new
+ch9 'nhwe:webb telescope in space': 6 found, 0 new
+ch9 'nhwe:webb early galaxy gn z11': 0 found, 0 new
+ch9 'nhwe:jades galaxy early universe': 0 found, 0 new
+ch9 'nhwe:webb distant galaxy': 6 found, 6 new
+ch9 'nhwe:supernova remnant': 21 found, 20 new
+ch9 'nhwe:pair instability supernova': 0 found, 0 new
+ch9 'nhwe:crab nebula remnant': 5 found, 5 new
+ch9 'nhwe:old stars metal poor': 2 found, 0 new
+ch9 'nhwe:smss 0313 oldest star': 0 found, 0 new
+ch9 'nhwe:ancient star observation': 4 found, 2 new
+ch9 'nhwe:night sky star formation quiet': 0 found, 0 new
+ch9 'nhwe:stars forming nebula calm': 0 found, 0 new
+ch9 'nhwe:orion nebula': 21 found, 21 new
+ch9: 117 new candidates
+ch10 'nhwe:webb deep field smacs 0723': 0 found, 0 new
+ch10 'nhwe:webb first deep field': 3 found, 3 new
+ch10 'nhwe:galaxy cluster lensing webb': 2 found, 2 new
+ch10 'nhwe:hubble ultra deep field': 19 found, 15 new
+ch10 'nhwe:hubble xdf': 1 found, 0 new
+ch10 'nhwe:hubble deep field galaxies': 6 found, 3 new
+ch10 'nhwe:dark matter halo simulation': 0 found, 0 new
+ch10 'nhwe:galaxy formation simulation': 3 found, 0 new
+ch10 'nhwe:illustris simulation': 1 found, 1 new
+ch10 'nhwe:galaxy merger': 21 found, 21 new
+ch10 'nhwe:antennae galaxies': 16 found, 16 new
+ch10 'nhwe:colliding galaxies hubble': 6 found, 5 new
+ch10 'nhwe:webb bright early galaxies': 2 found, 1 new
+ch10 'nhwe:jades early galaxies': 0 found, 0 new
+ch10 'nhwe:cosmic dawn webb galaxies': 0 found, 0 new
+ch10 'nhwe:little red dots webb': 0 found, 0 new
+ch10 'nhwe:webb compact red galaxies': 1 found, 0 new
+ch10 'nhwe:agn early universe webb': 0 found, 0 new
+ch10 'nhwe:galaxy types hubble tuning fork': 1 found, 1 new
+ch10 'nhwe:spiral elliptical irregular galaxies': 6 found, 5 new
+ch10 'nhwe:galaxy morphology': 5 found, 2 new
+ch10 'nhwe:peak star formation cosmic noon': 0 found, 0 new
+ch10 'nhwe:star formation history universe': 4 found, 1 new
+ch10 'nhwe:madau plot': 0 found, 0 new
+ch10 'nhwe:hubble space telescope galaxy cluster': 6 found, 6 new
+ch10 'nhwe:abell 2744 pandora cluster': 3 found, 1 new
+ch10 'nhwe:lensed galaxy arc': 6 found, 4 new
+ch10 'nhwe:night sky galaxies quiet': 0 found, 0 new
+ch10 'nhwe:distant galaxies calm': 1 found, 1 new
+ch10 'nhwe:galaxies dark background': 6 found, 4 new
+ch10: 92 new candidates
+ch11 'nhwe:black hole illustration': 6 found, 6 new
+ch11 'nhwe:event horizon telescope m87': 1 found, 1 new
+ch11 'nhwe:black hole accretion disc': 1 found, 1 new
+ch11 'nhwe:sagittarius a star orbits': 2 found, 1 new
+ch11 'nhwe:stars orbiting galactic center': 3 found, 3 new
+ch11 'nhwe:vlt gravity sagittarius a': 0 found, 0 new
+ch11 'nhwe:event horizon telescope sagittarius a star': 0 found, 0 new
+ch11 'nhwe:m87 black hole image': 1 found, 0 new
+ch11 'nhwe:eht first image': 1 found, 0 new
+ch11 'nhwe:quasar illustration': 6 found, 4 new
+ch11 'nhwe:quasar 3c 273': 2 found, 2 new
+ch11 'nhwe:active galactic nucleus jet': 1 found, 0 new
+ch11 'nhwe:early black hole webb': 1 found, 0 new
+ch11 'nhwe:distant quasar j0313': 0 found, 0 new
+ch11 'nhwe:supermassive black hole early universe': 0 found, 0 new
+ch11 'nhwe:stellar mass black hole': 3 found, 1 new
+ch11 'nhwe:cygnus x 1': 2 found, 2 new
+ch11 'nhwe:black hole binary x ray': 4 found, 3 new
+ch11 'nhwe:ligo detector': 0 found, 0 new
+ch11 'nhwe:gravitational waves first detection': 3 found, 2 new
+ch11 'nhwe:binary black hole merger simulation': 0 found, 0 new
+ch11 'nhwe:galaxy black hole feedback': 0 found, 0 new
+ch11 'nhwe:agn jet galaxy cluster': 0 found, 0 new
+ch11 'nhwe:black hole jet hubble': 6 found, 4 new
+ch11 'nhwe:black hole warped space': 4 found, 2 new
+ch11 'nhwe:spacetime curvature black hole': 0 found, 0 new
+ch11 'nhwe:gravitational lensing black hole': 3 found, 1 new
+ch11 'nhwe:night sky galaxy black hole calm': 0 found, 0 new
+ch11 'nhwe:milky way center night': 6 found, 3 new
+ch11 'nhwe:galactic center stars': 6 found, 4 new
+ch11: 40 new candidates
+ch12 'nhwe:cosmic web simulation': 0 found, 0 new
+ch12 'nhwe:millennium simulation dark matter': 0 found, 0 new
+ch12 'nhwe:large scale structure': 12 found, 11 new
+ch12 'nhwe:redshift survey map cfa': 0 found, 0 new
+ch12 'nhwe:sloan digital sky survey map': 0 found, 0 new
+ch12 'nhwe:galaxy redshift survey slice': 0 found, 0 new
+ch12 'nhwe:desi map galaxies': 0 found, 0 new
+ch12 'nhwe:desi dark energy spectroscopic instrument': 0 found, 0 new
+ch12 'nhwe:desi 3d map universe': 0 found, 0 new
+ch12 'nhwe:voids cosmic voids': 0 found, 0 new
+ch12 'nhwe:bootes void': 0 found, 0 new
+ch12 'nhwe:void galaxy distribution': 0 found, 0 new
+ch12 'nhwe:laniakea supercluster': 2 found, 2 new
+ch12 'nhwe:virgo supercluster map': 0 found, 0 new
+ch12 'nhwe:local group supercluster': 1 found, 1 new
+ch12 'nhwe:baryon acoustic oscillations bao': 0 found, 0 new
+ch12 'nhwe:bao standard ruler': 0 found, 0 new
+ch12 'nhwe:sound horizon galaxy clustering': 0 found, 0 new
+ch12 'nhwe:intergalactic medium filaments gas': 0 found, 0 new
+ch12 'nhwe:warm hot intergalactic medium': 0 found, 0 new
+ch12 'nhwe:cosmic web gas observation': 0 found, 0 new
+ch12 'nhwe:galaxy cluster': 21 found, 21 new
+ch12 'nhwe:coma cluster': 11 found, 10 new
+ch12 'nhwe:abell 1689 galaxy cluster': 4 found, 0 new
+ch12 'nhwe:dark energy accelerating expansion': 6 found, 5 new
+ch12 'nhwe:supernova acceleration': 2 found, 1 new
+ch12 'nhwe:expansion acceleration diagram': 0 found, 0 new
+ch12 'nhwe:night sky cosmic web calm': 0 found, 0 new
+ch12 'nhwe:galaxies filament dark': 4 found, 2 new
+ch12 'nhwe:stars quiet galaxies': 0 found, 0 new
+ch12: 53 new candidates
+ch13 'nhwe:star forming nebula': 6 found, 6 new
+ch13 'nhwe:orion nebula hubble': 5 found, 3 new
+ch13 'nhwe:pillars of creation': 21 found, 19 new
+ch13 'nhwe:protostar jet': 3 found, 2 new
+ch13 'nhwe:herbig haro object': 8 found, 5 new
+ch13 'nhwe:protoplanetary disc alma': 0 found, 0 new
+ch13 'nhwe:nuclear fusion sun core': 0 found, 0 new
+ch13 'nhwe:proton proton chain diagram': 0 found, 0 new
+ch13 'nhwe:hydrogen fusion diagram': 0 found, 0 new
+ch13 'nhwe:hertzsprung russell diagram': 0 found, 0 new
+ch13 'nhwe:main sequence stars diagram': 0 found, 0 new
+ch13 'nhwe:stellar classification hr diagram': 0 found, 0 new
+ch13 'nhwe:red giant star': 16 found, 16 new
+ch13 'nhwe:betelgeuse': 11 found, 10 new
+ch13 'nhwe:red giant hubble': 6 found, 6 new
+ch13 'nhwe:planetary nebula': 21 found, 20 new
+ch13 'nhwe:ring nebula hubble': 6 found, 5 new
+ch13 'nhwe:cats eye nebula': 5 found, 4 new
+ch13 'nhwe:white dwarf sirius b': 0 found, 0 new
+ch13 'nhwe:white dwarf cooling': 6 found, 2 new
+ch13 'nhwe:sirius b hubble': 0 found, 0 new
+ch13 'nhwe:massive star onion layers': 0 found, 0 new
+ch13 'nhwe:supernova core collapse diagram': 1 found, 1 new
+ch13 'nhwe:stellar structure iron core': 0 found, 0 new
+ch13 'nhwe:supernova 1987a': 18 found, 16 new
+ch13 'nhwe:supernova remnant hubble': 6 found, 4 new
+ch13 'nhwe:crab nebula supernova': 6 found, 1 new
+ch13 'nhwe:night sky star cluster calm': 0 found, 0 new
+ch13 'nhwe:pleiades star cluster': 12 found, 12 new
+ch13 'nhwe:stars night quiet': 0 found, 0 new
+ch13: 132 new candidates
+ch14 'nhwe:periodic table elements': 1 found, 0 new
+ch14 'nhwe:periodic table origin of elements': 0 found, 0 new
+ch14 'nhwe:cosmic origin of elements chart': 0 found, 0 new
+ch14 'nhwe:fred hoyle triple alpha': 0 found, 0 new
+ch14 'nhwe:carbon formation helium fusion': 0 found, 0 new
+ch14 'nhwe:triple alpha process diagram': 0 found, 0 new
+ch14 'nhwe:b2fh paper stellar nucleosynthesis': 0 found, 0 new
+ch14 'nhwe:margaret burbidge': 0 found, 0 new
+ch14 'nhwe:cosmic alchemy stars elements': 0 found, 0 new
+ch14 'nhwe:oxygen carbon fusion massive star': 0 found, 0 new
+ch14 'nhwe:supernova nucleosynthesis': 2 found, 1 new
+ch14 'nhwe:core collapse supernova elements': 6 found, 3 new
+ch14 'nhwe:neutron capture r process': 0 found, 0 new
+ch14 'nhwe:gold neutron star merger': 4 found, 1 new
+ch14 'nhwe:kilonova gw170817': 1 found, 1 new
+ch14 'nhwe:neutron star merger': 12 found, 7 new
+ch14 'nhwe:kilonova': 14 found, 13 new
+ch14 'nhwe:gravitational wave gw170817 hubble': 0 found, 0 new
+ch14 'nhwe:interstellar medium recycling': 0 found, 0 new
+ch14 'nhwe:stellar winds nebula': 6 found, 2 new
+ch14 'nhwe:supernova remnant cassiopeia a': 11 found, 8 new
+ch14 'nhwe:dust grains stardust': 6 found, 6 new
+ch14 'nhwe:cosmic dust': 21 found, 17 new
+ch14 'nhwe:stardust presolar grains': 0 found, 0 new
+ch14 'nhwe:human body elements': 4 found, 4 new
+ch14 'nhwe:atoms in human body': 0 found, 0 new
+ch14 'nhwe:carl sagan star stuff': 0 found, 0 new
+ch14 'nhwe:night sky galaxy stars': 6 found, 3 new
+ch14 'nhwe:milky way stars calm': 0 found, 0 new
+ch14 'nhwe:stars night galaxy': 6 found, 1 new
+ch14: 67 new candidates
+ch15 'nhwe:milky way galaxy illustration': 6 found, 5 new
+ch15 'nhwe:milky way structure diagram': 0 found, 0 new
+ch15 'nhwe:milky way spiral arms': 6 found, 3 new
+ch15 'nhwe:milky way night sky': 6 found, 0 new
+ch15 'nhwe:milky way dark lane': 6 found, 6 new
+ch15 'nhwe:milky way band observatory': 1 found, 1 new
+ch15 'nhwe:gaia spacecraft map': 0 found, 0 new
+ch15 'nhwe:gaia milky way map': 1 found, 0 new
+ch15 'nhwe:gaia data release': 0 found, 0 new
+ch15 'nhwe:galactic halo globular clusters': 0 found, 0 new
+ch15 'nhwe:globular cluster hubble': 6 found, 4 new
+ch15 'nhwe:omega centauri': 12 found, 12 new
+ch15 'nhwe:gaia enceladus merger': 0 found, 0 new
+ch15 'nhwe:milky way merger history': 2 found, 2 new
+ch15 'nhwe:galactic archaeology': 0 found, 0 new
+ch15 'nhwe:magellanic clouds': 17 found, 16 new
+ch15 'nhwe:large magellanic cloud': 21 found, 16 new
+ch15 'nhwe:small magellanic cloud': 21 found, 16 new
+ch15 'nhwe:dark matter halo milky way': 2 found, 0 new
+ch15 'nhwe:galaxy rotation curve milky way': 0 found, 0 new
+ch15 'nhwe:milky way dark matter map': 0 found, 0 new
+ch15 'nhwe:sun orbit galaxy': 6 found, 4 new
+ch15 'nhwe:solar system galactic orbit': 6 found, 6 new
+ch15 'nhwe:sun position milky way': 0 found, 0 new
+ch15 'nhwe:night sky milky way arch calm': 0 found, 0 new
+ch15 'nhwe:milky way over landscape': 1 found, 0 new
+ch15 'nhwe:stars arch': 3 found, 0 new
+ch15: 91 new candidates
+ch16 'nhwe:solar nebula illustration': 1 found, 1 new
+ch16 'nhwe:young sun protoplanetary disc': 0 found, 0 new
+ch16 'nhwe:solar system formation diagram': 0 found, 0 new
+ch16 'nhwe:protostar disc': 0 found, 0 new
+ch16 'nhwe:young star disc alma': 0 found, 0 new
+ch16 'nhwe:hl tau protoplanetary disc': 0 found, 0 new
+ch16 'nhwe:sun photo': 6 found, 6 new
+ch16 'nhwe:sun solar dynamics observatory': 6 found, 6 new
+ch16 'nhwe:sun surface nasa': 6 found, 4 new
+ch16 'nhwe:meteorite calcium aluminium inclusion': 0 found, 0 new
+ch16 'nhwe:allende meteorite': 2 found, 2 new
+ch16 'nhwe:cai meteorite': 0 found, 0 new
+ch16 'nhwe:chondrules meteorite': 0 found, 0 new
+ch16 'nhwe:chondrite thin section': 0 found, 0 new
+ch16 'nhwe:primitive meteorite': 1 found, 1 new
+ch16 'nhwe:dust grains growing': 1 found, 1 new
+ch16 'nhwe:planetesimal formation': 2 found, 2 new
+ch16 'nhwe:dust coagulation disc': 0 found, 0 new
+ch16 'nhwe:frost line diagram': 0 found, 0 new
+ch16 'nhwe:snow line solar nebula': 0 found, 0 new
+ch16 'nhwe:solar system composition inner outer': 2 found, 2 new
+ch16 'nhwe:protoplanetary disc planet forming gap': 0 found, 0 new
+ch16 'nhwe:pds 70 planet forming': 0 found, 0 new
+ch16 'nhwe:webb protoplanetary disc': 0 found, 0 new
+ch16 'nhwe:night sky nebula calm': 0 found, 0 new
+ch16 'nhwe:stars forming nebula quiet': 0 found, 0 new
+ch16 'nhwe:nebula stars calm': 0 found, 0 new
+ch16: 25 new candidates
+ch17 'nhwe:solar system planets': 16 found, 16 new
+ch17 'nhwe:solar system nasa': 6 found, 5 new
+ch17 'nhwe:planets lineup': 4 found, 4 new
+ch17 'nhwe:jupiter': 21 found, 21 new
+ch17 'nhwe:jupiter juno': 6 found, 6 new
+ch17 'nhwe:jupiter great red spot': 6 found, 6 new
+ch17 'nhwe:saturn rings': 6 found, 6 new
+ch17 'nhwe:saturn cassini': 6 found, 6 new
+ch17 'nhwe:saturn hexagon': 6 found, 6 new
+ch17 'nhwe:nice model planet migration': 0 found, 0 new
+ch17 'nhwe:grand tack': 0 found, 0 new
+ch17 'nhwe:planetary migration diagram': 0 found, 0 new
+ch17 'nhwe:asteroid belt': 17 found, 15 new
+ch17 'nhwe:ceres dawn': 6 found, 6 new
+ch17 'nhwe:asteroid vesta dawn': 6 found, 6 new
+ch17 'nhwe:kuiper belt pluto': 6 found, 6 new
+ch17 'nhwe:new horizons pluto': 6 found, 6 new
+ch17 'nhwe:arrokoth new horizons': 0 found, 0 new
+ch17 'nhwe:oort cloud diagram': 0 found, 0 new
+ch17 'nhwe:comet halley': 10 found, 10 new
+ch17 'nhwe:comet 67p rosetta': 6 found, 6 new
+ch17 'nhwe:earth moon formation giant impact': 0 found, 0 new
+ch17 'nhwe:theia impact': 1 found, 1 new
+ch17 'nhwe:moon formation simulation': 2 found, 2 new
+ch17 'nhwe:exoplanets webb': 6 found, 6 new
+ch17 'nhwe:kepler exoplanet': 6 found, 5 new
+ch17 'nhwe:exoplanet system trappist 1': 6 found, 5 new
+ch17 'nhwe:night sky planets alignment calm': 0 found, 0 new
+ch17 'nhwe:planets over horizon': 6 found, 6 new
+ch17 'nhwe:venus jupiter night sky': 0 found, 0 new
+ch17: 156 new candidates
+ch18 'nhwe:hadean earth illustration': 0 found, 0 new
+ch18 'nhwe:young earth magma ocean': 0 found, 0 new
+ch18 'nhwe:early earth artist concept': 6 found, 6 new
+ch18 'nhwe:earth layers core mantle crust': 3 found, 3 new
+ch18 'nhwe:earth interior diagram': 0 found, 0 new
+ch18 'nhwe:earth structure': 6 found, 6 new
+ch18 'nhwe:jack hills zircon': 1 found, 1 new
+ch18 'nhwe:zircon crystal': 1 found, 1 new
+ch18 'nhwe:oldest mineral on earth': 3 found, 2 new
+ch18 'nhwe:early earth ocean formation': 3 found, 2 new
+ch18 'nhwe:ocean formation water earth': 6 found, 3 new
+ch18 'nhwe:water origin earth': 6 found, 6 new
+ch18 'nhwe:early atmosphere earth': 6 found, 6 new
+ch18 'nhwe:volcanic outgassing early earth': 0 found, 0 new
+ch18 'nhwe:hadean atmosphere': 0 found, 0 new
+ch18 'nhwe:late heavy bombardment moon craters': 0 found, 0 new
+ch18 'nhwe:lunar craters impact': 6 found, 6 new
+ch18 'nhwe:impact basin moon': 6 found, 6 new
+ch18 'nhwe:pillow lava archean': 0 found, 0 new
+ch18 'nhwe:greenstone belt': 0 found, 0 new
+ch18 'nhwe:archean rock isua': 0 found, 0 new
+ch18 'nhwe:plate tectonics diagram': 0 found, 0 new
+ch18 'nhwe:tectonic plates earth': 6 found, 6 new
+ch18 'nhwe:continental drift': 2 found, 2 new
+ch18 'nhwe:night sky earth moon rising calm': 0 found, 0 new
+ch18 'nhwe:moon over ocean': 6 found, 5 new
+ch18 'nhwe:moonlit sea': 2 found, 2 new
+ch18: 63 new candidates
+ch19 'nhwe:stromatolites shark bay': 1 found, 1 new
+ch19 'nhwe:stromatolite fossil': 5 found, 5 new
+ch19 'nhwe:ancient stromatolites': 1 found, 0 new
+ch19 'nhwe:oldest fossils': 3 found, 0 new
+ch19 'nhwe:pilbara microfossils': 0 found, 0 new
+ch19 'nhwe:apex chert fossils': 0 found, 0 new
+ch19 'nhwe:miller urey experiment': 0 found, 0 new
+ch19 'nhwe:primordial soup experiment': 0 found, 0 new
+ch19 'nhwe:amino acids laboratory': 1 found, 1 new
+ch19 'nhwe:murchison meteorite amino acids': 0 found, 0 new
+ch19 'nhwe:carbonaceous meteorite organic': 0 found, 0 new
+ch19 'nhwe:bennu osiris rex sample': 6 found, 6 new
+ch19 'nhwe:rna world diagram': 0 found, 0 new
+ch19 'nhwe:rna molecule': 4 found, 4 new
+ch19 'nhwe:ribozyme illustration': 0 found, 0 new
+ch19 'nhwe:hydrothermal vent black smoker': 0 found, 0 new
+ch19 'nhwe:lost city hydrothermal field': 0 found, 0 new
+ch19 'nhwe:deep sea vent': 0 found, 0 new
+ch19 'nhwe:luca tree of life': 0 found, 0 new
+ch19 'nhwe:universal common ancestor': 0 found, 0 new
+ch19 'nhwe:phylogenetic tree life': 0 found, 0 new
+ch19 'nhwe:bacteria archaea microscope': 0 found, 0 new
+ch19 'nhwe:prokaryote cell': 0 found, 0 new
+ch19 'nhwe:early microbial life': 6 found, 6 new
+ch19 'nhwe:early earth microbial mat': 0 found, 0 new
+ch19 'nhwe:purple bacteria': 0 found, 0 new
+ch19 'nhwe:photosynthesis early life': 0 found, 0 new
+ch19 'nhwe:night sky life earth calm': 0 found, 0 new
+ch19 'nhwe:earth from space night': 6 found, 5 new
+ch19 'nhwe:city lights earth': 6 found, 6 new
+ch19: 34 new candidates
+ch20 'nhwe:great oxidation event': 0 found, 0 new
+ch20 'nhwe:banded iron formation': 1 found, 1 new
+ch20 'nhwe:iron formation rock': 1 found, 1 new
+ch20 'nhwe:snowball earth glaciation': 0 found, 0 new
+ch20 'nhwe:huronian glaciation': 0 found, 0 new
+ch20 'nhwe:snowball earth illustration': 0 found, 0 new
+ch20 'nhwe:eukaryotic cell': 0 found, 0 new
+ch20 'nhwe:mitochondria endosymbiosis': 0 found, 0 new
+ch20 'nhwe:lynn margulis endosymbiosis': 0 found, 0 new
+ch20 'nhwe:ediacaran fauna': 0 found, 0 new
+ch20 'nhwe:ediacara biota fossil': 0 found, 0 new
+ch20 'nhwe:dickinsonia fossil': 0 found, 0 new
+ch20 'nhwe:cambrian explosion trilobite': 0 found, 0 new
+ch20 'nhwe:burgess shale fossils': 0 found, 0 new
+ch20 'nhwe:cambrian fossils': 1 found, 1 new
+ch20 'nhwe:tiktaalik fossil': 0 found, 0 new
+ch20 'nhwe:fish to tetrapod': 0 found, 0 new
+ch20 'nhwe:devonian fish': 0 found, 0 new
+ch20 'nhwe:carboniferous forest': 0 found, 0 new
+ch20 'nhwe:coal forest illustration': 0 found, 0 new
+ch20 'nhwe:giant dragonfly': 0 found, 0 new
+ch20 'nhwe:mass extinction permian': 0 found, 0 new
+ch20 'nhwe:end permian extinction': 0 found, 0 new
+ch20 'nhwe:siberian traps eruption': 0 found, 0 new
+ch20 'nhwe:dinosaurs chicxulub': 0 found, 0 new
+ch20 'nhwe:chicxulub impact': 3 found, 3 new
+ch20 'nhwe:dinosaur extinction asteroid': 0 found, 0 new
+ch20 'nhwe:night forest earth life calm': 0 found, 0 new
+ch20 'nhwe:forest night stars': 0 found, 0 new
+ch20 'nhwe:earth nature night': 6 found, 6 new
+ch20: 12 new candidates
+ch21 'nhwe:primates evolution': 0 found, 0 new
+ch21 'nhwe:early primate fossil': 0 found, 0 new
+ch21 'nhwe:primate family tree': 0 found, 0 new
+ch21 'nhwe:lucy australopithecus': 0 found, 0 new
+ch21 'nhwe:hominin fossil lucy': 0 found, 0 new
+ch21 'nhwe:australopithecus afarensis': 0 found, 0 new
+ch21 'nhwe:homo habilis stone tools': 0 found, 0 new
+ch21 'nhwe:oldowan tools': 0 found, 0 new
+ch21 'nhwe:stone tools early humans': 0 found, 0 new
+ch21 'nhwe:control of fire': 6 found, 6 new
+ch21 'nhwe:ancient hearth': 0 found, 0 new
+ch21 'nhwe:early human fire': 2 found, 2 new
+ch21 'nhwe:homo sapiens fossil jebel irhoud': 0 found, 0 new
+ch21 'nhwe:modern human skull': 0 found, 0 new
+ch21 'nhwe:human fossil morocco': 0 found, 0 new
+ch21 'nhwe:neanderthal': 0 found, 0 new
+ch21 'nhwe:denisovan': 0 found, 0 new
+ch21 'nhwe:human evolution tree': 0 found, 0 new
+ch21 'nhwe:cave painting lascaux': 0 found, 0 new
+ch21 'nhwe:cave art sulawesi': 0 found, 0 new
+ch21 'nhwe:early human art': 0 found, 0 new
+ch21 'nhwe:neolithic agriculture': 0 found, 0 new
+ch21 'nhwe:gobekli tepe': 0 found, 0 new
+ch21 'nhwe:early farming': 6 found, 6 new
+ch21 'nhwe:galileo telescope': 6 found, 5 new
+ch21 'nhwe:scientific revolution': 5 found, 5 new
+ch21 'nhwe:isaac newton': 12 found, 11 new
+ch21 'nhwe:earth night lights': 6 found, 5 new
+ch21 'nhwe:earth from iss night': 6 found, 6 new
+ch21 'nhwe:blue marble earth': 6 found, 0 new
+ch21: 46 new candidates
+ch22 'nhwe:universe today observable': 6 found, 5 new
+ch22 'nhwe:lambda cdm model': 0 found, 0 new
+ch22 'nhwe:standard model cosmology': 0 found, 0 new
+ch22 'nhwe:dark energy supernova teams': 1 found, 0 new
+ch22 'nhwe:perlmutter schmidt riess': 0 found, 0 new
+ch22 'nhwe:accelerating universe discovery': 2 found, 1 new
+ch22 'nhwe:desi dark energy results': 0 found, 0 new
+ch22 'nhwe:desi baryon acoustic': 0 found, 0 new
+ch22 'nhwe:dark energy evolving': 5 found, 0 new
+ch22 'nhwe:hubble tension': 1 found, 1 new
+ch22 'nhwe:h0 tension graph': 0 found, 0 new
+ch22 'nhwe:sh0es planck h0': 0 found, 0 new
+ch22 'nhwe:webb telescope images': 6 found, 6 new
+ch22 'nhwe:webb carina nebula': 3 found, 2 new
+ch22 'nhwe:webb pillars of creation': 2 found, 1 new
+ch22 'nhwe:gravitational waves pulsar timing': 0 found, 0 new
+ch22 'nhwe:nanograv': 0 found, 0 new
+ch22 'nhwe:gravitational wave background': 1 found, 0 new
+ch22 'nhwe:exoplanet atmosphere webb': 1 found, 1 new
+ch22 'nhwe:habitable zone planets': 6 found, 4 new
+ch22 'nhwe:k2 18b webb': 0 found, 0 new
+ch22 'nhwe:mars rover perseverance': 6 found, 6 new
+ch22 'nhwe:europa clipper': 6 found, 6 new
+ch22 'nhwe:enceladus plume': 6 found, 6 new
+ch22 'nhwe:unknowns dark matter dark energy question': 0 found, 0 new
+ch22 'nhwe:big questions cosmology': 0 found, 0 new
+ch22 'nhwe:open questions universe': 6 found, 6 new
+ch22 'nhwe:night sky observatory dome stars': 0 found, 0 new
+ch22 'nhwe:telescope dome stars': 0 found, 0 new
+ch22 'nhwe:observatory night sky': 6 found, 5 new
+ch22: 50 new candidates
+ch23 'nhwe:sun future red giant': 2 found, 2 new
+ch23 'nhwe:sun evolution illustration': 2 found, 1 new
+ch23 'nhwe:future sun red giant earth': 1 found, 0 new
+ch23 'nhwe:red giant sun earth fate': 1 found, 0 new
+ch23 'nhwe:sun red giant 5 billion years': 1 found, 0 new
+ch23 'nhwe:solar future planets': 6 found, 6 new
+ch23 'nhwe:milky way andromeda collision': 0 found, 0 new
+ch23 'nhwe:andromeda merger simulation': 0 found, 0 new
+ch23 'nhwe:local group future': 6 found, 6 new
+ch23 'nhwe:white dwarf cooling': 6 found, 0 new
+ch23 'nhwe:black dwarf': 6 found, 4 new
+ch23 'nhwe:stellar remnant': 12 found, 7 new
+ch23 'nhwe:accelerating expansion future': 2 found, 0 new
+ch23 'nhwe:dark energy future universe': 1 found, 1 new
+ch23 'nhwe:cosmic horizon galaxies disappearing': 0 found, 0 new
+ch23 'nhwe:heat death universe': 0 found, 0 new
+ch23 'nhwe:big freeze diagram': 0 found, 0 new
+ch23 'nhwe:entropy universe far future': 0 found, 0 new
+ch23 'nhwe:big rip illustration': 0 found, 0 new
+ch23 'nhwe:phantom dark energy': 0 found, 0 new
+ch23 'nhwe:big rip universe': 0 found, 0 new
+ch23 'nhwe:false vacuum decay': 0 found, 0 new
+ch23 'nhwe:vacuum stability higgs': 0 found, 0 new
+ch23 'nhwe:vacuum bubble illustration': 0 found, 0 new
+ch23 'nhwe:proton decay': 0 found, 0 new
+ch23 'nhwe:proton lifetime experiment': 0 found, 0 new
+ch23 'nhwe:super kamiokande detector': 0 found, 0 new
+ch23 'nhwe:night sky stars future calm': 0 found, 0 new
+ch23 'nhwe:distant stars fading': 1 found, 0 new
+ch23 'nhwe:stars dark sky': 6 found, 0 new
+ch23: 27 new candidates
+ch24 'nhwe:black hole era': 1 found, 1 new
+ch24 'nhwe:black hole future universe': 0 found, 0 new
+ch24 'nhwe:dark universe far future': 1 found, 0 new
+ch24 'nhwe:hawking radiation diagram': 0 found, 0 new
+ch24 'nhwe:stephen hawking black hole': 0 found, 0 new
+ch24 'nhwe:black hole evaporation': 0 found, 0 new
+ch24 'nhwe:black hole evaporation timescale': 0 found, 0 new
+ch24 'nhwe:supermassive black hole evaporation': 0 found, 0 new
+ch24 'nhwe:hawking evaporation time': 0 found, 0 new
+ch24 'nhwe:black hole information paradox': 0 found, 0 new
+ch24 'nhwe:quantum gravity black hole': 0 found, 0 new
+ch24 'nhwe:holographic principle illustration': 0 found, 0 new
+ch24 'nhwe:last light universe': 6 found, 5 new
+ch24 'nhwe:dark universe photons': 0 found, 0 new
+ch24 'nhwe:universe cold dark': 1 found, 0 new
+ch24 'nhwe:entropy time arrow': 0 found, 0 new
+ch24 'nhwe:second law thermodynamics': 0 found, 0 new
+ch24 'nhwe:arrow of time diagram': 0 found, 0 new
+ch24 'nhwe:cosmic cycle alternatives': 0 found, 0 new
+ch24 'nhwe:conformal cyclic cosmology': 0 found, 0 new
+ch24 'nhwe:cyclic universe illustration': 0 found, 0 new
+ch24 'nhwe:human significance universe': 6 found, 6 new
+ch24 'nhwe:pale blue dot': 6 found, 6 new
+ch24 'nhwe:earth tiny dot voyager': 1 found, 1 new
+ch24 'nhwe:night sky stars sleep': 0 found, 0 new
+ch24 'nhwe:milky way night peaceful': 0 found, 0 new
+ch24 'nhwe:stars gentle night': 0 found, 0 new
+ch24 'nhwe:stars milky way peaceful end': 0 found, 0 new
+ch24 'nhwe:night sky stars calm end': 0 found, 0 new
+ch24 'nhwe:starry sky closing': 3 found, 2 new
+ch24: 21 new candidates

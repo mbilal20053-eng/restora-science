@@ -1,0 +1,12 @@
+ch01 already rendered
+ch02 already rendered
+ch03 already rendered
+ch04 already rendered
+ch05 already rendered
+ch06 already rendered
+ch07 1800/16953 30.0 fps
+ch07 3600/16953 35.5 fps
+ch07 5400/16953 37.5 fps
+ch07 7200/16953 38.2 fps
+ch07 9000/16953 36.5 fps
+ch07 10800/16953 36.8 fps

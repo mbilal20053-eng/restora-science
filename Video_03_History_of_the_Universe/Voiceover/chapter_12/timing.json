@@ -1,0 +1,376 @@
+{
+ "chapter": 12,
+ "title": "The Cosmic Web",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.946666666666666,
+   "text": "Chapter Twelve. The Cosmic Web.",
+   "file": "title"
+  },
+  {
+   "start": 7.746666666666667,
+   "end": 14.31275,
+   "text": "If we could see the whole universe at once, we would not see galaxies scattered at random.",
+   "file": "seg_00_00_b2f67d49aa.wav"
+  },
+  {
+   "start": 15.91275,
+   "end": 25.523458333333334,
+   "text": "We would see them arranged in a vast network of filaments and sheets, surrounding enormous nearly empty regions called voids.",
+   "file": "seg_00_01_fe5cb573f8.wav"
+  },
+  {
+   "start": 27.123458333333332,
+   "end": 29.337041666666668,
+   "text": "This is the cosmic web.",
+   "file": "seg_00_02_4c1db027f3.wav"
+  },
+  {
+   "start": 30.937041666666666,
+   "end": 38.11525,
+   "text": "It spans hundreds of millions of light-years, and it is the largest structure known in the universe.",
+   "file": "seg_00_03_7544eda946.wav"
+  },
+  {
+   "start": 39.71525,
+   "end": 46.80725,
+   "text": "It grew from the tiny ripples left by inflation, shaped by gravity and by dark matter.",
+   "file": "seg_00_04_a7ef1a87ef.wav"
+  },
+  {
+   "start": 50.96725,
+   "end": 56.34741666666667,
+   "text": "We know about the web from surveys that measure the distances of galaxies.",
+   "file": "seg_01_00_e8a404813a.wav"
+  },
+  {
+   "start": 57.94741666666667,
+   "end": 65.89683333333333,
+   "text": "In the nineteen eighties, the first redshift surveys revealed that galaxies lie along walls and filaments.",
+   "file": "seg_01_01_d7e1bc45cb.wav"
+  },
+  {
+   "start": 67.49683333333333,
+   "end": 73.423375,
+   "text": "The most famous of these is the Great Wall, discovered in nineteen eighty-nine.",
+   "file": "seg_01_02_4c64a831e6.wav"
+  },
+  {
+   "start": 75.023375,
+   "end": 89.80166666666666,
+   "text": "Later surveys, such as the Sloan Digital Sky Survey and the Two-degree Field survey, mapped the positions of hundreds of thousands, then millions, of galaxies, showing the web in detail.",
+   "file": "seg_01_03_08a39e63f7.wav"
+  },
+  {
+   "start": 93.96166666666667,
+   "end": 105.20433333333334,
+   "text": "More recently, the Dark Energy Spectroscopic Instrument in Arizona has been mapping millions of galaxies and quasars in three dimensions.",
+   "file": "seg_02_00_70efa7a2b5.wav"
+  },
+  {
+   "start": 106.80433333333333,
+   "end": 113.54566666666666,
+   "text": "Its data are being used to measure the expansion history of the universe with high precision.",
+   "file": "seg_02_01_357669271f.wav"
+  },
+  {
+   "start": 115.14566666666667,
+   "end": 135.74204166666667,
+   "text": "The European Space Agency's Euclid mission, launched in two thousand and twenty-three, is mapping the shapes and distances of billions of galaxies across a third of the sky, and the first part of its first large data release was published in two thousand and twenty-six.",
+   "file": "seg_02_02_ad638fe62d.wav"
+  },
+  {
+   "start": 139.90204166666666,
+   "end": 142.685125,
+   "text": "Between the filaments lie the voids.",
+   "file": "seg_03_00_889be591cd.wav"
+  },
+  {
+   "start": 144.285125,
+   "end": 153.688125,
+   "text": "These are huge regions, tens to hundreds of millions of light-years across, with far fewer galaxies than average.",
+   "file": "seg_03_01_04d8e299a4.wav"
+  },
+  {
+   "start": 155.288125,
+   "end": 161.67933333333335,
+   "text": "They are not entirely empty, but contain a thin scattering of galaxies and gas.",
+   "file": "seg_03_02_890669a369.wav"
+  },
+  {
+   "start": 163.27933333333334,
+   "end": 168.48466666666667,
+   "text": "Voids grow as the universe expands, and they are useful probes.",
+   "file": "seg_03_03_d60e93cf80.wav"
+  },
+  {
+   "start": 170.08466666666666,
+   "end": 182.3275,
+   "text": "Because they are less affected by complicated processes within galaxies, their shapes and sizes give clean information about gravity and dark energy.",
+   "file": "seg_03_04_c5cb24b462.wav"
+  },
+  {
+   "start": 186.4875,
+   "end": 190.693875,
+   "text": "Our own galaxy sits in a modest place in this web.",
+   "file": "seg_04_00_30639d48f9.wav"
+  },
+  {
+   "start": 192.293875,
+   "end": 199.64141666666666,
+   "text": "The Milky Way belongs to the Local Group, a small group of galaxies including Andromeda.",
+   "file": "seg_04_01_36758d7e17.wav"
+  },
+  {
+   "start": 201.24141666666668,
+   "end": 219.95075,
+   "text": "The Local Group lies on the outskirts of the Virgo Cluster, and is part of a larger structure called the Laniakea Supercluster, a name from Hawaiian meaning immense heaven, defined in two thousand and fourteen from the motions of galaxies.",
+   "file": "seg_04_02_f83738e6a7.wav"
+  },
+  {
+   "start": 221.55075,
+   "end": 225.69120833333332,
+   "text": "Its extent is about five hundred million light-years.",
+   "file": "seg_04_03_19e33ae82f.wav"
+  },
+  {
+   "start": 229.85120833333335,
+   "end": 236.82995833333334,
+   "text": "The sound waves in the early plasma left an imprint on the distribution of galaxies.",
+   "file": "seg_05_00_954cfb6625.wav"
+  },
+  {
+   "start": 238.42995833333333,
+   "end": 251.24875,
+   "text": "Galaxies are slightly more likely to be found about five hundred million light-years apart than at other separations, a pattern called baryon acoustic oscillations.",
+   "file": "seg_05_01_4ba1c31896.wav"
+  },
+  {
+   "start": 252.84875,
+   "end": 256.108125,
+   "text": "This distance acts as a standard ruler.",
+   "file": "seg_05_02_85eb5c03f6.wav"
+  },
+  {
+   "start": 257.708125,
+   "end": 270.220875,
+   "text": "By measuring its apparent size at different times in cosmic history, astronomers measure how the universe has expanded, and test the nature of dark energy.",
+   "file": "seg_05_03_bce9cd1705.wav"
+  },
+  {
+   "start": 274.380875,
+   "end": 280.43125,
+   "text": "Most of the ordinary matter in the cosmic web is not in galaxies at all.",
+   "file": "seg_06_00_bd77ab7cc9.wav"
+  },
+  {
+   "start": 282.03125,
+   "end": 285.04533333333336,
+   "text": "It is in diffuse gas in the filaments.",
+   "file": "seg_06_01_88c0296476.wav"
+  },
+  {
+   "start": 286.6453333333333,
+   "end": 291.55920833333334,
+   "text": "Measurements of this gas are difficult, since it is thin and faint.",
+   "file": "seg_06_02_8291e62a5f.wav"
+  },
+  {
+   "start": 293.1592083333333,
+   "end": 312.51241666666664,
+   "text": "In recent years, astronomers have used fast radio bursts, brief flashes of radio waves from distant galaxies, to weigh the gas along their paths, and have found that it accounts for much of the ordinary matter that earlier surveys could not locate.",
+   "file": "seg_06_03_403dfab907.wav"
+  },
+  {
+   "start": 314.11241666666666,
+   "end": 319.57104166666664,
+   "text": "The gas of the web is, in effect, the universe's missing normal matter.",
+   "file": "seg_06_04_f75eff1ec1.wav"
+  },
+  {
+   "start": 323.73104166666667,
+   "end": 339.64883333333336,
+   "text": "At the intersections of filaments lie galaxy clusters, the largest gravitationally bound objects, with hundreds to thousands of galaxies and masses up to a quadrillion times the mass of the Sun.",
+   "file": "seg_07_00_c4a91bb5d0.wav"
+  },
+  {
+   "start": 341.2488333333333,
+   "end": 349.8185,
+   "text": "Most of their mass is dark matter, and most of their ordinary matter is hot gas, which shines in X-rays.",
+   "file": "seg_07_01_0808639425.wav"
+  },
+  {
+   "start": 351.4185,
+   "end": 363.1888333333333,
+   "text": "In nineteen thirty-three, Fritz Zwicky measured the motions of galaxies in the Coma Cluster, and concluded that there must be much more mass than could be seen.",
+   "file": "seg_07_02_7a89b33b8c.wav"
+  },
+  {
+   "start": 364.78883333333334,
+   "end": 368.1005416666667,
+   "text": "It was one of the earliest hints of dark matter.",
+   "file": "seg_07_03_f3b9413502.wav"
+  },
+  {
+   "start": 372.26054166666665,
+   "end": 377.11791666666664,
+   "text": "The growth of the web has also been affected by dark energy.",
+   "file": "seg_08_00_96e023fa84.wav"
+  },
+  {
+   "start": 378.71791666666667,
+   "end": 397.475,
+   "text": "About five billion years ago, the expansion of the universe began to accelerate, a discovery announced in nineteen ninety-eight by two teams studying distant supernovae, and recognised with the Nobel Prize in two thousand and eleven.",
+   "file": "seg_08_01_5936d6a09f.wav"
+  },
+  {
+   "start": 399.075,
+   "end": 403.3379166666667,
+   "text": "As the expansion accelerates, structure growth slows.",
+   "file": "seg_08_02_7b11c6f082.wav"
+  },
+  {
+   "start": 404.9379166666667,
+   "end": 411.8324166666667,
+   "text": "Clusters stop gathering new material, and the web, in effect, freezes into its present form.",
+   "file": "seg_08_03_9339c6bd07.wav"
+  },
+  {
+   "start": 413.43241666666665,
+   "end": 420.9494583333333,
+   "text": "Dark energy, which makes up about two thirds of the cosmic energy budget, is not understood.",
+   "file": "seg_08_04_05a55448bc.wav"
+  },
+  {
+   "start": 425.10945833333335,
+   "end": 437.0221666666667,
+   "text": "So the universe has a structure on the largest scales, a web of dark matter and gas with galaxies strung along it like drops of dew on a spider's thread.",
+   "file": "seg_09_00_f9ae36af13.wav"
+  },
+  {
+   "start": 438.62216666666666,
+   "end": 441.5472916666667,
+   "text": "We are somewhere in it, in a quiet part.",
+   "file": "seg_09_01_52af737c14.wav"
+  },
+  {
+   "start": 443.14729166666666,
+   "end": 452.6729583333333,
+   "text": "In the next chapters, we zoom in, to the lives of stars within galaxies, and the way they made the elements of which we are made.",
+   "file": "seg_09_02_4140bc3f40.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.746666666666667,
+   "end": 50.96725,
+   "vis": [
+    "cosmic web simulation",
+    "millennium simulation dark matter",
+    "large scale structure"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 50.96725,
+   "end": 93.96166666666667,
+   "vis": [
+    "redshift survey map cfa",
+    "sloan digital sky survey map",
+    "galaxy redshift survey slice"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 93.96166666666667,
+   "end": 139.90204166666666,
+   "vis": [
+    "desi map galaxies",
+    "desi dark energy spectroscopic instrument",
+    "desi 3d map universe"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 139.90204166666666,
+   "end": 186.4875,
+   "vis": [
+    "voids cosmic voids",
+    "bootes void",
+    "void galaxy distribution"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 186.4875,
+   "end": 229.85120833333335,
+   "vis": [
+    "laniakea supercluster",
+    "virgo supercluster map",
+    "local group supercluster"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 229.85120833333335,
+   "end": 274.380875,
+   "vis": [
+    "baryon acoustic oscillations bao",
+    "bao standard ruler",
+    "sound horizon galaxy clustering"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 274.380875,
+   "end": 323.73104166666667,
+   "vis": [
+    "intergalactic medium filaments gas",
+    "warm hot intergalactic medium",
+    "cosmic web gas observation"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 323.73104166666667,
+   "end": 372.26054166666665,
+   "vis": [
+    "galaxy cluster",
+    "coma cluster",
+    "abell 1689 galaxy cluster"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 372.26054166666665,
+   "end": 425.10945833333335,
+   "vis": [
+    "dark energy accelerating expansion",
+    "supernova acceleration",
+    "expansion acceleration diagram"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 425.10945833333335,
+   "end": 452.6729583333333,
+   "vis": [
+    "night sky cosmic web calm",
+    "galaxies filament dark",
+    "stars quiet galaxies"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.746666666666667
+ ],
+ "duration": 455.3,
+ "frames": 13659,
+ "pause_scale": 1.6,
+ "speech_seconds": 356.28629166666667,
+ "words": 773,
+ "wpm_effective": 104.24198540001616
+}

@@ -1,0 +1,388 @@
+{
+ "chapter": 14,
+ "title": "The Elements Are Forged",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.649958333333333,
+   "text": "Chapter Fourteen. The Elements Are Forged.",
+   "file": "title"
+  },
+  {
+   "start": 8.449958333333333,
+   "end": 16.332875,
+   "text": "After the Big Bang, the universe contained almost only hydrogen and helium, with a trace of lithium.",
+   "file": "seg_00_00_0b1bb6149b.wav"
+  },
+  {
+   "start": 17.932875,
+   "end": 32.471583333333335,
+   "text": "Everything else in the periodic table, the carbon in your cells, the oxygen you breathe, the iron in your blood, the calcium in your bones, was made later, in stars and in stellar explosions.",
+   "file": "seg_00_01_eed117f9a8.wav"
+  },
+  {
+   "start": 34.071583333333336,
+   "end": 45.02820833333333,
+   "text": "Astronomers often use the word metals for all elements heavier than helium, a usage that has nothing to do with the everyday meaning of the word.",
+   "file": "seg_00_02_62ffdfecdf.wav"
+  },
+  {
+   "start": 49.188208333333336,
+   "end": 53.27725,
+   "text": "The first heavy element made in stars was carbon.",
+   "file": "seg_01_00_12ee4a3864.wav"
+  },
+  {
+   "start": 54.87725,
+   "end": 65.44779166666666,
+   "text": "In the cores of red giants, three helium nuclei fuse into one carbon nucleus, in a process called the triple-alpha reaction.",
+   "file": "seg_01_01_710d161cfb.wav"
+  },
+  {
+   "start": 67.04779166666667,
+   "end": 77.245875,
+   "text": "In the nineteen fifties, the astronomer Fred Hoyle noted that this would work only if the carbon nucleus had a particular energy state.",
+   "file": "seg_01_02_cbe45e1e47.wav"
+  },
+  {
+   "start": 78.845875,
+   "end": 81.08941666666666,
+   "text": "Experiments soon found it.",
+   "file": "seg_01_03_babe4c6635.wav"
+  },
+  {
+   "start": 82.68941666666667,
+   "end": 91.38320833333333,
+   "text": "The discovery was a remarkable example of an astrophysical argument predicting a feature of nuclear physics.",
+   "file": "seg_01_04_307e6fa078.wav"
+  },
+  {
+   "start": 95.54320833333334,
+   "end": 110.48804166666666,
+   "text": "In nineteen fifty-seven, Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle published a landmark paper explaining how elements from carbon to uranium are made in stars.",
+   "file": "seg_02_00_1e9c7833b4.wav"
+  },
+  {
+   "start": 112.08804166666667,
+   "end": 119.000125,
+   "text": "It showed how fusion proceeds in layers, and how neutron capture builds heavier nuclei.",
+   "file": "seg_02_01_7b120ff5f7.wav"
+  },
+  {
+   "start": 120.600125,
+   "end": 123.56520833333333,
+   "text": "It is still the foundation of the field.",
+   "file": "seg_02_02_02c8a07266.wav"
+  },
+  {
+   "start": 125.16520833333334,
+   "end": 133.25054166666666,
+   "text": "William Fowler later shared the Nobel Prize in Physics for his part in this work, in nineteen eighty-three.",
+   "file": "seg_02_03_bb4029936b.wav"
+  },
+  {
+   "start": 137.41054166666666,
+   "end": 144.222625,
+   "text": "Elements up to iron are made by fusion in the cores of stars, mostly massive ones.",
+   "file": "seg_03_00_d7a3eed2ed.wav"
+  },
+  {
+   "start": 145.822625,
+   "end": 158.47554166666666,
+   "text": "Oxygen, neon, magnesium, silicon, sulphur and calcium are produced in great quantity in massive stars and released when they explode as supernovae.",
+   "file": "seg_03_01_aa47f8d3b9.wav"
+  },
+  {
+   "start": 160.07554166666668,
+   "end": 175.66116666666667,
+   "text": "Iron is also made in a different kind of explosion, a Type Ia supernova, which occurs when a white dwarf accumulates enough matter, from a companion or through a merger, to become unstable.",
+   "file": "seg_03_02_54a8f15aa3.wav"
+  },
+  {
+   "start": 177.26116666666667,
+   "end": 181.64575,
+   "text": "These supernovae are also used as distance markers.",
+   "file": "seg_03_03_62015b9e50.wav"
+  },
+  {
+   "start": 185.80575,
+   "end": 193.97208333333333,
+   "text": "Elements heavier than iron cannot be made by simple fusion, which would absorb rather than release energy.",
+   "file": "seg_04_00_33aba162c2.wav"
+  },
+  {
+   "start": 195.57208333333332,
+   "end": 199.08770833333332,
+   "text": "Instead, they are built by capturing neutrons.",
+   "file": "seg_04_01_49568b653e.wav"
+  },
+  {
+   "start": 200.68770833333335,
+   "end": 209.83891666666668,
+   "text": "In the slow process, a nucleus captures neutrons gradually, in the interiors of older red giant stars.",
+   "file": "seg_04_02_d1bab2f00c.wav"
+  },
+  {
+   "start": 211.43891666666667,
+   "end": 221.407125,
+   "text": "In the rapid process, called the r-process, many neutrons are captured in seconds, in extremely neutron-rich environments.",
+   "file": "seg_04_03_215a735dcb.wav"
+  },
+  {
+   "start": 223.007125,
+   "end": 227.551125,
+   "text": "Gold, platinum and uranium are made mostly this way.",
+   "file": "seg_04_04_470212be8d.wav"
+  },
+  {
+   "start": 231.711125,
+   "end": 245.50770833333334,
+   "text": "In August two thousand and seventeen, astronomers detected gravitational waves from two merging neutron stars, followed within hours by light from across the spectrum.",
+   "file": "seg_05_00_0d1504efa8.wav"
+  },
+  {
+   "start": 247.10770833333333,
+   "end": 256.29745833333334,
+   "text": "The afterglow, called a kilonova, showed the signature of newly made heavy elements, including gold and platinum.",
+   "file": "seg_05_01_8df31aa423.wav"
+  },
+  {
+   "start": 257.89745833333336,
+   "end": 263.42083333333335,
+   "text": "This confirmed that neutron star mergers are a source of such elements.",
+   "file": "seg_05_02_59675a4b53.wav"
+  },
+  {
+   "start": 265.0208333333333,
+   "end": 275.242,
+   "text": "Whether they produce all of them, or whether some rare kinds of supernovae or magnetar flares also contribute, is still being studied.",
+   "file": "seg_05_03_aef2847145.wav"
+  },
+  {
+   "start": 279.402,
+   "end": 286.27375,
+   "text": "Stars return their products to space through winds, planetary nebulae and explosions.",
+   "file": "seg_06_00_9040dd5110.wav"
+  },
+  {
+   "start": 287.87375,
+   "end": 298.590375,
+   "text": "The gas of the interstellar medium is enriched and then forms new stars, in a cycle that has repeated through the history of the galaxy.",
+   "file": "seg_06_01_5936bcc8a8.wav"
+  },
+  {
+   "start": 300.190375,
+   "end": 304.505,
+   "text": "Each generation begins with a little more heavy material.",
+   "file": "seg_06_02_b068c836ce.wav"
+  },
+  {
+   "start": 306.105,
+   "end": 310.26716666666664,
+   "text": "The first stars were nearly pure hydrogen and helium.",
+   "file": "seg_06_03_b9ff66836e.wav"
+  },
+  {
+   "start": 311.86716666666666,
+   "end": 320.71520833333335,
+   "text": "The Sun, born about four and a half billion years ago, contains about one or two percent heavy elements by mass.",
+   "file": "seg_06_04_5a80b6a16f.wav"
+  },
+  {
+   "start": 324.8752083333333,
+   "end": 336.32283333333334,
+   "text": "Some of this material has been preserved as tiny grains of dust, which formed in stellar outflows and survived the journey into the solar nebula.",
+   "file": "seg_07_00_940422c14f.wav"
+  },
+  {
+   "start": 337.92283333333336,
+   "end": 342.4028333333333,
+   "text": "Called presolar grains, they have been found in meteorites.",
+   "file": "seg_07_01_9084f05cb7.wav"
+  },
+  {
+   "start": 344.00283333333334,
+   "end": 351.96779166666664,
+   "text": "Their isotopes carry the fingerprints of the specific stars where they formed, some of them older than the Sun.",
+   "file": "seg_07_02_331d42888b.wav"
+  },
+  {
+   "start": 353.56779166666666,
+   "end": 362.02295833333335,
+   "text": "Holding such a grain, scientists are examining a piece of a star that died before the Solar System existed.",
+   "file": "seg_07_03_3a28944aa8.wav"
+  },
+  {
+   "start": 366.1829583333333,
+   "end": 375.01325,
+   "text": "It is a scientifically accurate statement that the atoms in your body, apart from hydrogen, were made in stars.",
+   "file": "seg_08_00_fdf258be2c.wav"
+  },
+  {
+   "start": 376.61325,
+   "end": 380.30104166666666,
+   "text": "The hydrogen was made in the Big Bang itself.",
+   "file": "seg_08_01_10e992e21c.wav"
+  },
+  {
+   "start": 381.9010416666667,
+   "end": 389.13208333333336,
+   "text": "The carbon, nitrogen and oxygen came from stars that lived and died before the Sun.",
+   "file": "seg_08_02_068b1fae1d.wav"
+  },
+  {
+   "start": 390.7320833333333,
+   "end": 394.074375,
+   "text": "The calcium and iron came from supernovae.",
+   "file": "seg_08_03_4b68cf1842.wav"
+  },
+  {
+   "start": 395.674375,
+   "end": 403.52504166666665,
+   "text": "The gold in jewellery, in the best current understanding, was probably made in neutron star mergers.",
+   "file": "seg_08_04_dd3d4ce4eb.wav"
+  },
+  {
+   "start": 405.1250416666667,
+   "end": 409.68720833333333,
+   "text": "The phrase star stuff is not a poetic exaggeration.",
+   "file": "seg_08_05_d597a41d4a.wav"
+  },
+  {
+   "start": 411.28720833333335,
+   "end": 414.262875,
+   "text": "It is a plain description of the facts.",
+   "file": "seg_08_06_cd195b37c1.wav"
+  },
+  {
+   "start": 418.422875,
+   "end": 423.5840416666667,
+   "text": "This history is also what makes the next steps of our story possible.",
+   "file": "seg_09_00_d20aaadc39.wav"
+  },
+  {
+   "start": 425.18404166666664,
+   "end": 432.2969166666667,
+   "text": "Without the heavy elements, there could be no rocky planets and no chemistry rich enough for life.",
+   "file": "seg_09_01_8a355f71b1.wav"
+  },
+  {
+   "start": 433.89691666666664,
+   "end": 441.16358333333335,
+   "text": "In the next chapter, we turn to the galaxy that produced them, and the one we call home, the Milky Way.",
+   "file": "seg_09_02_e0ce3a8cf1.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 8.449958333333333,
+   "end": 49.188208333333336,
+   "vis": [
+    "periodic table elements",
+    "periodic table origin of elements",
+    "cosmic origin of elements chart"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 49.188208333333336,
+   "end": 95.54320833333334,
+   "vis": [
+    "fred hoyle triple alpha",
+    "carbon formation helium fusion",
+    "triple alpha process diagram"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 95.54320833333334,
+   "end": 137.41054166666666,
+   "vis": [
+    "b2fh paper stellar nucleosynthesis",
+    "margaret burbidge",
+    "cosmic alchemy stars elements"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 137.41054166666666,
+   "end": 185.80575,
+   "vis": [
+    "oxygen carbon fusion massive star",
+    "supernova nucleosynthesis",
+    "core collapse supernova elements"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 185.80575,
+   "end": 231.711125,
+   "vis": [
+    "neutron capture r process",
+    "gold neutron star merger",
+    "kilonova gw170817"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 231.711125,
+   "end": 279.402,
+   "vis": [
+    "neutron star merger",
+    "kilonova",
+    "gravitational wave gw170817 hubble"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 279.402,
+   "end": 324.8752083333333,
+   "vis": [
+    "interstellar medium recycling",
+    "stellar winds nebula",
+    "supernova remnant cassiopeia a"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 324.8752083333333,
+   "end": 366.1829583333333,
+   "vis": [
+    "dust grains stardust",
+    "cosmic dust",
+    "stardust presolar grains"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 366.1829583333333,
+   "end": 418.422875,
+   "vis": [
+    "human body elements",
+    "atoms in human body",
+    "carl sagan star stuff"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 418.422875,
+   "end": 441.16358333333335,
+   "vis": [
+    "night sky galaxy stars",
+    "milky way stars calm",
+    "stars night galaxy"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  8.449958333333333
+ ],
+ "duration": 443.76666666666665,
+ "frames": 13313,
+ "pause_scale": 1.6,
+ "speech_seconds": 340.873625,
+ "words": 720,
+ "wpm_effective": 99.83508145832015
+}

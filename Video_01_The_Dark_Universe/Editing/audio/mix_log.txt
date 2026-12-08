@@ -1,0 +1,12 @@
+{'chapter': 1, 'seconds': 603.0, 'mix_lufs': -15.16, 'voice_lufs_speaking': -18.14, 'music_lufs_under_speech': -36.93, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 2, 'seconds': 624.2666666666667, 'mix_lufs': -15.21, 'voice_lufs_speaking': -18.2, 'music_lufs_under_speech': -37.31, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 3, 'seconds': 625.0333333333333, 'mix_lufs': -15.11, 'voice_lufs_speaking': -18.12, 'music_lufs_under_speech': -37.29, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 4, 'seconds': 636.9666666666667, 'mix_lufs': -15.11, 'voice_lufs_speaking': -18.13, 'music_lufs_under_speech': -36.71, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 5, 'seconds': 634.3333333333334, 'mix_lufs': -15.17, 'voice_lufs_speaking': -18.18, 'music_lufs_under_speech': -36.64, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 6, 'seconds': 653.0, 'mix_lufs': -15.11, 'voice_lufs_speaking': -18.13, 'music_lufs_under_speech': -37.02, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 7, 'seconds': 603.0333333333333, 'mix_lufs': -15.21, 'voice_lufs_speaking': -18.21, 'music_lufs_under_speech': -36.83, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 8, 'seconds': 603.0333333333333, 'mix_lufs': -15.17, 'voice_lufs_speaking': -18.18, 'music_lufs_under_speech': -37.2, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 9, 'seconds': 632.4666666666667, 'mix_lufs': -15.22, 'voice_lufs_speaking': -18.22, 'music_lufs_under_speech': -37.36, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 10, 'seconds': 603.0, 'mix_lufs': -15.16, 'voice_lufs_speaking': -18.16, 'music_lufs_under_speech': -36.65, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 11, 'seconds': 619.7333333333333, 'mix_lufs': -15.19, 'voice_lufs_speaking': -18.2, 'music_lufs_under_speech': -36.72, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 12, 'seconds': 589.4333333333333, 'mix_lufs': -15.21, 'voice_lufs_speaking': -18.2, 'music_lufs_under_speech': -36.88, 'peak_dbfs': -1.51, 'clipped_samples': 0}

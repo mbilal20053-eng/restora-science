@@ -1,0 +1,442 @@
+{
+ "chapter": 22,
+ "title": "The Universe Today",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.383958333333333,
+   "text": "Chapter Twenty-two. The Universe Today.",
+   "file": "title"
+  },
+  {
+   "start": 8.183958333333333,
+   "end": 11.291791666666667,
+   "text": "Let us pause and take stock of the present.",
+   "file": "seg_00_00_4d40846dc2.wav"
+  },
+  {
+   "start": 12.838979166666666,
+   "end": 34.951479166666665,
+   "text": "The standard model of cosmology, often called Lambda-CDM, describes a universe about thirteen point eight billion years old, spatially flat, containing about five percent ordinary matter, twenty-seven percent cold dark matter, and sixty-eight percent dark energy.",
+   "file": "seg_00_01_2981790aa9.wav"
+  },
+  {
+   "start": 36.498666666666665,
+   "end": 49.014041666666664,
+   "text": "It explains the cosmic microwave background, the abundance of light elements, the large-scale distribution of galaxies and the accelerating expansion.",
+   "file": "seg_00_02_2e436fa5de.wav"
+  },
+  {
+   "start": 50.561229166666664,
+   "end": 55.6658125,
+   "text": "It is among the most successful scientific models ever developed.",
+   "file": "seg_00_03_eb290dfd6e.wav"
+  },
+  {
+   "start": 59.68847916666667,
+   "end": 77.4818125,
+   "text": "In nineteen ninety-eight, two teams, led by Saul Perlmutter, and by Brian Schmidt and Adam Riess, found that distant Type Ia supernovae were fainter than expected, which meant that the expansion of the universe was accelerating.",
+   "file": "seg_01_00_81317bddf6.wav"
+  },
+  {
+   "start": 79.029,
+   "end": 83.76720833333333,
+   "text": "Something, now called dark energy, is pushing space apart.",
+   "file": "seg_01_01_3ad4621ab3.wav"
+  },
+  {
+   "start": 85.31439583333334,
+   "end": 94.11760416666667,
+   "text": "The simplest explanation is a cosmological constant, a constant energy density of empty space.",
+   "file": "seg_01_02_afc65a0d2b.wav"
+  },
+  {
+   "start": 95.66479166666667,
+   "end": 105.892625,
+   "text": "But the observed value is far smaller than what quantum theory naively predicts, and we do not know what dark energy really is.",
+   "file": "seg_01_03_a67d0997aa.wav"
+  },
+  {
+   "start": 109.91529166666666,
+   "end": 114.747625,
+   "text": "Recent results hint that the picture may be more complicated.",
+   "file": "seg_02_00_b44f992fec.wav"
+  },
+  {
+   "start": 116.2948125,
+   "end": 128.4820625,
+   "text": "In two thousand and twenty-five, the Dark Energy Spectroscopic Instrument published results combining its measurements with the microwave background and supernovae.",
+   "file": "seg_02_01_cbbbfa66a7.wav"
+  },
+  {
+   "start": 130.02925,
+   "end": 137.53179166666666,
+   "text": "They show a modest preference for dark energy that weakens with time, rather than a strict constant.",
+   "file": "seg_02_02_249a84eed3.wav"
+  },
+  {
+   "start": 139.07897916666667,
+   "end": 149.9509375,
+   "text": "The statistical significance is between about two point eight and four point two standard deviations, depending on the supernova data used.",
+   "file": "seg_02_03_af319449f9.wav"
+  },
+  {
+   "start": 151.498125,
+   "end": 156.036625,
+   "text": "It is a hint, not a discovery, and further data will tell.",
+   "file": "seg_02_04_9985b53be3.wav"
+  },
+  {
+   "start": 160.05929166666667,
+   "end": 165.600625,
+   "text": "Another puzzle is the Hubble tension, which we met in an earlier chapter.",
+   "file": "seg_03_00_91f8bc4711.wav"
+  },
+  {
+   "start": 167.1478125,
+   "end": 179.4735625,
+   "text": "Measurements of the expansion rate from the nearby universe give a value about eight percent higher than that inferred from the early universe using the standard model.",
+   "file": "seg_03_01_e5653e60cd.wav"
+  },
+  {
+   "start": 181.02075,
+   "end": 184.77154166666668,
+   "text": "If both are correct, the model may be incomplete.",
+   "file": "seg_03_02_6efb309f62.wav"
+  },
+  {
+   "start": 186.31872916666666,
+   "end": 193.64777083333334,
+   "text": "Measurements from the tip of the red giant branch, by a different team, give an intermediate value.",
+   "file": "seg_03_03_639dc4a75e.wav"
+  },
+  {
+   "start": 195.19495833333335,
+   "end": 202.54725,
+   "text": "The tension has persisted for a decade, and it is one of the most active debates in cosmology.",
+   "file": "seg_03_04_66630b074c.wav"
+  },
+  {
+   "start": 206.56991666666667,
+   "end": 210.12783333333334,
+   "text": "New instruments are providing a flood of data.",
+   "file": "seg_04_00_dcf3f7f595.wav"
+  },
+  {
+   "start": 211.67502083333332,
+   "end": 222.74314583333333,
+   "text": "The James Webb Space Telescope has revealed early galaxies, planetary atmospheres and star-forming regions in exquisite detail.",
+   "file": "seg_04_01_6a1c3d0c0d.wav"
+  },
+  {
+   "start": 224.29033333333334,
+   "end": 229.85841666666667,
+   "text": "The Euclid satellite is mapping the geometry of the dark universe.",
+   "file": "seg_04_02_1baefb4d35.wav"
+  },
+  {
+   "start": 231.40560416666668,
+   "end": 232.9395625,
+   "text": "The Vera C.",
+   "file": "seg_04_03_75b7506854.wav"
+  },
+  {
+   "start": 234.48675,
+   "end": 248.34854166666668,
+   "text": "Rubin Observatory in Chile began its ten-year Legacy Survey of Space and Time in two thousand and twenty-six, and will observe the entire southern sky repeatedly.",
+   "file": "seg_04_04_1c4eec2165.wav"
+  },
+  {
+   "start": 249.89572916666665,
+   "end": 261.1550625,
+   "text": "NASA's Nancy Grace Roman Space Telescope, launched in August two thousand and twenty-six, will measure dark energy through several methods.",
+   "file": "seg_04_05_22528b6f60.wav"
+  },
+  {
+   "start": 265.17772916666667,
+   "end": 268.0738958333333,
+   "text": "Entirely new windows have opened.",
+   "file": "seg_05_00_db82e8065c.wav"
+  },
+  {
+   "start": 269.62108333333333,
+   "end": 289.05575,
+   "text": "In two thousand and twenty-three, pulsar timing arrays, including the North American NANOGrav collaboration, reported evidence of a background of low-frequency gravitational waves, probably from many pairs of supermassive black holes.",
+   "file": "seg_05_01_3a99437ff1.wav"
+  },
+  {
+   "start": 290.6029375,
+   "end": 297.31660416666665,
+   "text": "Neutrino telescopes have detected high-energy neutrinos from beyond our galaxy.",
+   "file": "seg_05_02_9ebe6e2021.wav"
+  },
+  {
+   "start": 298.86379166666666,
+   "end": 310.024125,
+   "text": "The space-based gravitational wave observatory LISA, approved by the European Space Agency, is planned for the mid twenty-thirties.",
+   "file": "seg_05_03_360e42f75e.wav"
+  },
+  {
+   "start": 314.04679166666665,
+   "end": 324.372125,
+   "text": "Closer to home, astronomers have found thousands of exoplanets, and Webb is measuring the compositions of some of their atmospheres.",
+   "file": "seg_06_00_fa60a51854.wav"
+  },
+  {
+   "start": 325.9193125,
+   "end": 332.7542291666667,
+   "text": "Some planets lie in the habitable zones of their stars, where liquid water could exist.",
+   "file": "seg_06_01_274f4a7e90.wav"
+  },
+  {
+   "start": 334.3014166666667,
+   "end": 349.8605416666667,
+   "text": "In two thousand and twenty-five, a team reported a possible chemical signature in the atmosphere of the planet K2-18 b, which some suggested might point to biological activity.",
+   "file": "seg_06_02_8980695366.wav"
+  },
+  {
+   "start": 351.4077291666667,
+   "end": 359.21664583333336,
+   "text": "Most researchers have been cautious, and several independent analyses have not confirmed the signal.",
+   "file": "seg_06_03_9ae64fe7cc.wav"
+  },
+  {
+   "start": 360.7638333333333,
+   "end": 364.385875,
+   "text": "The search for life elsewhere continues, carefully.",
+   "file": "seg_06_04_51d1817773.wav"
+  },
+  {
+   "start": 368.4085416666667,
+   "end": 374.202875,
+   "text": "Within our Solar System, missions look for signs of past or present life.",
+   "file": "seg_07_00_ce805775e2.wav"
+  },
+  {
+   "start": 375.7500625,
+   "end": 384.95702083333333,
+   "text": "NASA's Perseverance rover is exploring an ancient river delta on Mars, collecting samples for return to Earth.",
+   "file": "seg_07_01_4b376cfc05.wav"
+  },
+  {
+   "start": 386.50420833333334,
+   "end": 397.25933333333336,
+   "text": "The Europa Clipper spacecraft, launched in two thousand and twenty-four, is heading to Jupiter's moon Europa, which has a subsurface ocean.",
+   "file": "seg_07_02_8c5bfe19cd.wav"
+  },
+  {
+   "start": 398.8065208333333,
+   "end": 403.0431458333333,
+   "text": "Saturn's moon Enceladus sprays water into space.",
+   "file": "seg_07_03_29c88f018e.wav"
+  },
+  {
+   "start": 404.5903333333333,
+   "end": 414.0705,
+   "text": "No evidence of extraterrestrial life has been found, but the places where it might exist are better understood than ever.",
+   "file": "seg_07_04_b1b509e26f.wav"
+  },
+  {
+   "start": 418.09316666666666,
+   "end": 420.2402916666667,
+   "text": "Many questions remain.",
+   "file": "seg_08_00_5dfa8f2ab2.wav"
+  },
+  {
+   "start": 421.7874791666667,
+   "end": 423.6959791666667,
+   "text": "What is dark matter?",
+   "file": "seg_08_01_ac87c6c634.wav"
+  },
+  {
+   "start": 425.24316666666664,
+   "end": 427.3496666666667,
+   "text": "What is dark energy?",
+   "file": "seg_08_02_b81239d16b.wav"
+  },
+  {
+   "start": 428.8968541666667,
+   "end": 433.5813125,
+   "text": "What happened in the very first moment, and was there inflation?",
+   "file": "seg_08_03_c668333dfb.wav"
+  },
+  {
+   "start": 435.1285,
+   "end": 438.00958333333335,
+   "text": "Why is there more matter than antimatter?",
+   "file": "seg_08_04_dd24eab572.wav"
+  },
+  {
+   "start": 439.55677083333336,
+   "end": 443.2439791666667,
+   "text": "How did life begin, and does it exist elsewhere?",
+   "file": "seg_08_05_5fa126a114.wav"
+  },
+  {
+   "start": 444.79116666666664,
+   "end": 448.71720833333336,
+   "text": "Why do the laws of physics have the values they have?",
+   "file": "seg_08_06_0d96285482.wav"
+  },
+  {
+   "start": 450.2643958333333,
+   "end": 453.03152083333333,
+   "text": "None of these has a settled answer.",
+   "file": "seg_08_07_d391f78884.wav"
+  },
+  {
+   "start": 454.57870833333334,
+   "end": 457.8240833333333,
+   "text": "That does not weaken the story we have told.",
+   "file": "seg_08_08_c75bcb0ea4.wav"
+  },
+  {
+   "start": 459.3712708333333,
+   "end": 464.30635416666667,
+   "text": "It is how science works, advancing at the edge of what is known.",
+   "file": "seg_08_09_17e328266d.wav"
+  },
+  {
+   "start": 468.32902083333335,
+   "end": 470.61389583333334,
+   "text": "That brings us to the present.",
+   "file": "seg_09_00_4fd03c6a51.wav"
+  },
+  {
+   "start": 472.16108333333335,
+   "end": 478.42904166666665,
+   "text": "Everything we have discussed, from the first light to the first humans, lies in the past.",
+   "file": "seg_09_01_63ac0ef721.wav"
+  },
+  {
+   "start": 479.97622916666666,
+   "end": 487.18414583333333,
+   "text": "In the final two chapters, we look to the future, using the same laws that explained the past.",
+   "file": "seg_09_02_1f49290c16.wav"
+  },
+  {
+   "start": 488.73133333333334,
+   "end": 493.3389583333333,
+   "text": "Where we can make predictions, we will say how confident we are.",
+   "file": "seg_09_03_013678317f.wav"
+  },
+  {
+   "start": 494.88614583333333,
+   "end": 497.4002291666667,
+   "text": "Where we cannot, we will say so.",
+   "file": "seg_09_04_b11ae2dfdf.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 8.183958333333333,
+   "end": 59.68847916666667,
+   "vis": [
+    "universe today observable",
+    "lambda cdm model",
+    "standard model cosmology"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 59.68847916666667,
+   "end": 109.91529166666666,
+   "vis": [
+    "dark energy supernova teams",
+    "perlmutter schmidt riess",
+    "accelerating universe discovery"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 109.91529166666666,
+   "end": 160.05929166666667,
+   "vis": [
+    "desi dark energy results",
+    "desi baryon acoustic",
+    "dark energy evolving"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 160.05929166666667,
+   "end": 206.56991666666667,
+   "vis": [
+    "hubble tension",
+    "h0 tension graph",
+    "sh0es planck h0"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 206.56991666666667,
+   "end": 265.17772916666667,
+   "vis": [
+    "webb telescope images",
+    "webb carina nebula",
+    "webb pillars of creation"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 265.17772916666667,
+   "end": 314.04679166666665,
+   "vis": [
+    "gravitational waves pulsar timing",
+    "nanograv",
+    "gravitational wave background"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 314.04679166666665,
+   "end": 368.4085416666667,
+   "vis": [
+    "exoplanet atmosphere webb",
+    "habitable zone planets",
+    "k2 18b webb"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 368.4085416666667,
+   "end": 418.09316666666666,
+   "vis": [
+    "mars rover perseverance",
+    "europa clipper",
+    "enceladus plume"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 418.09316666666666,
+   "end": 468.32902083333335,
+   "vis": [
+    "unknowns dark matter dark energy question",
+    "big questions cosmology",
+    "open questions universe"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 468.32902083333335,
+   "end": 497.4002291666667,
+   "vis": [
+    "night sky observatory dome stars",
+    "telescope dome stars",
+    "observatory night sky"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  8.183958333333333
+ ],
+ "duration": 500.03333333333336,
+ "frames": 15001,
+ "pause_scale": 1.5471812248995978,
+ "speech_seconds": 386.4832083333333,
+ "words": 770,
+ "wpm_effective": 94.43676090597458
+}

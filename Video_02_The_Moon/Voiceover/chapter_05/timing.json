@@ -1,0 +1,490 @@
+{
+ "chapter": 5,
+ "title": "Mountains, Valleys and Hidden Caves",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 6.333583333333333,
+   "text": "Chapter Five. Mountains, Valleys and Hidden Caves.",
+   "file": "title"
+  },
+  {
+   "start": 9.133583333333334,
+   "end": 23.085583333333332,
+   "text": "Along the south eastern edge of the Sea of Rains rises the longest mountain range on the near side of the Moon, the Montes Apenninus, named after the Apennines of Italy.",
+   "file": "seg_00_00_4f72badfca.wav"
+  },
+  {
+   "start": 24.985583333333334,
+   "end": 33.064625,
+   "text": "It curves for about six hundred kilometres, and some of its peaks stand around five kilometres above the plain.",
+   "file": "seg_00_01_8b34ccec8f.wav"
+  },
+  {
+   "start": 34.964625,
+   "end": 41.13016666666667,
+   "text": "Unlike most mountains on Earth, these were not pushed up slowly by moving plates.",
+   "file": "seg_00_02_a59cd09868.wav"
+  },
+  {
+   "start": 43.030166666666666,
+   "end": 50.84308333333333,
+   "text": "They are the shattered rim of the Imbrium basin, raised in a matter of minutes by the impact that carved it.",
+   "file": "seg_00_03_6048e550ca.wav"
+  },
+  {
+   "start": 55.78308333333333,
+   "end": 61.836166666666664,
+   "text": "Seen from the plains below, the lunar mountains look softer than you might expect.",
+   "file": "seg_01_00_a36e4f1ccb.wav"
+  },
+  {
+   "start": 63.73616666666667,
+   "end": 69.16379166666667,
+   "text": "There is no ice to carve sharp ridges and no rain to cut gullies.",
+   "file": "seg_01_01_56f2e66af9.wav"
+  },
+  {
+   "start": 71.06379166666666,
+   "end": 80.21579166666666,
+   "text": "Instead, billions of years of small impacts have rounded the slopes into smooth domes and long, gentle shoulders.",
+   "file": "seg_01_02_e96cddd439.wav"
+  },
+  {
+   "start": 82.11579166666667,
+   "end": 89.0715,
+   "text": "Astronauts who drove among them in nineteen seventy-one found it hard to judge their size.",
+   "file": "seg_01_03_fa985e17e4.wav"
+  },
+  {
+   "start": 90.9715,
+   "end": 98.90120833333333,
+   "text": "With no haze in the airless sky, a mountain twenty kilometres away looked almost close enough to touch.",
+   "file": "seg_01_04_8b2faa0ae9.wav"
+  },
+  {
+   "start": 103.84120833333333,
+   "end": 113.58204166666667,
+   "text": "In the Sea of Clouds runs one of the most famous features for amateur astronomers: the Straight Wall, or Rupes Recta.",
+   "file": "seg_02_00_fe3a797857.wav"
+  },
+  {
+   "start": 115.48204166666666,
+   "end": 124.12416666666667,
+   "text": "It is a fault more than a hundred kilometres long, where the ground on one side has dropped by a few hundred metres.",
+   "file": "seg_02_01_7350ee02dc.wav"
+  },
+  {
+   "start": 126.02416666666667,
+   "end": 135.74041666666668,
+   "text": "In the lunar morning, it casts a dark line of shadow across the plain, and later in the lunar day it shows as a thin bright line.",
+   "file": "seg_02_02_a7b7d80554.wav"
+  },
+  {
+   "start": 137.64041666666665,
+   "end": 140.715125,
+   "text": "Despite its name, it is not a cliff.",
+   "file": "seg_02_03_533dd00a88.wav"
+  },
+  {
+   "start": 142.615125,
+   "end": 144.89379166666666,
+   "text": "Its slope is quite gentle.",
+   "file": "seg_02_04_ce42948666.wav"
+  },
+  {
+   "start": 149.83379166666666,
+   "end": 155.23533333333333,
+   "text": "At the foot of the Apennines runs one of the most famous valleys on the Moon.",
+   "file": "seg_03_00_578c79e050.wav"
+  },
+  {
+   "start": 157.13533333333334,
+   "end": 169.70066666666668,
+   "text": "Hadley Rille is a winding channel more than a kilometre wide and in places around three hundred metres deep, snaking across the plain for many tens of kilometres.",
+   "file": "seg_03_01_7a6fc127dc.wav"
+  },
+  {
+   "start": 171.60066666666665,
+   "end": 185.218125,
+   "text": "Its shape, with gentle curves and a source near a depression, suggests it was made by flowing lava, perhaps as an open channel, or as a lava tube whose roof later collapsed.",
+   "file": "seg_03_02_de31d7d612.wav"
+  },
+  {
+   "start": 187.118125,
+   "end": 190.26591666666667,
+   "text": "Apollo fifteen landed near its edge.",
+   "file": "seg_03_03_5fdf3ed7da.wav"
+  },
+  {
+   "start": 195.20591666666667,
+   "end": 206.04325,
+   "text": "Further west, on a raised block of land called the Aristarchus Plateau, lies the largest valley of its kind on the Moon, Schröter's Valley.",
+   "file": "seg_04_00_74e56ce61b.wav"
+  },
+  {
+   "start": 207.94325,
+   "end": 218.215375,
+   "text": "It begins at a wide hollow known as the Cobra Head and wanders for about one hundred and sixty kilometres, narrowing as it goes.",
+   "file": "seg_04_01_887ddc6abb.wav"
+  },
+  {
+   "start": 220.115375,
+   "end": 231.97954166666668,
+   "text": "The plateau around it is covered in dark volcanic ash, the remains of eruptions that sprayed fine droplets of molten rock high above the ground.",
+   "file": "seg_04_02_608126dd33.wav"
+  },
+  {
+   "start": 233.87954166666665,
+   "end": 240.816,
+   "text": "Beside it lies the brilliant crater Aristarchus, one of the brightest spots on the Moon.",
+   "file": "seg_04_03_cd43aa5dff.wav"
+  },
+  {
+   "start": 245.756,
+   "end": 251.49116666666666,
+   "text": "Aristarchus is about forty kilometres wide and relatively young.",
+   "file": "seg_05_00_5c20f3b100.wav"
+  },
+  {
+   "start": 253.39116666666666,
+   "end": 264.290125,
+   "text": "Its walls and floor are so bright that the crater can be seen with the naked eye even when it lies in earthshine, on the unlit part of the Moon.",
+   "file": "seg_05_01_bfec09e327.wav"
+  },
+  {
+   "start": 266.190125,
+   "end": 275.07466666666664,
+   "text": "It has long attracted the attention of observers, some of whom reported faint glows or colour changes in this region.",
+   "file": "seg_05_02_91d4312e95.wav"
+  },
+  {
+   "start": 276.9746666666667,
+   "end": 280.8045,
+   "text": "Most of those reports have never been confirmed.",
+   "file": "seg_05_03_a84934cdd5.wav"
+  },
+  {
+   "start": 282.7045,
+   "end": 290.35591666666664,
+   "text": "But the rocks exposed by the impact are varied, a natural window into the layers beneath the plateau.",
+   "file": "seg_05_04_5ccb4cafb3.wav"
+  },
+  {
+   "start": 295.29591666666664,
+   "end": 303.9680416666667,
+   "text": "In a few places, the Moon's lavas were thicker and slower, and built low, rounded domes rather than flat plains.",
+   "file": "seg_06_00_ac028b64fc.wav"
+  },
+  {
+   "start": 305.86804166666667,
+   "end": 313.93079166666666,
+   "text": "The Marius Hills, in the Ocean of Storms, form one of the largest fields of such domes and cones.",
+   "file": "seg_06_01_8b7dbb1326.wav"
+  },
+  {
+   "start": 315.83079166666664,
+   "end": 323.5022916666667,
+   "text": "Some rise only a few hundred metres, with gentle slopes you could walk up without noticing the climb.",
+   "file": "seg_06_02_25a3ffa247.wav"
+  },
+  {
+   "start": 325.40229166666666,
+   "end": 334.6673333333333,
+   "text": "They are the closest the Moon comes to the volcanoes of Earth, small and worn, but still recognisably volcanic.",
+   "file": "seg_06_03_a3f404fd10.wav"
+  },
+  {
+   "start": 339.6073333333333,
+   "end": 351.25216666666665,
+   "text": "In the northern Ocean of Storms rises Mons Rümker, a broad volcanic plateau about seventy kilometres across, scattered with low domes.",
+   "file": "seg_07_00_77a7894abe.wav"
+  },
+  {
+   "start": 353.1521666666667,
+   "end": 365.091875,
+   "text": "China's Chang'e five lander set down not far from it in December two thousand and twenty, drilled into the ground, and launched its samples back toward Earth.",
+   "file": "seg_07_01_c86dfabb05.wav"
+  },
+  {
+   "start": 366.991875,
+   "end": 380.15454166666666,
+   "text": "Those were the first lunar samples returned since the Soviet Luna twenty-four mission in nineteen seventy-six, and they came from one of the youngest volcanic plains on the Moon.",
+   "file": "seg_07_02_5c6c0a8590.wav"
+  },
+  {
+   "start": 385.09454166666666,
+   "end": 401.14345833333334,
+   "text": "In two thousand and nine, Japan's Kaguya orbiter found something unexpected in the Marius Hills: a dark, round hole, about sixty-five metres wide, with steep walls dropping into shadow.",
+   "file": "seg_08_00_1ed3595d9d.wav"
+  },
+  {
+   "start": 403.0434583333333,
+   "end": 413.740875,
+   "text": "The Lunar Reconnaissance Orbiter later photographed it in detail, along with other pits in the Sea of Tranquillity and the Sea of Ingenuity.",
+   "file": "seg_08_01_9a41d2b25f.wav"
+  },
+  {
+   "start": 415.640875,
+   "end": 425.74904166666664,
+   "text": "Some of these pits may be skylights, places where the roof of an empty lava tube has fallen in, opening a doorway into the dark.",
+   "file": "seg_08_02_3fb37d88f2.wav"
+  },
+  {
+   "start": 430.68904166666664,
+   "end": 443.08954166666666,
+   "text": "In two thousand and twenty-four, scientists reanalysed old radar data from the Lunar Reconnaissance Orbiter, taken over the pit in the Sea of Tranquillity.",
+   "file": "seg_09_00_d444474cbf.wav"
+  },
+  {
+   "start": 444.98954166666664,
+   "end": 453.56920833333334,
+   "text": "They found evidence that a cave extends beneath one side of the pit, a conduit tens of metres long, at least.",
+   "file": "seg_09_01_3e49a95104.wav"
+  },
+  {
+   "start": 455.4692083333333,
+   "end": 463.9812083333333,
+   "text": "Such caves would be sheltered from the harsh temperature swings, radiation and small meteorites at the surface.",
+   "file": "seg_09_02_2ec60a23e3.wav"
+  },
+  {
+   "start": 465.88120833333335,
+   "end": 475.98879166666666,
+   "text": "Future explorers may one day look into them as possible shelters, or as places to study rock untouched by space weathering.",
+   "file": "seg_09_03_46c1d29634.wav"
+  },
+  {
+   "start": 480.92879166666665,
+   "end": 484.544625,
+   "text": "Not every lunar feature is easy to explain.",
+   "file": "seg_10_00_fb505bce58.wav"
+  },
+  {
+   "start": 486.444625,
+   "end": 502.1984166666667,
+   "text": "In the Lake of Happiness, a small region on the near side, lies a strange D shaped depression called Ina, about three kilometres across, where smooth rounded mounds rise from rough, blocky ground.",
+   "file": "seg_10_01_877534afa8.wav"
+  },
+  {
+   "start": 504.09841666666665,
+   "end": 506.6286666666667,
+   "text": "Few craters mark its surface.",
+   "file": "seg_10_02_6472216e27.wav"
+  },
+  {
+   "start": 508.52866666666665,
+   "end": 520.6182083333333,
+   "text": "Some researchers have suggested that it, and similar patches elsewhere, could be the result of volcanic activity far younger than most mare lavas.",
+   "file": "seg_10_03_61679db260.wav"
+  },
+  {
+   "start": 522.5182083333333,
+   "end": 527.6804583333334,
+   "text": "Others think the surfaces only look young because of how they formed.",
+   "file": "seg_10_04_2f18a5941e.wav"
+  },
+  {
+   "start": 529.5804583333334,
+   "end": 531.6595833333333,
+   "text": "The debate continues.",
+   "file": "seg_10_05_27f67d8254.wav"
+  },
+  {
+   "start": 536.5995833333334,
+   "end": 538.668625,
+   "text": "And then there are the swirls.",
+   "file": "seg_11_00_bfd09120fd.wav"
+  },
+  {
+   "start": 540.568625,
+   "end": 551.9504166666667,
+   "text": "Reiner Gamma, in the Ocean of Storms, is a bright, sinuous pattern painted across the dark plain, with no visible height and no obvious source.",
+   "file": "seg_11_01_03b36a79cc.wav"
+  },
+  {
+   "start": 553.8504166666667,
+   "end": 556.9193333333334,
+   "text": "It sits where the crust is magnetised.",
+   "file": "seg_11_02_970d0de0bc.wav"
+  },
+  {
+   "start": 558.8193333333334,
+   "end": 571.3245833333333,
+   "text": "Many scientists think the local magnetic field shields the surface from part of the solar wind, so the soil there is darkened more slowly than its surroundings.",
+   "file": "seg_11_03_055d7f0513.wav"
+  },
+  {
+   "start": 573.2245833333334,
+   "end": 577.949625,
+   "text": "Others have suggested dust movement or a recent impact.",
+   "file": "seg_11_04_82e1a93c48.wav"
+  },
+  {
+   "start": 579.849625,
+   "end": 584.8012916666667,
+   "text": "Whatever the cause, it looks less like geology than like brushwork.",
+   "file": "seg_11_05_9cc222ace0.wav"
+  },
+  {
+   "start": 589.7412916666667,
+   "end": 598.6609166666667,
+   "text": "As the sunlight slants across the plateau and catches the mountains, the Moon reveals that it is not just a cratered ball.",
+   "file": "seg_12_00_c159cddee2.wav"
+  },
+  {
+   "start": 600.5609166666667,
+   "end": 612.7457083333334,
+   "text": "It has mountain ranges, valleys carved by lava, fields of domes, caves we have only glimpsed, and puzzles that still divide the people who study them.",
+   "file": "seg_12_01_8d76da20ab.wav"
+  },
+  {
+   "start": 614.6457083333333,
+   "end": 622.0939166666667,
+   "text": "And in one of those valleys, beside one of those mountain ranges, people would one day park a car.",
+   "file": "seg_12_02_5905534eee.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 9.133583333333334,
+   "end": 55.78308333333333,
+   "vis": [
+    "montes apenninus",
+    "apennine mountains moon",
+    "lunar mountain range lro"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 55.78308333333333,
+   "end": 103.84120833333333,
+   "vis": [
+    "lunar mountain oblique view",
+    "mons hadley",
+    "apennine front apollo 15"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 103.84120833333333,
+   "end": 149.83379166666666,
+   "vis": [
+    "rupes recta straight wall",
+    "straight wall moon",
+    "lunar fault scarp"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 149.83379166666666,
+   "end": 195.20591666666667,
+   "vis": [
+    "hadley rille",
+    "sinuous rille moon",
+    "hadley rille lro"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 195.20591666666667,
+   "end": 245.756,
+   "vis": [
+    "vallis schroteri",
+    "aristarchus plateau",
+    "cobra head moon"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 245.756,
+   "end": 295.29591666666664,
+   "vis": [
+    "aristarchus crater lro",
+    "aristarchus hubble",
+    "bright crater moon"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 295.29591666666664,
+   "end": 339.6073333333333,
+   "vis": [
+    "lunar domes",
+    "marius hills",
+    "volcanic domes moon"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 339.6073333333333,
+   "end": 385.09454166666666,
+   "vis": [
+    "mons rumker",
+    "chang'e 5 landing site lro",
+    "volcanic complex moon"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 385.09454166666666,
+   "end": 430.68904166666664,
+   "vis": [
+    "marius hills pit",
+    "lunar pit skylight",
+    "lro pit moon"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 430.68904166666664,
+   "end": 480.92879166666665,
+   "vis": [
+    "mare tranquillitatis pit lro",
+    "pit floor boulders moon",
+    "lava tube illustration"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 480.92879166666665,
+   "end": 536.5995833333334,
+   "vis": [
+    "ina feature moon",
+    "ina lro",
+    "irregular mare patch"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 536.5995833333334,
+   "end": 589.7412916666667,
+   "vis": [
+    "reiner gamma swirl",
+    "lunar swirl lro",
+    "reiner gamma moon"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 589.7412916666667,
+   "end": 622.0939166666667,
+   "vis": [
+    "apennine mountains sunrise",
+    "moon mountains long shadow",
+    "lunar landscape low sun"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  9.133583333333334
+ ],
+ "duration": 624.7,
+ "frames": 18741,
+ "pause_scale": 1.9,
+ "speech_seconds": 471.9803333333333,
+ "words": 1052,
+ "wpm_effective": 102.975668354831
+}

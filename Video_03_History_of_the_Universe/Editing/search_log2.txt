@@ -1,0 +1,67 @@
+ch19 'nhwel:stromatolite': 6 found, 2 new
+ch19 'nhwel:fossil': 20 found, 20 new
+ch19 'nhwel:hydrothermal vent': 5 found, 5 new
+ch19 'nhwel:Bennu sample': 6 found, 5 new
+ch19 'nhwel:amino acids meteorite': 0 found, 0 new
+ch19 'nhwel:early Earth': 7 found, 7 new
+ch19 'nhwel:Earth from space ocean': 6 found, 6 new
+ch19 'w:planetary system forming': 0 found, 0 new
+ch19: 45 new candidates
+ch20 'nhwel:Earth oxygen atmosphere': 6 found, 6 new
+ch20 'nhwel:ice age glacier': 6 found, 6 new
+ch20 'nhwel:fossil trilobite': 0 found, 0 new
+ch20 'nhwel:Chicxulub': 3 found, 0 new
+ch20 'nhwel:volcano eruption': 6 found, 6 new
+ch20 'nhwel:Earth from space': 8 found, 0 new
+ch20 'nhwel:coral reef': 7 found, 7 new
+ch20 'nhwel:aurora Earth': 6 found, 6 new
+ch20: 31 new candidates
+ch21 'nhwel:Earth at night': 8 found, 7 new
+ch21 'nhwel:city lights': 15 found, 13 new
+ch21 'nhwel:blue marble': 7 found, 1 new
+ch21 'nhwel:Voyager pale blue dot': 4 found, 0 new
+ch21 'nhwel:observatory telescope': 16 found, 14 new
+ch21 'e:observatory': 9 found, 9 new
+ch21 'l:observatory': 9 found, 9 new
+ch21 'nhwel:Galileo': 21 found, 21 new
+ch21 'nhwel:Hubble telescope': 11 found, 6 new
+ch21 'nhwel:Milky Way over': 16 found, 15 new
+ch21 'e:night sky': 9 found, 9 new
+ch21: 104 new candidates
+ch22 'h:Hubble deep field': 9 found, 3 new
+ch22 'w:Webb deep field': 0 found, 0 new
+ch22 'w:galaxy cluster': 9 found, 4 new
+ch22 'nhwel:Euclid': 11 found, 10 new
+ch22 'nhwel:Roman Space Telescope': 6 found, 6 new
+ch22 'nhwel:Rubin Observatory': 6 found, 2 new
+ch22 'nhwel:Planck': 14 found, 12 new
+ch22 'h:supernova': 9 found, 8 new
+ch22 'w:nebula': 9 found, 6 new
+ch22 'l:galaxy': 9 found, 9 new
+ch22 'e:galaxy': 9 found, 8 new
+ch22: 68 new candidates
+ch23 'nhwel:white dwarf': 26 found, 22 new
+ch23 'nhwel:planetary nebula': 26 found, 5 new
+ch23 'h:planetary nebula': 9 found, 4 new
+ch23 'nhwel:Andromeda': 23 found, 13 new
+ch23 'nhwel:galaxy merger': 26 found, 5 new
+ch23 'h:galaxy merger': 9 found, 4 new
+ch23 'w:galaxy merger': 6 found, 1 new
+ch23 'nhwel:red giant': 26 found, 15 new
+ch23 'nhwel:neutron star': 26 found, 19 new
+ch23 'nhwel:black hole': 26 found, 22 new
+ch23 'nhwel:supernova remnant': 26 found, 5 new
+ch23 'h:globular cluster': 9 found, 8 new
+ch23: 123 new candidates
+ch24 'nhwel:black hole': 26 found, 0 new
+ch24 'h:black hole': 9 found, 3 new
+ch24 'w:dark nebula': 0 found, 0 new
+ch24 'nhwel:dark sky stars': 6 found, 0 new
+ch24 'e:Milky Way': 9 found, 8 new
+ch24 'nhwel:event horizon telescope': 15 found, 12 new
+ch24 'nhwel:Hawking': 6 found, 6 new
+ch24 'nhwel:quasar': 26 found, 22 new
+ch24 'l:Milky Way': 9 found, 7 new
+ch24 'nhwel:galaxy dark': 6 found, 4 new
+ch24 'e:dark nebula': 9 found, 9 new
+ch24: 71 new candidates

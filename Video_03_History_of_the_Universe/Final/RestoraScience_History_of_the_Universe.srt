@@ -1,0 +1,9255 @@
+1
+00:00:04,000 --> 00:00:06,792
+This is RestoraScience.
+
+2
+00:00:07,342 --> 00:00:11,900
+Tonight, we travel through the
+entire history of the universe,
+
+3
+00:00:11,940 --> 00:00:15,810
+from its first moments
+to its distant future.
+
+4
+00:00:16,360 --> 00:00:20,731
+Settle in, and let the
+stars come slowly into view.
+
+5
+00:00:25,981 --> 00:00:29,168
+Chapter One. Night and the Question.
+
+6
+00:00:31,518 --> 00:00:34,777
+Tonight, you do not need to do anything.
+
+7
+00:00:35,177 --> 00:00:37,200
+Let your eyes close when they wish,
+
+8
+00:00:37,240 --> 00:00:41,305
+and let the voice carry
+on in the background.
+
+9
+00:00:41,705 --> 00:00:45,460
+We are going to travel through
+the whole story of the universe,
+
+10
+00:00:45,500 --> 00:00:52,403
+from its earliest moments to its most
+distant future, slowly, and with care.
+
+11
+00:00:52,803 --> 00:00:57,012
+Where something is well
+established, we will say so.
+
+12
+00:00:57,412 --> 00:01:01,605
+Where it is a hypothesis,
+we will say that too.
+
+13
+00:01:02,005 --> 00:01:06,885
+The universe is large, and our
+knowledge of it is partial.
+
+14
+00:01:07,285 --> 00:01:11,111
+That is part of what makes
+the story worth telling.
+
+15
+00:01:12,871 --> 00:01:16,807
+Begin with something simple: the night sky.
+
+16
+00:01:17,207 --> 00:01:21,080
+Every point of light you can see
+without a telescope is a star
+
+17
+00:01:21,120 --> 00:01:28,404
+in our own galaxy, the Milky Way,
+or in a few cases a nearby galaxy.
+
+18
+00:01:28,804 --> 00:01:34,416
+Under a dark sky, a patient eye
+can count a few thousand stars.
+
+19
+00:01:34,816 --> 00:01:37,620
+The light from each one has
+been travelling for years,
+
+20
+00:01:37,660 --> 00:01:41,836
+or for centuries, before it reached you.
+
+21
+00:01:42,236 --> 00:01:46,896
+So when you look at a star,
+you do not see it as it is now.
+
+22
+00:01:47,296 --> 00:01:51,060
+You see it as it was
+when that light set out.
+
+23
+00:01:52,820 --> 00:01:55,800
+Light is fast, but not instant.
+
+24
+00:01:56,200 --> 00:02:02,039
+It travels at about 300,000
+kilometres every second.
+
+25
+00:02:02,439 --> 00:02:06,380
+It takes a little over a second
+to reach us from the Moon,
+
+26
+00:02:06,420 --> 00:02:09,129
+and about eight minutes from the Sun.
+
+27
+00:02:09,529 --> 00:02:14,140
+Light from the nearest other
+star system, Alpha Centauri,
+
+28
+00:02:14,180 --> 00:02:17,767
+takes a little over four years to arrive.
+
+29
+00:02:18,167 --> 00:02:22,161
+This gives astronomers a remarkable tool.
+
+30
+00:02:22,561 --> 00:02:27,941
+The farther away something is, the
+further back in time we see it.
+
+31
+00:02:28,341 --> 00:02:35,122
+A telescope is, in that sense, a time
+machine that runs in only one direction.
+
+32
+00:02:36,882 --> 00:02:41,140
+On a clear, dark night,
+away from city lights,
+
+33
+00:02:41,180 --> 00:02:46,203
+you may be able to see a faint smudge
+in the constellation Andromeda.
+
+34
+00:02:46,603 --> 00:02:49,920
+That smudge is the Andromeda galaxy,
+
+35
+00:02:49,960 --> 00:02:53,760
+a great spiral of perhaps a trillion stars,
+
+36
+00:02:53,800 --> 00:02:57,432
+about two and a half
+million light-years away.
+
+37
+00:02:57,832 --> 00:03:03,160
+The light now entering your eyes left
+it two and a half million years ago,
+
+38
+00:03:03,200 --> 00:03:06,573
+long before modern humans existed.
+
+39
+00:03:06,973 --> 00:03:12,415
+You are looking at the past, across
+a distance too large to picture.
+
+40
+00:03:14,175 --> 00:03:17,080
+Telescopes can look much further.
+
+41
+00:03:17,480 --> 00:03:22,280
+In 1995, the Hubble Space
+Telescope was pointed at
+
+42
+00:03:22,320 --> 00:03:27,280
+a patch of sky about the width of a
+grain of sand held at arm's length,
+
+43
+00:03:27,320 --> 00:03:31,387
+and left to gather light for ten days.
+
+44
+00:03:31,787 --> 00:03:37,590
+It revealed around 3000 galaxies
+in a place that looked empty.
+
+45
+00:03:37,990 --> 00:03:41,171
+Later images went deeper still.
+
+46
+00:03:41,571 --> 00:03:45,120
+In 2022, the James Webb
+
+47
+00:03:45,160 --> 00:03:48,880
+Space Telescope released
+a deep image of galaxies
+
+48
+00:03:48,920 --> 00:03:54,097
+whose light had travelled for
+most of the age of the universe.
+
+49
+00:03:54,497 --> 00:03:57,120
+Some of those galaxies are seen as they
+
+50
+00:03:57,160 --> 00:04:00,741
+were more than thirteen billion years ago.
+
+51
+00:04:02,501 --> 00:04:05,790
+That raises a natural question.
+
+52
+00:04:06,190 --> 00:04:09,833
+How far back can we see, and how far out?
+
+53
+00:04:10,233 --> 00:04:17,239
+Astronomers estimate that the universe
+is about 13.8 billion years old.
+
+54
+00:04:17,639 --> 00:04:21,620
+They reach this number by
+several independent methods,
+
+55
+00:04:21,660 --> 00:04:25,480
+including measurements of
+the oldest stars and detailed
+
+56
+00:04:25,520 --> 00:04:30,587
+measurements of the faint glow
+left from the early universe.
+
+57
+00:04:30,987 --> 00:04:37,164
+The observable universe is the part from
+which light has had time to reach us.
+
+58
+00:04:37,564 --> 00:04:41,980
+Because space itself has expanded
+while that light travelled,
+
+59
+00:04:42,020 --> 00:04:47,980
+the observable universe is now
+about 93 billion light-years across,
+
+60
+00:04:48,020 --> 00:04:53,565
+even though it is only about
+13.8 billion years old.
+
+61
+00:04:55,325 --> 00:04:59,394
+At this point it is worth
+pausing on a subtle point.
+
+62
+00:04:59,794 --> 00:05:04,418
+Beyond what we can observe,
+the universe may continue.
+
+63
+00:05:04,818 --> 00:05:08,196
+It may be vast, or it may be infinite.
+
+64
+00:05:08,596 --> 00:05:10,546
+We do not know.
+
+65
+00:05:10,946 --> 00:05:15,320
+The word universe, when
+scientists use it carefully,
+
+66
+00:05:15,360 --> 00:05:21,583
+often means the observable universe,
+the region we can in principle study.
+
+67
+00:05:21,983 --> 00:05:25,780
+Everything we say tonight about
+its history comes from that region,
+
+68
+00:05:25,820 --> 00:05:30,713
+and from the laws of physics
+we have tested within it.
+
+69
+00:05:32,473 --> 00:05:35,343
+How do we come to know such things?
+
+70
+00:05:35,743 --> 00:05:42,243
+Not by any single clever idea, but
+by many kinds of evidence that agree.
+
+71
+00:05:42,643 --> 00:05:48,299
+Astronomers measure the brightness
+and colour of stars and galaxies.
+
+72
+00:05:48,700 --> 00:05:52,820
+They split light into its spectrum,
+which reveals the chemical
+
+73
+00:05:52,860 --> 00:05:57,886
+elements within and the speed
+at which an object moves.
+
+74
+00:05:58,286 --> 00:06:05,041
+They detect radio waves, infrared
+light, X-rays and gravitational waves.
+
+75
+00:06:05,441 --> 00:06:08,960
+They compare these
+observations with theories,
+
+76
+00:06:09,000 --> 00:06:15,477
+and where theory and observation disagree,
+they take the disagreement seriously.
+
+77
+00:06:15,877 --> 00:06:19,884
+Over time, a coherent picture has built up.
+
+78
+00:06:21,644 --> 00:06:25,186
+That picture, in outline, goes like this.
+
+79
+00:06:25,586 --> 00:06:27,460
+The universe began in a hot,
+
+80
+00:06:27,500 --> 00:06:32,791
+dense state and has been
+expanding and cooling ever since.
+
+81
+00:06:33,191 --> 00:06:39,076
+In its first moments, the forces and
+particles we know today took shape.
+
+82
+00:06:39,476 --> 00:06:44,832
+Within the first few minutes, the
+lightest atomic nuclei formed.
+
+83
+00:06:45,232 --> 00:06:51,546
+After a few hundred thousand years, atoms
+formed and light could travel freely.
+
+84
+00:06:51,946 --> 00:06:56,896
+Gravity gathered matter into
+the first stars and galaxies.
+
+85
+00:06:57,296 --> 00:07:00,402
+Stars forged heavier elements.
+
+86
+00:07:00,802 --> 00:07:03,960
+Some of those elements
+gathered into planets,
+
+87
+00:07:04,000 --> 00:07:07,549
+and on at least one planet, life began.
+
+88
+00:07:09,309 --> 00:07:12,531
+We will follow that sequence in order.
+
+89
+00:07:12,931 --> 00:07:16,500
+We will begin with the
+expansion of the universe,
+
+90
+00:07:16,540 --> 00:07:22,389
+then go back to the earliest moments
+we can describe with any confidence.
+
+91
+00:07:22,789 --> 00:07:24,980
+We will watch light first break free,
+
+92
+00:07:25,020 --> 00:07:29,114
+and wait through the
+long dark that followed.
+
+93
+00:07:29,514 --> 00:07:34,560
+We will see the first stars
+ignite, the first galaxies grow,
+
+94
+00:07:34,600 --> 00:07:38,325
+and the great web of cosmic
+structure take shape.
+
+95
+00:07:38,725 --> 00:07:43,800
+Then we will come home, to the birth of
+the Sun, the making of the Earth, the
+
+96
+00:07:43,840 --> 00:07:49,943
+beginning of life, and the slow arrival
+of people who wondered about all this.
+
+97
+00:07:51,703 --> 00:07:54,227
+And then we will look forward.
+
+98
+00:07:54,627 --> 00:08:00,580
+Scientists have models for how the Sun
+will change, how our galaxy will merge
+
+99
+00:08:00,620 --> 00:08:06,815
+with its neighbour, and how the universe
+might evolve over trillions of years.
+
+100
+00:08:07,215 --> 00:08:10,316
+Some of these are firm predictions.
+
+101
+00:08:10,716 --> 00:08:14,446
+Others depend on facts we do not yet know.
+
+102
+00:08:14,846 --> 00:08:17,740
+We will be careful to separate the two,
+
+103
+00:08:17,780 --> 00:08:22,022
+and we will end in the quiet
+that may lie far ahead.
+
+104
+00:08:23,782 --> 00:08:27,147
+Before we begin, take a slow breath.
+
+105
+00:08:27,547 --> 00:08:30,904
+Nothing in this story has to be rushed.
+
+106
+00:08:31,304 --> 00:08:36,974
+It is a story told in billions of
+years, and we have the whole night.
+
+107
+00:08:37,374 --> 00:08:41,520
+Let the first chapter end
+where the story itself begins,
+
+108
+00:08:41,560 --> 00:08:45,400
+with a question that people have
+asked for as long as there have been
+
+109
+00:08:45,440 --> 00:08:51,722
+people to ask: where did everything
+come from, and how did it become this?
+
+110
+00:08:52,122 --> 00:08:57,814
+Let us start by finding out how we
+know that the universe is expanding.
+
+111
+00:09:02,167 --> 00:09:05,672
+Chapter Two. An Expanding Universe.
+
+112
+00:09:08,022 --> 00:09:13,798
+Our story begins with a patient
+piece of work on photographic plates.
+
+113
+00:09:14,948 --> 00:09:20,167
+In the early nineteen hundreds, Henrietta
+Leavitt, who worked at the Harvard
+
+114
+00:09:20,207 --> 00:09:22,707
+College Observatory,
+
+115
+00:09:22,747 --> 00:09:28,112
+studied thousands of variable
+stars in the Magellanic Clouds.
+
+116
+00:09:29,262 --> 00:09:34,367
+She noticed that for one kind of
+pulsating star, called a Cepheid,
+
+117
+00:09:34,407 --> 00:09:40,453
+the longer the period of its pulsation,
+the brighter the star really is.
+
+118
+00:09:41,603 --> 00:09:46,416
+This was a discovery of
+enormous practical value.
+
+119
+00:09:47,566 --> 00:09:50,427
+If you know how bright a star truly is,
+
+120
+00:09:50,467 --> 00:09:56,541
+and you see how bright it appears,
+you can work out how far away it is.
+
+121
+00:10:00,251 --> 00:10:06,147
+In the 1920s, Edwin Hubble used
+the large telescope at Mount Wilson
+
+122
+00:10:06,187 --> 00:10:10,187
+in California to find Cepheids in the spiral
+
+123
+00:10:10,227 --> 00:10:14,809
+nebula we now call the Andromeda galaxy.
+
+124
+00:10:15,959 --> 00:10:18,307
+The distance he derived showed that it lay
+
+125
+00:10:18,347 --> 00:10:22,530
+far beyond the stars of our own Milky Way.
+
+126
+00:10:23,680 --> 00:10:28,274
+Spiral nebulae were not
+clouds inside our galaxy.
+
+127
+00:10:29,424 --> 00:10:31,787
+They were separate galaxies,
+
+128
+00:10:31,827 --> 00:10:36,900
+and the universe was much larger
+than anyone had been sure it was.
+
+129
+00:10:40,610 --> 00:10:46,107
+At the same time, other astronomers,
+especially Vesto Slipher at
+
+130
+00:10:46,147 --> 00:10:52,083
+Lowell Observatory, had been measuring
+the spectra of those nebulae.
+
+131
+00:10:53,233 --> 00:10:56,507
+A spectrum splits light into its colours,
+
+132
+00:10:56,547 --> 00:11:01,827
+and the dark lines in it act as
+fingerprints of chemical elements.
+
+133
+00:11:02,977 --> 00:11:08,307
+Slipher found that the lines in most
+spiral nebulae were shifted toward the red
+
+134
+00:11:08,347 --> 00:11:14,435
+end, which meant that the light had
+been stretched to longer wavelengths.
+
+135
+00:11:15,585 --> 00:11:18,097
+This is called redshift.
+
+136
+00:11:19,247 --> 00:11:20,387
+In a simple picture,
+
+137
+00:11:20,427 --> 00:11:25,835
+it is what happens to the sound
+of a siren moving away from you.
+
+138
+00:11:29,545 --> 00:11:33,187
+Hubble combined the
+distances with the redshifts,
+
+139
+00:11:33,227 --> 00:11:38,186
+and in 1929 he published a striking pattern.
+
+140
+00:11:39,336 --> 00:11:45,658
+The farther away a galaxy is, the faster
+it seems to be moving away from us.
+
+141
+00:11:46,808 --> 00:11:51,947
+Two years earlier, the Belgian priest
+and physicist Georges Lemaître had
+
+142
+00:11:51,987 --> 00:11:58,467
+arrived at the same relationship from
+Einstein's theory of general relativity,
+
+143
+00:11:58,507 --> 00:12:03,579
+and had suggested that the
+universe itself must be expanding.
+
+144
+00:12:04,729 --> 00:12:09,800
+The relation is now often
+called the Hubble–Lemaître law.
+
+145
+00:12:13,510 --> 00:12:17,763
+It is important to be careful
+about what this means.
+
+146
+00:12:18,913 --> 00:12:24,107
+Galaxies are not flying outward
+through space from a central point,
+
+147
+00:12:24,147 --> 00:12:28,364
+as if from an explosion
+in a pre-existing room.
+
+148
+00:12:29,514 --> 00:12:33,185
+Instead, the space between
+them is stretching.
+
+149
+00:12:34,335 --> 00:12:40,162
+A common picture is a loaf of
+raisin bread rising in the oven.
+
+150
+00:12:41,312 --> 00:12:45,467
+Every raisin moves away
+from every other raisin,
+
+151
+00:12:45,507 --> 00:12:50,945
+and the farther apart two raisins
+are, the faster the gap grows.
+
+152
+00:12:52,095 --> 00:12:58,748
+No raisin is at the centre, and an
+observer on any raisin sees the same thing.
+
+153
+00:13:02,458 --> 00:13:06,524
+This is not an idea that Einstein expected.
+
+154
+00:13:07,674 --> 00:13:12,407
+In 1915 he had published general relativity,
+
+155
+00:13:12,447 --> 00:13:17,571
+which describes gravity as the
+curvature of space and time.
+
+156
+00:13:18,721 --> 00:13:21,607
+When he applied it to the whole universe,
+
+157
+00:13:21,647 --> 00:13:26,767
+his equations suggested that the
+universe could not be static.
+
+158
+00:13:27,917 --> 00:13:32,787
+At the time, observations seemed
+to show a steady universe,
+
+159
+00:13:32,827 --> 00:13:38,452
+so he added a term called the
+cosmological constant to hold it still.
+
+160
+00:13:39,602 --> 00:13:45,333
+After Hubble's results, Einstein
+reportedly regretted the addition.
+
+161
+00:13:46,483 --> 00:13:51,307
+The story has a twist, because
+a form of this constant is still
+
+162
+00:13:51,347 --> 00:13:56,679
+discussed today as a possible
+explanation for dark energy.
+
+163
+00:14:00,389 --> 00:14:04,772
+The rate of expansion is
+called the Hubble constant.
+
+164
+00:14:05,922 --> 00:14:09,327
+It tells us how much faster a galaxy recedes
+
+165
+00:14:09,367 --> 00:14:12,916
+for each additional unit of distance.
+
+166
+00:14:14,066 --> 00:14:19,727
+In the 1990s, the Hubble Space
+Telescope Key Project measured it using
+
+167
+00:14:19,767 --> 00:14:26,567
+Cepheids in nearby galaxies, and found
+a value near 72 kilometres per second
+
+168
+00:14:26,607 --> 00:14:30,347
+for every megaparsec, a megaparsec being
+
+169
+00:14:30,387 --> 00:14:34,405
+about 3.3 million light-years.
+
+170
+00:14:35,555 --> 00:14:39,040
+That number is a crucial ingredient.
+
+171
+00:14:40,190 --> 00:14:44,207
+It also lets us estimate
+the age of the universe,
+
+172
+00:14:44,247 --> 00:14:50,040
+because it tells us roughly how long
+ago the galaxies were close together.
+
+173
+00:14:53,750 --> 00:14:56,627
+Today, the exact value
+of the Hubble constant
+
+174
+00:14:56,667 --> 00:15:01,924
+is the subject of a real, unresolved debate.
+
+175
+00:15:03,074 --> 00:15:06,347
+Measurements using nearby
+Cepheids and supernovae,
+
+176
+00:15:06,387 --> 00:15:10,907
+led by Adam Riess and the SH0ES team,
+
+177
+00:15:10,947 --> 00:15:14,677
+give values around 73.
+
+178
+00:15:15,827 --> 00:15:20,267
+Measurements based on the early universe,
+such as those from the European
+
+179
+00:15:20,307 --> 00:15:22,847
+Space Agency's Planck satellite,
+
+180
+00:15:22,887 --> 00:15:28,248
+give values nearer 67 or 68.
+
+181
+00:15:29,398 --> 00:15:33,953
+The two disagree by more than
+the quoted uncertainties.
+
+182
+00:15:35,103 --> 00:15:40,627
+Observations by the James Webb Space
+Telescope have so far confirmed
+
+183
+00:15:40,667 --> 00:15:45,963
+the accuracy of the Hubble
+measurements, deepening the puzzle.
+
+184
+00:15:47,113 --> 00:15:49,807
+Scientists do not yet know whether it points
+
+185
+00:15:49,847 --> 00:15:53,851
+to measurement errors or to new physics.
+
+186
+00:15:57,561 --> 00:16:02,580
+For our story, the key point
+is simple and well established.
+
+187
+00:16:03,730 --> 00:16:09,133
+The universe is expanding, and
+has been for a very long time.
+
+188
+00:16:10,283 --> 00:16:15,067
+If we run the expansion backward,
+the galaxies come closer together,
+
+189
+00:16:15,107 --> 00:16:19,322
+and the universe becomes denser and hotter.
+
+190
+00:16:20,472 --> 00:16:25,507
+That is the origin of the idea that
+our universe had a beginning in a hot,
+
+191
+00:16:25,547 --> 00:16:30,750
+dense state, a point we will
+explore in the chapters ahead.
+
+192
+00:16:34,460 --> 00:16:38,187
+So the next time you look at
+the faint band of the Milky Way,
+
+193
+00:16:38,227 --> 00:16:43,407
+remember that the galaxies beyond it are
+drifting apart on the grandest scales,
+
+194
+00:16:43,447 --> 00:16:47,451
+carried by the stretching of space.
+
+195
+00:16:48,601 --> 00:16:54,751
+And remember the astronomers who
+measured it, quietly, one star at a time.
+
+196
+00:16:55,901 --> 00:16:59,547
+In the next chapter, we
+turn our attention backward,
+
+197
+00:16:59,587 --> 00:17:03,365
+to the earliest instants we can describe.
+
+198
+00:17:07,733 --> 00:17:10,827
+Chapter Three. The First Instants.
+
+199
+00:17:13,177 --> 00:17:17,888
+Imagine running the expansion
+of the universe backward.
+
+200
+00:17:19,038 --> 00:17:23,333
+Galaxies move closer together,
+the spaces between them shrink,
+
+201
+00:17:23,373 --> 00:17:26,634
+and everything becomes denser.
+
+202
+00:17:27,784 --> 00:17:31,213
+Long before the galaxies,
+the matter that would form
+
+203
+00:17:31,253 --> 00:17:34,728
+them would have been
+spread out almost smoothly.
+
+204
+00:17:35,878 --> 00:17:41,788
+Go back further, and the universe is
+hot enough that atoms cannot exist.
+
+205
+00:17:42,938 --> 00:17:45,973
+Go back further still,
+and the temperature is
+
+206
+00:17:46,013 --> 00:17:50,666
+so high that even atomic
+nuclei are torn apart.
+
+207
+00:17:51,816 --> 00:17:56,192
+This is the picture that gave
+us the name the Big Bang.
+
+208
+00:17:59,902 --> 00:18:03,364
+The name itself has a curious history.
+
+209
+00:18:04,514 --> 00:18:07,893
+In 1949, the astronomer Fred
+
+210
+00:18:07,933 --> 00:18:11,653
+Hoyle used the phrase on a radio programme,
+
+211
+00:18:11,693 --> 00:18:17,093
+while describing a rival picture in
+which the universe was in a steady state,
+
+212
+00:18:17,133 --> 00:18:20,407
+with matter continuously created.
+
+213
+00:18:21,557 --> 00:18:23,713
+Hoyle did not accept the hot beginning,
+
+214
+00:18:23,753 --> 00:18:28,556
+and the name is often said
+to have been meant lightly.
+
+215
+00:18:29,706 --> 00:18:32,715
+It stuck, but it can be misleading.
+
+216
+00:18:33,865 --> 00:18:39,435
+The Big Bang was not an explosion
+at one place in an empty space.
+
+217
+00:18:40,585 --> 00:18:46,112
+It was the rapid expansion of
+space itself, everywhere at once.
+
+218
+00:18:49,822 --> 00:18:55,191
+Two of the strongest pieces
+of evidence came in the 1960s.
+
+219
+00:18:56,341 --> 00:18:58,933
+First, in 1965,
+
+220
+00:18:58,973 --> 00:19:04,033
+Arno Penzias and Robert Wilson
+at Bell Laboratories found
+
+221
+00:19:04,073 --> 00:19:10,338
+a faint microwave hiss coming equally
+from every direction in the sky.
+
+222
+00:19:11,488 --> 00:19:16,333
+They had tried to find and remove
+a source of noise in their antenna,
+
+223
+00:19:16,373 --> 00:19:20,453
+even clearing out pigeons, without success.
+
+224
+00:19:21,603 --> 00:19:25,493
+Nearby, a group at Princeton
+had predicted that the hot
+
+225
+00:19:25,533 --> 00:19:29,956
+early universe would leave
+behind just such a glow.
+
+226
+00:19:31,106 --> 00:19:36,948
+This is the cosmic microwave
+background, and we will return to it.
+
+227
+00:19:38,098 --> 00:19:42,533
+The second line of evidence is
+the abundance of light elements,
+
+228
+00:19:42,573 --> 00:19:44,928
+which we will meet shortly.
+
+229
+00:19:48,638 --> 00:19:51,995
+What can we say about the earliest moments?
+
+230
+00:19:53,145 --> 00:19:57,273
+Physicists use the known
+laws of particle physics,
+
+231
+00:19:57,313 --> 00:20:03,973
+tested in laboratories and in accelerators
+such as the Large Hadron Collider,
+
+232
+00:20:04,013 --> 00:20:09,596
+to describe the universe when it
+was a tiny fraction of a second old.
+
+233
+00:20:10,746 --> 00:20:15,153
+At around a ten-trillionth of a
+second, the conditions are roughly
+
+234
+00:20:15,193 --> 00:20:21,448
+those that particle accelerators
+can recreate in small volumes.
+
+235
+00:20:22,598 --> 00:20:26,584
+Our knowledge there rests
+on real experiments.
+
+236
+00:20:27,734 --> 00:20:32,556
+Earlier than that, we are
+increasingly dependent on theory.
+
+237
+00:20:36,266 --> 00:20:42,973
+At the very earliest times, perhaps
+before about ten to the minus 43 seconds,
+
+238
+00:20:43,013 --> 00:20:47,153
+called the Planck time, the
+densities and energies would have
+
+239
+00:20:47,193 --> 00:20:52,037
+been so extreme that quantum
+effects of gravity would matter.
+
+240
+00:20:53,187 --> 00:20:58,224
+We do not currently have a
+tested theory of quantum gravity.
+
+241
+00:20:59,374 --> 00:21:03,853
+That means we cannot say what
+happened at the earliest instant,
+
+242
+00:21:03,893 --> 00:21:08,668
+or whether it makes sense to
+talk about a beginning of time.
+
+243
+00:21:09,818 --> 00:21:13,959
+It is honest to say that
+this question is open.
+
+244
+00:21:15,109 --> 00:21:19,593
+The Big Bang model describes
+what happened after that point,
+
+245
+00:21:19,633 --> 00:21:22,227
+and it does so remarkably well.
+
+246
+00:21:25,937 --> 00:21:31,013
+In the model, the universe at very
+early times was filled with a hot,
+
+247
+00:21:31,053 --> 00:21:35,144
+dense mixture of particles and radiation.
+
+248
+00:21:36,294 --> 00:21:42,513
+As it expanded and cooled, the fundamental
+forces of nature, which may have been
+
+249
+00:21:42,553 --> 00:21:49,163
+unified at the highest energies, separated
+into the distinct forces we know.
+
+250
+00:21:50,313 --> 00:21:53,853
+These are gravity, electromagnetism,
+
+251
+00:21:53,893 --> 00:21:58,104
+the strong nuclear force
+and the weak nuclear force.
+
+252
+00:21:59,254 --> 00:22:06,073
+Whether they were truly unified at some
+early stage is partly a hypothesis.
+
+253
+00:22:07,223 --> 00:22:10,853
+The unification of the
+electromagnetic and weak forces,
+
+254
+00:22:10,893 --> 00:22:15,134
+however, is confirmed by experiment.
+
+255
+00:22:18,844 --> 00:22:23,371
+The Large Hadron Collider
+at CERN gives us a glimpse.
+
+256
+00:22:24,521 --> 00:22:31,213
+In 2012, its experiments announced
+the discovery of the Higgs boson,
+
+257
+00:22:31,253 --> 00:22:36,733
+a particle linked to the field that
+gives other particles their mass.
+
+258
+00:22:37,883 --> 00:22:42,333
+By colliding heavy ions, the
+collider also produces for
+
+259
+00:22:42,373 --> 00:22:47,213
+a tiny moment a state
+called a quark–gluon plasma,
+
+260
+00:22:47,253 --> 00:22:52,199
+a hot soup of the building
+blocks of protons and neutrons.
+
+261
+00:22:53,349 --> 00:22:55,993
+This is thought to resemble
+the state of the whole
+
+262
+00:22:56,033 --> 00:23:00,900
+universe when it was a few
+millionths of a second old.
+
+263
+00:23:04,610 --> 00:23:11,004
+Another important idea is that the
+early universe was remarkably smooth.
+
+264
+00:23:12,154 --> 00:23:17,173
+Measurements of the cosmic microwave
+background show that the temperature
+
+265
+00:23:17,213 --> 00:23:24,028
+in different directions is the same to
+about one part in a hundred thousand.
+
+266
+00:23:25,178 --> 00:23:29,973
+That uniformity is surprising,
+and so is the fact that
+
+267
+00:23:30,013 --> 00:23:35,175
+the geometry of space appears
+to be almost exactly flat.
+
+268
+00:23:36,326 --> 00:23:41,593
+These two puzzles, called the horizon
+problem and the flatness problem,
+
+269
+00:23:41,633 --> 00:23:46,733
+were part of the motivation for
+a theory of cosmic inflation,
+
+270
+00:23:46,773 --> 00:23:50,053
+which is the subject of the next chapter.
+
+271
+00:23:53,763 --> 00:23:57,500
+So here is what we can say with confidence.
+
+272
+00:23:58,650 --> 00:24:02,173
+The universe was once
+much hotter and denser,
+
+273
+00:24:02,213 --> 00:24:05,859
+and it has expanded and cooled ever since.
+
+274
+00:24:07,009 --> 00:24:10,833
+The evidence includes the expansion itself,
+
+275
+00:24:10,873 --> 00:24:16,000
+the microwave background and the
+abundances of the light elements.
+
+276
+00:24:17,150 --> 00:24:23,472
+What came before, or what lies at the
+very earliest moment, is still unknown.
+
+277
+00:24:24,622 --> 00:24:27,873
+For now, we step into the
+first fraction of a second,
+
+278
+00:24:27,913 --> 00:24:33,910
+and ask how the universe could
+have grown so smooth and so large.
+
+279
+00:24:38,267 --> 00:24:41,084
+Chapter Four. Inflation.
+
+280
+00:24:43,434 --> 00:24:48,685
+Two puzzles troubled
+cosmologists in the 1970s.
+
+281
+00:24:49,835 --> 00:24:53,351
+The first is the horizon problem.
+
+282
+00:24:54,501 --> 00:25:00,287
+Opposite sides of the sky have almost
+exactly the same temperature in the cosmic
+
+283
+00:25:00,327 --> 00:25:05,607
+microwave background, yet there has
+not been enough time since the Big
+
+284
+00:25:05,647 --> 00:25:11,618
+Bang for them to have exchanged any
+signal, even at the speed of light.
+
+285
+00:25:12,768 --> 00:25:15,755
+How did they come to match so well?
+
+286
+00:25:16,905 --> 00:25:20,298
+The second is the flatness problem.
+
+287
+00:25:21,448 --> 00:25:26,027
+The geometry of space turns out
+to be almost perfectly flat,
+
+288
+00:25:26,067 --> 00:25:31,616
+which seems to require a very
+finely tuned starting condition.
+
+289
+00:25:35,326 --> 00:25:41,927
+In 1981, the American physicist
+Alan Guth proposed a way out.
+
+290
+00:25:43,077 --> 00:25:47,187
+Suppose that in the first
+tiny fraction of a second,
+
+291
+00:25:47,227 --> 00:25:51,287
+the universe went through a
+brief period of extremely rapid,
+
+292
+00:25:51,327 --> 00:25:56,498
+accelerating expansion,
+which he called inflation.
+
+293
+00:25:57,648 --> 00:26:03,909
+Similar ideas had been explored by
+Alexei Starobinsky in the Soviet Union,
+
+294
+00:26:03,949 --> 00:26:07,523
+and the theory was refined by Andrei Linde
+
+295
+00:26:07,563 --> 00:26:11,794
+and by Andreas Albrecht and Paul Steinhardt.
+
+296
+00:26:12,944 --> 00:26:16,507
+In such a period, a region
+that had once been small
+
+297
+00:26:16,547 --> 00:26:20,327
+enough to reach a uniform
+temperature would be stretched
+
+298
+00:26:20,367 --> 00:26:25,610
+to a size larger than our
+entire observable universe.
+
+299
+00:26:29,320 --> 00:26:34,686
+Inflation offers a natural
+explanation for both puzzles.
+
+300
+00:26:35,836 --> 00:26:39,827
+The stretching smooths out
+any early irregularities,
+
+301
+00:26:39,867 --> 00:26:43,861
+so the temperature is
+nearly the same everywhere.
+
+302
+00:26:45,011 --> 00:26:49,527
+It also flattens any curvature
+of space, much as the surface
+
+303
+00:26:49,567 --> 00:26:55,121
+of a balloon looks flatter and
+flatter as the balloon is blown up.
+
+304
+00:26:56,271 --> 00:27:02,667
+The theory therefore predicts a universe
+that is nearly uniform and nearly flat,
+
+305
+00:27:02,707 --> 00:27:07,625
+which is what observations of
+the microwave background show.
+
+306
+00:27:11,335 --> 00:27:15,304
+Inflation also predicts
+something more subtle.
+
+307
+00:27:16,454 --> 00:27:22,899
+Quantum physics tells us that fields
+have tiny unavoidable fluctuations.
+
+308
+00:27:24,049 --> 00:27:29,007
+During inflation, those microscopic
+quantum ripples would have been stretched
+
+309
+00:27:29,047 --> 00:27:36,336
+to astronomical scales and frozen
+in as small variations in density.
+
+310
+00:27:37,486 --> 00:27:42,058
+These variations are the
+seeds of all later structure.
+
+311
+00:27:43,208 --> 00:27:47,227
+Regions that were slightly denser
+would attract more matter over
+
+312
+00:27:47,267 --> 00:27:53,414
+time and eventually become
+galaxies and clusters of galaxies.
+
+313
+00:27:54,564 --> 00:27:58,667
+In that sense, the largest
+structures in the universe are
+
+314
+00:27:58,707 --> 00:28:03,389
+thought to have grown from the
+smallest quantum fluctuations.
+
+315
+00:28:07,099 --> 00:28:09,950
+This prediction can be tested.
+
+316
+00:28:11,100 --> 00:28:16,507
+The ripples should leave a characteristic
+pattern in the microwave background,
+
+317
+00:28:16,547 --> 00:28:21,961
+with nearly equal strength on all
+scales, but with a slight tilt.
+
+318
+00:28:23,111 --> 00:28:27,522
+Measurements by the Wilkinson
+Microwave Anisotropy Probe,
+
+319
+00:28:27,562 --> 00:28:32,694
+and then by the Planck satellite,
+found just such a pattern.
+
+320
+00:28:33,844 --> 00:28:37,607
+The spectral index, a number
+that measures the tilt,
+
+321
+00:28:37,647 --> 00:28:41,147
+came out near 0.965,
+
+322
+00:28:41,187 --> 00:28:46,869
+slightly below one, in agreement
+with simple inflation models.
+
+323
+00:28:48,019 --> 00:28:51,647
+This is strong support for the general idea,
+
+324
+00:28:51,687 --> 00:28:55,552
+though it does not single
+out one specific model.
+
+325
+00:28:59,262 --> 00:29:02,147
+Inflation also predicts
+that it would have created
+
+326
+00:29:02,187 --> 00:29:08,211
+primordial gravitational waves,
+ripples in space itself.
+
+327
+00:29:09,361 --> 00:29:11,907
+They would leave a
+particular twisting pattern,
+
+328
+00:29:11,947 --> 00:29:17,969
+called B-mode polarization,
+in the microwave background.
+
+329
+00:29:19,119 --> 00:29:25,946
+In 2014, the BICEP2 team announced
+what looked like a detection.
+
+330
+00:29:27,096 --> 00:29:31,127
+Further analysis, combined
+with data from Planck,
+
+331
+00:29:31,167 --> 00:29:35,942
+showed that dust in our own galaxy
+could account for the signal.
+
+332
+00:29:37,092 --> 00:29:41,727
+No primordial gravitational
+waves have yet been detected,
+
+333
+00:29:41,767 --> 00:29:45,585
+and several experiments continue the search.
+
+334
+00:29:49,295 --> 00:29:51,727
+What drove inflation?
+
+335
+00:29:52,877 --> 00:29:59,347
+Many models propose a hypothetical
+field, sometimes called the inflaton,
+
+336
+00:29:59,387 --> 00:30:03,430
+that held a great deal of
+energy for a brief time.
+
+337
+00:30:04,580 --> 00:30:08,067
+When it decayed, the energy
+turned into a hot mixture
+
+338
+00:30:08,107 --> 00:30:14,158
+of particles and radiation, in
+a stage often called reheating.
+
+339
+00:30:15,308 --> 00:30:21,305
+This is the point at which the hot Big
+Bang, in the usual sense, would begin.
+
+340
+00:30:22,455 --> 00:30:26,747
+We have not identified the
+inflaton, and the physics at these
+
+341
+00:30:26,787 --> 00:30:32,578
+energies lies far beyond
+anything accelerators can test.
+
+342
+00:30:36,288 --> 00:30:40,936
+Some versions of inflation
+have a further consequence.
+
+343
+00:30:42,086 --> 00:30:46,987
+In eternal inflation, inflation
+might continue in some places
+
+344
+00:30:47,027 --> 00:30:52,863
+while ending in others, creating
+separate regions like bubbles.
+
+345
+00:30:54,013 --> 00:30:58,170
+This is sometimes described as a multiverse.
+
+346
+00:30:59,320 --> 00:31:03,507
+It is a speculative extension
+of the theory and is,
+
+347
+00:31:03,547 --> 00:31:07,785
+at least for now,
+impossible to test directly.
+
+348
+00:31:08,935 --> 00:31:11,987
+Many physicists find it intriguing,
+
+349
+00:31:12,027 --> 00:31:15,988
+and others regard it as
+going beyond science.
+
+350
+00:31:17,137 --> 00:31:23,433
+It is fair to present it as a possibility
+and not as an established fact.
+
+351
+00:31:27,143 --> 00:31:31,404
+It is worth being clear about
+what is established here.
+
+352
+00:31:32,554 --> 00:31:35,376
+The universe is very smooth, nearly flat,
+
+353
+00:31:35,416 --> 00:31:40,615
+and seeded with nearly
+scale-invariant density ripples.
+
+354
+00:31:41,765 --> 00:31:47,952
+Inflation explains all of these,
+and simple models fit the data well.
+
+355
+00:31:49,102 --> 00:31:51,127
+But there are alternatives,
+
+356
+00:31:51,167 --> 00:31:55,944
+and no direct signal of
+inflation itself has been found.
+
+357
+00:31:57,094 --> 00:32:00,947
+Inflation is best described
+as a well-motivated
+
+358
+00:32:00,987 --> 00:32:05,783
+and successful framework,
+not yet a proven fact.
+
+359
+00:32:09,493 --> 00:32:13,167
+So in the first sliver of a
+second, the universe may have been
+
+360
+00:32:13,207 --> 00:32:18,367
+stretched by an enormous factor
+and then filled with a hot,
+
+361
+00:32:18,407 --> 00:32:24,009
+nearly uniform sea of energy,
+dotted with the faintest ripples.
+
+362
+00:32:25,159 --> 00:32:30,918
+From those ripples, over billions of
+years, everything we see would grow.
+
+363
+00:32:32,068 --> 00:32:36,627
+In the next chapter, we follow
+that hot sea as it cools,
+
+364
+00:32:36,667 --> 00:32:40,511
+and watch the building
+blocks of matter appear.
+
+365
+00:32:44,867 --> 00:32:48,069
+Chapter Five. The Primordial Soup.
+
+366
+00:32:50,419 --> 00:32:53,907
+When inflation ended, the
+universe was filled with
+
+367
+00:32:53,947 --> 00:32:58,850
+an extremely hot mixture
+of particles and radiation.
+
+368
+00:32:59,558 --> 00:33:02,687
+In the first tiny fraction of a second,
+
+369
+00:33:02,727 --> 00:33:08,884
+it was too hot for the particles we
+know as protons and neutrons to exist.
+
+370
+00:33:09,592 --> 00:33:14,907
+Instead, their smaller constituents,
+called quarks, moved freely in a hot
+
+371
+00:33:14,947 --> 00:33:21,204
+soup alongside gluons, the carriers
+of the strong nuclear force.
+
+372
+00:33:21,912 --> 00:33:25,726
+This state is called a quark–gluon plasma.
+
+373
+00:33:26,434 --> 00:33:29,487
+Physicists believe the
+whole universe was in this
+
+374
+00:33:29,527 --> 00:33:33,711
+state for the first few
+millionths of a second.
+
+375
+00:33:36,272 --> 00:33:41,172
+We can study a tiny sample of
+this state in the laboratory.
+
+376
+00:33:41,881 --> 00:33:46,407
+At the Relativistic Heavy
+Ion Collider in New York,
+
+377
+00:33:46,447 --> 00:33:49,867
+and at the Large Hadron Collider in Europe,
+
+378
+00:33:49,907 --> 00:33:55,484
+physicists collide the nuclei of heavy
+atoms at nearly the speed of light.
+
+379
+00:33:56,192 --> 00:34:00,177
+For a moment, a droplet of
+quark–gluon plasma forms,
+
+380
+00:34:00,217 --> 00:34:03,523
+hotter than anything in the Sun.
+
+381
+00:34:04,231 --> 00:34:11,094
+Surprisingly, it behaves less like a gas
+and more like a nearly perfect liquid.
+
+382
+00:34:11,802 --> 00:34:14,847
+These experiments give real data about
+
+383
+00:34:14,887 --> 00:34:18,663
+the conditions of the very early universe.
+
+384
+00:34:21,225 --> 00:34:24,458
+As the universe expanded, it cooled.
+
+385
+00:34:25,166 --> 00:34:29,707
+When it was about a millionth of a second
+old, and the temperature had fallen
+
+386
+00:34:29,747 --> 00:34:35,367
+to around a trillion degrees, the
+quarks became bound together in threes
+
+387
+00:34:35,407 --> 00:34:42,403
+to form protons and neutrons, and in
+pairs to form short-lived particles.
+
+388
+00:34:43,112 --> 00:34:46,447
+This process is called confinement.
+
+389
+00:34:47,155 --> 00:34:52,981
+Free quarks have never been observed
+in nature or in experiments since.
+
+390
+00:34:53,689 --> 00:34:57,852
+They exist only inside larger particles.
+
+391
+00:35:00,413 --> 00:35:03,039
+There is a deep puzzle here.
+
+392
+00:35:03,748 --> 00:35:06,887
+Every particle of matter has a corresponding
+
+393
+00:35:06,927 --> 00:35:10,959
+antiparticle with the opposite charge.
+
+394
+00:35:11,667 --> 00:35:18,051
+When a particle meets its antiparticle,
+both vanish in a flash of energy.
+
+395
+00:35:18,759 --> 00:35:23,387
+If the early universe had contained
+exactly equal amounts of matter
+
+396
+00:35:23,427 --> 00:35:28,507
+and antimatter, they would have
+annihilated almost completely,
+
+397
+00:35:28,547 --> 00:35:31,215
+leaving only radiation.
+
+398
+00:35:31,923 --> 00:35:37,446
+Yet our universe is full of matter,
+and has almost no antimatter.
+
+399
+00:35:38,154 --> 00:35:41,887
+A slight imbalance, of
+roughly one extra particle
+
+400
+00:35:41,927 --> 00:35:46,853
+of matter for every billion
+pairs, must have existed.
+
+401
+00:35:49,415 --> 00:35:52,235
+Why was there an imbalance?
+
+402
+00:35:52,943 --> 00:35:58,167
+In 1967, the physicist
+Andrei Sakharov listed
+
+403
+00:35:58,207 --> 00:36:03,325
+the conditions that any
+explanation would need to satisfy.
+
+404
+00:36:04,033 --> 00:36:08,087
+Experiments have found small
+differences in the behaviour of matter
+
+405
+00:36:08,127 --> 00:36:15,058
+and antimatter, called charge-parity
+violation, in certain particles.
+
+406
+00:36:15,766 --> 00:36:21,447
+But the known effects are far too small
+to account for the observed excess.
+
+407
+00:36:22,155 --> 00:36:26,407
+The origin of the matter–antimatter
+asymmetry is therefore
+
+408
+00:36:26,447 --> 00:36:31,147
+one of the great unsolved
+questions in physics,
+
+409
+00:36:31,187 --> 00:36:36,843
+and experiments in neutrino physics
+are among those searching for clues.
+
+410
+00:36:39,404 --> 00:36:44,347
+Neutrinos are among the most
+abundant particles in the universe,
+
+411
+00:36:44,387 --> 00:36:47,301
+and also the least interactive.
+
+412
+00:36:48,009 --> 00:36:52,787
+They pass through ordinary
+matter almost without notice.
+
+413
+00:36:53,496 --> 00:36:58,547
+When the universe was about a second
+old, it had cooled enough that neutrinos
+
+414
+00:36:58,587 --> 00:37:04,453
+stopped interacting much with other
+matter and began to travel freely.
+
+415
+00:37:05,162 --> 00:37:08,707
+They have been streaming
+through space ever since,
+
+416
+00:37:08,747 --> 00:37:13,826
+and the cosmic neutrino background
+should be a relic of that moment.
+
+417
+00:37:14,534 --> 00:37:19,067
+It has not been directly detected,
+but its effects on the early
+
+418
+00:37:19,107 --> 00:37:23,970
+universe have been inferred
+from the microwave background.
+
+419
+00:37:26,531 --> 00:37:31,307
+Earlier, when the universe was
+around a trillionth of a second old,
+
+420
+00:37:31,347 --> 00:37:33,942
+another transition occurred.
+
+421
+00:37:34,651 --> 00:37:39,287
+The Higgs field, which gives
+mass to elementary particles,
+
+422
+00:37:39,327 --> 00:37:41,839
+settled into its present state.
+
+423
+00:37:42,547 --> 00:37:48,987
+Before this, particles such as the W
+and Z bosons were massless in the model,
+
+424
+00:37:49,027 --> 00:37:54,190
+and the weak and electromagnetic
+forces behaved as one.
+
+425
+00:37:54,898 --> 00:38:00,908
+Afterward, those particles acquired
+mass, and the two forces separated.
+
+426
+00:38:01,616 --> 00:38:05,207
+The discovery of the Higgs boson in 2012
+
+427
+00:38:05,247 --> 00:38:09,360
+confirmed a key part of this picture.
+
+428
+00:38:11,921 --> 00:38:17,447
+As the temperature continued to fall,
+electrons and their antiparticles,
+
+429
+00:38:17,487 --> 00:38:22,806
+positrons, were produced
+less easily from radiation.
+
+430
+00:38:23,514 --> 00:38:27,227
+At about ten seconds, the
+temperature dropped below
+
+431
+00:38:27,267 --> 00:38:31,342
+the level at which light
+could create such pairs.
+
+432
+00:38:32,050 --> 00:38:34,467
+The remaining pairs annihilated,
+
+433
+00:38:34,507 --> 00:38:39,634
+leaving the small excess of
+electrons that exists today.
+
+434
+00:38:40,342 --> 00:38:44,627
+The energy released slightly
+heated the radiation,
+
+435
+00:38:44,667 --> 00:38:48,706
+but not the neutrinos,
+which had already decoupled.
+
+436
+00:38:49,414 --> 00:38:52,567
+This is why the neutrino
+background is predicted
+
+437
+00:38:52,607 --> 00:38:57,480
+to be a little cooler than
+the microwave background.
+
+438
+00:39:00,041 --> 00:39:05,779
+Somewhere in this early period,
+dark matter also had to originate.
+
+439
+00:39:06,487 --> 00:39:10,527
+We know from many observations
+that most of the matter
+
+440
+00:39:10,567 --> 00:39:14,500
+in the universe does
+not interact with light.
+
+441
+00:39:15,208 --> 00:39:18,036
+Its nature is unknown.
+
+442
+00:39:18,745 --> 00:39:23,987
+It may be made of a particle not yet
+found, such as a weakly interacting
+
+443
+00:39:24,027 --> 00:39:29,434
+massive particle or an axion,
+or it might be something else.
+
+444
+00:39:30,142 --> 00:39:35,368
+How and when it was produced
+depends on which idea is correct.
+
+445
+00:39:36,077 --> 00:39:41,027
+Experiments deep underground
+and in space continue to search,
+
+446
+00:39:41,067 --> 00:39:44,100
+and so far none has detected it.
+
+447
+00:39:46,661 --> 00:39:51,927
+In the standard model of cosmology,
+ordinary matter accounts for
+
+448
+00:39:51,967 --> 00:39:57,701
+only about five percent of the total
+energy content of the universe.
+
+449
+00:39:58,409 --> 00:40:01,827
+About 27 percent is dark matter,
+
+450
+00:40:01,867 --> 00:40:05,923
+and about 68 percent is dark energy.
+
+451
+00:40:06,631 --> 00:40:11,127
+These figures come from measurements
+of the microwave background,
+
+452
+00:40:11,167 --> 00:40:14,371
+galaxy surveys and supernovae.
+
+453
+00:40:15,079 --> 00:40:21,107
+At the time we are describing, shortly
+after the Big Bang, radiation was by
+
+454
+00:40:21,147 --> 00:40:27,765
+far the dominant component, and matter
+would become more important only later.
+
+455
+00:40:30,326 --> 00:40:35,027
+By the time the universe was a few
+seconds old, it consisted of a hot,
+
+456
+00:40:35,067 --> 00:40:38,987
+dense plasma of protons, neutrons,
+
+457
+00:40:39,027 --> 00:40:42,267
+electrons, photons and neutrinos,
+
+458
+00:40:42,307 --> 00:40:47,478
+with the unknown dark matter
+as an unseen companion.
+
+459
+00:40:48,186 --> 00:40:51,281
+It was still much too hot for atoms.
+
+460
+00:40:51,989 --> 00:40:55,427
+In the next chapter, we reach
+the moment when the first
+
+461
+00:40:55,467 --> 00:41:00,516
+atomic nuclei could form,
+in the first three minutes.
+
+462
+00:41:04,867 --> 00:41:08,157
+Chapter Six. The First Three Minutes.
+
+463
+00:41:10,507 --> 00:41:13,507
+When the universe was about one second old,
+
+464
+00:41:13,547 --> 00:41:17,709
+its temperature was around
+ten billion degrees.
+
+465
+00:41:18,859 --> 00:41:24,627
+Protons and neutrons were present in a
+hot plasma, and neutrons could change
+
+466
+00:41:24,667 --> 00:41:31,033
+into protons and back through
+interactions with neutrinos and electrons.
+
+467
+00:41:32,183 --> 00:41:36,407
+Because neutrons are slightly
+heavier than protons,
+
+468
+00:41:36,447 --> 00:41:42,072
+the balance tilted gradually toward
+protons as the temperature fell.
+
+469
+00:41:43,221 --> 00:41:46,167
+By the time the interactions switched off,
+
+470
+00:41:46,207 --> 00:41:51,489
+there was roughly one neutron
+for every six or seven protons.
+
+471
+00:41:55,199 --> 00:41:58,180
+Free neutrons are unstable.
+
+472
+00:41:59,330 --> 00:42:03,647
+Left alone, a neutron decays into a proton,
+
+473
+00:42:03,687 --> 00:42:08,996
+an electron and a neutrino with a
+lifetime of about fifteen minutes.
+
+474
+00:42:10,146 --> 00:42:13,772
+This gave the early universe a deadline.
+
+475
+00:42:14,922 --> 00:42:19,767
+If neutrons were to find a
+home inside atomic nuclei,
+
+476
+00:42:19,807 --> 00:42:24,525
+where they are stable, they needed
+to do so within a few minutes.
+
+477
+00:42:25,675 --> 00:42:29,367
+Between about one and three
+minutes after the Big Bang,
+
+478
+00:42:29,407 --> 00:42:32,949
+the universe cooled
+enough for that to happen.
+
+479
+00:42:36,659 --> 00:42:40,267
+The first step was the
+formation of deuterium,
+
+480
+00:42:40,307 --> 00:42:44,746
+a nucleus made of one
+proton and one neutron.
+
+481
+00:42:45,896 --> 00:42:49,507
+At earlier times, the
+radiation was so energetic
+
+482
+00:42:49,547 --> 00:42:54,683
+that it broke deuterium
+apart as soon as it formed.
+
+483
+00:42:55,833 --> 00:42:59,207
+Only when the temperature fell below roughly
+
+484
+00:42:59,247 --> 00:43:03,141
+a billion degrees could deuterium survive.
+
+485
+00:43:04,291 --> 00:43:08,399
+This is sometimes called
+the deuterium bottleneck.
+
+486
+00:43:09,549 --> 00:43:16,036
+Once deuterium was stable, a rapid
+series of nuclear reactions followed.
+
+487
+00:43:19,746 --> 00:43:26,493
+These reactions built helium, with a
+nucleus of two protons and two neutrons.
+
+488
+00:43:27,643 --> 00:43:30,787
+Helium-four is especially stable,
+
+489
+00:43:30,827 --> 00:43:35,184
+so almost all of the available
+neutrons ended up in it.
+
+490
+00:43:36,334 --> 00:43:40,787
+The result was that about a quarter
+of the mass of ordinary matter became
+
+491
+00:43:40,827 --> 00:43:46,407
+helium, and almost all the
+rest stayed as lone protons,
+
+492
+00:43:46,447 --> 00:43:48,908
+which are hydrogen nuclei.
+
+493
+00:43:50,058 --> 00:43:56,177
+Tiny traces of deuterium, helium-three
+and lithium were also made.
+
+494
+00:43:57,327 --> 00:44:00,567
+By about twenty minutes,
+the universe had cooled too
+
+495
+00:44:00,607 --> 00:44:05,037
+much for further fusion,
+and the process stopped.
+
+496
+00:44:08,747 --> 00:44:12,868
+This calculation has an interesting history.
+
+497
+00:44:14,018 --> 00:44:18,587
+In 1948, Ralph Alpher and George Gamow,
+
+498
+00:44:18,627 --> 00:44:21,107
+along with Hans Bethe, published
+
+499
+00:44:21,147 --> 00:44:26,704
+a paper on how the elements might have
+been made in a hot early universe.
+
+500
+00:44:27,854 --> 00:44:33,877
+Their picture was incomplete, since
+heavy elements do not form this way.
+
+501
+00:44:35,027 --> 00:44:40,867
+But Alpher and his collaborator Robert
+Herman also made another prediction,
+
+502
+00:44:40,907 --> 00:44:44,847
+that the universe should be filled
+with a leftover glow of radiation
+
+503
+00:44:44,887 --> 00:44:50,855
+with a temperature of a few
+degrees above absolute zero.
+
+504
+00:44:52,005 --> 00:44:57,767
+This was the radiation
+later discovered in 1965.
+
+505
+00:45:01,477 --> 00:45:05,574
+The predictions can be
+compared with observations.
+
+506
+00:45:06,724 --> 00:45:10,787
+Astronomers measure the
+helium abundance in gas clouds
+
+507
+00:45:10,827 --> 00:45:14,987
+that have experienced very
+little stellar processing,
+
+508
+00:45:15,027 --> 00:45:20,970
+such as ionised regions in
+small, metal-poor galaxies.
+
+509
+00:45:22,120 --> 00:45:28,507
+The result is that helium makes up
+about 24 to 25 percent of the mass,
+
+510
+00:45:28,547 --> 00:45:30,796
+as the theory predicts.
+
+511
+00:45:31,946 --> 00:45:37,007
+Deuterium, measured in the absorption
+of light from distant quasars by
+
+512
+00:45:37,047 --> 00:45:42,747
+clouds of primordial gas, also
+agrees well with the model,
+
+513
+00:45:42,787 --> 00:45:49,143
+and its abundance provides a precise
+estimate of the density of ordinary matter.
+
+514
+00:45:52,853 --> 00:45:56,272
+There is one notable discrepancy.
+
+515
+00:45:57,422 --> 00:46:00,647
+The standard model predicts
+about three times more
+
+516
+00:46:00,687 --> 00:46:05,670
+lithium-seven than is
+observed in the oldest stars.
+
+517
+00:46:06,820 --> 00:46:11,281
+This is called the
+cosmological lithium problem.
+
+518
+00:46:12,431 --> 00:46:17,727
+Proposed explanations include
+errors in nuclear reaction rates,
+
+519
+00:46:17,767 --> 00:46:24,378
+stellar processes that destroy lithium
+in the stars we measure, and new physics.
+
+520
+00:46:25,528 --> 00:46:28,274
+It remains unresolved.
+
+521
+00:46:29,424 --> 00:46:34,767
+It is a good example of a small
+tension in a very successful picture,
+
+522
+00:46:34,807 --> 00:46:38,090
+and scientists continue to study it.
+
+523
+00:46:41,800 --> 00:46:44,507
+The agreement of the
+light element abundances
+
+524
+00:46:44,547 --> 00:46:48,989
+is a major pillar of the Big Bang model.
+
+525
+00:46:50,139 --> 00:46:54,247
+The same density of ordinary
+matter that explains the helium
+
+526
+00:46:54,287 --> 00:47:00,107
+and deuterium also fits the pattern
+of the cosmic microwave background,
+
+527
+00:47:00,147 --> 00:47:04,221
+measured entirely independently.
+
+528
+00:47:05,371 --> 00:47:09,267
+When two completely different
+methods agree on one number,
+
+529
+00:47:09,307 --> 00:47:13,506
+confidence in the underlying theory grows.
+
+530
+00:47:14,656 --> 00:47:18,427
+These results also show
+that ordinary matter is
+
+531
+00:47:18,467 --> 00:47:23,156
+only a small part of the
+total cosmic content.
+
+532
+00:47:26,866 --> 00:47:31,347
+After the first few minutes, the
+universe was a hot plasma of about
+
+533
+00:47:31,387 --> 00:47:37,607
+three quarters hydrogen nuclei and
+one quarter helium nuclei by mass,
+
+534
+00:47:37,647 --> 00:47:43,090
+with free electrons, photons
+and neutrinos, and dark matter.
+
+535
+00:47:44,240 --> 00:47:50,136
+It was still opaque, because light
+scattered constantly off free electrons.
+
+536
+00:47:51,286 --> 00:47:53,982
+Nothing could be seen through it.
+
+537
+00:47:55,132 --> 00:48:01,582
+For a long time, the universe simply
+expanded and cooled in a glowing fog.
+
+538
+00:48:05,292 --> 00:48:09,805
+That fog would last for
+several hundred thousand years.
+
+539
+00:48:10,955 --> 00:48:14,381
+Nothing dramatic happened in that time.
+
+540
+00:48:15,531 --> 00:48:19,287
+Gravity slowly drew the
+denser regions together,
+
+541
+00:48:19,327 --> 00:48:22,779
+while pressure from radiation pushed back.
+
+542
+00:48:23,929 --> 00:48:27,366
+Sound waves rippled through the plasma.
+
+543
+00:48:28,516 --> 00:48:32,647
+The next chapter follows the
+moment when this changed,
+
+544
+00:48:32,687 --> 00:48:36,797
+and the universe became
+transparent for the first time.
+
+545
+00:48:41,167 --> 00:48:44,137
+Chapter Seven. The First Light.
+
+546
+00:48:46,487 --> 00:48:51,067
+For about 380,000 years after the Big Bang,
+
+547
+00:48:51,107 --> 00:48:54,764
+the universe was a hot, glowing fog.
+
+548
+00:48:55,914 --> 00:49:02,346
+Light could not travel far, because it
+scattered constantly from free electrons.
+
+549
+00:49:03,496 --> 00:49:08,101
+As space expanded, the
+temperature gradually fell.
+
+550
+00:49:09,251 --> 00:49:15,347
+When it reached about 3000 degrees,
+protons and electrons could at last combine
+
+551
+00:49:15,387 --> 00:49:19,047
+to form neutral hydrogen atoms,
+
+552
+00:49:19,087 --> 00:49:23,136
+and helium nuclei could
+capture their electrons.
+
+553
+00:49:24,286 --> 00:49:30,007
+This is called recombination, although
+the electrons had never before been
+
+554
+00:49:30,047 --> 00:49:36,656
+combined with the nuclei, so the name
+is something of a historical accident.
+
+555
+00:49:40,366 --> 00:49:45,136
+With the free electrons gone,
+light could travel freely.
+
+556
+00:49:46,286 --> 00:49:49,444
+The universe became transparent.
+
+557
+00:49:50,594 --> 00:49:54,179
+That light has been travelling ever since.
+
+558
+00:49:55,329 --> 00:49:59,887
+We observe it today as the
+cosmic microwave background,
+
+559
+00:49:59,927 --> 00:50:03,201
+which comes to us from every direction.
+
+560
+00:50:04,351 --> 00:50:09,327
+As space has expanded by a factor
+of about a thousand since then, the
+
+561
+00:50:09,367 --> 00:50:12,707
+wavelengths of the light
+have been stretched,
+
+562
+00:50:12,747 --> 00:50:16,130
+and the temperature of the
+radiation has fallen from about
+
+563
+00:50:16,170 --> 00:50:23,236
+3000 degrees to about 2.7
+degrees above absolute zero.
+
+564
+00:50:26,946 --> 00:50:33,187
+In 1992, the Cosmic Background
+Explorer, known as COBE,
+
+565
+00:50:33,227 --> 00:50:37,861
+measured the spectrum of this
+radiation with great precision.
+
+566
+00:50:39,011 --> 00:50:43,987
+It turned out to match a perfect
+blackbody curve, as predicted for
+
+567
+00:50:44,027 --> 00:50:50,698
+the afterglow of a hot early universe,
+better than any laboratory measurement.
+
+568
+00:50:51,848 --> 00:50:56,547
+COBE also found the first
+faint temperature variations,
+
+569
+00:50:56,587 --> 00:51:00,931
+at the level of about one
+part in a hundred thousand.
+
+570
+00:51:02,081 --> 00:51:05,307
+For these results, John
+Mather and George Smoot
+
+571
+00:51:05,347 --> 00:51:10,448
+shared the Nobel Prize in Physics in 2006.
+
+572
+00:51:14,158 --> 00:51:18,027
+The Wilkinson Microwave Anisotropy Probe,
+
+573
+00:51:18,067 --> 00:51:21,207
+launched by NASA in 2001,
+
+574
+00:51:21,247 --> 00:51:25,509
+mapped these variations
+in much finer detail.
+
+575
+00:51:26,659 --> 00:51:32,787
+Its results fixed many cosmological
+parameters at the level of a few percent,
+
+576
+00:51:32,827 --> 00:51:38,830
+including the age of the universe
+and the composition of its contents.
+
+577
+00:51:39,980 --> 00:51:45,047
+WMAP also found that
+space is very nearly flat.
+
+578
+00:51:46,197 --> 00:51:50,567
+In its images, warm and cool
+patches correspond to tiny
+
+579
+00:51:50,607 --> 00:51:55,522
+differences in density, the
+seeds of later structure.
+
+580
+00:51:59,232 --> 00:52:02,987
+The European Space
+Agency's Planck satellite,
+
+581
+00:52:03,027 --> 00:52:08,433
+launched in 2009, improved
+the precision further.
+
+582
+00:52:09,583 --> 00:52:14,407
+Its final analysis, published in 2018,
+
+583
+00:52:14,447 --> 00:52:20,502
+gives the age of the universe
+as about 13.8 billion years.
+
+584
+00:52:21,652 --> 00:52:26,807
+It gives the proportions of matter
+and energy that we have already met,
+
+585
+00:52:26,847 --> 00:52:30,330
+and a Hubble constant of about 67.4
+
+586
+00:52:30,370 --> 00:52:34,340
+kilometres per second per megaparsec.
+
+587
+00:52:35,490 --> 00:52:37,707
+Planck's map is among the most detailed
+
+588
+00:52:37,747 --> 00:52:41,837
+pictures of the early universe ever made.
+
+589
+00:52:45,547 --> 00:52:48,996
+The patterns in the map are not random.
+
+590
+00:52:50,146 --> 00:52:52,812
+They contain sound waves.
+
+591
+00:52:53,962 --> 00:52:59,647
+Before recombination, the plasma was
+driven by gravity, which pulled matter
+
+592
+00:52:59,687 --> 00:53:05,856
+into dense regions, and by radiation
+pressure, which pushed outward.
+
+593
+00:53:07,006 --> 00:53:10,007
+This competition created oscillations,
+
+594
+00:53:10,047 --> 00:53:14,098
+in effect sound waves
+rippling through the fog.
+
+595
+00:53:15,248 --> 00:53:20,727
+When recombination happened,
+those waves were frozen in place.
+
+596
+00:53:21,877 --> 00:53:27,447
+The sizes of the spots in the map, and
+their relative strengths, depend on
+
+597
+00:53:27,487 --> 00:53:33,965
+the amount of ordinary matter and dark
+matter and on the geometry of space.
+
+598
+00:53:37,675 --> 00:53:42,427
+The microwave background
+is also slightly polarised,
+
+599
+00:53:42,467 --> 00:53:48,544
+because scattering of light by electrons
+imprints a preferred direction on it.
+
+600
+00:53:49,694 --> 00:53:54,887
+Measurements of this polarisation, by
+Planck and ground-based experiments
+
+601
+00:53:54,927 --> 00:54:00,667
+such as the South Pole Telescope
+and the Atacama Cosmology Telescope,
+
+602
+00:54:00,707 --> 00:54:07,107
+provide independent information on
+the early universe, including the time
+
+603
+00:54:07,147 --> 00:54:12,715
+at which the first stars lit up
+and ionised the gas around them.
+
+604
+00:54:16,425 --> 00:54:18,957
+There is one more feature.
+
+605
+00:54:20,107 --> 00:54:24,327
+The microwave background appears
+slightly hotter in one direction
+
+606
+00:54:24,367 --> 00:54:30,674
+and cooler in the opposite direction,
+by about a tenth of a percent.
+
+607
+00:54:31,824 --> 00:54:35,746
+This is not a feature of the early universe.
+
+608
+00:54:36,896 --> 00:54:41,867
+It reflects the motion of our
+Sun and Milky Way through space,
+
+609
+00:54:41,907 --> 00:54:48,714
+at roughly 370 kilometres per
+second, relative to the radiation.
+
+610
+00:54:49,864 --> 00:54:53,027
+We are moving through the
+fossil light of the Big Bang,
+
+611
+00:54:53,067 --> 00:54:57,456
+and we can measure our own velocity from it.
+
+612
+00:55:01,166 --> 00:55:07,147
+The microwave background is sometimes
+called the baby picture of the universe,
+
+613
+00:55:07,187 --> 00:55:14,203
+a snapshot of the cosmos at
+about 380,000 years of age.
+
+614
+00:55:15,353 --> 00:55:19,204
+It is the earliest light
+we can see directly.
+
+615
+00:55:20,354 --> 00:55:23,748
+Behind it lies the opaque plasma.
+
+616
+00:55:24,898 --> 00:55:30,227
+Everything that came before can be
+reached only through indirect evidence,
+
+617
+00:55:30,267 --> 00:55:35,387
+such as the abundance of light
+elements, and through theory.
+
+618
+00:55:39,097 --> 00:55:44,870
+With the first light released, the
+universe entered an unusual phase.
+
+619
+00:55:46,020 --> 00:55:48,452
+There were no stars yet.
+
+620
+00:55:49,602 --> 00:55:53,927
+The hot glow gradually faded
+into the infrared and then
+
+621
+00:55:53,967 --> 00:55:59,351
+into the microwave as space
+stretched, and it became dark.
+
+622
+00:56:00,501 --> 00:56:05,487
+In the next chapter, we wait through
+this quiet period, which cosmologists
+
+623
+00:56:05,527 --> 00:56:12,158
+call the Dark Ages, while gravity
+slowly builds the first structures.
+
+624
+00:56:16,533 --> 00:56:19,665
+Chapter Eight. The Dark Ages.
+
+625
+00:56:22,015 --> 00:56:25,573
+After recombination, the
+universe was filled with neutral
+
+626
+00:56:25,613 --> 00:56:31,942
+hydrogen and helium gas,
+bathed in fading radiation.
+
+627
+00:56:33,092 --> 00:56:35,973
+There were no stars and no galaxies,
+
+628
+00:56:36,013 --> 00:56:41,238
+and the glow of the early universe
+was shifting out of visible light.
+
+629
+00:56:42,388 --> 00:56:48,974
+For a period lasting some hundred million
+years or more, the universe was dark.
+
+630
+00:56:50,124 --> 00:56:55,102
+Cosmologists call this
+period the cosmic Dark Ages.
+
+631
+00:56:56,252 --> 00:57:01,053
+It is a time for which we have
+almost no direct observations,
+
+632
+00:57:01,093 --> 00:57:03,375
+but a good deal of theory.
+
+633
+00:57:07,085 --> 00:57:12,129
+In this quiet period, an
+unseen process was at work.
+
+634
+00:57:13,279 --> 00:57:16,973
+Dark matter, which does
+not interact with light,
+
+635
+00:57:17,013 --> 00:57:22,594
+had begun to clump under its own
+gravity even before recombination.
+
+636
+00:57:23,744 --> 00:57:25,887
+The slightly denser regions,
+
+637
+00:57:25,927 --> 00:57:31,974
+seeded by the quantum ripples of
+inflation, pulled in more material.
+
+638
+00:57:33,124 --> 00:57:37,273
+After recombination,
+ordinary gas could fall into
+
+639
+00:57:37,313 --> 00:57:43,154
+the gravitational wells that dark
+matter had already begun to dig.
+
+640
+00:57:44,304 --> 00:57:48,333
+Without dark matter,
+calculations suggest that there
+
+641
+00:57:48,373 --> 00:57:52,535
+would not have been enough
+time for galaxies to form.
+
+642
+00:57:56,245 --> 00:58:01,930
+The evidence for dark matter is
+strong, though its nature is unknown.
+
+643
+00:58:03,080 --> 00:58:07,673
+In the 1970s, Vera Rubin
+and Kent Ford measured
+
+644
+00:58:07,713 --> 00:58:12,305
+how fast stars orbit in spiral galaxies.
+
+645
+00:58:13,455 --> 00:58:16,453
+The stars on the outskirts move much faster
+
+646
+00:58:16,493 --> 00:58:20,560
+than the visible matter alone could explain.
+
+647
+00:58:21,710 --> 00:58:27,053
+Gravitational lensing, the
+motion of galaxies in clusters,
+
+648
+00:58:27,093 --> 00:58:32,678
+and the pattern of the microwave
+background all give consistent results.
+
+649
+00:58:33,828 --> 00:58:36,733
+Together they show that
+dark matter outweighs
+
+650
+00:58:36,773 --> 00:58:40,495
+ordinary matter by about five to one.
+
+651
+00:58:44,205 --> 00:58:47,453
+One striking example is the Bullet Cluster,
+
+652
+00:58:47,493 --> 00:58:51,353
+two galaxy clusters that have collided.
+
+653
+00:58:52,503 --> 00:58:58,573
+The hot gas in each cluster, seen
+in X-rays by the Chandra telescope,
+
+654
+00:58:58,613 --> 00:59:02,647
+was slowed by the collision
+and lies in the middle.
+
+655
+00:59:03,797 --> 00:59:09,613
+But maps of the mass, derived from
+gravitational lensing, show most of the mass
+
+656
+00:59:09,653 --> 00:59:15,609
+in two clumps that have passed straight
+through each other, offset from the gas.
+
+657
+00:59:16,759 --> 00:59:20,013
+This is difficult to explain
+without a form of matter
+
+658
+00:59:20,053 --> 00:59:25,754
+that does not interact strongly
+with itself or with gas.
+
+659
+00:59:29,464 --> 00:59:31,471
+What might it be?
+
+660
+00:59:32,621 --> 00:59:37,106
+Candidates include weakly
+interacting massive particles,
+
+661
+00:59:37,146 --> 00:59:41,180
+axions, and other hypothetical particles.
+
+662
+00:59:42,330 --> 00:59:46,773
+Laboratory experiments such
+as LUX-ZEPLIN in South Dakota
+
+663
+00:59:46,813 --> 00:59:51,853
+and XENONnT in Italy have
+searched for the rare collisions
+
+664
+00:59:51,893 --> 00:59:57,706
+that a heavy particle might
+cause, and so far have seen none.
+
+665
+00:59:58,856 --> 01:00:02,153
+Others consider modifications to gravity,
+
+666
+01:00:02,193 --> 01:00:05,933
+such as modified Newtonian dynamics,
+
+667
+01:00:05,973 --> 01:00:10,889
+though these have trouble
+explaining all the evidence at once.
+
+668
+01:00:12,039 --> 01:00:16,874
+At present, dark matter
+remains an unsolved problem.
+
+669
+01:00:20,584 --> 01:00:24,384
+How could we ever observe the Dark Ages?
+
+670
+01:00:25,534 --> 01:00:29,013
+Neutral hydrogen atoms emit and absorb
+
+671
+01:00:29,053 --> 01:00:32,828
+radio waves with a wavelength of 21
+
+672
+01:00:32,868 --> 01:00:39,159
+centimetres, as the spin of the
+electron flips relative to the proton.
+
+673
+01:00:40,309 --> 01:00:45,353
+During the Dark Ages, this signal,
+redshifted to longer wavelengths
+
+674
+01:00:45,393 --> 01:00:51,028
+by the expansion of space, would
+be a faint record of the gas.
+
+675
+01:00:52,178 --> 01:00:56,553
+It is much too weak and too long in
+wavelength to detect from Earth's
+
+676
+01:00:56,593 --> 01:01:03,323
+surface with ease, because of the
+ionosphere and human-made radio noise.
+
+677
+01:01:07,033 --> 01:01:10,513
+Several experiments look for
+the signal from the later epoch,
+
+678
+01:01:10,553 --> 01:01:13,902
+when the first stars lit up.
+
+679
+01:01:15,052 --> 01:01:21,613
+In 2018, the EDGES experiment
+in Western Australia reported
+
+680
+01:01:21,653 --> 01:01:27,204
+an absorption feature that appeared
+to be stronger than expected.
+
+681
+01:01:28,354 --> 01:01:33,042
+Other experiments, such as
+SARAS, have not confirmed it.
+
+682
+01:01:34,192 --> 01:01:39,913
+Instruments such as the Hydrogen Epoch
+of Reionization Array in South Africa,
+
+683
+01:01:39,953 --> 01:01:45,163
+and the planned Square
+Kilometre Array, are searching.
+
+684
+01:01:46,313 --> 01:01:50,973
+A detection from the Dark Ages
+themselves might eventually need
+
+685
+01:01:51,013 --> 01:01:56,414
+an instrument on the far side of
+the Moon, shielded from Earth.
+
+686
+01:02:00,124 --> 01:02:03,693
+Meanwhile, the first
+structures were forming.
+
+687
+01:02:04,843 --> 01:02:09,833
+In small clumps of dark matter,
+with masses of perhaps a few hundred
+
+688
+01:02:09,873 --> 01:02:16,022
+thousand times that of the Sun,
+hydrogen gas gathered and cooled.
+
+689
+01:02:17,172 --> 01:02:22,113
+Because hydrogen and helium are
+poor at radiating heat away,
+
+690
+01:02:22,153 --> 01:02:26,713
+only molecular hydrogen,
+a trace constituent,
+
+691
+01:02:26,753 --> 01:02:31,749
+allowed the first gas clouds to
+cool enough to collapse further.
+
+692
+01:02:32,899 --> 01:02:37,993
+This is why the first stars are thought
+to have formed in such small clumps,
+
+693
+01:02:38,033 --> 01:02:42,208
+at a few hundred million
+years after the Big Bang.
+
+694
+01:02:45,918 --> 01:02:51,640
+The Dark Ages ended gradually,
+as the first stars switched on.
+
+695
+01:02:52,790 --> 01:02:56,113
+Calculations suggest that
+this happened at around
+
+696
+01:02:56,153 --> 01:03:01,090
+a hundred to 200 million
+years after the Big Bang.
+
+697
+01:03:02,240 --> 01:03:09,274
+Until then, the universe contained only
+gas, dark matter, and fading radiation.
+
+698
+01:03:10,424 --> 01:03:12,733
+It was calm and cold,
+
+699
+01:03:12,773 --> 01:03:17,351
+with temperatures far below
+that of the surface of any star.
+
+700
+01:03:18,501 --> 01:03:23,108
+There was nothing to see, but
+everything was being prepared.
+
+701
+01:03:26,818 --> 01:03:30,174
+Take a moment to rest in that darkness.
+
+702
+01:03:31,324 --> 01:03:36,870
+It is the quietest chapter in the
+story, and perhaps the most hopeful.
+
+703
+01:03:38,020 --> 01:03:40,440
+Gravity was patient.
+
+704
+01:03:41,590 --> 01:03:48,149
+Over tens of millions of years, tiny
+differences in density became deeper wells,
+
+705
+01:03:48,189 --> 01:03:51,908
+and the first gas began to fall inward.
+
+706
+01:03:53,058 --> 01:03:58,281
+In the next chapter, we reach the
+first stars, and the end of the dark.
+
+707
+01:04:02,633 --> 01:04:05,621
+Chapter Nine. The First Stars.
+
+708
+01:04:07,971 --> 01:04:11,473
+At some point, perhaps around
+a hundred to 200 million
+
+709
+01:04:11,513 --> 01:04:16,697
+years after the Big Bang,
+the first stars switched on.
+
+710
+01:04:17,847 --> 01:04:23,453
+These are often called Population
+III stars, a name that reflects
+
+711
+01:04:23,493 --> 01:04:30,182
+the way astronomers classify stars
+by their content of heavy elements.
+
+712
+01:04:31,332 --> 01:04:37,593
+The first stars, in theory, were made
+almost entirely of hydrogen and helium,
+
+713
+01:04:37,633 --> 01:04:43,380
+with no heavier elements at all,
+because none had yet been made.
+
+714
+01:04:44,530 --> 01:04:47,813
+No such star has been observed directly,
+
+715
+01:04:47,853 --> 01:04:53,936
+so what follows is based on computer
+models, not direct evidence.
+
+716
+01:04:57,646 --> 01:05:00,773
+In the models, a cloud of gas inside a small
+
+717
+01:05:00,813 --> 01:05:05,057
+dark matter halo cooled
+slowly and collapsed.
+
+718
+01:05:06,207 --> 01:05:10,633
+Because there were no heavy
+elements to help it radiate heat,
+
+719
+01:05:10,673 --> 01:05:12,913
+the gas stayed relatively warm,
+
+720
+01:05:12,953 --> 01:05:18,848
+and the clumps that formed were more
+massive than typical stars today.
+
+721
+01:05:19,998 --> 01:05:23,613
+Many simulations suggest that
+the first stars could have
+
+722
+01:05:23,653 --> 01:05:28,439
+been tens to hundreds of
+times the mass of the Sun.
+
+723
+01:05:29,589 --> 01:05:34,393
+Some more recent simulations suggest
+that the clouds fragmented into
+
+724
+01:05:34,433 --> 01:05:40,452
+smaller pieces, so that lower-mass
+stars might also have formed.
+
+725
+01:05:44,162 --> 01:05:48,713
+A star of that mass would have
+been extremely hot and bright,
+
+726
+01:05:48,753 --> 01:05:53,989
+and it would have lived only a short
+time, perhaps a few million years.
+
+727
+01:05:55,139 --> 01:06:00,673
+Its ultraviolet light would have
+heated and ionised the gas around it,
+
+728
+01:06:00,713 --> 01:06:04,340
+stripping electrons from hydrogen atoms.
+
+729
+01:06:05,490 --> 01:06:11,933
+These stars would also have ended their
+lives in explosions, called supernovae,
+
+730
+01:06:11,973 --> 01:06:16,336
+which would have spread the first
+heavier elements into space.
+
+731
+01:06:17,486 --> 01:06:23,913
+That is how the universe began to be
+enriched with carbon, oxygen and iron.
+
+732
+01:06:27,623 --> 01:06:30,933
+As more stars and galaxies formed,
+
+733
+01:06:30,973 --> 01:06:36,772
+their ultraviolet light created
+expanding bubbles of ionised gas.
+
+734
+01:06:37,922 --> 01:06:41,173
+Eventually these bubbles overlapped,
+
+735
+01:06:41,213 --> 01:06:45,912
+and most of the hydrogen in
+the universe was ionised again.
+
+736
+01:06:47,062 --> 01:06:50,503
+This phase is called reionisation.
+
+737
+01:06:51,653 --> 01:06:56,533
+Measurements of the microwave background
+polarisation suggest that it was
+
+738
+01:06:56,573 --> 01:07:03,500
+halfway through at about five to 600
+million years after the Big Bang.
+
+739
+01:07:04,650 --> 01:07:08,273
+Observations of distant quasars show that
+
+740
+01:07:08,313 --> 01:07:11,890
+it was complete by around a billion years.
+
+741
+01:07:15,600 --> 01:07:19,179
+Quasar spectra give a direct clue.
+
+742
+01:07:20,329 --> 01:07:25,513
+Light from distant quasars passes
+through the intergalactic gas on its way
+
+743
+01:07:25,553 --> 01:07:29,813
+to us, and if the gas is neutral hydrogen,
+
+744
+01:07:29,853 --> 01:07:33,665
+it absorbs light at a specific wavelength.
+
+745
+01:07:34,815 --> 01:07:40,793
+At redshifts beyond about six, quasar
+spectra show strong absorption,
+
+746
+01:07:40,833 --> 01:07:45,017
+indicating that the gas
+was still partly neutral.
+
+747
+01:07:46,167 --> 01:07:50,901
+At lower redshifts, the gas
+is nearly fully ionised.
+
+748
+01:07:52,051 --> 01:07:55,793
+This is why astronomers
+believe that reionisation
+
+749
+01:07:55,833 --> 01:08:00,253
+finished around a billion
+years after the Big Bang.
+
+750
+01:08:03,963 --> 01:08:10,153
+The James Webb Space Telescope,
+launched in December 2021,
+
+751
+01:08:10,193 --> 01:08:13,922
+was designed in part to study this era.
+
+752
+01:08:15,072 --> 01:08:19,593
+Its infrared instruments can detect
+light from very distant galaxies
+
+753
+01:08:19,633 --> 01:08:26,286
+that has been stretched out of the
+visible range by cosmic expansion.
+
+754
+01:08:27,436 --> 01:08:32,373
+It is also searching for signs of
+the first stars, such as the faint
+
+755
+01:08:32,413 --> 01:08:39,387
+spectral signature of helium ionised
+in a gas with no heavy elements.
+
+756
+01:08:40,537 --> 01:08:43,253
+As of now, there are candidates,
+
+757
+01:08:43,293 --> 01:08:49,301
+but no confirmed detection of
+a pure Population III system.
+
+758
+01:08:53,011 --> 01:08:57,849
+Webb has found galaxies
+at remarkably early times.
+
+759
+01:08:58,999 --> 01:09:04,093
+The galaxy JADES-GS-z14-0 was reported
+
+760
+01:09:04,133 --> 01:09:08,833
+in 2024 at a redshift of about fourteen,
+
+761
+01:09:08,873 --> 01:09:14,297
+seen as it was about 300 million
+years after the Big Bang.
+
+762
+01:09:15,447 --> 01:09:20,133
+Its spectrum shows oxygen, which
+means that earlier generations
+
+763
+01:09:20,173 --> 01:09:25,050
+of stars had already made
+and spread heavy elements.
+
+764
+01:09:26,200 --> 01:09:31,893
+The discovery suggests that the first
+generations of stars formed and died very
+
+765
+01:09:31,933 --> 01:09:38,996
+quickly, and that early galaxies became
+chemically enriched at a rapid pace.
+
+766
+01:09:42,706 --> 01:09:46,988
+The first supernovae
+mattered for another reason.
+
+767
+01:09:48,138 --> 01:09:50,953
+They seeded the gas with
+the first heavy elements,
+
+768
+01:09:50,993 --> 01:09:55,241
+which changed how later gas could cool.
+
+769
+01:09:56,391 --> 01:10:02,453
+With carbon and oxygen, as well as dust,
+gas clouds could radiate heat more
+
+770
+01:10:02,493 --> 01:10:09,023
+efficiently and fragment into smaller
+stars, like those around us today.
+
+771
+01:10:10,173 --> 01:10:17,023
+This is believed to be why star formation
+shifted over time toward lower masses.
+
+772
+01:10:18,173 --> 01:10:22,773
+Population II stars, with small
+amounts of heavy elements,
+
+773
+01:10:22,813 --> 01:10:28,089
+followed, and then Population
+I stars like the Sun.
+
+774
+01:10:31,799 --> 01:10:36,479
+We can also study the first
+stars through their descendants.
+
+775
+01:10:37,629 --> 01:10:44,073
+Some very old stars in our galaxy
+have extremely low amounts of iron,
+
+776
+01:10:44,113 --> 01:10:47,413
+and their composition appears
+to match the explosions
+
+777
+01:10:47,453 --> 01:10:51,697
+of single massive first-generation stars.
+
+778
+01:10:52,847 --> 01:10:57,193
+One such star, found by
+astronomers in Australia,
+
+779
+01:10:57,233 --> 01:11:02,291
+has an iron content less than
+a ten-millionth of the Sun's.
+
+780
+01:11:03,441 --> 01:11:06,073
+Such stars are like fossils,
+
+781
+01:11:06,113 --> 01:11:10,698
+preserving the chemical fingerprints
+of the first supernovae.
+
+782
+01:11:14,408 --> 01:11:19,713
+So the first stars lit the
+universe, ended the Dark Ages,
+
+783
+01:11:19,753 --> 01:11:22,753
+and began the long process
+of making the chemical
+
+784
+01:11:22,793 --> 01:11:27,195
+elements that would later
+form planets and people.
+
+785
+01:11:28,345 --> 01:11:32,020
+They were short-lived
+and probably brilliant.
+
+786
+01:11:33,170 --> 01:11:38,006
+We cannot yet see them, but we are
+beginning to see their effects.
+
+787
+01:11:39,156 --> 01:11:40,793
+In the next chapter,
+
+788
+01:11:40,833 --> 01:11:46,146
+we follow their successors as they
+gathered into the first galaxies.
+
+789
+01:11:50,500 --> 01:11:53,782
+Chapter Ten. The First Galaxies.
+
+790
+01:11:56,132 --> 01:12:01,320
+In July 2022, the world
+saw the first full-color
+
+791
+01:12:01,360 --> 01:12:05,560
+images from the James Webb Space Telescope.
+
+792
+01:12:06,710 --> 01:12:12,140
+One of them, a view of the
+galaxy cluster SMACS 0723,
+
+793
+01:12:12,180 --> 01:12:15,580
+showed thousands of galaxies,
+
+794
+01:12:15,620 --> 01:12:20,739
+including faint ones seen as they were
+more than thirteen billion years ago.
+
+795
+01:12:21,889 --> 01:12:25,280
+The cluster's gravity acts as a lens,
+
+796
+01:12:25,320 --> 01:12:29,969
+bending and magnifying the
+light of galaxies behind it.
+
+797
+01:12:31,119 --> 01:12:34,180
+The image is a reminder
+that looking out into
+
+798
+01:12:34,220 --> 01:12:38,541
+the universe is also looking back in time.
+
+799
+01:12:42,251 --> 01:12:45,320
+Before Webb, the Hubble Space Telescope had
+
+800
+01:12:45,360 --> 01:12:49,433
+been revealing early galaxies for decades.
+
+801
+01:12:50,583 --> 01:12:53,740
+In the Hubble Ultra Deep Field, small,
+
+802
+01:12:53,780 --> 01:12:57,780
+faint, irregular galaxies fill the frame,
+
+803
+01:12:57,820 --> 01:13:02,466
+many of them seen less than a
+billion years after the Big Bang.
+
+804
+01:13:03,616 --> 01:13:09,594
+Compared with the grand spirals nearby,
+they are smaller and more chaotic.
+
+805
+01:13:10,744 --> 01:13:16,546
+They are the building blocks from which
+larger galaxies would later assemble.
+
+806
+01:13:20,256 --> 01:13:22,815
+How do galaxies form?
+
+807
+01:13:23,965 --> 01:13:27,100
+In the standard picture, dark matter halos,
+
+808
+01:13:27,140 --> 01:13:32,490
+which grew from the initial
+ripples, pulled in ordinary gas.
+
+809
+01:13:33,640 --> 01:13:40,235
+The gas cooled and settled into a
+rotating disc, and began to form stars.
+
+810
+01:13:41,385 --> 01:13:46,040
+Small halos formed first, and
+merged to form larger ones,
+
+811
+01:13:46,080 --> 01:13:49,272
+in a hierarchical process.
+
+812
+01:13:50,422 --> 01:13:55,640
+This picture is supported by large
+computer simulations such as Illustris
+
+813
+01:13:55,680 --> 01:14:02,626
+and EAGLE, which can reproduce many
+properties of galaxies we see today.
+
+814
+01:14:06,336 --> 01:14:12,967
+Mergers were common in the early universe,
+when galaxies were closer together.
+
+815
+01:14:14,117 --> 01:14:18,720
+When two galaxies collide, the
+stars rarely hit one another,
+
+816
+01:14:18,760 --> 01:14:21,749
+since they are so far apart.
+
+817
+01:14:22,899 --> 01:14:26,240
+But the gas clouds do,
+and they are compressed,
+
+818
+01:14:26,280 --> 01:14:29,440
+triggering bursts of star formation.
+
+819
+01:14:30,590 --> 01:14:36,478
+In time, the merging galaxies
+settle into a single, larger system.
+
+820
+01:14:37,628 --> 01:14:42,540
+Elliptical galaxies are thought
+to be the result of such mergers,
+
+821
+01:14:42,580 --> 01:14:47,671
+whereas spiral discs formed
+in quieter circumstances.
+
+822
+01:14:51,381 --> 01:14:57,078
+One surprise from Webb is how many
+bright, early galaxies there are.
+
+823
+01:14:58,228 --> 01:15:03,862
+Before launch, models predicted
+only a few at redshifts above ten.
+
+824
+01:15:05,012 --> 01:15:11,190
+Webb found more than expected, some
+apparently very luminous and massive.
+
+825
+01:15:12,340 --> 01:15:17,160
+Some of the first reports suggested
+masses that would challenge the standard
+
+826
+01:15:17,200 --> 01:15:23,991
+model, but follow-up observations
+have lowered many of those estimates.
+
+827
+01:15:25,141 --> 01:15:30,120
+At present, most researchers believe
+the observations can be reconciled
+
+828
+01:15:30,160 --> 01:15:34,640
+with the standard model, through
+efficient star formation,
+
+829
+01:15:34,680 --> 01:15:42,113
+bursty star formation, or errors in mass
+estimates, but the debate continues.
+
+830
+01:15:45,823 --> 01:15:52,160
+Webb has also found a population of
+compact red objects at early times,
+
+831
+01:15:52,200 --> 01:15:54,593
+nicknamed little red dots.
+
+832
+01:15:55,743 --> 01:15:58,619
+Their nature is not settled.
+
+833
+01:15:59,769 --> 01:16:02,800
+Some may contain growing black holes,
+
+834
+01:16:02,840 --> 01:16:08,074
+others may be dense clusters of
+stars, and some may be a mix.
+
+835
+01:16:09,224 --> 01:16:14,280
+They are a good example of a field where
+the data are new and the interpretation
+
+836
+01:16:14,320 --> 01:16:20,988
+is still being worked out, which
+makes it an exciting area of research.
+
+837
+01:16:24,698 --> 01:16:27,806
+Galaxies come in different shapes.
+
+838
+01:16:28,956 --> 01:16:35,202
+Spiral galaxies, such as ours,
+have flat rotating discs with arms.
+
+839
+01:16:36,352 --> 01:16:41,702
+Elliptical galaxies are smooth
+and rounder, with older stars.
+
+840
+01:16:42,852 --> 01:16:47,302
+Irregular galaxies have
+no regular structure.
+
+841
+01:16:48,452 --> 01:16:52,286
+The proportions change over cosmic time.
+
+842
+01:16:53,436 --> 01:16:57,595
+Early on, most galaxies
+were small and irregular.
+
+843
+01:16:58,745 --> 01:17:04,220
+Mature spiral discs became common
+some billions of years later,
+
+844
+01:17:04,260 --> 01:17:09,700
+and the most massive elliptical
+galaxies assembled their stars early,
+
+845
+01:17:09,740 --> 01:17:13,095
+though their final structure formed later.
+
+846
+01:17:16,805 --> 01:17:19,780
+Astronomers have measured
+how fast the universe
+
+847
+01:17:19,820 --> 01:17:23,664
+has formed stars throughout its history.
+
+848
+01:17:24,814 --> 01:17:29,760
+The rate rose from the earliest times,
+reached a peak about ten billion
+
+849
+01:17:29,800 --> 01:17:36,912
+years ago, an era sometimes called
+cosmic noon, and has declined since.
+
+850
+01:17:38,062 --> 01:17:44,143
+Today, the universe forms stars at
+only a small fraction of its peak rate.
+
+851
+01:17:45,293 --> 01:17:50,980
+In that sense, the universe has already
+passed the busiest time of its life,
+
+852
+01:17:51,020 --> 01:17:56,849
+and most of the stars that will ever
+form have already formed, though not all.
+
+853
+01:18:00,559 --> 01:18:05,424
+Gravitational lensing helps
+us see the early galaxies.
+
+854
+01:18:06,574 --> 01:18:11,380
+Massive galaxy clusters bend
+the light of more distant ones,
+
+855
+01:18:11,420 --> 01:18:16,976
+magnifying them, sometimes
+by factors of tens or more.
+
+856
+01:18:18,126 --> 01:18:24,438
+Hubble's Frontier Fields programme used
+this effect, and Webb continues it.
+
+857
+01:18:25,588 --> 01:18:30,000
+Individual lensed stars, seen
+at nearly the earliest times,
+
+858
+01:18:30,040 --> 01:18:32,796
+have even been detected.
+
+859
+01:18:33,946 --> 01:18:36,640
+One star, nicknamed Earendel,
+
+860
+01:18:36,680 --> 01:18:42,311
+was seen as it was about 900
+million years after the Big Bang.
+
+861
+01:18:46,021 --> 01:18:52,329
+By about a billion years after the Big
+Bang, the universe contained a growing
+
+862
+01:18:52,369 --> 01:18:56,479
+number of galaxies, glowing
+with newly made stars,
+
+863
+01:18:56,519 --> 01:18:59,492
+and surrounded by ionised gas.
+
+864
+01:19:00,642 --> 01:19:04,000
+Their light, stretched by
+the expansion of space,
+
+865
+01:19:04,040 --> 01:19:06,870
+is the light Webb now collects.
+
+866
+01:19:08,020 --> 01:19:12,260
+In the next chapter, we look at
+something extraordinary in the centres
+
+867
+01:19:12,300 --> 01:19:18,130
+of many of these galaxies:
+black holes of enormous mass.
+
+868
+01:19:22,500 --> 01:19:25,485
+Chapter Eleven. Black Holes.
+
+869
+01:19:27,835 --> 01:19:31,780
+Near the centre of almost
+every large galaxy,
+
+870
+01:19:31,820 --> 01:19:35,791
+astronomers find a supermassive black hole.
+
+871
+01:19:36,941 --> 01:19:41,840
+A black hole is a region where
+gravity is so strong that nothing,
+
+872
+01:19:41,880 --> 01:19:48,293
+not even light, can escape from inside
+a boundary called the event horizon.
+
+873
+01:19:49,442 --> 01:19:54,420
+The idea arises from
+Einstein's general relativity,
+
+874
+01:19:54,460 --> 01:20:01,435
+and its mathematics was first worked
+out by Karl Schwarzschild in 1916.
+
+875
+01:20:02,585 --> 01:20:08,592
+For a long time, black holes were
+thought of as theoretical curiosities.
+
+876
+01:20:09,742 --> 01:20:13,326
+The evidence now shows that they are real.
+
+877
+01:20:17,036 --> 01:20:19,980
+At the centre of our own Milky Way lies
+
+878
+01:20:20,020 --> 01:20:24,607
+a compact object called Sagittarius A star.
+
+879
+01:20:25,757 --> 01:20:30,852
+For nearly 30 years, astronomers
+tracked stars orbiting it.
+
+880
+01:20:32,002 --> 01:20:37,960
+One star, called S2, completes
+an orbit in about sixteen years,
+
+881
+01:20:38,000 --> 01:20:41,558
+passing within a few
+light-hours of the centre.
+
+882
+01:20:42,708 --> 01:20:46,080
+The orbits show that an
+object of about four million
+
+883
+01:20:46,120 --> 01:20:52,032
+times the mass of the Sun is
+packed into a tiny region.
+
+884
+01:20:53,182 --> 01:20:56,700
+For this work, Reinhard
+Genzel and Andrea Ghez
+
+885
+01:20:56,740 --> 01:21:02,261
+shared the Nobel Prize in Physics in 2020.
+
+886
+01:21:05,971 --> 01:21:09,500
+In April 2019, the Event
+
+887
+01:21:09,540 --> 01:21:13,060
+Horizon Telescope collaboration released
+
+888
+01:21:13,100 --> 01:21:19,961
+the first image of a black hole's
+shadow, in the galaxy Messier 87.
+
+889
+01:21:21,111 --> 01:21:25,560
+It showed a glowing ring of
+hot gas around a dark centre,
+
+890
+01:21:25,600 --> 01:21:30,073
+about six and a half billion
+times the mass of the Sun.
+
+891
+01:21:31,223 --> 01:21:38,519
+In 2022, they released a similar
+image of Sagittarius A star.
+
+892
+01:21:39,669 --> 01:21:43,820
+The images match the predictions
+of general relativity,
+
+893
+01:21:43,860 --> 01:21:49,628
+and they are among the most striking
+observations in modern astronomy.
+
+894
+01:21:53,338 --> 01:21:59,560
+When gas falls toward a supermassive
+black hole, it forms a hot spinning disc,
+
+895
+01:21:59,600 --> 01:22:05,150
+and can shine more brightly than
+all the stars in its galaxy.
+
+896
+01:22:06,300 --> 01:22:09,240
+Such objects are called quasars,
+
+897
+01:22:09,280 --> 01:22:16,284
+which were first discovered in the 1960s
+as mysterious bright radio sources.
+
+898
+01:22:17,434 --> 01:22:20,520
+Their spectra were
+redshifted so much that they
+
+899
+01:22:20,560 --> 01:22:25,025
+had to be very distant,
+and extremely luminous.
+
+900
+01:22:26,175 --> 01:22:31,460
+We now understand them as supermassive
+black holes that are actively feeding,
+
+901
+01:22:31,500 --> 01:22:36,289
+and they can launch
+powerful jets of particles.
+
+902
+01:22:39,999 --> 01:22:45,157
+One puzzle is how supermassive
+black holes grew so early.
+
+903
+01:22:46,307 --> 01:22:51,120
+Quasars have been found when the universe
+was less than a billion years old,
+
+904
+01:22:51,160 --> 01:22:56,710
+containing black holes of
+a billion solar masses.
+
+905
+01:22:57,860 --> 01:23:01,040
+A black hole can only grow so fast,
+
+906
+01:23:01,080 --> 01:23:06,017
+because the radiation from
+infalling matter pushes outward.
+
+907
+01:23:07,167 --> 01:23:11,820
+Explanations include the collapse
+of massive gas clouds into large
+
+908
+01:23:11,860 --> 01:23:18,844
+seed black holes, rapid mergers,
+or periods of faster accretion.
+
+909
+01:23:19,994 --> 01:23:25,220
+Webb has now found active black
+holes at even earlier times,
+
+910
+01:23:25,260 --> 01:23:27,908
+and the question remains open.
+
+911
+01:23:31,618 --> 01:23:36,028
+Black holes also form
+when massive stars die.
+
+912
+01:23:37,178 --> 01:23:43,080
+When a star more than about twenty times
+the mass of the Sun exhausts its fuel,
+
+913
+01:23:43,120 --> 01:23:46,525
+its core may collapse into a black hole.
+
+914
+01:23:47,675 --> 01:23:52,020
+Hundreds of such stellar-mass black
+holes are suspected in our galaxy,
+
+915
+01:23:52,060 --> 01:23:57,340
+and a few dozen are
+confirmed in X-ray binaries,
+
+916
+01:23:57,380 --> 01:24:02,074
+where a black hole pulls
+gas from a companion star.
+
+917
+01:24:03,224 --> 01:24:09,615
+These are smaller, with masses of a few
+to a few tens of times that of the Sun.
+
+918
+01:24:13,325 --> 01:24:18,740
+In September 2015, the LIGO
+detectors in the United States
+
+919
+01:24:18,780 --> 01:24:23,000
+detected gravitational
+waves for the first time,
+
+920
+01:24:23,040 --> 01:24:28,960
+ripples in space-time produced by
+two black holes, each about 30 times
+
+921
+01:24:29,000 --> 01:24:35,855
+the mass of the Sun, merging about
+1.3 billion light-years away.
+
+922
+01:24:37,005 --> 01:24:43,680
+This confirmed another prediction of
+general relativity, made a century earlier.
+
+923
+01:24:44,830 --> 01:24:49,620
+Since then, the LIGO, Virgo and
+KAGRA detectors have recorded
+
+924
+01:24:49,660 --> 01:24:55,130
+hundreds of mergers of black
+holes and neutron stars.
+
+925
+01:24:56,280 --> 01:24:59,900
+Rainer Weiss, Barry Barish
+and Kip Thorne received
+
+926
+01:24:59,940 --> 01:25:04,234
+the Nobel Prize in 2017.
+
+927
+01:25:07,944 --> 01:25:12,647
+Black holes also influence
+the galaxies around them.
+
+928
+01:25:13,797 --> 01:25:18,280
+Jets and winds from an active
+black hole can heat the gas,
+
+929
+01:25:18,320 --> 01:25:22,716
+blow it out, and slow the
+formation of new stars.
+
+930
+01:25:23,866 --> 01:25:26,284
+This is called feedback.
+
+931
+01:25:27,434 --> 01:25:33,720
+It appears to explain why the largest
+galaxies stopped forming stars long ago,
+
+932
+01:25:33,760 --> 01:25:36,560
+and why the mass of a central black hole
+
+933
+01:25:36,600 --> 01:25:41,172
+correlates with the
+properties of its host galaxy.
+
+934
+01:25:42,322 --> 01:25:45,440
+How exactly the black hole
+and the galaxy influence
+
+935
+01:25:45,480 --> 01:25:50,174
+one another remains an active area of study.
+
+936
+01:25:53,884 --> 01:25:57,020
+The most extreme properties of black holes,
+
+937
+01:25:57,060 --> 01:26:02,170
+such as what happens at the
+very centre, are not understood.
+
+938
+01:26:03,320 --> 01:26:09,820
+General relativity suggests a point of
+infinite density called a singularity,
+
+939
+01:26:09,860 --> 01:26:13,220
+but most physicists expect that new physics,
+
+940
+01:26:13,260 --> 01:26:18,317
+a theory of quantum gravity,
+will change this picture.
+
+941
+01:26:19,467 --> 01:26:24,169
+That makes black holes laboratories
+at the edge of our knowledge.
+
+942
+01:26:25,319 --> 01:26:28,880
+Everything we can observe of
+them, from outside the horizon,
+
+943
+01:26:28,920 --> 01:26:33,464
+matches general relativity so far.
+
+944
+01:26:37,174 --> 01:26:40,420
+So the centres of galaxies hold dark,
+
+945
+01:26:40,460 --> 01:26:45,091
+immensely dense objects that
+shaped how galaxies grew.
+
+946
+01:26:46,241 --> 01:26:51,440
+In the next chapter, we step back to
+see the grandest pattern of all, the way
+
+947
+01:26:51,480 --> 01:26:58,710
+galaxies are arranged in a great cosmic
+web, spanning billions of light-years.
+
+948
+01:27:03,067 --> 01:27:06,263
+Chapter Twelve. The Cosmic Web.
+
+949
+01:27:08,613 --> 01:27:11,847
+If we could see the whole universe at once,
+
+950
+01:27:11,887 --> 01:27:15,629
+we would not see galaxies
+scattered at random.
+
+951
+01:27:16,779 --> 01:27:21,967
+We would see them arranged in a vast
+network of filaments and sheets,
+
+952
+01:27:22,007 --> 01:27:26,840
+surrounding enormous nearly
+empty regions called voids.
+
+953
+01:27:27,990 --> 01:27:30,654
+This is the cosmic web.
+
+954
+01:27:31,804 --> 01:27:35,407
+It spans hundreds of
+millions of light-years,
+
+955
+01:27:35,447 --> 01:27:39,432
+and it is the largest structure
+known in the universe.
+
+956
+01:27:40,582 --> 01:27:44,567
+It grew from the tiny
+ripples left by inflation,
+
+957
+01:27:44,607 --> 01:27:48,124
+shaped by gravity and by dark matter.
+
+958
+01:27:51,834 --> 01:27:57,664
+We know about the web from surveys
+that measure the distances of galaxies.
+
+959
+01:27:58,814 --> 01:28:02,887
+In the 1980s, the first
+redshift surveys revealed
+
+960
+01:28:02,927 --> 01:28:07,214
+that galaxies lie along walls and filaments.
+
+961
+01:28:08,364 --> 01:28:14,740
+The most famous of these is the
+Great Wall, discovered in 1989.
+
+962
+01:28:15,890 --> 01:28:20,767
+Later surveys, such as the Sloan
+Digital Sky Survey and the Two-degree
+
+963
+01:28:20,807 --> 01:28:25,597
+Field survey, mapped the positions
+of hundreds of thousands,
+
+964
+01:28:25,637 --> 01:28:31,118
+then millions, of galaxies,
+showing the web in detail.
+
+965
+01:28:34,828 --> 01:28:40,927
+More recently, the Dark Energy
+Spectroscopic Instrument in Arizona has
+
+966
+01:28:40,967 --> 01:28:46,521
+been mapping millions of galaxies
+and quasars in three dimensions.
+
+967
+01:28:47,671 --> 01:28:50,447
+Its data are being used
+to measure the expansion
+
+968
+01:28:50,487 --> 01:28:54,862
+history of the universe with high precision.
+
+969
+01:28:56,012 --> 01:29:01,699
+The European Space Agency's
+Euclid mission, launched in 2023,
+
+970
+01:29:01,739 --> 01:29:08,626
+is mapping the shapes and distances
+of billions of galaxies across a third
+
+971
+01:29:08,666 --> 01:29:12,690
+of the sky, and the first part of its first
+
+972
+01:29:12,730 --> 01:29:17,059
+large data release was published in 2026.
+
+973
+01:29:20,769 --> 01:29:24,002
+Between the filaments lie the voids.
+
+974
+01:29:25,152 --> 01:29:31,507
+These are huge regions, tens to hundreds
+of millions of light-years across,
+
+975
+01:29:31,547 --> 01:29:35,005
+with far fewer galaxies than average.
+
+976
+01:29:36,155 --> 01:29:42,996
+They are not entirely empty, but contain
+a thin scattering of galaxies and gas.
+
+977
+01:29:44,146 --> 01:29:49,801
+Voids grow as the universe expands,
+and they are useful probes.
+
+978
+01:29:50,951 --> 01:29:56,427
+Because they are less affected by
+complicated processes within galaxies,
+
+979
+01:29:56,467 --> 01:30:03,644
+their shapes and sizes give clean
+information about gravity and dark energy.
+
+980
+01:30:07,354 --> 01:30:12,011
+Our own galaxy sits in a
+modest place in this web.
+
+981
+01:30:13,161 --> 01:30:16,507
+The Milky Way belongs to the Local Group,
+
+982
+01:30:16,547 --> 01:30:20,958
+a small group of galaxies
+including Andromeda.
+
+983
+01:30:22,108 --> 01:30:25,707
+The Local Group lies on the
+outskirts of the Virgo Cluster,
+
+984
+01:30:25,747 --> 01:30:29,347
+and is part of a larger structure called
+
+985
+01:30:29,387 --> 01:30:33,047
+the Laniakea Supercluster, a name from
+
+986
+01:30:33,087 --> 01:30:35,707
+Hawaiian meaning immense heaven,
+
+987
+01:30:35,747 --> 01:30:41,267
+defined in 2014 from
+the motions of galaxies.
+
+988
+01:30:42,417 --> 01:30:47,008
+Its extent is about 500 million light-years.
+
+989
+01:30:50,718 --> 01:30:54,107
+The sound waves in the early plasma left
+
+990
+01:30:54,147 --> 01:30:58,147
+an imprint on the distribution of galaxies.
+
+991
+01:30:59,297 --> 01:31:04,907
+Galaxies are slightly more likely to
+be found about 500 million light-years
+
+992
+01:31:04,947 --> 01:31:07,747
+apart than at other separations,
+
+993
+01:31:07,787 --> 01:31:12,565
+a pattern called baryon
+acoustic oscillations.
+
+994
+01:31:13,715 --> 01:31:17,425
+This distance acts as a standard ruler.
+
+995
+01:31:18,575 --> 01:31:24,707
+By measuring its apparent size at different
+times in cosmic history, astronomers
+
+996
+01:31:24,747 --> 01:31:31,538
+measure how the universe has expanded,
+and test the nature of dark energy.
+
+997
+01:31:35,248 --> 01:31:41,748
+Most of the ordinary matter in the
+cosmic web is not in galaxies at all.
+
+998
+01:31:42,898 --> 01:31:46,362
+It is in diffuse gas in the filaments.
+
+999
+01:31:47,512 --> 01:31:52,876
+Measurements of this gas are
+difficult, since it is thin and faint.
+
+1000
+01:31:54,026 --> 01:31:59,267
+In recent years, astronomers
+have used fast radio bursts,
+
+1001
+01:31:59,307 --> 01:32:02,747
+brief flashes of radio
+waves from distant galaxies,
+
+1002
+01:32:02,787 --> 01:32:08,027
+to weigh the gas along their paths,
+and have found that it accounts
+
+1003
+01:32:08,067 --> 01:32:13,829
+for much of the ordinary matter that
+earlier surveys could not locate.
+
+1004
+01:32:14,979 --> 01:32:20,888
+The gas of the web is, in effect,
+the universe's missing normal matter.
+
+1005
+01:32:24,598 --> 01:32:28,987
+At the intersections of
+filaments lie galaxy clusters,
+
+1006
+01:32:29,027 --> 01:32:34,447
+the largest gravitationally bound
+objects, with hundreds to thousands
+
+1007
+01:32:34,487 --> 01:32:40,966
+of galaxies and masses up to a
+quadrillion times the mass of the Sun.
+
+1008
+01:32:42,116 --> 01:32:44,927
+Most of their mass is dark matter,
+
+1009
+01:32:44,967 --> 01:32:51,135
+and most of their ordinary matter
+is hot gas, which shines in X-rays.
+
+1010
+01:32:52,285 --> 01:32:55,927
+In 1933, Fritz Zwicky measured the
+
+1011
+01:32:55,967 --> 01:32:59,747
+motions of galaxies in the Coma Cluster,
+
+1012
+01:32:59,787 --> 01:33:04,506
+and concluded that there must be
+much more mass than could be seen.
+
+1013
+01:33:05,656 --> 01:33:09,417
+It was one of the earliest
+hints of dark matter.
+
+1014
+01:33:13,127 --> 01:33:18,435
+The growth of the web has also
+been affected by dark energy.
+
+1015
+01:33:19,585 --> 01:33:25,167
+About five billion years ago, the expansion
+of the universe began to accelerate,
+
+1016
+01:33:25,207 --> 01:33:29,727
+a discovery announced in 1998 by
+
+1017
+01:33:29,767 --> 01:33:33,427
+two teams studying distant supernovae,
+
+1018
+01:33:33,467 --> 01:33:38,792
+and recognised with the Nobel Prize in 2011.
+
+1019
+01:33:39,942 --> 01:33:44,655
+As the expansion accelerates,
+structure growth slows.
+
+1020
+01:33:45,805 --> 01:33:49,227
+Clusters stop gathering
+new material, and the web,
+
+1021
+01:33:49,267 --> 01:33:53,149
+in effect, freezes into its present form.
+
+1022
+01:33:54,299 --> 01:33:57,427
+Dark energy, which makes up about two thirds
+
+1023
+01:33:57,467 --> 01:34:02,266
+of the cosmic energy
+budget, is not understood.
+
+1024
+01:34:05,976 --> 01:34:11,367
+So the universe has a structure on the
+largest scales, a web of dark matter
+
+1025
+01:34:11,407 --> 01:34:18,339
+and gas with galaxies strung along it
+like drops of dew on a spider's thread.
+
+1026
+01:34:19,489 --> 01:34:22,864
+We are somewhere in it, in a quiet part.
+
+1027
+01:34:24,014 --> 01:34:29,127
+In the next chapters, we zoom in, to
+the lives of stars within galaxies,
+
+1028
+01:34:29,167 --> 01:34:33,990
+and the way they made the
+elements of which we are made.
+
+1029
+01:34:38,367 --> 01:34:41,767
+Chapter Thirteen. How Stars Live.
+
+1030
+01:34:44,117 --> 01:34:48,146
+Stars are born in clouds of gas and dust.
+
+1031
+01:34:49,296 --> 01:34:53,107
+In our galaxy, enormous clouds of cold
+
+1032
+01:34:53,147 --> 01:34:57,027
+molecular hydrogen drift between the stars.
+
+1033
+01:34:58,177 --> 01:35:03,695
+When part of a cloud becomes dense
+enough, gravity makes it collapse.
+
+1034
+01:35:04,845 --> 01:35:11,920
+As the gas falls inward, it heats up,
+forming a glowing ball called a protostar.
+
+1035
+01:35:13,070 --> 01:35:18,687
+The famous Orion Nebula,
+about 1300 light-years away,
+
+1036
+01:35:18,727 --> 01:35:23,387
+is a nearby nursery where we
+can see this process at work,
+
+1037
+01:35:23,427 --> 01:35:27,824
+with hundreds of young stars
+shining through the gas.
+
+1038
+01:35:31,534 --> 01:35:37,264
+Around a young star, leftover gas
+and dust forms a spinning disc.
+
+1039
+01:35:38,414 --> 01:35:43,237
+Jets of material are sometimes
+blown out along the poles.
+
+1040
+01:35:44,387 --> 01:35:50,018
+These discs are where planets form,
+a subject for later chapters.
+
+1041
+01:35:51,168 --> 01:35:56,467
+Radio telescopes such as ALMA in
+Chile have photographed such discs
+
+1042
+01:35:56,507 --> 01:35:58,947
+in remarkable detail,
+
+1043
+01:35:58,987 --> 01:36:04,098
+with rings and gaps that may have
+been carved by newborn planets.
+
+1044
+01:36:05,248 --> 01:36:11,549
+A star takes perhaps a few million years
+to assemble, depending on its mass.
+
+1045
+01:36:15,259 --> 01:36:18,667
+A star becomes a true
+star when its core becomes
+
+1046
+01:36:18,707 --> 01:36:23,314
+hot and dense enough for
+nuclear fusion to begin.
+
+1047
+01:36:24,464 --> 01:36:30,467
+At about ten million degrees,
+hydrogen nuclei, which are protons,
+
+1048
+01:36:30,507 --> 01:36:35,339
+can overcome their mutual
+repulsion and fuse into helium.
+
+1049
+01:36:36,489 --> 01:36:40,587
+This releases energy, in
+accordance with Einstein's
+
+1050
+01:36:40,627 --> 01:36:44,794
+famous relationship between mass and energy.
+
+1051
+01:36:45,944 --> 01:36:52,280
+The outward pressure from the energy
+balances the inward pull of gravity.
+
+1052
+01:36:53,430 --> 01:36:59,929
+A star like the Sun settles into a long,
+steady state called the main sequence.
+
+1053
+01:37:03,639 --> 01:37:07,393
+Stars on the main sequence vary widely.
+
+1054
+01:37:08,543 --> 01:37:14,167
+The Hertzsprung–Russell diagram plots
+them by temperature and luminosity,
+
+1055
+01:37:14,207 --> 01:37:19,771
+and shows that a star's mass
+largely determines where it lies.
+
+1056
+01:37:20,921 --> 01:37:25,207
+Small stars called red
+dwarfs are cool and faint,
+
+1057
+01:37:25,247 --> 01:37:28,133
+but live for trillions of years.
+
+1058
+01:37:29,283 --> 01:37:35,083
+The Sun, a yellow dwarf, will live
+about ten billion years in total.
+
+1059
+01:37:36,233 --> 01:37:39,627
+Massive blue stars burn fiercely and run
+
+1060
+01:37:39,667 --> 01:37:43,208
+out of fuel in only a few million years.
+
+1061
+01:37:44,358 --> 01:37:48,251
+Mass is destiny, in the life of a star.
+
+1062
+01:37:51,961 --> 01:37:56,407
+When a star like the Sun exhausts
+the hydrogen in its core,
+
+1063
+01:37:56,447 --> 01:38:02,281
+the core contracts and heats, while
+the outer layers swell enormously.
+
+1064
+01:38:03,431 --> 01:38:09,726
+The star becomes a red giant,
+hundreds of times larger than before.
+
+1065
+01:38:10,876 --> 01:38:13,247
+Betelgeuse, in the constellation Orion,
+
+1066
+01:38:13,287 --> 01:38:18,147
+is a massive star in a similar late stage,
+
+1067
+01:38:18,187 --> 01:38:21,007
+a red supergiant so large that,
+
+1068
+01:38:21,047 --> 01:38:27,078
+if placed where the Sun is, it
+would reach past the orbit of Mars.
+
+1069
+01:38:28,228 --> 01:38:34,419
+In the core of such stars, helium
+fuses into carbon and oxygen.
+
+1070
+01:38:38,129 --> 01:38:40,867
+A star of up to about eight times the mass
+
+1071
+01:38:40,907 --> 01:38:44,898
+of the Sun cannot fuse carbon further.
+
+1072
+01:38:46,048 --> 01:38:51,247
+It gradually sheds its outer layers,
+which form a glowing shell of gas
+
+1073
+01:38:51,287 --> 01:38:57,789
+called a planetary nebula, although the
+name has nothing to do with planets.
+
+1074
+01:38:58,939 --> 01:39:04,526
+The Ring Nebula and the Cat's
+Eye Nebula are famous examples.
+
+1075
+01:39:05,676 --> 01:39:10,687
+In the centre remains the hot,
+dense core, a white dwarf,
+
+1076
+01:39:10,727 --> 01:39:15,147
+about the size of the Earth but
+with about half the mass of the Sun,
+
+1077
+01:39:15,187 --> 01:39:19,108
+which slowly cools over billions of years.
+
+1078
+01:39:22,818 --> 01:39:26,727
+White dwarfs are supported
+not by fusion but by
+
+1079
+01:39:26,767 --> 01:39:31,542
+a quantum effect called
+electron degeneracy pressure.
+
+1080
+01:39:32,692 --> 01:39:37,907
+In 1930, Subrahmanyan
+Chandrasekhar calculated that such
+
+1081
+01:39:37,947 --> 01:39:41,344
+a star cannot be more massive than about
+
+1082
+01:39:41,384 --> 01:39:44,927
+1.4 times the mass of the Sun,
+
+1083
+01:39:44,967 --> 01:39:48,153
+now called the Chandrasekhar limit.
+
+1084
+01:39:49,303 --> 01:39:52,840
+Above this limit, a different fate awaits.
+
+1085
+01:39:53,990 --> 01:39:59,347
+White dwarfs have no more energy
+source, and will cool for longer than
+
+1086
+01:39:59,387 --> 01:40:05,074
+the present age of the universe, so
+the oldest of them are still hot.
+
+1087
+01:40:08,784 --> 01:40:14,107
+In massive stars, fusion continues
+through a series of stages,
+
+1088
+01:40:14,147 --> 01:40:17,347
+from helium to carbon, neon,
+
+1089
+01:40:17,387 --> 01:40:21,865
+oxygen and silicon, producing
+layers like an onion.
+
+1090
+01:40:23,015 --> 01:40:26,878
+Each stage lasts a shorter
+time than the last.
+
+1091
+01:40:28,028 --> 01:40:34,844
+The final stage, in which silicon is
+fused into iron, lasts only about a day.
+
+1092
+01:40:35,994 --> 01:40:42,682
+Iron cannot release energy by fusion,
+so the core has no further support.
+
+1093
+01:40:43,832 --> 01:40:47,427
+Within a fraction of a second, it collapses,
+
+1094
+01:40:47,467 --> 01:40:53,838
+and the star's outer layers fall inward
+and rebound in a supernova explosion.
+
+1095
+01:40:57,548 --> 01:41:02,707
+Supernova 1987 A, in the
+Large Magellanic Cloud,
+
+1096
+01:41:02,747 --> 01:41:07,386
+was the nearest supernova in four centuries.
+
+1097
+01:41:08,536 --> 01:41:14,447
+It was seen in February of that year, and
+it also released a burst of neutrinos,
+
+1098
+01:41:14,487 --> 01:41:18,667
+which were detected on
+Earth, confirming that most
+
+1099
+01:41:18,707 --> 01:41:23,754
+of the energy of a collapse is
+carried away by those particles.
+
+1100
+01:41:24,904 --> 01:41:29,047
+The explosion leaves behind
+either a neutron star,
+
+1101
+01:41:29,087 --> 01:41:36,188
+a city-sized ball of neutrons, or, for
+the most massive stars, a black hole.
+
+1102
+01:41:39,898 --> 01:41:43,031
+That is the great cycle of stars.
+
+1103
+01:41:44,181 --> 01:41:51,285
+They form from gas, shine by fusion, and
+return much of their material to space.
+
+1104
+01:41:52,435 --> 01:41:56,787
+In the next chapter, we see
+what this cycle has made.
+
+1105
+01:41:57,937 --> 01:42:02,807
+For almost everything around you,
+including the atoms in your body,
+
+1106
+01:42:02,847 --> 01:42:09,177
+was made inside stars that lived and
+died long before the Sun was born.
+
+1107
+01:42:13,533 --> 01:42:17,433
+Chapter Fourteen. The Elements Are Forged.
+
+1108
+01:42:19,783 --> 01:42:23,033
+After the Big Bang, the
+universe contained almost
+
+1109
+01:42:23,073 --> 01:42:28,116
+only hydrogen and helium,
+with a trace of lithium.
+
+1110
+01:42:29,266 --> 01:42:33,873
+Everything else in the periodic
+table, the carbon in your cells,
+
+1111
+01:42:33,913 --> 01:42:39,093
+the oxygen you breathe, the iron in
+your blood, the calcium in your bones,
+
+1112
+01:42:39,133 --> 01:42:44,255
+was made later, in stars
+and in stellar explosions.
+
+1113
+01:42:45,405 --> 01:42:51,613
+Astronomers often use the word metals
+for all elements heavier than helium,
+
+1114
+01:42:51,653 --> 01:42:56,812
+a usage that has nothing to do with
+the everyday meaning of the word.
+
+1115
+01:43:00,522 --> 01:43:05,061
+The first heavy element
+made in stars was carbon.
+
+1116
+01:43:06,211 --> 01:43:08,493
+In the cores of red giants,
+
+1117
+01:43:08,533 --> 01:43:13,453
+three helium nuclei fuse
+into one carbon nucleus,
+
+1118
+01:43:13,493 --> 01:43:17,231
+in a process called the
+triple-alpha reaction.
+
+1119
+01:43:18,381 --> 01:43:23,433
+In the 1950s, the astronomer
+Fred Hoyle noted that this would
+
+1120
+01:43:23,473 --> 01:43:29,029
+work only if the carbon nucleus
+had a particular energy state.
+
+1121
+01:43:30,179 --> 01:43:32,873
+Experiments soon found it.
+
+1122
+01:43:34,023 --> 01:43:38,313
+The discovery was a remarkable
+example of an astrophysical
+
+1123
+01:43:38,353 --> 01:43:43,167
+argument predicting a
+feature of nuclear physics.
+
+1124
+01:43:46,877 --> 01:43:51,713
+In 1957, Margaret Burbidge,
+Geoffrey Burbidge,
+
+1125
+01:43:51,753 --> 01:43:56,053
+William Fowler and Fred Hoyle
+published a landmark paper
+
+1126
+01:43:56,093 --> 01:44:02,271
+explaining how elements from carbon
+to uranium are made in stars.
+
+1127
+01:44:03,421 --> 01:44:05,893
+It showed how fusion proceeds in layers,
+
+1128
+01:44:05,933 --> 01:44:10,783
+and how neutron capture
+builds heavier nuclei.
+
+1129
+01:44:11,933 --> 01:44:15,349
+It is still the foundation of the field.
+
+1130
+01:44:16,499 --> 01:44:19,453
+William Fowler later shared the Nobel Prize
+
+1131
+01:44:19,493 --> 01:44:25,034
+in Physics for his part
+in this work, in 1983.
+
+1132
+01:44:28,744 --> 01:44:33,533
+Elements up to iron are made by
+fusion in the cores of stars,
+
+1133
+01:44:33,573 --> 01:44:36,006
+mostly massive ones.
+
+1134
+01:44:37,156 --> 01:44:44,033
+Oxygen, neon, magnesium, silicon,
+sulphur and calcium are produced in great
+
+1135
+01:44:44,073 --> 01:44:50,259
+quantity in massive stars and released
+when they explode as supernovae.
+
+1136
+01:44:51,409 --> 01:44:58,013
+Iron is also made in a different kind
+of explosion, a Type Ia supernova,
+
+1137
+01:44:58,053 --> 01:45:02,353
+which occurs when a white dwarf
+accumulates enough matter,
+
+1138
+01:45:02,393 --> 01:45:07,445
+from a companion or through
+a merger, to become unstable.
+
+1139
+01:45:08,595 --> 01:45:13,429
+These supernovae are also
+used as distance markers.
+
+1140
+01:45:17,139 --> 01:45:21,773
+Elements heavier than iron
+cannot be made by simple fusion,
+
+1141
+01:45:21,813 --> 01:45:25,755
+which would absorb rather
+than release energy.
+
+1142
+01:45:26,905 --> 01:45:30,871
+Instead, they are built
+by capturing neutrons.
+
+1143
+01:45:32,021 --> 01:45:36,853
+In the slow process, a nucleus
+captures neutrons gradually,
+
+1144
+01:45:36,893 --> 01:45:41,622
+in the interiors of older red giant stars.
+
+1145
+01:45:42,772 --> 01:45:46,193
+In the rapid process, called the r-process,
+
+1146
+01:45:46,233 --> 01:45:53,190
+many neutrons are captured in seconds,
+in extremely neutron-rich environments.
+
+1147
+01:45:54,340 --> 01:45:59,334
+Gold, platinum and uranium
+are made mostly this way.
+
+1148
+01:46:03,044 --> 01:46:06,853
+In August 2017, astronomers
+
+1149
+01:46:06,893 --> 01:46:10,693
+detected gravitational
+waves from two merging
+
+1150
+01:46:10,733 --> 01:46:17,291
+neutron stars, followed within hours
+by light from across the spectrum.
+
+1151
+01:46:18,441 --> 01:46:20,513
+The afterglow, called a kilonova,
+
+1152
+01:46:20,553 --> 01:46:25,013
+showed the signature of
+newly made heavy elements,
+
+1153
+01:46:25,053 --> 01:46:28,081
+including gold and platinum.
+
+1154
+01:46:29,231 --> 01:46:35,204
+This confirmed that neutron star
+mergers are a source of such elements.
+
+1155
+01:46:36,354 --> 01:46:40,233
+Whether they produce all of
+them, or whether some rare kinds
+
+1156
+01:46:40,273 --> 01:46:47,025
+of supernovae or magnetar flares also
+contribute, is still being studied.
+
+1157
+01:46:50,735 --> 01:46:54,593
+Stars return their products
+to space through winds,
+
+1158
+01:46:54,633 --> 01:46:58,057
+planetary nebulae and explosions.
+
+1159
+01:46:59,207 --> 01:47:05,593
+The gas of the interstellar medium
+is enriched and then forms new stars,
+
+1160
+01:47:05,633 --> 01:47:10,374
+in a cycle that has repeated
+through the history of the galaxy.
+
+1161
+01:47:11,524 --> 01:47:16,288
+Each generation begins with
+a little more heavy material.
+
+1162
+01:47:17,438 --> 01:47:22,050
+The first stars were nearly
+pure hydrogen and helium.
+
+1163
+01:47:23,201 --> 01:47:27,613
+The Sun, born about four and
+a half billion years ago,
+
+1164
+01:47:27,653 --> 01:47:32,499
+contains about one or two
+percent heavy elements by mass.
+
+1165
+01:47:36,209 --> 01:47:41,393
+Some of this material has been
+preserved as tiny grains of dust,
+
+1166
+01:47:41,433 --> 01:47:48,106
+which formed in stellar outflows and
+survived the journey into the solar nebula.
+
+1167
+01:47:49,256 --> 01:47:54,186
+Called presolar grains, they
+have been found in meteorites.
+
+1168
+01:47:55,336 --> 01:48:00,713
+Their isotopes carry the fingerprints
+of the specific stars where they formed,
+
+1169
+01:48:00,753 --> 01:48:03,751
+some of them older than the Sun.
+
+1170
+01:48:04,901 --> 01:48:09,213
+Holding such a grain,
+scientists are examining a piece
+
+1171
+01:48:09,253 --> 01:48:13,806
+of a star that died before
+the Solar System existed.
+
+1172
+01:48:17,516 --> 01:48:22,413
+It is a scientifically accurate
+statement that the atoms in your body,
+
+1173
+01:48:22,453 --> 01:48:26,797
+apart from hydrogen, were made in stars.
+
+1174
+01:48:27,947 --> 01:48:32,084
+The hydrogen was made
+in the Big Bang itself.
+
+1175
+01:48:33,234 --> 01:48:36,873
+The carbon, nitrogen and oxygen came from
+
+1176
+01:48:36,913 --> 01:48:40,915
+stars that lived and died before the Sun.
+
+1177
+01:48:42,065 --> 01:48:45,858
+The calcium and iron came from supernovae.
+
+1178
+01:48:47,008 --> 01:48:51,153
+The gold in jewellery, in the
+best current understanding,
+
+1179
+01:48:51,193 --> 01:48:55,308
+was probably made in neutron star mergers.
+
+1180
+01:48:56,458 --> 01:49:01,471
+The phrase star stuff is
+not a poetic exaggeration.
+
+1181
+01:49:02,621 --> 01:49:06,046
+It is a plain description of the facts.
+
+1182
+01:49:09,756 --> 01:49:15,367
+This history is also what makes the
+next steps of our story possible.
+
+1183
+01:49:16,517 --> 01:49:18,453
+Without the heavy elements,
+
+1184
+01:49:18,493 --> 01:49:24,080
+there could be no rocky planets and
+no chemistry rich enough for life.
+
+1185
+01:49:25,230 --> 01:49:29,593
+In the next chapter, we turn to
+the galaxy that produced them,
+
+1186
+01:49:29,633 --> 01:49:32,947
+and the one we call home, the Milky Way.
+
+1187
+01:49:37,300 --> 01:49:40,366
+Chapter Fifteen. The Milky Way.
+
+1188
+01:49:42,716 --> 01:49:49,370
+We live in a barred spiral galaxy, a
+flat disc of stars, gas and dust about
+
+1189
+01:49:49,410 --> 01:49:56,073
+a hundred thousand light-years across,
+with a central bulge and a bar of stars.
+
+1190
+01:49:57,223 --> 01:50:03,380
+Our Sun lies in the disc, roughly
+26,000 light-years from the centre,
+
+1191
+01:50:03,420 --> 01:50:07,787
+in a minor spiral arm called the Orion Spur.
+
+1192
+01:50:08,937 --> 01:50:15,540
+The galaxy contains somewhere between a
+hundred billion and 400 billion stars,
+
+1193
+01:50:15,580 --> 01:50:21,902
+and we cannot count them exactly, because
+most of the disc is hidden by dust.
+
+1194
+01:50:25,612 --> 01:50:31,738
+From Earth, we see the disc edge-on,
+as a luminous band across the sky.
+
+1195
+01:50:32,888 --> 01:50:37,700
+The dark lanes along it are
+not gaps but clouds of dust,
+
+1196
+01:50:37,740 --> 01:50:41,262
+absorbing the light of
+the stars behind them.
+
+1197
+01:50:42,412 --> 01:50:45,980
+Ancient peoples told
+stories about this band,
+
+1198
+01:50:46,020 --> 01:50:49,701
+and the name Milky Way
+comes from a Greek myth.
+
+1199
+01:50:50,851 --> 01:50:55,700
+In 1610, Galileo turned his telescope to it
+
+1200
+01:50:55,740 --> 01:51:00,276
+and found that it was made
+of countless faint stars.
+
+1201
+01:51:03,986 --> 01:51:06,880
+Our best map of the galaxy
+comes from the European
+
+1202
+01:51:06,920 --> 01:51:14,054
+Space Agency's Gaia
+spacecraft, launched in 2013.
+
+1203
+01:51:15,204 --> 01:51:21,160
+It measured the positions, distances
+and motions of nearly two billion stars
+
+1204
+01:51:21,200 --> 01:51:28,443
+with unprecedented accuracy, and its
+catalogues continue to produce discoveries.
+
+1205
+01:51:29,593 --> 01:51:35,400
+Gaia showed, for example, that the
+galactic disc is warped and rippled,
+
+1206
+01:51:35,440 --> 01:51:41,934
+and that stars move in patterns left
+by past encounters with other galaxies.
+
+1207
+01:51:45,644 --> 01:51:48,940
+Around the disc lies a
+roughly spherical halo,
+
+1208
+01:51:48,980 --> 01:51:55,540
+containing old stars and about a
+hundred and 50 globular clusters,
+
+1209
+01:51:55,580 --> 01:52:00,221
+which are dense balls of
+hundreds of thousands of stars.
+
+1210
+01:52:01,371 --> 01:52:06,231
+The oldest of these are around
+thirteen billion years old.
+
+1211
+01:52:07,381 --> 01:52:10,800
+Within the halo there are
+streams of stars that have been
+
+1212
+01:52:10,840 --> 01:52:15,839
+torn from small galaxies
+falling into the Milky Way.
+
+1213
+01:52:16,989 --> 01:52:19,220
+These are fossil records of mergers,
+
+1214
+01:52:19,260 --> 01:52:24,875
+which Gaia and other surveys
+are now mapping in detail.
+
+1215
+01:52:28,585 --> 01:52:34,911
+One of the most important discoveries
+from Gaia concerns a past collision.
+
+1216
+01:52:36,061 --> 01:52:40,900
+About eight to eleven billion years
+ago, our young galaxy merged with
+
+1217
+01:52:40,940 --> 01:52:48,286
+a smaller galaxy, now called
+Gaia–Enceladus, or the Gaia–Sausage.
+
+1218
+01:52:49,436 --> 01:52:53,535
+Many of the stars in the
+inner halo came from it.
+
+1219
+01:52:54,685 --> 01:52:57,590
+It is one of several mergers.
+
+1220
+01:52:58,740 --> 01:53:03,900
+The Milky Way is built, in part,
+from galaxies it has swallowed,
+
+1221
+01:53:03,940 --> 01:53:09,938
+and it is still doing so with the
+Sagittarius dwarf galaxy and others.
+
+1222
+01:53:13,648 --> 01:53:19,392
+Orbiting the Milky Way are dozens
+of small satellite galaxies.
+
+1223
+01:53:20,542 --> 01:53:24,440
+The most prominent are the Large
+and Small Magellanic Clouds,
+
+1224
+01:53:24,480 --> 01:53:29,400
+visible to the naked eye
+from the Southern Hemisphere,
+
+1225
+01:53:29,440 --> 01:53:35,098
+about a hundred and 60,200
+thousand light-years away.
+
+1226
+01:53:36,248 --> 01:53:41,680
+They are believed to be on their first
+or second approach to the Milky Way, and
+
+1227
+01:53:41,720 --> 01:53:48,424
+the stream of gas trailing behind them
+stretches across a large part of the sky.
+
+1228
+01:53:52,134 --> 01:53:57,800
+The visible disc is surrounded by
+a much larger halo of dark matter,
+
+1229
+01:53:57,840 --> 01:54:01,240
+which accounts for most
+of the galaxy's mass,
+
+1230
+01:54:01,280 --> 01:54:05,650
+about a trillion times the
+mass of the Sun in total.
+
+1231
+01:54:06,800 --> 01:54:13,309
+This is why the rotation of the galaxy
+continues to be fast at the edges.
+
+1232
+01:54:14,459 --> 01:54:19,840
+The nature of this dark matter remains
+unknown, and efforts to map its
+
+1233
+01:54:19,880 --> 01:54:21,260
+distribution,
+
+1234
+01:54:21,300 --> 01:54:27,671
+using stellar streams and the motions
+of satellite galaxies, continue.
+
+1235
+01:54:31,381 --> 01:54:37,478
+The Sun and its planets orbit the centre
+of the galaxy at a speed of about 230
+
+1236
+01:54:37,518 --> 01:54:41,240
+kilometres per second, and take roughly 230
+
+1237
+01:54:41,280 --> 01:54:45,648
+million years to complete one orbit.
+
+1238
+01:54:46,798 --> 01:54:52,828
+In the lifetime of the Sun, it has made
+about twenty trips around the galaxy.
+
+1239
+01:54:53,978 --> 01:54:59,020
+Our location, in a quiet region
+with relatively few violent events,
+
+1240
+01:54:59,060 --> 01:55:03,400
+is thought by some to be favourable to life,
+
+1241
+01:55:03,440 --> 01:55:09,718
+an idea known as the galactic
+habitable zone, though it is debated.
+
+1242
+01:55:13,428 --> 01:55:15,460
+So this is our galaxy,
+
+1243
+01:55:15,500 --> 01:55:20,804
+built from small pieces and
+enriched by generations of stars.
+
+1244
+01:55:21,954 --> 01:55:27,320
+It was in one quiet region of this
+galaxy, about four and a half billion
+
+1245
+01:55:27,360 --> 01:55:33,513
+years ago, that a cloud of gas
+began to collapse and form the Sun.
+
+1246
+01:55:34,663 --> 01:55:37,540
+In the next chapters, we follow that cloud,
+
+1247
+01:55:37,580 --> 01:55:40,973
+and the beginning of the Solar System.
+
+1248
+01:55:45,333 --> 01:55:49,096
+Chapter Sixteen. A Cloud Collapses.
+
+1249
+01:55:51,446 --> 01:55:54,313
+About four and a half billion years ago,
+
+1250
+01:55:54,353 --> 01:55:59,648
+a cloud of gas and dust in the
+Milky Way began to collapse.
+
+1251
+01:56:00,798 --> 01:56:05,333
+The cloud contained hydrogen
+and helium from the Big Bang,
+
+1252
+01:56:05,373 --> 01:56:10,793
+mixed with heavier elements
+from many generations of stars.
+
+1253
+01:56:11,943 --> 01:56:14,673
+Something may have triggered the collapse,
+
+1254
+01:56:14,713 --> 01:56:18,813
+perhaps the shock wave
+from a nearby supernova,
+
+1255
+01:56:18,853 --> 01:56:25,340
+or perhaps it simply happened as part of
+the normal evolution of a dense cloud.
+
+1256
+01:56:26,490 --> 01:56:30,553
+The evidence from meteorites
+suggests that a supernova
+
+1257
+01:56:30,593 --> 01:56:35,226
+did contribute material
+to the young solar system.
+
+1258
+01:56:38,936 --> 01:56:45,013
+As the cloud collapsed, it began to
+rotate faster and flattened into a disc,
+
+1259
+01:56:45,053 --> 01:56:49,358
+much as a spinning ball
+of pizza dough flattens.
+
+1260
+01:56:50,508 --> 01:56:55,263
+Most of the mass fell to the
+centre, forming the young Sun.
+
+1261
+01:56:56,413 --> 01:57:01,273
+The rest remained in a rotating
+disc, the solar nebula,
+
+1262
+01:57:01,313 --> 01:57:06,696
+about a hundred times as wide as the
+distance from the Earth to the Sun.
+
+1263
+01:57:07,846 --> 01:57:11,793
+Similar discs are seen
+around young stars today,
+
+1264
+01:57:11,833 --> 01:57:18,229
+and observations with ALMA reveal rings
+and gaps that hint at planets forming.
+
+1265
+01:57:21,939 --> 01:57:26,953
+The Sun began to shine when its core
+reached about ten million degrees,
+
+1266
+01:57:26,993 --> 01:57:29,988
+and hydrogen fusion began.
+
+1267
+01:57:31,138 --> 01:57:37,133
+The newborn Sun was slightly dimmer
+than today, about 70 percent as bright,
+
+1268
+01:57:37,173 --> 01:57:42,418
+but it was more active, with
+strong magnetic fields and flares.
+
+1269
+01:57:43,568 --> 01:57:47,847
+Its stellar wind helped
+blow away gas from the disc.
+
+1270
+01:57:48,997 --> 01:57:51,473
+This is called the faint young Sun,
+
+1271
+01:57:51,513 --> 01:57:56,514
+and it poses a puzzle for
+early climate, as we shall see.
+
+1272
+01:58:00,224 --> 01:58:03,708
+How do we know when the Solar System formed?
+
+1273
+01:58:04,858 --> 01:58:08,082
+The answer lies in meteorites.
+
+1274
+01:58:09,232 --> 01:58:14,473
+Some of the oldest solids in the
+Solar System are tiny white inclusions
+
+1275
+01:58:14,513 --> 01:58:19,293
+in a type of meteorite called
+a carbonaceous chondrite,
+
+1276
+01:58:19,333 --> 01:58:22,866
+rich in calcium and aluminium.
+
+1277
+01:58:24,016 --> 01:58:29,973
+Radioactive dating of these inclusions,
+using the decay of uranium to lead,
+
+1278
+01:58:30,013 --> 01:58:36,452
+gives an age of about 4.567 billion years.
+
+1279
+01:58:37,602 --> 01:58:41,999
+This is taken as the
+beginning of the Solar System.
+
+1280
+01:58:45,709 --> 01:58:51,333
+Within the same meteorites are tiny
+glassy spheres, called chondrules,
+
+1281
+01:58:51,373 --> 01:58:57,042
+which formed when dust was briefly
+heated and melted, then cooled.
+
+1282
+01:58:58,192 --> 01:59:01,013
+They record events in the early disc,
+
+1283
+01:59:01,053 --> 01:59:05,665
+although the exact heating
+mechanism is still debated.
+
+1284
+01:59:06,815 --> 01:59:11,853
+Meteorites that fell to Earth
+thus act as time capsules,
+
+1285
+01:59:11,893 --> 01:59:15,784
+preserving the composition
+of the solar nebula.
+
+1286
+01:59:16,934 --> 01:59:18,733
+Many contain minerals,
+
+1287
+01:59:18,773 --> 01:59:23,887
+organic compounds and presolar
+grains from before the Sun.
+
+1288
+01:59:27,597 --> 01:59:30,793
+In the disc, tiny dust
+grains stuck together,
+
+1289
+01:59:30,833 --> 01:59:35,322
+forming larger grains, then
+pebbles, then boulders.
+
+1290
+01:59:36,472 --> 01:59:39,168
+The growth was not easy.
+
+1291
+01:59:40,318 --> 01:59:43,113
+As objects reach a certain size,
+
+1292
+01:59:43,153 --> 01:59:48,516
+they tend to drift inward and collide
+at speeds that break them apart.
+
+1293
+01:59:49,666 --> 01:59:55,233
+Several theories describe how this
+barrier was overcome, including streaming
+
+1294
+01:59:55,273 --> 02:00:00,333
+instabilities, where clumps of pebbles
+gather and collapse under their
+
+1295
+02:00:00,373 --> 02:00:07,503
+own gravity to form planetesimals,
+objects hundreds of kilometres across.
+
+1296
+02:00:11,213 --> 02:00:15,263
+The disc was hotter near
+the Sun than far away.
+
+1297
+02:00:16,413 --> 02:00:20,690
+Close in, only rock and
+metal could stay solid.
+
+1298
+02:00:21,840 --> 02:00:27,293
+Beyond a distance called the frost line,
+at about three times the Earth–Sun
+
+1299
+02:00:27,333 --> 02:00:33,399
+distance, water could freeze, so
+there was much more solid material.
+
+1300
+02:00:34,549 --> 02:00:38,833
+This is one reason the inner
+planets are small and rocky,
+
+1301
+02:00:38,873 --> 02:00:43,848
+while the outer planets are
+large and rich in gas and ice.
+
+1302
+02:00:44,998 --> 02:00:49,897
+The same pattern is seen
+in many planetary systems.
+
+1303
+02:00:53,607 --> 02:00:57,288
+Direct observations support the picture.
+
+1304
+02:00:58,438 --> 02:01:05,253
+In 2018, the SPHERE instrument on the
+Very Large Telescope captured an image
+
+1305
+02:01:05,293 --> 02:01:12,729
+of a young planet, PDS 70 b, still
+embedded in the gap of its disc.
+
+1306
+02:01:13,879 --> 02:01:19,377
+Webb and ALMA have since seen more
+discs with gaps and spiral arms.
+
+1307
+02:01:20,527 --> 02:01:26,453
+The study of such discs is one of the
+most active areas of modern astronomy,
+
+1308
+02:01:26,493 --> 02:01:32,615
+because it provides a direct view of
+the process that formed our own planets.
+
+1309
+02:01:36,325 --> 02:01:39,773
+Within a few million
+years, the Sun had formed,
+
+1310
+02:01:39,813 --> 02:01:46,320
+and the disc had become a swirling
+collection of dust, planetesimals and gas.
+
+1311
+02:01:47,470 --> 02:01:49,706
+The stage was set.
+
+1312
+02:01:50,856 --> 02:01:56,653
+In the next chapter, we watch these
+building blocks assemble into planets,
+
+1313
+02:01:56,693 --> 02:02:01,556
+and find out how the Solar System
+came to have the form we know.
+
+1314
+02:02:05,933 --> 02:02:09,073
+Chapter Seventeen. The Planets.
+
+1315
+02:02:11,423 --> 02:02:15,593
+Within the disc, planetesimals
+collided and merged,
+
+1316
+02:02:15,633 --> 02:02:20,343
+growing into planetary embryos,
+and then into planets.
+
+1317
+02:02:21,493 --> 02:02:27,448
+In the inner Solar System, this
+happened over tens of millions of years.
+
+1318
+02:02:28,598 --> 02:02:33,879
+Mercury, Venus, Earth and Mars
+were built from rock and metal.
+
+1319
+02:02:35,029 --> 02:02:40,563
+The process was violent, with
+collisions between large bodies.
+
+1320
+02:02:41,713 --> 02:02:47,013
+In the outer Solar System, the cores of
+the giant planets grew rapidly enough
+
+1321
+02:02:47,053 --> 02:02:51,293
+to capture gas from the
+disc, becoming Jupiter,
+
+1322
+02:02:51,333 --> 02:02:54,598
+Saturn, Uranus and Neptune.
+
+1323
+02:02:58,308 --> 02:03:04,873
+Jupiter, the largest planet, has more
+than 300 times the mass of the Earth,
+
+1324
+02:03:04,913 --> 02:03:10,002
+and more than twice the mass of
+all the other planets combined.
+
+1325
+02:03:11,152 --> 02:03:15,093
+It probably formed first,
+within a few million years,
+
+1326
+02:03:15,133 --> 02:03:18,845
+while there was still gas
+in the disc to collect.
+
+1327
+02:03:19,995 --> 02:03:23,932
+Its gravity then shaped
+the region around it.
+
+1328
+02:03:25,082 --> 02:03:31,633
+NASA's Juno spacecraft, which has
+been orbiting Jupiter since 2016,
+
+1329
+02:03:31,673 --> 02:03:35,513
+has found that its interior is complex,
+
+1330
+02:03:35,553 --> 02:03:41,251
+with a diffuse core that may be partly
+mixed with the surrounding hydrogen.
+
+1331
+02:03:44,961 --> 02:03:49,478
+Saturn, with its extensive
+rings, is slightly smaller.
+
+1332
+02:03:50,628 --> 02:03:55,673
+Its rings are mostly water ice, and
+are thought to be much younger than
+
+1333
+02:03:55,713 --> 02:04:02,166
+the planet, possibly only a hundred
+million years old, though this is debated.
+
+1334
+02:04:03,316 --> 02:04:07,113
+Beyond are Uranus and Neptune,
+which have much smaller
+
+1335
+02:04:07,153 --> 02:04:12,515
+envelopes of gas and are
+sometimes called ice giants.
+
+1336
+02:04:13,665 --> 02:04:20,747
+They were visited only by
+Voyager Two, in 1986 and 1989.
+
+1337
+02:04:24,457 --> 02:04:28,992
+The planets did not necessarily
+form where they are now.
+
+1338
+02:04:30,142 --> 02:04:37,093
+Models such as the Nice model, developed
+in 2005 and named after the French
+
+1339
+02:04:37,133 --> 02:04:42,972
+city where it was created, suggest
+that the giant planets moved.
+
+1340
+02:04:44,122 --> 02:04:48,113
+An early dynamical instability
+may have shifted their orbits,
+
+1341
+02:04:48,153 --> 02:04:54,337
+scattering small bodies, and
+reshaping the outer Solar System.
+
+1342
+02:04:55,487 --> 02:05:00,053
+Another model, the Grand Tack,
+proposes that Jupiter moved inward
+
+1343
+02:05:00,093 --> 02:05:05,722
+and then outward, which may
+help explain why Mars is small.
+
+1344
+02:05:06,872 --> 02:05:10,098
+These ideas are still being tested.
+
+1345
+02:05:13,808 --> 02:05:19,893
+Between Mars and Jupiter lies the
+asteroid belt, made of material that never
+
+1346
+02:05:19,933 --> 02:05:26,810
+formed a planet, probably due to the
+strong gravitational influence of Jupiter.
+
+1347
+02:05:27,960 --> 02:05:31,913
+The largest object, Ceres, is a dwarf planet
+
+1348
+02:05:31,953 --> 02:05:36,271
+about 940 kilometres across.
+
+1349
+02:05:37,421 --> 02:05:42,287
+NASA's Dawn mission visited
+both Vesta and Ceres.
+
+1350
+02:05:43,437 --> 02:05:46,933
+Asteroids are leftover building blocks,
+
+1351
+02:05:46,973 --> 02:05:51,799
+and their study tells us about
+conditions in the early disc.
+
+1352
+02:05:52,949 --> 02:05:58,196
+Most meteorites that fall to
+Earth come from the asteroid belt.
+
+1353
+02:06:01,906 --> 02:06:09,134
+Beyond Neptune is the Kuiper belt, a
+vast ring of icy bodies, including Pluto.
+
+1354
+02:06:10,284 --> 02:06:17,193
+In 2015, NASA's New Horizons spacecraft
+flew past Pluto and found mountains
+
+1355
+02:06:17,233 --> 02:06:20,953
+of water ice, vast plains of nitrogen
+
+1356
+02:06:20,993 --> 02:06:25,080
+ice, and a thin hazy atmosphere.
+
+1357
+02:06:26,230 --> 02:06:33,093
+In 2019 it flew past a smaller
+body now called Arrokoth,
+
+1358
+02:06:33,133 --> 02:06:37,193
+a snowman-shaped object that
+appears to have formed from gentle
+
+1359
+02:06:37,233 --> 02:06:44,084
+collisions of two smaller objects,
+a clue to how planetesimals grew.
+
+1360
+02:06:47,794 --> 02:06:53,993
+Far beyond, the Oort cloud is thought
+to be a spherical shell of icy bodies,
+
+1361
+02:06:54,033 --> 02:06:58,073
+extending perhaps a light-year
+or more from the Sun,
+
+1362
+02:06:58,113 --> 02:07:02,383
+though no object in it has
+been directly observed.
+
+1363
+02:07:03,533 --> 02:07:08,584
+Comets from there occasionally
+fall into the inner Solar System.
+
+1364
+02:07:09,734 --> 02:07:16,693
+The European Space Agency's Rosetta
+mission, which orbited comet 67 P for two
+
+1365
+02:07:16,733 --> 02:07:21,473
+years, found that comets
+are made of ice and dust,
+
+1366
+02:07:21,513 --> 02:07:24,955
+and contain organic molecules.
+
+1367
+02:07:28,665 --> 02:07:33,373
+About 50 to a hundred million
+years after the Sun formed,
+
+1368
+02:07:33,413 --> 02:07:40,451
+the young Earth was struck by a body
+about the size of Mars, in a giant impact.
+
+1369
+02:07:41,601 --> 02:07:44,713
+The debris from the collision
+formed a disc in orbit,
+
+1370
+02:07:44,753 --> 02:07:47,735
+from which the Moon gathered.
+
+1371
+02:07:48,885 --> 02:07:52,233
+This is the leading explanation
+for the Moon's origin,
+
+1372
+02:07:52,273 --> 02:07:56,994
+and it matches many features of lunar rocks.
+
+1373
+02:07:58,144 --> 02:08:02,873
+We told this story in more
+detail in another documentary,
+
+1374
+02:08:02,913 --> 02:08:05,039
+and we will not repeat it.
+
+1375
+02:08:06,189 --> 02:08:10,424
+The impact also affected
+Earth's spin and tilt.
+
+1376
+02:08:14,134 --> 02:08:17,859
+The Solar System is not the only one.
+
+1377
+02:08:19,009 --> 02:08:25,193
+Since the discovery of the first
+planet around a Sun-like star in 1995,
+
+1378
+02:08:25,233 --> 02:08:28,473
+by Michel Mayor and Didier Queloz,
+
+1379
+02:08:28,513 --> 02:08:34,104
+astronomers have confirmed
+more than 6,000 exoplanets.
+
+1380
+02:08:35,254 --> 02:08:39,933
+They are surprisingly varied,
+including hot Jupiters that orbit
+
+1381
+02:08:39,973 --> 02:08:44,873
+very close to their stars, and
+many planets between the sizes
+
+1382
+02:08:44,913 --> 02:08:50,240
+of Earth and Neptune, which
+our Solar System does not have.
+
+1383
+02:08:51,390 --> 02:08:55,138
+Our system is one example among many.
+
+1384
+02:08:58,848 --> 02:09:03,593
+So the Solar System took form in
+a few tens of millions of years,
+
+1385
+02:09:03,633 --> 02:09:06,692
+from a disc around a young star.
+
+1386
+02:09:07,842 --> 02:09:14,213
+It has four rocky planets, four giant
+planets, countless smaller bodies,
+
+1387
+02:09:14,253 --> 02:09:17,972
+and a long history of
+migration and collision.
+
+1388
+02:09:19,122 --> 02:09:22,813
+In the next chapter, we turn our
+attention to the third planet,
+
+1389
+02:09:22,853 --> 02:09:26,452
+and to its first billion years.
+
+1390
+02:09:30,833 --> 02:09:33,760
+Chapter Eighteen. A Young Earth.
+
+1391
+02:09:36,110 --> 02:09:41,193
+The Earth's first few hundred million
+years are called the Hadean eon,
+
+1392
+02:09:41,233 --> 02:09:48,656
+named after Hades, since the planet was
+probably hot, violent, and inhospitable.
+
+1393
+02:09:49,806 --> 02:09:55,593
+Soon after formation, heat
+from impacts, radioactive decay
+
+1394
+02:09:55,633 --> 02:10:00,686
+and the collapse of material toward
+the core melted much of the planet.
+
+1395
+02:10:01,836 --> 02:10:05,953
+A global magma ocean may
+have covered the surface,
+
+1396
+02:10:05,993 --> 02:10:10,288
+at least after the giant
+impact that formed the Moon.
+
+1397
+02:10:11,438 --> 02:10:14,861
+As it cooled, a thin crust formed.
+
+1398
+02:10:18,571 --> 02:10:21,674
+The Earth separated into layers.
+
+1399
+02:10:22,824 --> 02:10:25,773
+Dense iron sank to form the core,
+
+1400
+02:10:25,813 --> 02:10:29,445
+and lighter rock formed
+the mantle and the crust.
+
+1401
+02:10:30,595 --> 02:10:33,813
+The core is still partly molten today,
+
+1402
+02:10:33,853 --> 02:10:38,363
+and its motion produces the
+planet's magnetic field.
+
+1403
+02:10:39,513 --> 02:10:44,573
+This magnetic field, which may have
+existed early in Earth's history,
+
+1404
+02:10:44,613 --> 02:10:48,789
+helps shield the atmosphere
+from the solar wind.
+
+1405
+02:10:49,939 --> 02:10:53,333
+The oldest evidence of
+a magnetic field comes
+
+1406
+02:10:53,373 --> 02:10:57,408
+from rocks more than
+three billion years old.
+
+1407
+02:11:01,118 --> 02:11:05,156
+Almost no rock from the Hadean survives.
+
+1408
+02:11:06,306 --> 02:11:10,513
+What survives are tiny
+crystals of the mineral zircon,
+
+1409
+02:11:10,553 --> 02:11:15,859
+found in sandstone in the Jack
+Hills of Western Australia.
+
+1410
+02:11:17,009 --> 02:11:21,093
+These crystals, about the
+size of a grain of dust,
+
+1411
+02:11:21,133 --> 02:11:26,402
+have been dated to as much
+as 4.4 billion years ago.
+
+1412
+02:11:27,552 --> 02:11:33,227
+Their chemistry suggests that they
+formed in the presence of liquid water.
+
+1413
+02:11:34,377 --> 02:11:40,273
+This indicates that the Earth had a solid
+crust and possibly oceans quite early,
+
+1414
+02:11:40,313 --> 02:11:45,782
+within about a hundred and 50
+million years of formation.
+
+1415
+02:11:49,492 --> 02:11:52,025
+Where did the water come from?
+
+1416
+02:11:53,175 --> 02:11:58,733
+Earth formed in a region of the disc
+where water was not stable as ice,
+
+1417
+02:11:58,773 --> 02:12:01,765
+yet it has abundant oceans.
+
+1418
+02:12:02,915 --> 02:12:08,013
+Possible sources include water trapped
+in the material that formed the planet,
+
+1419
+02:12:08,053 --> 02:12:13,570
+and water delivered by
+water-rich asteroids and comets.
+
+1420
+02:12:14,720 --> 02:12:19,713
+The ratio of hydrogen isotopes
+in Earth's oceans is similar
+
+1421
+02:12:19,753 --> 02:12:24,648
+to that in certain types
+of carbonaceous meteorites.
+
+1422
+02:12:25,798 --> 02:12:29,573
+This suggests that a substantial
+part of the water came from
+
+1423
+02:12:29,613 --> 02:12:35,602
+asteroid-like material, though
+the exact balance is debated.
+
+1424
+02:12:39,312 --> 02:12:42,133
+The first atmosphere was lost,
+
+1425
+02:12:42,173 --> 02:12:46,531
+and a second one was produced
+by volcanic outgassing.
+
+1426
+02:12:47,680 --> 02:12:52,573
+It probably contained mostly
+nitrogen and carbon dioxide,
+
+1427
+02:12:52,613 --> 02:12:57,468
+with water vapour, and
+little or no free oxygen.
+
+1428
+02:12:58,618 --> 02:13:00,493
+As the surface cooled,
+
+1429
+02:13:00,533 --> 02:13:05,452
+the water vapour condensed and
+fell as rain, forming oceans.
+
+1430
+02:13:06,602 --> 02:13:10,853
+The early atmosphere was
+thick with carbon dioxide,
+
+1431
+02:13:10,893 --> 02:13:15,773
+which may have helped keep the planet
+warm despite the faint young Sun,
+
+1432
+02:13:15,813 --> 02:13:20,385
+a puzzle known as the
+faint young Sun paradox.
+
+1433
+02:13:24,095 --> 02:13:27,273
+The surface of the Moon, covered in craters,
+
+1434
+02:13:27,313 --> 02:13:32,161
+shows that the early Solar
+System was an active place.
+
+1435
+02:13:33,311 --> 02:13:37,693
+Some scientists have proposed
+a Late Heavy Bombardment,
+
+1436
+02:13:37,733 --> 02:13:42,211
+a surge of impacts about
+four billion years ago.
+
+1437
+02:13:43,361 --> 02:13:45,753
+Others think the evidence points instead
+
+1438
+02:13:45,793 --> 02:13:50,638
+to a more gradual decline
+in the rate of impacts.
+
+1439
+02:13:51,788 --> 02:13:54,601
+The debate is not settled.
+
+1440
+02:13:55,751 --> 02:14:00,673
+What is clear is that Earth was
+struck often in its early history,
+
+1441
+02:14:00,713 --> 02:14:06,317
+and that large impacts may have
+temporarily boiled away its oceans.
+
+1442
+02:14:10,027 --> 02:14:15,973
+The oldest known rocks lie in places
+such as Canada's Acasta region, and the
+
+1443
+02:14:16,013 --> 02:14:18,493
+Isua belt in Greenland,
+
+1444
+02:14:18,533 --> 02:14:23,679
+dating to about four billion
+and 3.8 billion years.
+
+1445
+02:14:24,829 --> 02:14:29,693
+These rocks include sedimentary
+layers, which means that water
+
+1446
+02:14:29,733 --> 02:14:34,773
+was present and that erosion
+and deposition were happening.
+
+1447
+02:14:35,923 --> 02:14:40,471
+They also record the beginnings
+of continental crust.
+
+1448
+02:14:41,621 --> 02:14:45,433
+Archean Earth, from four to two
+and a half billion years ago,
+
+1449
+02:14:45,473 --> 02:14:51,373
+had volcanic islands, shallow
+seas and a hot interior,
+
+1450
+02:14:51,413 --> 02:14:54,909
+and was probably much
+more active than today.
+
+1451
+02:14:58,619 --> 02:15:04,113
+Plate tectonics, the movement of the
+rigid plates of Earth's outer layer,
+
+1452
+02:15:04,153 --> 02:15:08,364
+is unique among the planets
+we know in its extent.
+
+1453
+02:15:09,514 --> 02:15:13,261
+Scientists disagree about when it began.
+
+1454
+02:15:14,411 --> 02:15:17,433
+Estimates range from more
+than four billion years
+
+1455
+02:15:17,473 --> 02:15:22,190
+ago to about three billion
+years ago or later.
+
+1456
+02:15:23,340 --> 02:15:26,853
+Plate tectonics recycles carbon,
+
+1457
+02:15:26,893 --> 02:15:32,275
+regulates the climate over long
+timescales, and shapes the continents.
+
+1458
+02:15:33,425 --> 02:15:39,688
+Many researchers believe it is linked
+to the long-term habitability of Earth.
+
+1459
+02:15:43,398 --> 02:15:48,833
+By about four billion years ago, the
+Earth had a solid crust, an ocean,
+
+1460
+02:15:48,873 --> 02:15:54,824
+an atmosphere, and a Moon in a
+close orbit, raising large tides.
+
+1461
+02:15:55,974 --> 02:16:00,133
+It had no life that we can
+detect in the rock record,
+
+1462
+02:16:00,173 --> 02:16:02,519
+but it had the ingredients.
+
+1463
+02:16:03,669 --> 02:16:07,213
+The next chapter turns to one
+of the most important and most
+
+1464
+02:16:07,253 --> 02:16:12,741
+uncertain questions in
+science: how did life begin?
+
+1465
+02:16:17,100 --> 02:16:20,667
+Chapter Nineteen. The Beginning of Life.
+
+1466
+02:16:23,017 --> 02:16:27,322
+No one knows exactly
+how life began on Earth.
+
+1467
+02:16:28,472 --> 02:16:33,226
+That is a plain statement of
+the present state of science.
+
+1468
+02:16:34,376 --> 02:16:38,260
+What we have is a good deal of
+evidence about when life existed,
+
+1469
+02:16:38,300 --> 02:16:44,724
+and a number of well-studied hypotheses
+about how it might have started.
+
+1470
+02:16:45,874 --> 02:16:48,754
+Here, we will separate the two.
+
+1471
+02:16:49,904 --> 02:16:53,840
+The evidence is in rocks,
+and the hypotheses are
+
+1472
+02:16:53,880 --> 02:16:57,905
+in laboratories and in
+the minds of scientists.
+
+1473
+02:17:01,614 --> 02:17:05,200
+The oldest convincing evidence
+of life comes from rocks
+
+1474
+02:17:05,240 --> 02:17:10,543
+in Western Australia,
+South Africa and Greenland.
+
+1475
+02:17:11,693 --> 02:17:16,960
+Stromatolites, layered structures
+built by communities of microbes,
+
+1476
+02:17:17,000 --> 02:17:24,379
+have been found in rocks about 3.5
+billion years old in the Pilbara region.
+
+1477
+02:17:25,529 --> 02:17:30,940
+Microscopic fossils of similar
+age have also been reported,
+
+1478
+02:17:30,980 --> 02:17:34,689
+though their interpretation
+has been debated.
+
+1479
+02:17:35,839 --> 02:17:41,380
+Some chemical signatures, in carbon
+isotopes, have been interpreted as evidence
+
+1480
+02:17:41,420 --> 02:17:45,360
+of life in rocks as old as 3.7
+
+1481
+02:17:45,400 --> 02:17:50,150
+billion years, a claim
+that is still discussed.
+
+1482
+02:17:53,860 --> 02:17:57,200
+In 1953, Stanley Miller,
+
+1483
+02:17:57,240 --> 02:18:01,460
+working with Harold Urey at
+the University of Chicago,
+
+1484
+02:18:01,500 --> 02:18:06,200
+passed electric sparks through a mixture
+of gases meant to mimic the early
+
+1485
+02:18:06,240 --> 02:18:10,200
+atmosphere, and found
+that amino acids formed,
+
+1486
+02:18:10,240 --> 02:18:13,740
+the building blocks of proteins.
+
+1487
+02:18:14,890 --> 02:18:21,416
+The experiment showed that organic
+molecules can form from simple ingredients.
+
+1488
+02:18:22,566 --> 02:18:26,820
+Since then, scientists have
+recognised that the early atmosphere
+
+1489
+02:18:26,860 --> 02:18:30,180
+may have been different
+from the one they assumed,
+
+1490
+02:18:30,220 --> 02:18:35,863
+but many other experiments have
+also produced organic molecules.
+
+1491
+02:18:39,573 --> 02:18:43,771
+Space also supplies organic molecules.
+
+1492
+02:18:44,921 --> 02:18:50,700
+The Murchison meteorite, which
+fell in Australia in 1969,
+
+1493
+02:18:50,740 --> 02:18:57,859
+contains dozens of amino acids, as
+well as other organic compounds.
+
+1494
+02:18:59,009 --> 02:19:03,160
+In 2023, NASA's OSIRIS-REx
+
+1495
+02:19:03,200 --> 02:19:06,520
+mission returned samples
+from the asteroid Bennu,
+
+1496
+02:19:06,560 --> 02:19:12,620
+and early analyses found
+amino acids, nucleobases,
+
+1497
+02:19:12,660 --> 02:19:15,991
+and salts that point to a watery past.
+
+1498
+02:19:17,141 --> 02:19:21,540
+These findings do not show
+that life began in space,
+
+1499
+02:19:21,580 --> 02:19:26,245
+but they show that its raw
+materials were widely available.
+
+1500
+02:19:29,955 --> 02:19:34,466
+One leading hypothesis is the RNA world.
+
+1501
+02:19:35,616 --> 02:19:39,660
+RNA is a molecule that can
+carry genetic information,
+
+1502
+02:19:39,700 --> 02:19:46,138
+like DNA, and can also act
+as a catalyst, like proteins.
+
+1503
+02:19:47,288 --> 02:19:51,640
+Walter Gilbert named the idea in 1986,
+
+1504
+02:19:51,680 --> 02:19:58,192
+building on earlier work by Carl
+Woese, Francis Crick and Leslie Orgel.
+
+1505
+02:19:59,342 --> 02:20:06,377
+In this picture, self-copying RNA
+molecules came before DNA and proteins.
+
+1506
+02:20:07,527 --> 02:20:11,740
+Experiments have shown that
+RNA building blocks can form
+
+1507
+02:20:11,780 --> 02:20:15,340
+under plausible early Earth conditions,
+
+1508
+02:20:15,380 --> 02:20:22,118
+but a complete route from chemistry to
+a living cell has not been demonstrated.
+
+1509
+02:20:25,828 --> 02:20:30,780
+Another idea is that life began near
+hydrothermal vents on the sea floor,
+
+1510
+02:20:30,820 --> 02:20:36,344
+where hot, mineral-rich
+water meets cold seawater.
+
+1511
+02:20:37,494 --> 02:20:41,660
+Some researchers, such as
+Michael Russell and Nick Lane,
+
+1512
+02:20:41,700 --> 02:20:47,740
+have suggested that alkaline vents, such
+as those at the Lost City field in the
+
+1513
+02:20:47,780 --> 02:20:54,941
+Atlantic, provide natural chemical
+gradients that could drive early metabolism.
+
+1514
+02:20:56,091 --> 02:20:59,260
+Others consider warm pools on land,
+
+1515
+02:20:59,300 --> 02:21:03,835
+with cycles of wetting and
+drying, to be a better setting.
+
+1516
+02:21:04,985 --> 02:21:09,340
+Each idea has supporting
+experiments and limitations,
+
+1517
+02:21:09,380 --> 02:21:12,545
+and no consensus has emerged.
+
+1518
+02:21:16,255 --> 02:21:19,660
+Despite the uncertainty about the origin,
+
+1519
+02:21:19,700 --> 02:21:23,601
+the history after it has a firm foundation.
+
+1520
+02:21:24,751 --> 02:21:28,462
+All known life shares a common ancestry.
+
+1521
+02:21:29,612 --> 02:21:36,100
+Cells everywhere use DNA to store
+information, RNA to copy it,
+
+1522
+02:21:36,140 --> 02:21:40,727
+proteins to do work, and
+nearly the same genetic code.
+
+1523
+02:21:41,877 --> 02:21:47,600
+Comparisons of genes suggest a
+last universal common ancestor,
+
+1524
+02:21:47,640 --> 02:21:51,700
+living perhaps around
+four billion years ago.
+
+1525
+02:21:52,850 --> 02:21:56,580
+A study in 2024 estimated its
+
+1526
+02:21:56,620 --> 02:22:00,540
+age at about 4.2 billion years,
+
+1527
+02:22:00,580 --> 02:22:03,418
+with considerable uncertainty.
+
+1528
+02:22:07,128 --> 02:22:12,780
+For about two billion years, the
+planet's life consisted of microbes,
+
+1529
+02:22:12,820 --> 02:22:15,564
+such as bacteria and archaea.
+
+1530
+02:22:16,714 --> 02:22:20,388
+They are single-celled and lack a nucleus.
+
+1531
+02:22:21,538 --> 02:22:24,700
+They were nonetheless enormously successful,
+
+1532
+02:22:24,740 --> 02:22:27,989
+spreading through the oceans and the crust.
+
+1533
+02:22:29,139 --> 02:22:33,620
+Some used chemical energy,
+from hydrogen or sulphur,
+
+1534
+02:22:33,660 --> 02:22:36,305
+and some began to use light.
+
+1535
+02:22:37,455 --> 02:22:43,440
+Their activity slowly changed the
+chemistry of the oceans and the atmosphere,
+
+1536
+02:22:43,480 --> 02:22:47,392
+in ways that would prepare
+the way for later life.
+
+1537
+02:22:51,102 --> 02:22:55,600
+An important step was the
+evolution of photosynthesis,
+
+1538
+02:22:55,640 --> 02:22:58,456
+the use of light to make food.
+
+1539
+02:22:59,606 --> 02:23:03,437
+Early forms did not release oxygen.
+
+1540
+02:23:04,587 --> 02:23:08,280
+Later, cyanobacteria
+evolved a version that split
+
+1541
+02:23:08,320 --> 02:23:13,124
+water and released oxygen
+as a waste product.
+
+1542
+02:23:14,274 --> 02:23:17,900
+The timing of this innovation is uncertain,
+
+1543
+02:23:17,940 --> 02:23:21,400
+with estimates ranging from
+about three billion years
+
+1544
+02:23:21,440 --> 02:23:25,679
+ago to nearly 3.5 billion.
+
+1545
+02:23:26,829 --> 02:23:29,480
+The consequences of this oxygen,
+
+1546
+02:23:29,520 --> 02:23:34,026
+which we explore in the
+next chapter, were profound.
+
+1547
+02:23:37,736 --> 02:23:43,665
+So the origin of life remains one
+of the open questions of science.
+
+1548
+02:23:44,815 --> 02:23:48,780
+What we know is that life
+appeared on Earth early,
+
+1549
+02:23:48,820 --> 02:23:54,080
+within perhaps a few hundred million
+years of the planet becoming habitable,
+
+1550
+02:23:54,120 --> 02:23:57,531
+and that it has continued ever since.
+
+1551
+02:23:58,681 --> 02:24:02,780
+Whether that suggests that
+life is common in the universe,
+
+1552
+02:24:02,820 --> 02:24:06,620
+or that Earth was special, we do not know.
+
+1553
+02:24:07,770 --> 02:24:13,754
+In the next chapter, life changes the
+planet, and the planet changes life.
+
+1554
+02:24:18,133 --> 02:24:21,431
+Chapter Twenty. A Living Planet.
+
+1555
+02:24:23,781 --> 02:24:28,993
+For hundreds of millions of years,
+the oxygen released by cyanobacteria
+
+1556
+02:24:29,033 --> 02:24:35,093
+was absorbed by iron dissolved in
+the oceans, which rusted and settled
+
+1557
+02:24:35,133 --> 02:24:41,857
+to the sea floor, forming the banded
+iron formations that are mined today.
+
+1558
+02:24:43,007 --> 02:24:46,411
+Eventually, the sinks were saturated.
+
+1559
+02:24:47,561 --> 02:24:52,753
+Between about 2.4 and 2.1 billion years ago,
+
+1560
+02:24:52,793 --> 02:24:56,973
+oxygen began to accumulate
+in the atmosphere.
+
+1561
+02:24:58,123 --> 02:25:01,769
+This is called the Great Oxidation Event.
+
+1562
+02:25:02,919 --> 02:25:06,533
+Oxygen was poisonous to much
+of the life that existed,
+
+1563
+02:25:06,573 --> 02:25:13,166
+and probably caused a mass
+extinction among anaerobic microbes.
+
+1564
+02:25:16,876 --> 02:25:20,793
+The rise of oxygen may
+have destroyed methane,
+
+1565
+02:25:20,833 --> 02:25:26,752
+a strong greenhouse gas, and may
+have triggered a global glaciation.
+
+1566
+02:25:27,902 --> 02:25:32,702
+Evidence for ice at low latitudes,
+found in rocks from about
+
+1567
+02:25:32,742 --> 02:25:39,169
+2.3 billion years ago, suggests
+that much of the planet froze.
+
+1568
+02:25:40,319 --> 02:25:44,653
+Later, between about 750 and 635
+
+1569
+02:25:44,693 --> 02:25:47,653
+million years ago, there were further
+
+1570
+02:25:47,693 --> 02:25:53,865
+episodes called Snowball Earth,
+whose extent is still debated.
+
+1571
+02:25:55,015 --> 02:25:58,880
+Life survived, and it continued to evolve.
+
+1572
+02:26:02,590 --> 02:26:06,493
+A second great step was the
+appearance of eukaryotic cells,
+
+1573
+02:26:06,533 --> 02:26:11,455
+cells with a nucleus and
+internal compartments.
+
+1574
+02:26:12,605 --> 02:26:14,653
+The mitochondria in these cells,
+
+1575
+02:26:14,693 --> 02:26:19,726
+which produce energy, were
+once free-living bacteria.
+
+1576
+02:26:20,876 --> 02:26:25,453
+The biologist Lynn Margulis argued, in 1967,
+
+1577
+02:26:25,493 --> 02:26:32,784
+that they became part of a larger
+cell through a symbiotic partnership.
+
+1578
+02:26:33,934 --> 02:26:40,776
+The idea was resisted at first, but
+genetic evidence now strongly supports it.
+
+1579
+02:26:41,926 --> 02:26:44,793
+The first eukaryotes
+probably appeared around
+
+1580
+02:26:44,833 --> 02:26:49,240
+two billion years ago,
+though estimates vary.
+
+1581
+02:26:52,950 --> 02:26:55,912
+Multicellular life followed.
+
+1582
+02:26:57,062 --> 02:27:03,873
+By about 570 million years ago,
+strange soft-bodied organisms,
+
+1583
+02:27:03,913 --> 02:27:09,454
+known as the Ediacaran biota,
+lived on the sea floor.
+
+1584
+02:27:10,604 --> 02:27:15,333
+Many were shaped like fronds,
+discs or quilted mats,
+
+1585
+02:27:15,373 --> 02:27:19,654
+and their relationship to
+later animals is uncertain.
+
+1586
+02:27:20,804 --> 02:27:25,313
+They have no modern counterparts
+that are easy to recognise,
+
+1587
+02:27:25,353 --> 02:27:31,464
+and they remind us that early life
+took forms we would find unfamiliar.
+
+1588
+02:27:35,174 --> 02:27:41,773
+In the Cambrian period, beginning
+about 541 million years ago,
+
+1589
+02:27:41,813 --> 02:27:46,813
+the fossil record shows a rapid
+diversification of animals,
+
+1590
+02:27:46,853 --> 02:27:50,757
+sometimes called the Cambrian explosion.
+
+1591
+02:27:51,907 --> 02:27:57,253
+Within perhaps twenty million years,
+most major animal groups appear,
+
+1592
+02:27:57,293 --> 02:28:02,180
+including arthropods, molluscs
+and early vertebrates.
+
+1593
+02:28:03,330 --> 02:28:06,873
+The Burgess Shale in Canada
+and the Chengjiang beds
+
+1594
+02:28:06,913 --> 02:28:12,634
+in China preserve soft tissues
+in extraordinary detail.
+
+1595
+02:28:13,784 --> 02:28:17,633
+The causes may include rising oxygen,
+
+1596
+02:28:17,673 --> 02:28:22,608
+new ecological relationships,
+and genetic innovations.
+
+1597
+02:28:26,318 --> 02:28:29,721
+Life moved onto land in stages.
+
+1598
+02:28:30,871 --> 02:28:35,753
+Plants appeared on land
+about 450 million years ago,
+
+1599
+02:28:35,793 --> 02:28:39,336
+followed by fungi and arthropods.
+
+1600
+02:28:40,486 --> 02:28:47,053
+In the Devonian period, fish with limb-like
+fins, such as Tiktaalik, discovered
+
+1601
+02:28:47,093 --> 02:28:50,213
+in 2004 in the Canadian Arctic,
+
+1602
+02:28:50,253 --> 02:28:55,317
+show intermediate steps
+toward land vertebrates.
+
+1603
+02:28:56,467 --> 02:29:02,453
+By about 350 million years
+ago, forests covered the land,
+
+1604
+02:29:02,493 --> 02:29:06,249
+and vertebrates had
+become fully terrestrial.
+
+1605
+02:29:09,959 --> 02:29:12,933
+The forests of the
+Carboniferous period buried
+
+1606
+02:29:12,973 --> 02:29:17,556
+vast amounts of carbon, which became coal.
+
+1607
+02:29:18,706 --> 02:29:24,413
+Atmospheric oxygen reached levels higher
+than today's, which may have allowed
+
+1608
+02:29:24,453 --> 02:29:31,473
+giant insects, such as dragonflies with
+wingspans of more than half a metre.
+
+1609
+02:29:32,623 --> 02:29:37,249
+Later, the continents came together
+into a single supercontinent,
+
+1610
+02:29:37,289 --> 02:29:41,158
+Pangaea, and the climate became drier.
+
+1611
+02:29:42,308 --> 02:29:49,408
+The land was increasingly colonised by
+reptiles and the ancestors of mammals.
+
+1612
+02:29:53,118 --> 02:29:56,766
+Life has also suffered catastrophes.
+
+1613
+02:29:57,916 --> 02:30:01,644
+There have been five major mass extinctions.
+
+1614
+02:30:02,794 --> 02:30:09,713
+The largest, at the end of the Permian
+period about 252 million years ago,
+
+1615
+02:30:09,753 --> 02:30:15,447
+killed an estimated 80 to 90
+percent of marine species.
+
+1616
+02:30:16,597 --> 02:30:22,733
+Its main cause is thought to be
+enormous volcanic eruptions in Siberia,
+
+1617
+02:30:22,773 --> 02:30:28,456
+which released vast amounts of
+carbon dioxide and other gases.
+
+1618
+02:30:29,606 --> 02:30:36,061
+Life took millions of years to recover,
+but it did recover, in new forms.
+
+1619
+02:30:39,771 --> 02:30:45,823
+Dinosaurs dominated land for around
+a hundred and 60 million years.
+
+1620
+02:30:46,973 --> 02:30:53,393
+About 66 million years ago, an asteroid
+about ten kilometres wide struck
+
+1621
+02:30:53,433 --> 02:30:55,753
+the Yucatán Peninsula,
+
+1622
+02:30:55,793 --> 02:31:01,031
+forming the Chicxulub crater,
+in what is now Mexico.
+
+1623
+02:31:02,181 --> 02:31:05,373
+The impact, combined with volcanic activity,
+
+1624
+02:31:05,413 --> 02:31:11,420
+caused a mass extinction that
+killed the non-avian dinosaurs.
+
+1625
+02:31:12,570 --> 02:31:17,833
+Birds, which are descended from
+small feathered dinosaurs, survived,
+
+1626
+02:31:17,873 --> 02:31:24,135
+as did small mammals, which then
+diversified and filled the empty niches.
+
+1627
+02:31:27,845 --> 02:31:31,153
+So life changed the air,
+the oceans and the land,
+
+1628
+02:31:31,193 --> 02:31:37,036
+and the planet in turn shaped life,
+through ice, fire and impact.
+
+1629
+02:31:38,186 --> 02:31:44,311
+By about 66 million years ago,
+mammals were poised to expand.
+
+1630
+02:31:45,461 --> 02:31:48,713
+In the next chapter, we
+follow one branch of them,
+
+1631
+02:31:48,753 --> 02:31:52,416
+the primates, and arrive at ourselves.
+
+1632
+02:31:56,767 --> 02:31:59,646
+Chapter 21. Humans.
+
+1633
+02:32:01,996 --> 02:32:08,420
+After the extinction of the dinosaurs,
+mammals diversified rapidly.
+
+1634
+02:32:09,570 --> 02:32:15,587
+Among them were the primates, small
+tree-dwelling animals with grasping hands,
+
+1635
+02:32:15,627 --> 02:32:20,410
+forward-facing eyes and
+large brains for their size.
+
+1636
+02:32:21,560 --> 02:32:28,650
+The oldest fossils that are clearly
+primates date to about 55 million years ago.
+
+1637
+02:32:29,800 --> 02:32:35,997
+Over tens of millions of years, they
+diversified into monkeys and apes.
+
+1638
+02:32:37,147 --> 02:32:43,027
+Our closest living relatives,
+chimpanzees and bonobos, share a common
+
+1639
+02:32:43,067 --> 02:32:49,011
+ancestor with humans that lived
+perhaps six to eight million years ago.
+
+1640
+02:32:52,721 --> 02:32:59,147
+The human lineage, the hominins, is
+marked by walking upright on two legs.
+
+1641
+02:33:00,297 --> 02:33:03,927
+A famous fossil, nicknamed Lucy,
+
+1642
+02:33:03,967 --> 02:33:08,467
+found in Ethiopia in 1974, belonged to a
+
+1643
+02:33:08,507 --> 02:33:12,147
+species called Australopithecus afarensis
+
+1644
+02:33:12,187 --> 02:33:16,454
+and lived about 3.2 million years ago.
+
+1645
+02:33:17,604 --> 02:33:20,087
+She was small, about a metre tall,
+
+1646
+02:33:20,127 --> 02:33:25,737
+with a brain about the size of a
+chimpanzee's, but she walked upright.
+
+1647
+02:33:26,887 --> 02:33:30,627
+Footprints preserved in
+volcanic ash at Laetoli
+
+1648
+02:33:30,667 --> 02:33:34,047
+in Tanzania, about 3.6
+
+1649
+02:33:34,087 --> 02:33:40,179
+million years old, show that this
+way of walking was established early.
+
+1650
+02:33:43,889 --> 02:33:45,847
+The earliest known stone tools,
+
+1651
+02:33:45,887 --> 02:33:51,847
+from about 3.3 million years
+ago, were found in Kenya.
+
+1652
+02:33:52,997 --> 02:33:57,707
+By about two million years ago,
+species of the genus Homo,
+
+1653
+02:33:57,747 --> 02:34:05,167
+such as Homo habilis, used simple stone
+tools to cut meat and break open bones.
+
+1654
+02:34:06,317 --> 02:34:11,427
+Homo erectus, which appeared
+about 1.9 million years ago,
+
+1655
+02:34:11,467 --> 02:34:18,202
+had a larger brain, a body shape like
+ours, and a more advanced tool kit.
+
+1656
+02:34:19,352 --> 02:34:23,467
+It was the first hominin to
+spread widely out of Africa,
+
+1657
+02:34:23,507 --> 02:34:26,087
+reaching Asia and Europe.
+
+1658
+02:34:29,797 --> 02:34:34,511
+At some point, our ancestors
+learned to control fire.
+
+1659
+02:34:35,661 --> 02:34:41,667
+Evidence of controlled fire is
+clear by about 400,000 years ago,
+
+1660
+02:34:41,707 --> 02:34:48,250
+and possibly much earlier, with disputed
+traces at around one million years.
+
+1661
+02:34:49,400 --> 02:34:55,567
+Fire gave warmth and protection, and
+cooking made food easier to digest,
+
+1662
+02:34:55,607 --> 02:34:58,426
+which may have helped brain growth.
+
+1663
+02:34:59,576 --> 02:35:05,552
+It also extended the day, giving
+people a reason to gather and talk.
+
+1664
+02:35:06,702 --> 02:35:13,335
+The sight of a campfire under the stars
+is among the oldest human experiences.
+
+1665
+02:35:17,045 --> 02:35:21,955
+Our own species, Homo
+sapiens, appeared in Africa.
+
+1666
+02:35:23,105 --> 02:35:29,207
+The oldest fossils attributed to it
+come from Jebel Irhoud in Morocco, dated
+
+1667
+02:35:29,247 --> 02:35:32,647
+to about 300,000 years ago,
+
+1668
+02:35:32,687 --> 02:35:36,713
+though they differ from
+modern humans in some ways.
+
+1669
+02:35:37,863 --> 02:35:42,707
+Fossils from Ethiopia,
+about 200,000 years old,
+
+1670
+02:35:42,747 --> 02:35:45,421
+are closer to modern form.
+
+1671
+02:35:46,571 --> 02:35:50,527
+Genetic studies agree that
+our species arose in Africa,
+
+1672
+02:35:50,567 --> 02:35:56,193
+and that all living people
+descend from populations there.
+
+1673
+02:35:57,343 --> 02:36:00,884
+Africa is the cradle of humanity.
+
+1674
+02:36:04,594 --> 02:36:08,797
+For much of that time,
+other human species lived.
+
+1675
+02:36:09,947 --> 02:36:16,852
+Neanderthals lived in Europe and
+western Asia, and Denisovans in Asia.
+
+1676
+02:36:18,002 --> 02:36:22,367
+Our ancestors met and
+sometimes interbred with them,
+
+1677
+02:36:22,407 --> 02:36:29,102
+which is why many people today carry
+a small percentage of Neanderthal DNA.
+
+1678
+02:36:30,252 --> 02:36:36,247
+The Swedish scientist Svante Pääbo
+received the Nobel Prize in 2022
+
+1679
+02:36:36,287 --> 02:36:39,267
+for sequencing ancient DNA,
+
+1680
+02:36:39,307 --> 02:36:43,841
+and for the discovery of the Denisovans.
+
+1681
+02:36:44,991 --> 02:36:51,276
+All the other human species are now
+extinct, for reasons still discussed.
+
+1682
+02:36:54,986 --> 02:36:58,687
+By about 70 to a hundred thousand years ago,
+
+1683
+02:36:58,727 --> 02:37:04,515
+people were making ornaments, using
+pigments, and engraving patterns.
+
+1684
+02:37:05,665 --> 02:37:11,307
+Cave paintings in Indonesia and
+Spain show animals and handprints,
+
+1685
+02:37:11,347 --> 02:37:15,571
+some dated to more than 40,000 years ago.
+
+1686
+02:37:16,721 --> 02:37:21,647
+Language, though it leaves no direct
+fossil record, must have developed
+
+1687
+02:37:21,687 --> 02:37:28,868
+in this period, since symbolic art and
+complex tools imply shared knowledge.
+
+1688
+02:37:30,018 --> 02:37:33,847
+Humans spread across the
+world, reaching Australia,
+
+1689
+02:37:33,887 --> 02:37:37,259
+Europe, and eventually the Americas.
+
+1690
+02:37:40,969 --> 02:37:48,104
+About 12,000 years ago, at the end of
+the last ice age, people began to farm.
+
+1691
+02:37:49,254 --> 02:37:53,147
+Wheat and barley were
+domesticated in the Near East,
+
+1692
+02:37:53,187 --> 02:37:57,769
+rice in China, and maize in Mesoamerica.
+
+1693
+02:37:58,919 --> 02:38:02,772
+Settled villages and, later, cities grew up.
+
+1694
+02:38:03,922 --> 02:38:10,301
+Writing was invented in
+Mesopotamia about 5,000 years ago.
+
+1695
+02:38:11,451 --> 02:38:18,057
+Population grew, and with it came
+specialisation, trade, and new technologies.
+
+1696
+02:38:19,207 --> 02:38:22,707
+Many of the great ideas in philosophy,
+
+1697
+02:38:22,747 --> 02:38:28,795
+mathematics and astronomy were
+developed in these early civilisations.
+
+1698
+02:38:32,505 --> 02:38:36,527
+People looked at the sky for
+as long as they have existed,
+
+1699
+02:38:36,567 --> 02:38:41,178
+using it for calendars,
+navigation and stories.
+
+1700
+02:38:42,328 --> 02:38:47,967
+In the sixteen hundreds, Galileo
+turned a telescope to the heavens,
+
+1701
+02:38:48,007 --> 02:38:53,419
+and Isaac Newton showed that the same
+laws govern the Earth and the sky.
+
+1702
+02:38:54,569 --> 02:38:57,547
+In the nineteen hundreds, Einstein,
+
+1703
+02:38:57,587 --> 02:39:03,065
+Hubble and many others revealed the
+universe's expansion and history.
+
+1704
+02:39:04,215 --> 02:39:08,067
+It is remarkable that a
+species of Earth-bound animals,
+
+1705
+02:39:08,107 --> 02:39:15,300
+in a tiny span of time, has been able
+to reconstruct the story we are telling.
+
+1706
+02:39:19,010 --> 02:39:22,357
+Humans are a very recent arrival.
+
+1707
+02:39:23,507 --> 02:39:28,247
+If the history of the universe
+were compressed into a single year,
+
+1708
+02:39:28,287 --> 02:39:31,547
+with the Big Bang on the first of January,
+
+1709
+02:39:31,587 --> 02:39:36,572
+modern humans would appear in the
+last few minutes of the last day.
+
+1710
+02:39:37,722 --> 02:39:42,927
+And yet we are the part of the universe
+that has come to understand it.
+
+1711
+02:39:44,077 --> 02:39:49,557
+In the next chapter, we turn to what
+we now know, and what we still do not.
+
+1712
+02:39:53,933 --> 02:39:57,567
+Chapter 22. The Universe Today.
+
+1713
+02:39:59,917 --> 02:40:03,475
+Let us pause and take stock of the present.
+
+1714
+02:40:04,572 --> 02:40:11,073
+The standard model of cosmology, often
+called Lambda-CDM, describes a universe
+
+1715
+02:40:11,113 --> 02:40:14,953
+about 13.8 billion years old,
+
+1716
+02:40:14,993 --> 02:40:18,733
+spatially flat, containing
+about five percent
+
+1717
+02:40:18,773 --> 02:40:23,573
+ordinary matter, 27
+percent cold dark matter,
+
+1718
+02:40:23,613 --> 02:40:27,135
+and 68 percent dark energy.
+
+1719
+02:40:28,232 --> 02:40:34,973
+It explains the cosmic microwave background,
+the abundance of light elements,
+
+1720
+02:40:35,013 --> 02:40:41,197
+the large-scale distribution of
+galaxies and the accelerating expansion.
+
+1721
+02:40:42,295 --> 02:40:47,849
+It is among the most successful
+scientific models ever developed.
+
+1722
+02:40:51,422 --> 02:40:55,913
+In 1998, two teams, led by Saul Perlmutter,
+
+1723
+02:40:55,953 --> 02:40:58,773
+and by Brian Schmidt and Adam Riess,
+
+1724
+02:40:58,813 --> 02:41:04,553
+found that distant Type Ia supernovae
+were fainter than expected,
+
+1725
+02:41:04,593 --> 02:41:09,665
+which meant that the expansion
+of the universe was accelerating.
+
+1726
+02:41:10,762 --> 02:41:15,951
+Something, now called dark
+energy, is pushing space apart.
+
+1727
+02:41:17,048 --> 02:41:22,133
+The simplest explanation
+is a cosmological constant,
+
+1728
+02:41:22,173 --> 02:41:26,301
+a constant energy density of empty space.
+
+1729
+02:41:27,398 --> 02:41:32,453
+But the observed value is far smaller
+than what quantum theory naively predicts,
+
+1730
+02:41:32,493 --> 02:41:38,076
+and we do not know what
+dark energy really is.
+
+1731
+02:41:41,649 --> 02:41:46,931
+Recent results hint that the
+picture may be more complicated.
+
+1732
+02:41:48,028 --> 02:41:51,293
+In 2025, the Dark
+
+1733
+02:41:51,333 --> 02:41:55,053
+Energy Spectroscopic
+Instrument published results
+
+1734
+02:41:55,093 --> 02:42:00,665
+combining its measurements with the
+microwave background and supernovae.
+
+1735
+02:42:01,763 --> 02:42:06,673
+They show a modest preference for
+dark energy that weakens with time,
+
+1736
+02:42:06,713 --> 02:42:09,715
+rather than a strict constant.
+
+1737
+02:42:10,812 --> 02:42:14,793
+The statistical significance
+is between about 2.8
+
+1738
+02:42:14,833 --> 02:42:18,493
+and 4.2 standard deviations,
+
+1739
+02:42:18,533 --> 02:42:22,134
+depending on the supernova data used.
+
+1740
+02:42:23,231 --> 02:42:28,220
+It is a hint, not a discovery,
+and further data will tell.
+
+1741
+02:42:31,793 --> 02:42:37,784
+Another puzzle is the Hubble tension,
+which we met in an earlier chapter.
+
+1742
+02:42:38,881 --> 02:42:42,413
+Measurements of the expansion
+rate from the nearby universe
+
+1743
+02:42:42,453 --> 02:42:47,053
+give a value about eight percent
+higher than that inferred
+
+1744
+02:42:47,093 --> 02:42:51,657
+from the early universe
+using the standard model.
+
+1745
+02:42:52,754 --> 02:42:56,955
+If both are correct, the
+model may be incomplete.
+
+1746
+02:42:58,052 --> 02:43:00,893
+Measurements from the tip
+of the red giant branch,
+
+1747
+02:43:00,933 --> 02:43:05,831
+by a different team, give
+an intermediate value.
+
+1748
+02:43:06,928 --> 02:43:09,313
+The tension has persisted for a decade,
+
+1749
+02:43:09,353 --> 02:43:14,731
+and it is one of the most
+active debates in cosmology.
+
+1750
+02:43:18,303 --> 02:43:22,311
+New instruments are
+providing a flood of data.
+
+1751
+02:43:23,408 --> 02:43:28,773
+The James Webb Space Telescope
+has revealed early galaxies,
+
+1752
+02:43:28,813 --> 02:43:34,926
+planetary atmospheres and star-forming
+regions in exquisite detail.
+
+1753
+02:43:36,024 --> 02:43:42,042
+The Euclid satellite is mapping
+the geometry of the dark universe.
+
+1754
+02:43:43,139 --> 02:43:45,123
+The Vera C.
+
+1755
+02:43:46,220 --> 02:43:51,913
+Rubin Observatory in Chile began
+its ten-year Legacy Survey of Space
+
+1756
+02:43:51,953 --> 02:43:55,713
+and Time in 2026,
+
+1757
+02:43:55,753 --> 02:44:00,532
+and will observe the entire
+southern sky repeatedly.
+
+1758
+02:44:01,629 --> 02:44:05,493
+NASA's Nancy Grace Roman Space Telescope,
+
+1759
+02:44:05,533 --> 02:44:09,153
+launched in August 2026,
+
+1760
+02:44:09,193 --> 02:44:13,338
+will measure dark energy
+through several methods.
+
+1761
+02:44:16,911 --> 02:44:20,257
+Entirely new windows have opened.
+
+1762
+02:44:21,354 --> 02:44:26,193
+In 2023, pulsar timing arrays,
+
+1763
+02:44:26,233 --> 02:44:28,653
+including the North American NANOGrav
+
+1764
+02:44:28,693 --> 02:44:33,973
+collaboration, reported evidence
+of a background of low-frequency
+
+1765
+02:44:34,013 --> 02:44:41,239
+gravitational waves, probably from
+many pairs of supermassive black holes.
+
+1766
+02:44:42,336 --> 02:44:49,500
+Neutrino telescopes have detected
+high-energy neutrinos from beyond our galaxy.
+
+1767
+02:44:50,597 --> 02:44:55,793
+The space-based gravitational
+wave observatory LISA,
+
+1768
+02:44:55,833 --> 02:45:02,207
+approved by the European Space Agency,
+is planned for the mid twenty-thirties.
+
+1769
+02:45:05,780 --> 02:45:11,333
+Closer to home, astronomers have
+found thousands of exoplanets,
+
+1770
+02:45:11,373 --> 02:45:16,555
+and Webb is measuring the compositions
+of some of their atmospheres.
+
+1771
+02:45:17,653 --> 02:45:21,233
+Some planets lie in the
+habitable zones of their stars,
+
+1772
+02:45:21,273 --> 02:45:24,938
+where liquid water could exist.
+
+1773
+02:45:26,035 --> 02:45:29,753
+In 2025, a team reported
+
+1774
+02:45:29,793 --> 02:45:33,093
+a possible chemical
+signature in the atmosphere
+
+1775
+02:45:33,133 --> 02:45:36,993
+of the planet K2-18 b,
+
+1776
+02:45:37,033 --> 02:45:42,044
+which some suggested might
+point to biological activity.
+
+1777
+02:45:43,141 --> 02:45:45,973
+Most researchers have been cautious,
+
+1778
+02:45:46,013 --> 02:45:51,400
+and several independent analyses
+have not confirmed the signal.
+
+1779
+02:45:52,497 --> 02:45:56,569
+The search for life elsewhere
+continues, carefully.
+
+1780
+02:46:00,142 --> 02:46:06,386
+Within our Solar System, missions look
+for signs of past or present life.
+
+1781
+02:46:07,483 --> 02:46:13,613
+NASA's Perseverance rover is exploring
+an ancient river delta on Mars,
+
+1782
+02:46:13,653 --> 02:46:17,140
+collecting samples for return to Earth.
+
+1783
+02:46:18,238 --> 02:46:23,633
+The Europa Clipper
+spacecraft, launched in 2024,
+
+1784
+02:46:23,673 --> 02:46:29,443
+is heading to Jupiter's moon Europa,
+which has a subsurface ocean.
+
+1785
+02:46:30,540 --> 02:46:35,226
+Saturn's moon Enceladus
+sprays water into space.
+
+1786
+02:46:36,324 --> 02:46:41,013
+No evidence of extraterrestrial
+life has been found,
+
+1787
+02:46:41,053 --> 02:46:46,254
+but the places where it might exist
+are better understood than ever.
+
+1788
+02:46:49,827 --> 02:46:52,424
+Many questions remain.
+
+1789
+02:46:53,521 --> 02:46:55,879
+What is dark matter?
+
+1790
+02:46:56,976 --> 02:46:59,533
+What is dark energy?
+
+1791
+02:47:00,630 --> 02:47:05,765
+What happened in the very first
+moment, and was there inflation?
+
+1792
+02:47:06,862 --> 02:47:10,193
+Why is there more matter than antimatter?
+
+1793
+02:47:11,290 --> 02:47:15,427
+How did life begin, and
+does it exist elsewhere?
+
+1794
+02:47:16,524 --> 02:47:20,901
+Why do the laws of physics
+have the values they have?
+
+1795
+02:47:21,998 --> 02:47:25,215
+None of these has a settled answer.
+
+1796
+02:47:26,312 --> 02:47:30,007
+That does not weaken the story we have told.
+
+1797
+02:47:31,105 --> 02:47:36,490
+It is how science works, advancing
+at the edge of what is known.
+
+1798
+02:47:40,062 --> 02:47:42,797
+That brings us to the present.
+
+1799
+02:47:43,894 --> 02:47:45,113
+Everything we have discussed,
+
+1800
+02:47:45,153 --> 02:47:50,612
+from the first light to the
+first humans, lies in the past.
+
+1801
+02:47:51,710 --> 02:47:55,593
+In the final two chapters,
+we look to the future,
+
+1802
+02:47:55,633 --> 02:47:59,367
+using the same laws that explained the past.
+
+1803
+02:48:00,465 --> 02:48:05,522
+Where we can make predictions,
+we will say how confident we are.
+
+1804
+02:48:06,619 --> 02:48:09,584
+Where we cannot, we will say so.
+
+1805
+02:48:13,967 --> 02:48:17,310
+Chapter 23. The Far Future.
+
+1806
+02:48:19,660 --> 02:48:24,087
+Let us begin with the nearest
+future, that of the Sun.
+
+1807
+02:48:25,237 --> 02:48:29,407
+The Sun is about halfway
+through its main-sequence life,
+
+1808
+02:48:29,447 --> 02:48:35,249
+and it brightens slowly, by about
+ten percent every billion years.
+
+1809
+02:48:36,399 --> 02:48:41,647
+In roughly one billion years, it will be
+bright enough to evaporate the oceans,
+
+1810
+02:48:41,687 --> 02:48:48,993
+through a runaway process, making the
+Earth uninhabitable to the life we know.
+
+1811
+02:48:50,143 --> 02:48:53,787
+This is a firm prediction
+of stellar physics,
+
+1812
+02:48:53,827 --> 02:48:59,142
+though the exact timing depends
+on the details of climate models.
+
+1813
+02:49:02,852 --> 02:49:07,967
+In about five billion years, the
+Sun will exhaust the hydrogen in its
+
+1814
+02:49:08,007 --> 02:49:15,274
+core and swell into a red giant,
+several hundred times its present size.
+
+1815
+02:49:16,424 --> 02:49:21,047
+It will engulf Mercury and
+Venus, and perhaps the Earth,
+
+1816
+02:49:21,087 --> 02:49:27,146
+though the outcome for Earth depends on
+subtle effects of mass loss and tides.
+
+1817
+02:49:28,296 --> 02:49:33,078
+Even if the Earth escapes
+engulfment, it will be scorched.
+
+1818
+02:49:34,228 --> 02:49:40,887
+After helium burning, the Sun will shed
+its outer layers as a planetary nebula,
+
+1819
+02:49:40,927 --> 02:49:45,241
+leaving a white dwarf about
+half its present mass.
+
+1820
+02:49:48,951 --> 02:49:52,087
+In about four to five billion years,
+
+1821
+02:49:52,127 --> 02:49:57,287
+the Milky Way is expected to
+merge with the Andromeda galaxy,
+
+1822
+02:49:57,327 --> 02:50:02,819
+which is approaching at about a
+hundred and ten kilometres per second.
+
+1823
+02:50:03,969 --> 02:50:10,847
+Observations by Hubble in 2012
+suggested that a collision was likely,
+
+1824
+02:50:10,887 --> 02:50:15,467
+though later work using Gaia
+data indicates that the timing
+
+1825
+02:50:15,507 --> 02:50:20,107
+and outcome are more uncertain,
+and there is perhaps a 50
+
+1826
+02:50:20,147 --> 02:50:25,244
+percent chance of a merger within
+the next ten billion years.
+
+1827
+02:50:26,394 --> 02:50:31,467
+If it happens, the stars will rarely
+collide, but the galaxies will
+
+1828
+02:50:31,507 --> 02:50:38,503
+form a single, larger elliptical
+galaxy, sometimes called Milkomeda.
+
+1829
+02:50:42,213 --> 02:50:47,891
+Over the following trillions of
+years, star formation will decline.
+
+1830
+02:50:49,041 --> 02:50:53,867
+The galaxies will use up their
+gas, and the last small red dwarf
+
+1831
+02:50:53,907 --> 02:51:00,362
+stars will exhaust their hydrogen,
+perhaps after ten trillion years.
+
+1832
+02:51:01,512 --> 02:51:05,487
+The universe will be dominated
+by dim stellar remnants,
+
+1833
+02:51:05,527 --> 02:51:10,101
+white dwarfs, neutron stars and black holes.
+
+1834
+02:51:11,251 --> 02:51:16,647
+White dwarfs will cool gradually toward
+the temperature of the surroundings,
+
+1835
+02:51:16,687 --> 02:51:20,007
+becoming hypothetical black dwarfs,
+
+1836
+02:51:20,047 --> 02:51:24,736
+which have not yet had time to
+form in the present universe.
+
+1837
+02:51:28,446 --> 02:51:32,118
+Dark energy will change what we can see.
+
+1838
+02:51:33,268 --> 02:51:40,260
+If it is a cosmological constant, the
+expansion will continue to accelerate.
+
+1839
+02:51:41,410 --> 02:51:46,587
+Galaxies not gravitationally bound
+to ours will recede beyond a horizon,
+
+1840
+02:51:46,627 --> 02:51:52,776
+and their light will fade and
+become redshifted beyond detection.
+
+1841
+02:51:53,926 --> 02:51:56,667
+In about a hundred billion years,
+
+1842
+02:51:56,707 --> 02:52:02,408
+observers in the merged galaxy
+will see no other galaxies at all.
+
+1843
+02:52:03,558 --> 02:52:06,767
+A future astronomer would
+find it hard to learn
+
+1844
+02:52:06,807 --> 02:52:10,745
+that the universe had ever been so large.
+
+1845
+02:52:14,455 --> 02:52:18,627
+In this future, called the
+Big Freeze or heat death,
+
+1846
+02:52:18,667 --> 02:52:22,627
+the universe continues to expand and cool,
+
+1847
+02:52:22,667 --> 02:52:27,954
+and approaches a state in which
+no useful energy can be extracted.
+
+1848
+02:52:29,104 --> 02:52:33,307
+This is the outcome favoured
+by current observations,
+
+1849
+02:52:33,347 --> 02:52:36,231
+if dark energy is constant.
+
+1850
+02:52:37,381 --> 02:52:42,058
+It is a long, quiet
+decline, not a catastrophe.
+
+1851
+02:52:43,208 --> 02:52:47,727
+Because it takes place over timescales
+so large that they are difficult
+
+1852
+02:52:47,767 --> 02:52:54,470
+to imagine, it is a kind of cosmic
+old age, with no sudden end.
+
+1853
+02:52:58,180 --> 02:53:04,180
+Other possibilities exist, depending
+on the nature of dark energy.
+
+1854
+02:53:05,330 --> 02:53:08,627
+If dark energy grows stronger with time,
+
+1855
+02:53:08,667 --> 02:53:13,247
+a possibility called phantom energy,
+the expansion could eventually
+
+1856
+02:53:13,287 --> 02:53:19,557
+tear apart galaxies, stars,
+and even atoms, in a Big Rip.
+
+1857
+02:53:20,707 --> 02:53:24,147
+If dark energy decays or reverses,
+
+1858
+02:53:24,187 --> 02:53:29,506
+the universe could stop expanding
+and collapse, in a Big Crunch.
+
+1859
+02:53:30,656 --> 02:53:36,067
+Current data do not favour either
+option, but the possibility of evolving
+
+1860
+02:53:36,107 --> 02:53:43,017
+dark energy, which we met in the previous
+chapter, keeps the question open.
+
+1861
+02:53:46,727 --> 02:53:50,892
+There is another, more
+speculative possibility.
+
+1862
+02:53:52,042 --> 02:53:55,147
+Some calculations suggest
+that the Higgs field
+
+1863
+02:53:55,187 --> 02:53:59,419
+might be in a state that is only metastable.
+
+1864
+02:54:00,569 --> 02:54:05,907
+If so, the vacuum could, in
+principle, decay in a rare event,
+
+1865
+02:54:05,947 --> 02:54:10,740
+with a bubble of a different vacuum
+expanding at the speed of light.
+
+1866
+02:54:11,890 --> 02:54:15,627
+The uncertainties in the
+calculation are large,
+
+1867
+02:54:15,667 --> 02:54:22,952
+and the timescale is enormously long, far
+beyond the age of the universe so far.
+
+1868
+02:54:24,102 --> 02:54:27,536
+There is no evidence that it will happen.
+
+1869
+02:54:31,246 --> 02:54:35,796
+Over still longer times,
+matter itself may change.
+
+1870
+02:54:36,946 --> 02:54:40,847
+Some theories predict that
+protons are not perfectly stable,
+
+1871
+02:54:40,887 --> 02:54:45,154
+and decay with a very long half-life.
+
+1872
+02:54:46,304 --> 02:54:51,747
+Experiments such as Super-Kamiokande
+have searched for such decays and found
+
+1873
+02:54:51,787 --> 02:54:58,021
+none, setting a lower limit of more
+than ten to the thirty-fourth years.
+
+1874
+02:54:59,171 --> 02:55:01,547
+If protons are stable,
+
+1875
+02:55:01,587 --> 02:55:06,308
+matter in the form of cold
+remnants could last for far longer.
+
+1876
+02:55:07,458 --> 02:55:11,997
+This is an open question
+in particle physics.
+
+1877
+02:55:15,707 --> 02:55:20,807
+These future predictions rest on
+the same laws that explain the past,
+
+1878
+02:55:20,847 --> 02:55:24,172
+but over enormous spans of time.
+
+1879
+02:55:25,322 --> 02:55:29,747
+Some are well founded and others,
+especially those that depend
+
+1880
+02:55:29,787 --> 02:55:35,191
+on the nature of dark energy
+or on new physics, are not.
+
+1881
+02:55:36,341 --> 02:55:42,380
+It is fitting, perhaps, that the story
+of the universe ends with questions.
+
+1882
+02:55:43,530 --> 02:55:48,216
+In the final chapter, we look
+at the longest night of all.
+
+1883
+02:55:52,567 --> 02:55:55,737
+Chapter 24. The Long Night.
+
+1884
+02:55:58,087 --> 02:56:04,167
+After the last stars have faded, perhaps
+a hundred trillion years from now,
+
+1885
+02:56:04,207 --> 02:56:06,927
+the universe will enter
+what is sometimes called
+
+1886
+02:56:06,967 --> 02:56:11,583
+the Degenerate Era and
+then the Black Hole Era.
+
+1887
+02:56:12,733 --> 02:56:18,912
+The remaining mass will be in black
+holes, and in the cold remnants of stars.
+
+1888
+02:56:20,062 --> 02:56:25,509
+The sky, as seen from any remaining
+planet, would be nearly dark.
+
+1889
+02:56:26,659 --> 02:56:31,527
+Where light exists, it comes from
+occasional collisions of remnants,
+
+1890
+02:56:31,567 --> 02:56:35,919
+or from the slow glow of
+matter near a black hole.
+
+1891
+02:56:39,629 --> 02:56:46,860
+In 1974, Stephen Hawking showed that
+black holes are not completely black.
+
+1892
+02:56:48,010 --> 02:56:51,327
+Quantum effects near the
+event horizon cause them
+
+1893
+02:56:51,367 --> 02:56:57,014
+to emit a faint thermal
+radiation, and slowly lose mass.
+
+1894
+02:56:58,164 --> 02:57:04,427
+For black holes of stellar mass, the
+temperature is extremely low, far below
+
+1895
+02:57:04,467 --> 02:57:10,620
+that of the microwave background, so they
+currently absorb more than they emit.
+
+1896
+02:57:11,770 --> 02:57:13,927
+But as the universe cools,
+
+1897
+02:57:13,967 --> 02:57:19,424
+they will eventually emit more than
+they absorb, and will evaporate.
+
+1898
+02:57:23,134 --> 02:57:27,749
+The time that this takes is
+almost unimaginably long.
+
+1899
+02:57:28,899 --> 02:57:31,787
+A black hole with the mass of the Sun would
+
+1900
+02:57:31,827 --> 02:57:36,792
+take about ten to the 67 years to evaporate.
+
+1901
+02:57:37,942 --> 02:57:43,707
+A supermassive black hole of a billion
+solar masses would take around ten
+
+1902
+02:57:43,747 --> 02:57:47,327
+to the 85 years, and the very largest
+
+1903
+02:57:47,367 --> 02:57:51,512
+might take about ten to the 100 years.
+
+1904
+02:57:52,662 --> 02:57:55,167
+These figures come from theory,
+
+1905
+02:57:55,207 --> 02:58:00,110
+and no Hawking radiation has
+ever been directly observed.
+
+1906
+02:58:01,260 --> 02:58:06,967
+Analogue experiments in the laboratory
+have reproduced similar effects in other
+
+1907
+02:58:07,007 --> 02:58:10,547
+physical systems, but the radiation from
+
+1908
+02:58:10,587 --> 02:58:14,691
+a real black hole remains untested.
+
+1909
+02:58:18,401 --> 02:58:24,803
+Black hole evaporation raises a deep
+puzzle, the information paradox.
+
+1910
+02:58:25,953 --> 02:58:29,547
+If a black hole evaporates completely,
+
+1911
+02:58:29,587 --> 02:58:33,557
+what happens to the information
+about what fell into it?
+
+1912
+02:58:34,707 --> 02:58:39,247
+Quantum theory says that
+information should not be lost,
+
+1913
+02:58:39,287 --> 02:58:44,139
+but Hawking's original
+calculation suggested that it was.
+
+1914
+02:58:45,289 --> 02:58:51,227
+Many theorists, working with ideas
+from string theory and quantum gravity,
+
+1915
+02:58:51,267 --> 02:58:54,727
+believe that the information is preserved,
+
+1916
+02:58:54,767 --> 02:59:01,158
+though how remains a topic of active
+research and has no accepted solution.
+
+1917
+02:59:04,868 --> 02:59:08,587
+Eventually, after perhaps
+ten to the hundred years,
+
+1918
+02:59:08,627 --> 02:59:14,087
+even the largest black holes will
+have evaporated, leaving a thin gas
+
+1919
+02:59:14,127 --> 02:59:21,051
+of photons and elementary particles
+spread across an almost empty space.
+
+1920
+02:59:22,201 --> 02:59:27,791
+The temperature of the universe will
+have fallen close to absolute zero.
+
+1921
+02:59:28,941 --> 02:59:34,747
+If dark energy is constant, the
+expansion will continue forever,
+
+1922
+02:59:34,787 --> 02:59:39,900
+and particles will be so far apart
+that they will almost never meet.
+
+1923
+02:59:43,610 --> 02:59:49,287
+In this state, there would be no free
+energy to do work, and no change.
+
+1924
+02:59:50,437 --> 02:59:54,747
+Physicists describe this
+with the concept of entropy,
+
+1925
+02:59:54,787 --> 02:59:58,879
+a measure of disorder,
+which always increases.
+
+1926
+03:00:00,029 --> 03:00:04,767
+The universe began in an
+extraordinarily low-entropy state,
+
+1927
+03:00:04,807 --> 03:00:10,147
+and the long story we have told is the
+gradual increase of entropy, in which
+
+1928
+03:00:10,187 --> 03:00:12,747
+stars shine, planets form,
+
+1929
+03:00:12,787 --> 03:00:18,488
+and life arises as local,
+temporary islands of order.
+
+1930
+03:00:19,638 --> 03:00:24,974
+In the very far future, the
+entropy is as high as it can be.
+
+1931
+03:00:28,684 --> 03:00:33,170
+Some physicists have proposed
+that this is not the end.
+
+1932
+03:00:34,320 --> 03:00:38,047
+The mathematician Roger Penrose, awarded the
+
+1933
+03:00:38,087 --> 03:00:41,587
+Nobel Prize in 2020 for his
+
+1934
+03:00:41,627 --> 03:00:45,067
+work on black holes, has proposed a model
+
+1935
+03:00:45,107 --> 03:00:48,867
+called conformal cyclic cosmology,
+
+1936
+03:00:48,907 --> 03:00:54,768
+in which the far future of one universe
+becomes the Big Bang of the next.
+
+1937
+03:00:55,918 --> 03:01:01,610
+Other ideas include bouncing
+universes and eternal inflation.
+
+1938
+03:01:02,760 --> 03:01:06,727
+These are creative and
+mathematically interesting,
+
+1939
+03:01:06,767 --> 03:01:11,712
+but none has been confirmed,
+and they remain speculation.
+
+1940
+03:01:15,422 --> 03:01:20,199
+It is natural to ask what such
+a vast story means for us.
+
+1941
+03:01:21,349 --> 03:01:24,687
+The scientific answer is limited.
+
+1942
+03:01:25,837 --> 03:01:29,507
+Science describes what the
+universe is and how it changed,
+
+1943
+03:01:29,547 --> 03:01:34,231
+and cannot by itself tell us what to value.
+
+1944
+03:01:35,381 --> 03:01:38,250
+But we can say something simple.
+
+1945
+03:01:39,400 --> 03:01:43,627
+In a universe that will last
+far longer than it has so far,
+
+1946
+03:01:43,667 --> 03:01:47,287
+we live in the earliest
+and brightest period,
+
+1947
+03:01:47,327 --> 03:01:52,220
+when stars still shine and
+galaxies are rich with light.
+
+1948
+03:01:53,370 --> 03:01:57,015
+Our time is brief, and it is also rare.
+
+1949
+03:02:00,725 --> 03:02:03,390
+So now the story rests.
+
+1950
+03:02:04,540 --> 03:02:07,087
+We began with a question
+under the night sky,
+
+1951
+03:02:07,127 --> 03:02:13,087
+and followed it back to the first
+moments, then forward through stars,
+
+1952
+03:02:13,127 --> 03:02:18,886
+galaxies, planets, and life, to
+the long dark that may lie ahead.
+
+1953
+03:02:20,036 --> 03:02:25,257
+Most of what we described is
+supported by careful measurement.
+
+1954
+03:02:26,407 --> 03:02:32,270
+Some is still uncertain, and some
+may change as new evidence arrives.
+
+1955
+03:02:33,420 --> 03:02:37,067
+That is the nature of a living science.
+
+1956
+03:02:40,777 --> 03:02:44,845
+If you are still awake,
+take a slow, easy breath.
+
+1957
+03:02:45,995 --> 03:02:49,387
+You are made of atoms forged in stars,
+
+1958
+03:02:49,427 --> 03:02:54,539
+and you are living in a quiet part
+of a vast and ancient universe.
+
+1959
+03:02:55,689 --> 03:03:00,669
+The same sky that watched the
+first humans now watches you.
+
+1960
+03:03:01,819 --> 03:03:05,833
+Whatever the night brings,
+let it be a gentle one.
+
+1961
+03:03:06,983 --> 03:03:11,424
+Thank you for travelling with
+us across the whole of time.
+
+1962
+03:03:12,574 --> 03:03:15,175
+Rest well, and goodnight.
+

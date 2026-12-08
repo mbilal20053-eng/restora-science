@@ -1,0 +1,514 @@
+{
+ "chapter": 11,
+ "title": "Earth and Moon Together",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.437791666666667,
+   "text": "Chapter Eleven. Earth and Moon Together.",
+   "file": "title"
+  },
+  {
+   "start": 8.237791666666666,
+   "end": 12.068958333333333,
+   "text": "From far away, the Earth and the Moon look like a pair.",
+   "file": "seg_00_00_fbc8ada6c6.wav"
+  },
+  {
+   "start": 13.968958333333333,
+   "end": 22.620208333333334,
+   "text": "Seen from the spacecraft that have looked back at us, the Moon is a dim grey companion beside a bright blue world.",
+   "file": "seg_00_01_29438a4354.wav"
+  },
+  {
+   "start": 24.520208333333333,
+   "end": 32.125458333333334,
+   "text": "The Moon reflects only about an eighth of the sunlight that falls on it, about as much as old asphalt.",
+   "file": "seg_00_02_14e5bb1f0f.wav"
+  },
+  {
+   "start": 34.02545833333333,
+   "end": 39.754625,
+   "text": "It seems brilliant in our night sky only because it is set against darkness.",
+   "file": "seg_00_03_7d5b39342c.wav"
+  },
+  {
+   "start": 41.654625,
+   "end": 48.024791666666665,
+   "text": "The two have travelled together for more than four billion years, and each has shaped the other.",
+   "file": "seg_00_04_183817d263.wav"
+  },
+  {
+   "start": 52.96479166666666,
+   "end": 56.58391666666667,
+   "text": "The most familiar effect of the Moon is the tide.",
+   "file": "seg_01_00_4e58e201fc.wav"
+  },
+  {
+   "start": 58.483916666666666,
+   "end": 68.38216666666666,
+   "text": "The Moon's gravity pulls on the whole Earth, but slightly more strongly on the side facing it, and slightly less on the far side.",
+   "file": "seg_01_01_b55887e723.wav"
+  },
+  {
+   "start": 70.28216666666667,
+   "end": 77.872375,
+   "text": "The difference stretches the Earth and its oceans into two bulges, one toward the Moon and one away from it.",
+   "file": "seg_01_02_bf3a723d4d.wav"
+  },
+  {
+   "start": 79.772375,
+   "end": 87.91441666666667,
+   "text": "As the Earth turns beneath these bulges, most coastlines see two high tides and two low tides a day.",
+   "file": "seg_01_03_42a73a63a3.wav"
+  },
+  {
+   "start": 89.81441666666667,
+   "end": 95.05754166666667,
+   "text": "The Sun raises tides too, a little under half as strong as the Moon's.",
+   "file": "seg_01_04_1db4935866.wav"
+  },
+  {
+   "start": 99.99754166666666,
+   "end": 109.84945833333333,
+   "text": "When the Sun and Moon line up, at new Moon and full Moon, their tides add together, producing larger tides known as spring tides.",
+   "file": "seg_02_00_9d2d68ba27.wav"
+  },
+  {
+   "start": 111.74945833333334,
+   "end": 114.98179166666667,
+   "text": "The name has nothing to do with the season.",
+   "file": "seg_02_01_4b596c3532.wav"
+  },
+  {
+   "start": 116.88179166666667,
+   "end": 123.396375,
+   "text": "When they pull at right angles, at the quarter Moons, the tides are smaller, called neap tides.",
+   "file": "seg_02_02_6f8190fe25.wav"
+  },
+  {
+   "start": 125.296375,
+   "end": 136.24754166666668,
+   "text": "Along some coastlines, the shape of the seabed amplifies the effect, and the water rises and falls by more than ten metres twice a day.",
+   "file": "seg_02_03_b1a0a75484.wav"
+  },
+  {
+   "start": 141.18754166666668,
+   "end": 144.38229166666667,
+   "text": "The Moon's path also shapes the evenings.",
+   "file": "seg_03_00_09a9aabcad.wav"
+  },
+  {
+   "start": 146.28229166666668,
+   "end": 151.02270833333333,
+   "text": "Normally the Moon rises about fifty minutes later each night.",
+   "file": "seg_03_01_9b647aad5b.wav"
+  },
+  {
+   "start": 152.92270833333333,
+   "end": 163.967875,
+   "text": "But near the autumn equinox, the angle of its path makes that delay much shorter, and for several nights the full Moon rises soon after sunset.",
+   "file": "seg_03_02_78058c39dc.wav"
+  },
+  {
+   "start": 165.867875,
+   "end": 175.18029166666668,
+   "text": "Farmers once worked late into the evening by its light, and the full Moon nearest the equinox became known as the Harvest Moon.",
+   "file": "seg_03_03_e78ddea212.wav"
+  },
+  {
+   "start": 177.08029166666665,
+   "end": 180.31470833333333,
+   "text": "It looks no different from any other full Moon.",
+   "file": "seg_03_04_3790bc9fc1.wav"
+  },
+  {
+   "start": 182.21470833333333,
+   "end": 185.37470833333333,
+   "text": "It simply arrives at a gentler time.",
+   "file": "seg_03_05_43f0b2a9f0.wav"
+  },
+  {
+   "start": 190.31470833333333,
+   "end": 193.21166666666667,
+   "text": "The tides also do something slower.",
+   "file": "seg_04_00_b8c94f78cc.wav"
+  },
+  {
+   "start": 195.11166666666668,
+   "end": 206.36691666666667,
+   "text": "Friction from the moving water acts as a brake on the Earth's spin, so our days are growing longer, by a tiny fraction of a second over a century.",
+   "file": "seg_04_01_d5cf32f416.wav"
+  },
+  {
+   "start": 208.26691666666667,
+   "end": 214.54254166666666,
+   "text": "At the same time, the Moon gains orbital energy and slowly moves outward.",
+   "file": "seg_04_02_31537486d6.wav"
+  },
+  {
+   "start": 216.44254166666667,
+   "end": 232.86920833333335,
+   "text": "Laser measurements, bounced off the reflectors left by Apollo crews and by two Soviet rovers, show the Moon drifting away by about three point eight centimetres each year, about as fast as your fingernails grow.",
+   "file": "seg_04_03_9fced51085.wav"
+  },
+  {
+   "start": 237.80920833333334,
+   "end": 240.49691666666666,
+   "text": "Over long ages, this adds up.",
+   "file": "seg_05_00_6cd46558a3.wav"
+  },
+  {
+   "start": 242.39691666666667,
+   "end": 252.282125,
+   "text": "Geologists have found layered sediments, laid down by ancient tides, that record more days in each year in the distant past.",
+   "file": "seg_05_01_8478195ba2.wav"
+  },
+  {
+   "start": 254.182125,
+   "end": 262.75741666666664,
+   "text": "Hundreds of millions of years ago, a day on Earth was a few hours shorter than today, and the Moon was a little closer.",
+   "file": "seg_05_02_5199632c25.wav"
+  },
+  {
+   "start": 264.6574166666667,
+   "end": 268.70666666666665,
+   "text": "Billions of years ago, the difference was greater still.",
+   "file": "seg_05_03_fb267ec8c9.wav"
+  },
+  {
+   "start": 270.6066666666667,
+   "end": 276.15925,
+   "text": "The Earth and the Moon have been slowly adjusting to each other since the beginning.",
+   "file": "seg_05_04_f426bbd6fc.wav"
+  },
+  {
+   "start": 281.09925,
+   "end": 286.346375,
+   "text": "That steady retreat also gives us a remarkable coincidence.",
+   "file": "seg_06_00_32458d0a0e.wav"
+  },
+  {
+   "start": 288.246375,
+   "end": 301.157125,
+   "text": "The Sun is about four hundred times wider than the Moon, and also about four hundred times farther away, so the two appear almost exactly the same size in our sky.",
+   "file": "seg_06_01_4ae62bacad.wav"
+  },
+  {
+   "start": 303.057125,
+   "end": 312.3564166666667,
+   "text": "That is why the Moon can just cover the Sun's bright disc during a total solar eclipse, revealing the pale corona around it.",
+   "file": "seg_06_02_b0febfa683.wav"
+  },
+  {
+   "start": 314.25641666666667,
+   "end": 322.6782083333333,
+   "text": "Far in the future, as the Moon continues to recede, total solar eclipses will no longer be possible.",
+   "file": "seg_06_03_29003dcaf3.wav"
+  },
+  {
+   "start": 324.57820833333335,
+   "end": 327.774875,
+   "text": "For now, we live in the time when they happen.",
+   "file": "seg_06_04_8852ac524e.wav"
+  },
+  {
+   "start": 332.714875,
+   "end": 336.37575,
+   "text": "At other times, the Earth's shadow falls on the Moon.",
+   "file": "seg_07_00_aa541febe6.wav"
+  },
+  {
+   "start": 338.27575,
+   "end": 342.63741666666664,
+   "text": "During a total lunar eclipse, the Moon does not disappear.",
+   "file": "seg_07_01_e80a4d3c94.wav"
+  },
+  {
+   "start": 344.5374166666667,
+   "end": 346.9218333333333,
+   "text": "It turns a deep copper red.",
+   "file": "seg_07_02_66c2f61ca2.wav"
+  },
+  {
+   "start": 348.82183333333336,
+   "end": 358.8471666666667,
+   "text": "Sunlight passing through the Earth's atmosphere is bent and filtered, the blue scattered away, and the remaining red light reaches the Moon.",
+   "file": "seg_07_03_124bbe57c2.wav"
+  },
+  {
+   "start": 360.74716666666666,
+   "end": 372.3401666666667,
+   "text": "If you stood on the Moon then, you would see the Earth as a black disc ringed by a thin red line, the glow of every sunrise and sunset on Earth at once.",
+   "file": "seg_07_04_7414afc668.wav"
+  },
+  {
+   "start": 377.2801666666667,
+   "end": 385.02475,
+   "text": "From lunar orbit, the Earth seems to rise above the Moon's horizon because the spacecraft is moving.",
+   "file": "seg_08_00_1d6df5572b.wav"
+  },
+  {
+   "start": 386.92475,
+   "end": 390.166875,
+   "text": "From the surface, though, the Earth barely moves.",
+   "file": "seg_08_01_1435e8dff9.wav"
+  },
+  {
+   "start": 392.066875,
+   "end": 405.27325,
+   "text": "On the near side, it hangs almost fixed in one part of the sky, swaying slightly with the Moon's rocking motion, as the Moon itself appears to sway from our point of view.",
+   "file": "seg_08_02_602421d879.wav"
+  },
+  {
+   "start": 407.17325,
+   "end": 410.496125,
+   "text": "From the far side, it is never seen at all.",
+   "file": "seg_08_03_f3a01f4541.wav"
+  },
+  {
+   "start": 415.436125,
+   "end": 420.70866666666666,
+   "text": "Earthshine has turned out to be useful to science as well as beautiful.",
+   "file": "seg_09_00_e545d4987f.wav"
+  },
+  {
+   "start": 422.6086666666667,
+   "end": 432.1209583333333,
+   "text": "By measuring how brightly the dark part of the Moon glows, astronomers can estimate how much sunlight the whole Earth reflects.",
+   "file": "seg_09_01_ef2748b651.wav"
+  },
+  {
+   "start": 434.02095833333334,
+   "end": 441.01829166666664,
+   "text": "Observers at the Big Bear Solar Observatory in California have done this for decades.",
+   "file": "seg_09_02_7940c93d73.wav"
+  },
+  {
+   "start": 442.9182916666667,
+   "end": 452.9429166666667,
+   "text": "In two thousand and twenty-one, they reported that the Earth had become slightly dimmer over twenty years, reflecting a little less sunlight.",
+   "file": "seg_09_03_f045f29393.wav"
+  },
+  {
+   "start": 454.84291666666667,
+   "end": 459.58666666666664,
+   "text": "The Moon has become a mirror for watching our own planet's climate.",
+   "file": "seg_09_04_f7a75e725c.wav"
+  },
+  {
+   "start": 464.52666666666664,
+   "end": 473.3503333333333,
+   "text": "Some scientists have argued that the Moon has another, quieter influence: steadying the tilt of the Earth's axis.",
+   "file": "seg_10_00_7b059f5556.wav"
+  },
+  {
+   "start": 475.25033333333334,
+   "end": 485.958875,
+   "text": "Without a large moon, calculations suggest that the tilt could wander widely over millions of years, changing the pattern of the seasons.",
+   "file": "seg_10_01_6823bbc007.wav"
+  },
+  {
+   "start": 487.858875,
+   "end": 493.52608333333336,
+   "text": "Other studies suggest the wandering might be slower or smaller than first thought.",
+   "file": "seg_10_02_5bbf12f8fc.wav"
+  },
+  {
+   "start": 495.42608333333334,
+   "end": 503.2079166666667,
+   "text": "Either way, the Moon is woven into many of the rhythms of our planet, from the tides to the length of the day.",
+   "file": "seg_10_03_1c62cc7350.wav"
+  },
+  {
+   "start": 508.1479166666667,
+   "end": 511.4064583333333,
+   "text": "Life on Earth has learned these rhythms too.",
+   "file": "seg_11_00_cee4013e66.wav"
+  },
+  {
+   "start": 513.3064583333334,
+   "end": 519.8415,
+   "text": "Many corals release their eggs on particular nights, timed to the phase of the Moon.",
+   "file": "seg_11_01_4a235bade1.wav"
+  },
+  {
+   "start": 521.7415,
+   "end": 527.178125,
+   "text": "Some animals hunt or hide according to how much moonlight there is.",
+   "file": "seg_11_02_b4dde1ac25.wav"
+  },
+  {
+   "start": 529.078125,
+   "end": 534.6193333333333,
+   "text": "Our own calendars, festivals and stories are shaped by the Moon's cycle.",
+   "file": "seg_11_03_bf988e367a.wav"
+  },
+  {
+   "start": 536.5193333333333,
+   "end": 543.2870416666667,
+   "text": "For as long as there have been eyes to look up, the Moon has been the brightest thing in the night sky.",
+   "file": "seg_11_04_c0d2c2ba59.wav"
+  },
+  {
+   "start": 548.2270416666667,
+   "end": 553.453375,
+   "text": "So the Moon is not just a destination, far away across space.",
+   "file": "seg_12_00_17d52a5a08.wav"
+  },
+  {
+   "start": 555.353375,
+   "end": 565.2282083333333,
+   "text": "It is part of the system we live in, pulling at the oceans, lengthening the days, casting the shadows of eclipses, and lighting the night.",
+   "file": "seg_12_01_7c710628ba.wav"
+  },
+  {
+   "start": 567.1282083333333,
+   "end": 578.1145833333334,
+   "text": "Tonight, wherever you are, its gravity is moving the seas a little, and its light, if the sky is clear, is falling quietly on the ground outside.",
+   "file": "seg_12_02_efa7f81702.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 8.237791666666666,
+   "end": 52.96479166666666,
+   "vis": [
+    "earth and moon from space",
+    "earth moon dscovr",
+    "moon transit earth"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 52.96479166666666,
+   "end": 99.99754166666666,
+   "vis": [
+    "tides diagram earth moon",
+    "ocean tide bulge",
+    "tidal forces"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 99.99754166666666,
+   "end": 141.18754166666668,
+   "vis": [
+    "spring tide neap tide",
+    "high tide coast",
+    "low tide beach"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 141.18754166666668,
+   "end": 190.31470833333333,
+   "vis": [
+    "harvest moon rising",
+    "autumn full moon",
+    "moonrise at dusk"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 190.31470833333333,
+   "end": 237.80920833333334,
+   "vis": [
+    "lunar laser ranging observatory",
+    "laser to moon",
+    "apache point laser"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 237.80920833333334,
+   "end": 281.09925,
+   "vis": [
+    "moon recession diagram",
+    "ancient earth fast rotation",
+    "tidal rhythmites"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 281.09925,
+   "end": 332.714875,
+   "vis": [
+    "total solar eclipse corona",
+    "solar eclipse 2024",
+    "eclipse diamond ring"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 332.714875,
+   "end": 377.2801666666667,
+   "vis": [
+    "total lunar eclipse red moon",
+    "blood moon eclipse",
+    "lunar eclipse sequence"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 377.2801666666667,
+   "end": 415.436125,
+   "vis": [
+    "earthrise lro",
+    "earth from lunar orbit",
+    "earthrise kaguya"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 415.436125,
+   "end": 464.52666666666664,
+   "vis": [
+    "earthshine observatory",
+    "big bear solar observatory",
+    "earth reflectance"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 464.52666666666664,
+   "end": 508.1479166666667,
+   "vis": [
+    "earth axis tilt diagram",
+    "seasons earth tilt",
+    "earth moon system"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 508.1479166666667,
+   "end": 548.2270416666667,
+   "vis": [
+    "moonlit ocean night",
+    "moon reflection sea",
+    "coral spawning moon"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 548.2270416666667,
+   "end": 578.1145833333334,
+   "vis": [
+    "full moon over sea night",
+    "moon over observatory dome",
+    "moonlight landscape"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  8.237791666666666
+ ],
+ "duration": 580.7333333333333,
+ "frames": 17422,
+ "pause_scale": 1.9,
+ "speech_seconds": 421.29679166666665,
+ "words": 1018,
+ "wpm_effective": 107.18106245626339
+}

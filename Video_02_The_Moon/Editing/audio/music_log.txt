@@ -1,0 +1,12 @@
+{'chapter': 1, 'seconds': 636.0, 'mix_lufs': -15.09, 'voice_lufs_speaking': -18.07, 'music_lufs_under_speech': -36.74, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 2, 'seconds': 610.6666666666666, 'mix_lufs': -15.14, 'voice_lufs_speaking': -18.14, 'music_lufs_under_speech': -36.26, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 3, 'seconds': 636.0, 'mix_lufs': -15.24, 'voice_lufs_speaking': -18.2, 'music_lufs_under_speech': -36.47, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 4, 'seconds': 636.0, 'mix_lufs': -15.19, 'voice_lufs_speaking': -18.18, 'music_lufs_under_speech': -36.5, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 5, 'seconds': 624.7, 'mix_lufs': -15.19, 'voice_lufs_speaking': -18.17, 'music_lufs_under_speech': -36.54, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 6, 'seconds': 595.3666666666667, 'mix_lufs': -15.14, 'voice_lufs_speaking': -18.11, 'music_lufs_under_speech': -36.83, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 7, 'seconds': 565.1, 'mix_lufs': -15.1, 'voice_lufs_speaking': -18.08, 'music_lufs_under_speech': -36.97, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 8, 'seconds': 588.1, 'mix_lufs': -15.09, 'voice_lufs_speaking': -18.07, 'music_lufs_under_speech': -36.49, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 9, 'seconds': 630.8333333333334, 'mix_lufs': -15.11, 'voice_lufs_speaking': -18.09, 'music_lufs_under_speech': -36.69, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 10, 'seconds': 584.5, 'mix_lufs': -15.15, 'voice_lufs_speaking': -18.12, 'music_lufs_under_speech': -36.54, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 11, 'seconds': 580.7333333333333, 'mix_lufs': -15.16, 'voice_lufs_speaking': -18.14, 'music_lufs_under_speech': -36.54, 'peak_dbfs': -1.51, 'clipped_samples': 0}
+{'chapter': 12, 'seconds': 636.0, 'mix_lufs': -15.2, 'voice_lufs_speaking': -18.19, 'music_lufs_under_speech': -36.83, 'peak_dbfs': -1.51, 'clipped_samples': 0}

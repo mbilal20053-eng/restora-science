@@ -1,0 +1,382 @@
+{
+ "chapter": 7,
+ "title": "The First Light",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.7199583333333335,
+   "text": "Chapter Seven. The First Light.",
+   "file": "title"
+  },
+  {
+   "start": 7.519958333333333,
+   "end": 15.346875,
+   "text": "For about three hundred and eighty thousand years after the Big Bang, the universe was a hot, glowing fog.",
+   "file": "seg_00_00_6b6be70adf.wav"
+  },
+  {
+   "start": 16.946875,
+   "end": 22.9295,
+   "text": "Light could not travel far, because it scattered constantly from free electrons.",
+   "file": "seg_00_01_ed318d9379.wav"
+  },
+  {
+   "start": 24.5295,
+   "end": 28.684,
+   "text": "As space expanded, the temperature gradually fell.",
+   "file": "seg_00_02_95357bbfae.wav"
+  },
+  {
+   "start": 30.284,
+   "end": 43.719833333333334,
+   "text": "When it reached about three thousand degrees, protons and electrons could at last combine to form neutral hydrogen atoms, and helium nuclei could capture their electrons.",
+   "file": "seg_00_03_f5d0e2e6d9.wav"
+  },
+  {
+   "start": 45.319833333333335,
+   "end": 57.23945833333333,
+   "text": "This is called recombination, although the electrons had never before been combined with the nuclei, so the name is something of a historical accident.",
+   "file": "seg_00_04_76c10f1e46.wav"
+  },
+  {
+   "start": 61.399458333333335,
+   "end": 65.71966666666667,
+   "text": "With the free electrons gone, light could travel freely.",
+   "file": "seg_01_00_355d13b937.wav"
+  },
+  {
+   "start": 67.31966666666666,
+   "end": 70.02733333333333,
+   "text": "The universe became transparent.",
+   "file": "seg_01_01_25a641495b.wav"
+  },
+  {
+   "start": 71.62733333333334,
+   "end": 74.76225,
+   "text": "That light has been travelling ever since.",
+   "file": "seg_01_02_0a91919b9f.wav"
+  },
+  {
+   "start": 76.36225,
+   "end": 83.78416666666666,
+   "text": "We observe it today as the cosmic microwave background, which comes to us from every direction.",
+   "file": "seg_01_03_619d651878.wav"
+  },
+  {
+   "start": 85.38416666666667,
+   "end": 103.81933333333333,
+   "text": "As space has expanded by a factor of about a thousand since then, the wavelengths of the light have been stretched, and the temperature of the radiation has fallen from about three thousand degrees to about two point seven degrees above absolute zero.",
+   "file": "seg_01_04_80ae411281.wav"
+  },
+  {
+   "start": 107.97933333333333,
+   "end": 118.44429166666667,
+   "text": "In nineteen ninety-two, the Cosmic Background Explorer, known as COBE, measured the spectrum of this radiation with great precision.",
+   "file": "seg_02_00_4d4364f49c.wav"
+  },
+  {
+   "start": 120.04429166666667,
+   "end": 131.28104166666665,
+   "text": "It turned out to match a perfect blackbody curve, as predicted for the afterglow of a hot early universe, better than any laboratory measurement.",
+   "file": "seg_02_01_400fcccd3e.wav"
+  },
+  {
+   "start": 132.88104166666668,
+   "end": 141.51475,
+   "text": "COBE also found the first faint temperature variations, at the level of about one part in a hundred thousand.",
+   "file": "seg_02_02_407d12819a.wav"
+  },
+  {
+   "start": 143.11475,
+   "end": 151.03095833333333,
+   "text": "For these results, John Mather and George Smoot shared the Nobel Prize in Physics in two thousand and six.",
+   "file": "seg_02_03_3f6eba91ca.wav"
+  },
+  {
+   "start": 155.19095833333333,
+   "end": 166.09229166666665,
+   "text": "The Wilkinson Microwave Anisotropy Probe, launched by NASA in two thousand and one, mapped these variations in much finer detail.",
+   "file": "seg_03_00_252710d7e7.wav"
+  },
+  {
+   "start": 167.69229166666668,
+   "end": 179.41308333333333,
+   "text": "Its results fixed many cosmological parameters at the level of a few percent, including the age of the universe and the composition of its contents.",
+   "file": "seg_03_01_2cfc1d90f6.wav"
+  },
+  {
+   "start": 181.01308333333333,
+   "end": 185.63079166666665,
+   "text": "WMAP also found that space is very nearly flat.",
+   "file": "seg_03_02_cbcae00d0c.wav"
+  },
+  {
+   "start": 187.23079166666668,
+   "end": 196.10516666666666,
+   "text": "In its images, warm and cool patches correspond to tiny differences in density, the seeds of later structure.",
+   "file": "seg_03_03_40da86d295.wav"
+  },
+  {
+   "start": 200.26516666666666,
+   "end": 209.01604166666667,
+   "text": "The European Space Agency's Planck satellite, launched in two thousand and nine, improved the precision further.",
+   "file": "seg_04_00_8aa790245c.wav"
+  },
+  {
+   "start": 210.61604166666666,
+   "end": 221.08541666666667,
+   "text": "Its final analysis, published in two thousand and eighteen, gives the age of the universe as about thirteen point eight billion years.",
+   "file": "seg_04_01_ff03d76496.wav"
+  },
+  {
+   "start": 222.68541666666667,
+   "end": 234.9235,
+   "text": "It gives the proportions of matter and energy that we have already met, and a Hubble constant of about sixty-seven point four kilometres per second per megaparsec.",
+   "file": "seg_04_02_77fd52e807.wav"
+  },
+  {
+   "start": 236.5235,
+   "end": 242.41995833333334,
+   "text": "Planck's map is among the most detailed pictures of the early universe ever made.",
+   "file": "seg_04_03_d22595bd2b.wav"
+  },
+  {
+   "start": 246.57995833333334,
+   "end": 249.5795,
+   "text": "The patterns in the map are not random.",
+   "file": "seg_05_00_390e3ef5fe.wav"
+  },
+  {
+   "start": 251.1795,
+   "end": 253.394875,
+   "text": "They contain sound waves.",
+   "file": "seg_05_01_f4a44ffafd.wav"
+  },
+  {
+   "start": 254.994875,
+   "end": 266.43920833333334,
+   "text": "Before recombination, the plasma was driven by gravity, which pulled matter into dense regions, and by radiation pressure, which pushed outward.",
+   "file": "seg_05_02_a3b586b6a5.wav"
+  },
+  {
+   "start": 268.0392083333333,
+   "end": 274.6813333333333,
+   "text": "This competition created oscillations, in effect sound waves rippling through the fog.",
+   "file": "seg_05_03_0a69065c7d.wav"
+  },
+  {
+   "start": 276.28133333333335,
+   "end": 281.31025,
+   "text": "When recombination happened, those waves were frozen in place.",
+   "file": "seg_05_04_b3fbc17d5a.wav"
+  },
+  {
+   "start": 282.91025,
+   "end": 294.54854166666667,
+   "text": "The sizes of the spots in the map, and their relative strengths, depend on the amount of ordinary matter and dark matter and on the geometry of space.",
+   "file": "seg_05_05_d4b24331a0.wav"
+  },
+  {
+   "start": 298.7085416666667,
+   "end": 309.1275,
+   "text": "The microwave background is also slightly polarised, because scattering of light by electrons imprints a preferred direction on it.",
+   "file": "seg_06_00_4160684652.wav"
+  },
+  {
+   "start": 310.7275,
+   "end": 333.29816666666665,
+   "text": "Measurements of this polarisation, by Planck and ground-based experiments such as the South Pole Telescope and the Atacama Cosmology Telescope, provide independent information on the early universe, including the time at which the first stars lit up and ionised the gas around them.",
+   "file": "seg_06_01_256e36341e.wav"
+  },
+  {
+   "start": 337.45816666666667,
+   "end": 339.5402916666667,
+   "text": "There is one more feature.",
+   "file": "seg_07_00_7e8b79dabe.wav"
+  },
+  {
+   "start": 341.14029166666666,
+   "end": 351.256875,
+   "text": "The microwave background appears slightly hotter in one direction and cooler in the opposite direction, by about a tenth of a percent.",
+   "file": "seg_07_01_a08fd4cb81.wav"
+  },
+  {
+   "start": 352.856875,
+   "end": 356.32925,
+   "text": "This is not a feature of the early universe.",
+   "file": "seg_07_02_abd2ee67d5.wav"
+  },
+  {
+   "start": 357.92925,
+   "end": 369.29720833333334,
+   "text": "It reflects the motion of our Sun and Milky Way through space, at roughly three hundred and seventy kilometres per second, relative to the radiation.",
+   "file": "seg_07_03_964d6f8095.wav"
+  },
+  {
+   "start": 370.8972083333333,
+   "end": 378.038875,
+   "text": "We are moving through the fossil light of the Big Bang, and we can measure our own velocity from it.",
+   "file": "seg_07_04_f4bc559ce4.wav"
+  },
+  {
+   "start": 382.198875,
+   "end": 394.78675,
+   "text": "The microwave background is sometimes called the baby picture of the universe, a snapshot of the cosmos at about three hundred and eighty thousand years of age.",
+   "file": "seg_08_00_0e95763ebf.wav"
+  },
+  {
+   "start": 396.38675,
+   "end": 399.78725,
+   "text": "It is the earliest light we can see directly.",
+   "file": "seg_08_01_663dd08312.wav"
+  },
+  {
+   "start": 401.38725,
+   "end": 404.331,
+   "text": "Behind it lies the opaque plasma.",
+   "file": "seg_08_02_3fb0b9487d.wav"
+  },
+  {
+   "start": 405.931,
+   "end": 415.97,
+   "text": "Everything that came before can be reached only through indirect evidence, such as the abundance of light elements, and through theory.",
+   "file": "seg_08_03_2badf52afa.wav"
+  },
+  {
+   "start": 420.13,
+   "end": 425.45329166666664,
+   "text": "With the first light released, the universe entered an unusual phase.",
+   "file": "seg_09_00_e9d7056dda.wav"
+  },
+  {
+   "start": 427.05329166666667,
+   "end": 429.03570833333333,
+   "text": "There were no stars yet.",
+   "file": "seg_09_01_3537057311.wav"
+  },
+  {
+   "start": 430.63570833333335,
+   "end": 439.934,
+   "text": "The hot glow gradually faded into the infrared and then into the microwave as space stretched, and it became dark.",
+   "file": "seg_09_02_80d54f5e26.wav"
+  },
+  {
+   "start": 441.534,
+   "end": 452.741,
+   "text": "In the next chapter, we wait through this quiet period, which cosmologists call the Dark Ages, while gravity slowly builds the first structures.",
+   "file": "seg_09_03_772d3e7324.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.519958333333333,
+   "end": 61.399458333333335,
+   "vis": [
+    "recombination epoch diagram",
+    "cosmic microwave background origin",
+    "last scattering surface"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 61.399458333333335,
+   "end": 107.97933333333333,
+   "vis": [
+    "cosmic microwave background map",
+    "planck cmb full sky",
+    "microwave background anisotropy"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 107.97933333333333,
+   "end": 155.19095833333333,
+   "vis": [
+    "cobe satellite",
+    "cobe spectrum blackbody",
+    "john mather george smoot"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 155.19095833333333,
+   "end": 200.26516666666666,
+   "vis": [
+    "wmap satellite",
+    "wmap cmb map",
+    "wilkinson microwave anisotropy probe"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 200.26516666666666,
+   "end": 246.57995833333334,
+   "vis": [
+    "planck satellite",
+    "planck cmb map 2013",
+    "esa planck mission"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 246.57995833333334,
+   "end": 298.7085416666667,
+   "vis": [
+    "acoustic peaks cmb power spectrum",
+    "baryon acoustic oscillations",
+    "sound waves early universe"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 298.7085416666667,
+   "end": 337.45816666666667,
+   "vis": [
+    "cmb polarization",
+    "cmb e mode polarization",
+    "planck polarization map"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 337.45816666666667,
+   "end": 382.198875,
+   "vis": [
+    "dipole anisotropy cmb",
+    "motion through universe",
+    "local group motion cmb"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 382.198875,
+   "end": 420.13,
+   "vis": [
+    "baby picture universe",
+    "universe at 380000 years",
+    "cmb baby picture"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 420.13,
+   "end": 452.741,
+   "vis": [
+    "night sky stars calm",
+    "stars dark sky",
+    "quiet stars"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.519958333333333
+ ],
+ "duration": 455.3666666666667,
+ "frames": 13661,
+ "pause_scale": 1.6,
+ "speech_seconds": 354.98104166666667,
+ "words": 746,
+ "wpm_effective": 100.53433196338335
+}

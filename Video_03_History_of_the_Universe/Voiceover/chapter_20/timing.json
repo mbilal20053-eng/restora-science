@@ -1,0 +1,376 @@
+{
+ "chapter": 20,
+ "title": "A Living Planet",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 5.0477083333333335,
+   "text": "Chapter Twenty. A Living Planet.",
+   "file": "title"
+  },
+  {
+   "start": 7.847708333333333,
+   "end": 25.47325,
+   "text": "For hundreds of millions of years, the oxygen released by cyanobacteria was absorbed by iron dissolved in the oceans, which rusted and settled to the sea floor, forming the banded iron formations that are mined today.",
+   "file": "seg_00_00_bd371edd45.wav"
+  },
+  {
+   "start": 27.07325,
+   "end": 30.027541666666668,
+   "text": "Eventually, the sinks were saturated.",
+   "file": "seg_00_01_9adf93970c.wav"
+  },
+  {
+   "start": 31.627541666666666,
+   "end": 40.589666666666666,
+   "text": "Between about two point four and two point one billion years ago, oxygen began to accumulate in the atmosphere.",
+   "file": "seg_00_02_1a6b580df8.wav"
+  },
+  {
+   "start": 42.18966666666667,
+   "end": 45.38591666666667,
+   "text": "This is called the Great Oxidation Event.",
+   "file": "seg_00_03_ca5832c936.wav"
+  },
+  {
+   "start": 46.98591666666667,
+   "end": 56.78220833333334,
+   "text": "Oxygen was poisonous to much of the life that existed, and probably caused a mass extinction among anaerobic microbes.",
+   "file": "seg_00_04_33d9e1b7f0.wav"
+  },
+  {
+   "start": 60.94220833333333,
+   "end": 70.36908333333334,
+   "text": "The rise of oxygen may have destroyed methane, a strong greenhouse gas, and may have triggered a global glaciation.",
+   "file": "seg_01_00_a87914ea1c.wav"
+  },
+  {
+   "start": 71.96908333333333,
+   "end": 82.78575,
+   "text": "Evidence for ice at low latitudes, found in rocks from about two point three billion years ago, suggests that much of the planet froze.",
+   "file": "seg_01_01_dc66986a36.wav"
+  },
+  {
+   "start": 84.38575,
+   "end": 97.48145833333334,
+   "text": "Later, between about seven hundred and fifty and six hundred and thirty-five million years ago, there were further episodes called Snowball Earth, whose extent is still debated.",
+   "file": "seg_01_02_1cfed19445.wav"
+  },
+  {
+   "start": 99.08145833333333,
+   "end": 102.4965,
+   "text": "Life survived, and it continued to evolve.",
+   "file": "seg_01_03_2aa88e5be1.wav"
+  },
+  {
+   "start": 106.6565,
+   "end": 115.07158333333334,
+   "text": "A second great step was the appearance of eukaryotic cells, cells with a nucleus and internal compartments.",
+   "file": "seg_02_00_b62121336c.wav"
+  },
+  {
+   "start": 116.67158333333333,
+   "end": 123.342625,
+   "text": "The mitochondria in these cells, which produce energy, were once free-living bacteria.",
+   "file": "seg_02_01_614706c4ed.wav"
+  },
+  {
+   "start": 124.942625,
+   "end": 136.40058333333334,
+   "text": "The biologist Lynn Margulis argued, in nineteen sixty-seven, that they became part of a larger cell through a symbiotic partnership.",
+   "file": "seg_02_02_eee7832b37.wav"
+  },
+  {
+   "start": 138.00058333333334,
+   "end": 144.393125,
+   "text": "The idea was resisted at first, but genetic evidence now strongly supports it.",
+   "file": "seg_02_03_884d9e677a.wav"
+  },
+  {
+   "start": 145.993125,
+   "end": 152.8565,
+   "text": "The first eukaryotes probably appeared around two billion years ago, though estimates vary.",
+   "file": "seg_02_04_76ed4f105b.wav"
+  },
+  {
+   "start": 157.0165,
+   "end": 159.52870833333333,
+   "text": "Multicellular life followed.",
+   "file": "seg_03_00_d5344239f0.wav"
+  },
+  {
+   "start": 161.12870833333332,
+   "end": 173.07054166666666,
+   "text": "By about five hundred and seventy million years ago, strange soft-bodied organisms, known as the Ediacaran biota, lived on the sea floor.",
+   "file": "seg_03_01_92dc0dc2c3.wav"
+  },
+  {
+   "start": 174.67054166666668,
+   "end": 183.27054166666667,
+   "text": "Many were shaped like fronds, discs or quilted mats, and their relationship to later animals is uncertain.",
+   "file": "seg_03_02_775bc2c80b.wav"
+  },
+  {
+   "start": 184.87054166666667,
+   "end": 195.080375,
+   "text": "They have no modern counterparts that are easy to recognise, and they remind us that early life took forms we would find unfamiliar.",
+   "file": "seg_03_03_f9b0c4d1b4.wav"
+  },
+  {
+   "start": 199.240375,
+   "end": 214.374125,
+   "text": "In the Cambrian period, beginning about five hundred and forty-one million years ago, the fossil record shows a rapid diversification of animals, sometimes called the Cambrian explosion.",
+   "file": "seg_04_00_936dc5a877.wav"
+  },
+  {
+   "start": 215.974125,
+   "end": 225.79704166666667,
+   "text": "Within perhaps twenty million years, most major animal groups appear, including arthropods, molluscs and early vertebrates.",
+   "file": "seg_04_01_02c155d161.wav"
+  },
+  {
+   "start": 227.39704166666667,
+   "end": 236.250375,
+   "text": "The Burgess Shale in Canada and the Chengjiang beds in China preserve soft tissues in extraordinary detail.",
+   "file": "seg_04_02_589f452557.wav"
+  },
+  {
+   "start": 237.850375,
+   "end": 246.225,
+   "text": "The causes may include rising oxygen, new ecological relationships, and genetic innovations.",
+   "file": "seg_04_03_a5b63b5203.wav"
+  },
+  {
+   "start": 250.385,
+   "end": 253.337625,
+   "text": "Life moved onto land in stages.",
+   "file": "seg_05_00_57f700476d.wav"
+  },
+  {
+   "start": 254.937625,
+   "end": 262.953,
+   "text": "Plants appeared on land about four hundred and fifty million years ago, followed by fungi and arthropods.",
+   "file": "seg_05_01_08ea418a0d.wav"
+  },
+  {
+   "start": 264.553,
+   "end": 278.9340833333333,
+   "text": "In the Devonian period, fish with limb-like fins, such as Tiktaalik, discovered in two thousand and four in the Canadian Arctic, show intermediate steps toward land vertebrates.",
+   "file": "seg_05_02_c421555266.wav"
+  },
+  {
+   "start": 280.53408333333334,
+   "end": 289.8659166666667,
+   "text": "By about three hundred and fifty million years ago, forests covered the land, and vertebrates had become fully terrestrial.",
+   "file": "seg_05_03_4d0dd256af.wav"
+  },
+  {
+   "start": 294.02591666666666,
+   "end": 301.1725833333333,
+   "text": "The forests of the Carboniferous period buried vast amounts of carbon, which became coal.",
+   "file": "seg_06_00_fcf4743489.wav"
+  },
+  {
+   "start": 302.77258333333333,
+   "end": 315.08933333333334,
+   "text": "Atmospheric oxygen reached levels higher than today's, which may have allowed giant insects, such as dragonflies with wingspans of more than half a metre.",
+   "file": "seg_06_01_ba57cad05b.wav"
+  },
+  {
+   "start": 316.6893333333333,
+   "end": 324.7746666666667,
+   "text": "Later, the continents came together into a single supercontinent, Pangaea, and the climate became drier.",
+   "file": "seg_06_02_13da31e082.wav"
+  },
+  {
+   "start": 326.37466666666666,
+   "end": 333.0244583333333,
+   "text": "The land was increasingly colonised by reptiles and the ancestors of mammals.",
+   "file": "seg_06_03_204d4979d3.wav"
+  },
+  {
+   "start": 337.18445833333334,
+   "end": 340.38241666666664,
+   "text": "Life has also suffered catastrophes.",
+   "file": "seg_07_00_05a3b0ace6.wav"
+  },
+  {
+   "start": 341.98241666666667,
+   "end": 345.26079166666665,
+   "text": "There have been five major mass extinctions.",
+   "file": "seg_07_01_fec036b908.wav"
+  },
+  {
+   "start": 346.86079166666667,
+   "end": 359.06345833333336,
+   "text": "The largest, at the end of the Permian period about two hundred and fifty-two million years ago, killed an estimated eighty to ninety percent of marine species.",
+   "file": "seg_07_02_d1699a424e.wav"
+  },
+  {
+   "start": 360.6634583333333,
+   "end": 372.073,
+   "text": "Its main cause is thought to be enormous volcanic eruptions in Siberia, which released vast amounts of carbon dioxide and other gases.",
+   "file": "seg_07_03_767d674240.wav"
+  },
+  {
+   "start": 373.673,
+   "end": 379.677375,
+   "text": "Life took millions of years to recover, but it did recover, in new forms.",
+   "file": "seg_07_04_24b2c5f8c9.wav"
+  },
+  {
+   "start": 383.837375,
+   "end": 389.439625,
+   "text": "Dinosaurs dominated land for around a hundred and sixty million years.",
+   "file": "seg_08_00_35cf185976.wav"
+  },
+  {
+   "start": 391.039625,
+   "end": 404.64758333333333,
+   "text": "About sixty-six million years ago, an asteroid about ten kilometres wide struck the Yucatán Peninsula, forming the Chicxulub crater, in what is now Mexico.",
+   "file": "seg_08_01_a843488bdf.wav"
+  },
+  {
+   "start": 406.24758333333335,
+   "end": 415.0369166666667,
+   "text": "The impact, combined with volcanic activity, caused a mass extinction that killed the non-avian dinosaurs.",
+   "file": "seg_08_02_13373339cc.wav"
+  },
+  {
+   "start": 416.63691666666665,
+   "end": 427.7515833333333,
+   "text": "Birds, which are descended from small feathered dinosaurs, survived, as did small mammals, which then diversified and filled the empty niches.",
+   "file": "seg_08_03_e51c7de08d.wav"
+  },
+  {
+   "start": 431.91158333333334,
+   "end": 440.6525,
+   "text": "So life changed the air, the oceans and the land, and the planet in turn shaped life, through ice, fire and impact.",
+   "file": "seg_09_00_010fc01193.wav"
+  },
+  {
+   "start": 442.2525,
+   "end": 447.92783333333335,
+   "text": "By about sixty-six million years ago, mammals were poised to expand.",
+   "file": "seg_09_01_9d3f59f3bb.wav"
+  },
+  {
+   "start": 449.5278333333333,
+   "end": 456.0330833333333,
+   "text": "In the next chapter, we follow one branch of them, the primates, and arrive at ourselves.",
+   "file": "seg_09_02_161431f3de.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.847708333333333,
+   "end": 60.94220833333333,
+   "vis": [
+    "great oxidation event",
+    "banded iron formation",
+    "iron formation rock"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 60.94220833333333,
+   "end": 106.6565,
+   "vis": [
+    "snowball earth glaciation",
+    "huronian glaciation",
+    "snowball earth illustration"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 106.6565,
+   "end": 157.0165,
+   "vis": [
+    "eukaryotic cell",
+    "mitochondria endosymbiosis",
+    "lynn margulis endosymbiosis"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 157.0165,
+   "end": 199.240375,
+   "vis": [
+    "ediacaran fauna",
+    "ediacara biota fossil",
+    "dickinsonia fossil"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 199.240375,
+   "end": 250.385,
+   "vis": [
+    "cambrian explosion trilobite",
+    "burgess shale fossils",
+    "cambrian fossils"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 250.385,
+   "end": 294.02591666666666,
+   "vis": [
+    "tiktaalik fossil",
+    "fish to tetrapod",
+    "devonian fish"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 294.02591666666666,
+   "end": 337.18445833333334,
+   "vis": [
+    "carboniferous forest",
+    "coal forest illustration",
+    "giant dragonfly"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 337.18445833333334,
+   "end": 383.837375,
+   "vis": [
+    "mass extinction permian",
+    "end permian extinction",
+    "siberian traps eruption"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 383.837375,
+   "end": 431.91158333333334,
+   "vis": [
+    "dinosaurs chicxulub",
+    "chicxulub impact",
+    "dinosaur extinction asteroid"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 431.91158333333334,
+   "end": 456.0330833333333,
+   "vis": [
+    "night forest earth life calm",
+    "forest night stars",
+    "earth nature night"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.847708333333333
+ ],
+ "duration": 458.6333333333333,
+ "frames": 13759,
+ "pause_scale": 1.6,
+ "speech_seconds": 359.545375,
+ "words": 704,
+ "wpm_effective": 94.24671655115922
+}

@@ -1,0 +1,382 @@
+{
+ "chapter": 9,
+ "title": "The First Stars",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.737791666666666,
+   "text": "Chapter Nine. The First Stars.",
+   "file": "title"
+  },
+  {
+   "start": 7.537791666666666,
+   "end": 15.813583333333334,
+   "text": "At some point, perhaps around a hundred to two hundred million years after the Big Bang, the first stars switched on.",
+   "file": "seg_00_00_b2a3f03f2f.wav"
+  },
+  {
+   "start": 17.41358333333333,
+   "end": 29.298583333333333,
+   "text": "These are often called Population III stars, a name that reflects the way astronomers classify stars by their content of heavy elements.",
+   "file": "seg_00_01_b28a07a834.wav"
+  },
+  {
+   "start": 30.898583333333335,
+   "end": 42.49670833333333,
+   "text": "The first stars, in theory, were made almost entirely of hydrogen and helium, with no heavier elements at all, because none had yet been made.",
+   "file": "seg_00_02_26152ed44a.wav"
+  },
+  {
+   "start": 44.09670833333333,
+   "end": 53.053041666666665,
+   "text": "No such star has been observed directly, so what follows is based on computer models, not direct evidence.",
+   "file": "seg_00_03_486f1308db.wav"
+  },
+  {
+   "start": 57.21304166666667,
+   "end": 64.1735,
+   "text": "In the models, a cloud of gas inside a small dark matter halo cooled slowly and collapsed.",
+   "file": "seg_01_00_65f29b7755.wav"
+  },
+  {
+   "start": 65.7735,
+   "end": 77.96420833333333,
+   "text": "Because there were no heavy elements to help it radiate heat, the gas stayed relatively warm, and the clumps that formed were more massive than typical stars today.",
+   "file": "seg_01_01_bbcf8f686c.wav"
+  },
+  {
+   "start": 79.56420833333334,
+   "end": 87.55583333333334,
+   "text": "Many simulations suggest that the first stars could have been tens to hundreds of times the mass of the Sun.",
+   "file": "seg_01_02_54ba720308.wav"
+  },
+  {
+   "start": 89.15583333333333,
+   "end": 99.56904166666666,
+   "text": "Some more recent simulations suggest that the clouds fragmented into smaller pieces, so that lower-mass stars might also have formed.",
+   "file": "seg_01_03_291150515c.wav"
+  },
+  {
+   "start": 103.72904166666666,
+   "end": 113.105375,
+   "text": "A star of that mass would have been extremely hot and bright, and it would have lived only a short time, perhaps a few million years.",
+   "file": "seg_02_00_2858dc8fd9.wav"
+  },
+  {
+   "start": 114.705375,
+   "end": 123.45695833333333,
+   "text": "Its ultraviolet light would have heated and ionised the gas around it, stripping electrons from hydrogen atoms.",
+   "file": "seg_02_01_28d29a304d.wav"
+  },
+  {
+   "start": 125.05695833333333,
+   "end": 135.45258333333334,
+   "text": "These stars would also have ended their lives in explosions, called supernovae, which would have spread the first heavier elements into space.",
+   "file": "seg_02_02_3b992bf554.wav"
+  },
+  {
+   "start": 137.05258333333333,
+   "end": 143.02983333333333,
+   "text": "That is how the universe began to be enriched with carbon, oxygen and iron.",
+   "file": "seg_02_03_4d528c34a2.wav"
+  },
+  {
+   "start": 147.18983333333333,
+   "end": 155.8885,
+   "text": "As more stars and galaxies formed, their ultraviolet light created expanding bubbles of ionised gas.",
+   "file": "seg_03_00_260deb1832.wav"
+  },
+  {
+   "start": 157.4885,
+   "end": 165.029125,
+   "text": "Eventually these bubbles overlapped, and most of the hydrogen in the universe was ionised again.",
+   "file": "seg_03_01_a9865351ab.wav"
+  },
+  {
+   "start": 166.629125,
+   "end": 169.62,
+   "text": "This phase is called reionisation.",
+   "file": "seg_03_02_51c727d234.wav"
+  },
+  {
+   "start": 171.22,
+   "end": 182.61695833333334,
+   "text": "Measurements of the microwave background polarisation suggest that it was halfway through at about five to six hundred million years after the Big Bang.",
+   "file": "seg_03_03_605aab3e50.wav"
+  },
+  {
+   "start": 184.21695833333334,
+   "end": 191.00666666666666,
+   "text": "Observations of distant quasars show that it was complete by around a billion years.",
+   "file": "seg_03_04_9099d7a34f.wav"
+  },
+  {
+   "start": 195.16666666666666,
+   "end": 198.29595833333335,
+   "text": "Quasar spectra give a direct clue.",
+   "file": "seg_04_00_c6f319313c.wav"
+  },
+  {
+   "start": 199.89595833333334,
+   "end": 212.78129166666668,
+   "text": "Light from distant quasars passes through the intergalactic gas on its way to us, and if the gas is neutral hydrogen, it absorbs light at a specific wavelength.",
+   "file": "seg_04_01_b0da2d0558.wav"
+  },
+  {
+   "start": 214.38129166666667,
+   "end": 224.13358333333332,
+   "text": "At redshifts beyond about six, quasar spectra show strong absorption, indicating that the gas was still partly neutral.",
+   "file": "seg_04_02_6c7db7a5e7.wav"
+  },
+  {
+   "start": 225.73358333333334,
+   "end": 230.017875,
+   "text": "At lower redshifts, the gas is nearly fully ionised.",
+   "file": "seg_04_03_f44d3fcc2f.wav"
+  },
+  {
+   "start": 231.617875,
+   "end": 239.36979166666666,
+   "text": "This is why astronomers believe that reionisation finished around a billion years after the Big Bang.",
+   "file": "seg_04_04_bd1f4ea79b.wav"
+  },
+  {
+   "start": 243.52979166666665,
+   "end": 253.03825,
+   "text": "The James Webb Space Telescope, launched in December two thousand and twenty-one, was designed in part to study this era.",
+   "file": "seg_05_00_1e99dbdfd9.wav"
+  },
+  {
+   "start": 254.63825,
+   "end": 265.40254166666665,
+   "text": "Its infrared instruments can detect light from very distant galaxies that has been stretched out of the visible range by cosmic expansion.",
+   "file": "seg_05_01_ca2a5d6be5.wav"
+  },
+  {
+   "start": 267.0025416666667,
+   "end": 278.5035833333333,
+   "text": "It is also searching for signs of the first stars, such as the faint spectral signature of helium ionised in a gas with no heavy elements.",
+   "file": "seg_05_02_edbdccf28e.wav"
+  },
+  {
+   "start": 280.10358333333335,
+   "end": 288.41725,
+   "text": "As of now, there are candidates, but no confirmed detection of a pure Population III system.",
+   "file": "seg_05_03_73f5a7724e.wav"
+  },
+  {
+   "start": 292.57725,
+   "end": 296.96566666666666,
+   "text": "Webb has found galaxies at remarkably early times.",
+   "file": "seg_06_00_efaffc30a4.wav"
+  },
+  {
+   "start": 298.5656666666667,
+   "end": 313.41366666666664,
+   "text": "The galaxy JADES-GS-z14-0 was reported in two thousand and twenty-four at a redshift of about fourteen, seen as it was about three hundred million years after the Big Bang.",
+   "file": "seg_06_01_021c2b6862.wav"
+  },
+  {
+   "start": 315.01366666666667,
+   "end": 324.1666666666667,
+   "text": "Its spectrum shows oxygen, which means that earlier generations of stars had already made and spread heavy elements.",
+   "file": "seg_06_02_8c573fd6cf.wav"
+  },
+  {
+   "start": 325.76666666666665,
+   "end": 338.11275,
+   "text": "The discovery suggests that the first generations of stars formed and died very quickly, and that early galaxies became chemically enriched at a rapid pace.",
+   "file": "seg_06_03_9edf216dcb.wav"
+  },
+  {
+   "start": 342.27275,
+   "end": 346.105125,
+   "text": "The first supernovae mattered for another reason.",
+   "file": "seg_07_00_c9968cdc6c.wav"
+  },
+  {
+   "start": 347.705125,
+   "end": 354.3575833333333,
+   "text": "They seeded the gas with the first heavy elements, which changed how later gas could cool.",
+   "file": "seg_07_01_78f9c0b1eb.wav"
+  },
+  {
+   "start": 355.95758333333333,
+   "end": 368.1397083333333,
+   "text": "With carbon and oxygen, as well as dust, gas clouds could radiate heat more efficiently and fragment into smaller stars, like those around us today.",
+   "file": "seg_07_02_b20945e70c.wav"
+  },
+  {
+   "start": 369.73970833333334,
+   "end": 376.1397083333333,
+   "text": "This is believed to be why star formation shifted over time toward lower masses.",
+   "file": "seg_07_03_429a2e7451.wav"
+  },
+  {
+   "start": 377.73970833333334,
+   "end": 387.20520833333336,
+   "text": "Population II stars, with small amounts of heavy elements, followed, and then Population I stars like the Sun.",
+   "file": "seg_07_04_ad8515423e.wav"
+  },
+  {
+   "start": 391.3652083333333,
+   "end": 395.59529166666664,
+   "text": "We can also study the first stars through their descendants.",
+   "file": "seg_08_00_08159531c9.wav"
+  },
+  {
+   "start": 397.19529166666666,
+   "end": 410.8138333333333,
+   "text": "Some very old stars in our galaxy have extremely low amounts of iron, and their composition appears to match the explosions of single massive first-generation stars.",
+   "file": "seg_08_01_6a97e532d4.wav"
+  },
+  {
+   "start": 412.41383333333334,
+   "end": 421.4075833333333,
+   "text": "One such star, found by astronomers in Australia, has an iron content less than a ten-millionth of the Sun's.",
+   "file": "seg_08_02_2248398b00.wav"
+  },
+  {
+   "start": 423.00758333333334,
+   "end": 429.81516666666664,
+   "text": "Such stars are like fossils, preserving the chemical fingerprints of the first supernovae.",
+   "file": "seg_08_03_6dccf63f22.wav"
+  },
+  {
+   "start": 433.97516666666667,
+   "end": 446.3120416666667,
+   "text": "So the first stars lit the universe, ended the Dark Ages, and began the long process of making the chemical elements that would later form planets and people.",
+   "file": "seg_09_00_41d9adccb4.wav"
+  },
+  {
+   "start": 447.91204166666665,
+   "end": 451.137,
+   "text": "They were short-lived and probably brilliant.",
+   "file": "seg_09_01_2324b1796a.wav"
+  },
+  {
+   "start": 452.737,
+   "end": 457.12275,
+   "text": "We cannot yet see them, but we are beginning to see their effects.",
+   "file": "seg_09_02_0419af14d9.wav"
+  },
+  {
+   "start": 458.72275,
+   "end": 465.26275,
+   "text": "In the next chapter, we follow their successors as they gathered into the first galaxies.",
+   "file": "seg_09_03_31b48d7b61.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.537791666666666,
+   "end": 57.21304166666667,
+   "vis": [
+    "first stars illustration",
+    "population iii stars",
+    "first stars artist concept"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 57.21304166666667,
+   "end": 103.72904166666666,
+   "vis": [
+    "star formation simulation",
+    "gas cloud collapse",
+    "protostar simulation"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 103.72904166666666,
+   "end": 147.18983333333333,
+   "vis": [
+    "massive star blue hot",
+    "wolf rayet star",
+    "hot blue star nebula"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 147.18983333333333,
+   "end": 195.16666666666666,
+   "vis": [
+    "reionization epoch diagram",
+    "cosmic reionization",
+    "epoch of reionization timeline"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 195.16666666666666,
+   "end": 243.52979166666665,
+   "vis": [
+    "gunn peterson trough quasar spectrum",
+    "quasar absorption spectrum",
+    "distant quasar spectrum"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 243.52979166666665,
+   "end": 292.57725,
+   "vis": [
+    "james webb space telescope",
+    "jwst mirror",
+    "webb telescope in space"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 292.57725,
+   "end": 342.27275,
+   "vis": [
+    "webb early galaxy gn z11",
+    "jades galaxy early universe",
+    "webb distant galaxy"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 342.27275,
+   "end": 391.3652083333333,
+   "vis": [
+    "supernova remnant",
+    "pair instability supernova",
+    "crab nebula remnant"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 391.3652083333333,
+   "end": 433.97516666666667,
+   "vis": [
+    "old stars metal poor",
+    "smss 0313 oldest star",
+    "ancient star observation"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 433.97516666666667,
+   "end": 465.26275,
+   "vis": [
+    "night sky star formation quiet",
+    "stars forming nebula calm",
+    "orion nebula"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.537791666666666
+ ],
+ "duration": 467.8666666666667,
+ "frames": 14036,
+ "pause_scale": 1.6,
+ "speech_seconds": 367.48495833333334,
+ "words": 774,
+ "wpm_effective": 101.45830843285711
+}

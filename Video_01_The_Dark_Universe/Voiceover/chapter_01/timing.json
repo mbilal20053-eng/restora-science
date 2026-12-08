@@ -1,0 +1,637 @@
+{
+ "chapter": 1,
+ "title": "The Night Sky and What We Cannot See",
+ "sentences": [
+  {
+   "start": 4.0,
+   "end": 6.148375,
+   "text": "This is RestoraScience.",
+   "file": "intro_0"
+  },
+  {
+   "start": 7.148375,
+   "end": 13.217625,
+   "text": "Tonight, we explore the dark universe, and what the Roman Space Telescope will search for.",
+   "file": "intro_1"
+  },
+  {
+   "start": 14.217625,
+   "end": 17.743041666666667,
+   "text": "Settle in, and let the sky come slowly into view.",
+   "file": "intro_2"
+  },
+  {
+   "start": 23.443041666666666,
+   "end": 26.873375,
+   "text": "Chapter One. The Night Sky and What We Cannot See.",
+   "file": "title"
+  },
+  {
+   "start": 29.673375,
+   "end": 35.68170833333333,
+   "text": "Find a dark place on a clear night, far from streetlamps, and give your eyes some time.",
+   "file": "seg_00_00_ad989e0f51.wav"
+  },
+  {
+   "start": 36.618,
+   "end": 40.058416666666666,
+   "text": "At first there are only a handful of bright points.",
+   "file": "seg_00_01_27d9ef0a5c.wav"
+  },
+  {
+   "start": 40.994708333333335,
+   "end": 43.553125,
+   "text": "Then, slowly, the sky fills in.",
+   "file": "seg_00_02_4df92ce411.wav"
+  },
+  {
+   "start": 44.48941666666666,
+   "end": 47.49316666666667,
+   "text": "Faint stars appear between the brighter ones.",
+   "file": "seg_00_03_497ecf4c2f.wav"
+  },
+  {
+   "start": 48.429458333333336,
+   "end": 56.697875,
+   "text": "A pale band of light begins to stretch overhead, uneven and cloudy, as though someone had brushed it across the dark.",
+   "file": "seg_00_04_29149601e6.wav"
+  },
+  {
+   "start": 57.634166666666665,
+   "end": 64.04570833333334,
+   "text": "It is one of the oldest sights human beings know, and it asks nothing of you except patience.",
+   "file": "seg_00_05_d805260d8d.wav"
+  },
+  {
+   "start": 66.4533125,
+   "end": 71.7433125,
+   "text": "That soft band is the Milky Way, our own galaxy, seen from the inside.",
+   "file": "seg_01_00_8745069977.wav"
+  },
+  {
+   "start": 72.67960416666666,
+   "end": 84.5186875,
+   "text": "We live within a broad, flattened disk of stars, gas, and dust, and when we look along the plane of that disk, countless distant stars blend into a continuous glow.",
+   "file": "seg_01_01_9631a0354e.wav"
+  },
+  {
+   "start": 85.45497916666666,
+   "end": 90.0653125,
+   "text": "The dark patches that seem to split it apart are not empty gaps.",
+   "file": "seg_01_02_f47d0c7c2c.wav"
+  },
+  {
+   "start": 91.00160416666667,
+   "end": 95.7639375,
+   "text": "They are clouds of dust, thick enough to hide the stars behind them.",
+   "file": "seg_01_03_12ec13f0ce.wav"
+  },
+  {
+   "start": 96.70022916666667,
+   "end": 102.4114375,
+   "text": "Even here, in the most familiar part of the sky, much of what exists is concealed.",
+   "file": "seg_01_04_0fdf9bbb5f.wav"
+  },
+  {
+   "start": 104.81904166666666,
+   "end": 111.81891666666667,
+   "text": "Under truly dark conditions, the unaided eye can pick out a few thousand stars at any one time.",
+   "file": "seg_02_00_f228a782de.wav"
+  },
+  {
+   "start": 112.75520833333333,
+   "end": 115.3895,
+   "text": "That feels like a great multitude.",
+   "file": "seg_02_01_6184c5c894.wav"
+  },
+  {
+   "start": 116.32579166666666,
+   "end": 124.179625,
+   "text": "Yet the Milky Way is thought to contain somewhere around a hundred billion stars, and possibly several times that.",
+   "file": "seg_02_02_82253b8804.wav"
+  },
+  {
+   "start": 125.11591666666666,
+   "end": 130.704125,
+   "text": "Nearly every star you can see with your own eyes is a relatively close neighbor.",
+   "file": "seg_02_03_b88d653ebb.wav"
+  },
+  {
+   "start": 131.64041666666665,
+   "end": 139.60795833333333,
+   "text": "The rest are too faint, too far away, or too deeply buried behind dust to reach you as separate points of light.",
+   "file": "seg_02_04_554d639bbe.wav"
+  },
+  {
+   "start": 142.0155625,
+   "end": 150.45010416666668,
+   "text": "On some autumn evenings in the northern hemisphere, you may notice a small, hazy smudge in the constellation Andromeda.",
+   "file": "seg_03_00_977f53e1e4.wav"
+  },
+  {
+   "start": 151.38639583333332,
+   "end": 155.36277083333334,
+   "text": "It looks unremarkable, almost like a smear on a lens.",
+   "file": "seg_03_01_a2d2780a50.wav"
+  },
+  {
+   "start": 156.2990625,
+   "end": 161.5995625,
+   "text": "It is an entire galaxy, roughly two and a half million light-years away.",
+   "file": "seg_03_02_c4078b5259.wav"
+  },
+  {
+   "start": 162.53585416666667,
+   "end": 167.8989375,
+   "text": "The light entering your eye tonight left it long before our species existed.",
+   "file": "seg_03_03_8dcbd263af.wav"
+  },
+  {
+   "start": 168.83522916666666,
+   "end": 174.27489583333335,
+   "text": "For most people, it is among the most distant things they will ever see without help.",
+   "file": "seg_03_04_491a08e912.wav"
+  },
+  {
+   "start": 176.6825,
+   "end": 182.34254166666668,
+   "text": "Beyond Andromeda, the universe continues in a way that the eye cannot follow.",
+   "file": "seg_04_00_af8d1c91dd.wav"
+  },
+  {
+   "start": 183.27883333333332,
+   "end": 194.40866666666668,
+   "text": "When the Hubble Space Telescope stared for many days at a patch of sky that appeared almost blank, it revealed thousands of galaxies crowded into a tiny window.",
+   "file": "seg_04_01_761f27ec83.wav"
+  },
+  {
+   "start": 195.34495833333332,
+   "end": 202.29258333333334,
+   "text": "Later observations, including those from the James Webb Space Telescope, have pushed deeper still.",
+   "file": "seg_04_02_cc6990489b.wav"
+  },
+  {
+   "start": 203.228875,
+   "end": 208.18025,
+   "text": "Wherever astronomers look carefully, the darkness turns out to be full.",
+   "file": "seg_04_03_590dc37df1.wav"
+  },
+  {
+   "start": 210.58785416666666,
+   "end": 215.35097916666666,
+   "text": "There is a limit to how far we can see, and it comes from time itself.",
+   "file": "seg_05_00_7018de9b19.wav"
+  },
+  {
+   "start": 216.28727083333334,
+   "end": 223.60710416666666,
+   "text": "The universe is about thirteen point eight billion years old, so light has had only that long to travel.",
+   "file": "seg_05_01_aeeb21b380.wav"
+  },
+  {
+   "start": 224.54339583333334,
+   "end": 236.2024375,
+   "text": "Because space has been expanding throughout that journey, the region we can observe today is far larger than you might expect, about ninety-three billion light-years across.",
+   "file": "seg_05_02_0e5045acf4.wav"
+  },
+  {
+   "start": 237.13872916666668,
+   "end": 244.06872916666666,
+   "text": "Estimates of the number of galaxies within it run from the hundreds of billions to around two trillion.",
+   "file": "seg_05_03_9c28a78e85.wav"
+  },
+  {
+   "start": 245.00502083333333,
+   "end": 250.31235416666667,
+   "text": "Most are too faint to count directly, so the true total remains uncertain.",
+   "file": "seg_05_04_7da2f05ab9.wav"
+  },
+  {
+   "start": 252.71995833333332,
+   "end": 255.19195833333333,
+   "text": "Our eyes impose another limit.",
+   "file": "seg_06_00_d359b56923.wav"
+  },
+  {
+   "start": 256.12825,
+   "end": 263.85091666666665,
+   "text": "Visible light covers wavelengths from roughly three hundred and eighty to seven hundred and fifty billionths of a metre.",
+   "file": "seg_06_01_163e7723f4.wav"
+  },
+  {
+   "start": 264.78720833333335,
+   "end": 268.2030833333333,
+   "text": "It is a narrow slice of a far broader range.",
+   "file": "seg_06_02_7bc0b10d9c.wav"
+  },
+  {
+   "start": 269.139375,
+   "end": 281.865125,
+   "text": "Radio waves, microwaves, infrared, ultraviolet, X-rays, and gamma rays are all forms of the same thing as visible light, differing only in wavelength and energy.",
+   "file": "seg_06_03_1a24c2df9f.wav"
+  },
+  {
+   "start": 282.8014166666667,
+   "end": 296.03091666666666,
+   "text": "In eighteen hundred, the astronomer William Herschel found warmth just beyond the red end of a spectrum of sunlight, and showed that there was radiation there that no human eye could register.",
+   "file": "seg_06_04_e395f87d0d.wav"
+  },
+  {
+   "start": 298.4385208333333,
+   "end": 302.06314583333335,
+   "text": "Today, each of those bands opens a different view.",
+   "file": "seg_07_00_65721eee59.wav"
+  },
+  {
+   "start": 302.9994375,
+   "end": 307.91827083333334,
+   "text": "Radio telescopes trace cold clouds of hydrogen between the stars.",
+   "file": "seg_07_01_205c17caa4.wav"
+  },
+  {
+   "start": 308.8545625,
+   "end": 320.72552083333335,
+   "text": "Infrared instruments look through dust into the nurseries where stars are forming, and catch light from very distant galaxies that has been stretched out of the visible range.",
+   "file": "seg_07_02_b03dd0af10.wav"
+  },
+  {
+   "start": 321.6618125,
+   "end": 326.8031041666667,
+   "text": "X-ray observatories find gas heated to many millions of degrees.",
+   "file": "seg_07_03_540041656a.wav"
+  },
+  {
+   "start": 327.73939583333333,
+   "end": 334.4127291666667,
+   "text": "A single object can look like four entirely different things, depending on which light we collect.",
+   "file": "seg_07_04_0b707282a2.wav"
+  },
+  {
+   "start": 336.82033333333334,
+   "end": 345.583375,
+   "text": "It would be natural to assume that, with enough of these instruments, we could eventually take a complete inventory of the cosmos.",
+   "file": "seg_08_00_30cfccbe18.wav"
+  },
+  {
+   "start": 346.5196666666667,
+   "end": 352.958625,
+   "text": "Collect every kind of light, add up everything that shines or absorbs, and the books would balance.",
+   "file": "seg_08_01_8a0910b327.wav"
+  },
+  {
+   "start": 353.8949166666667,
+   "end": 359.27304166666664,
+   "text": "Over the past century, astronomers have tried to do something very like this.",
+   "file": "seg_08_02_2c2e1364ee.wav"
+  },
+  {
+   "start": 360.20933333333335,
+   "end": 362.16741666666667,
+   "text": "The books did not balance.",
+   "file": "seg_08_03_2ca7063318.wav"
+  },
+  {
+   "start": 363.1037083333333,
+   "end": 365.34770833333334,
+   "text": "The shortfall was not small.",
+   "file": "seg_08_04_602a912d71.wav"
+  },
+  {
+   "start": 367.7553125,
+   "end": 382.7015625,
+   "text": "When we measure how things move under gravity, how galaxies spin, how clusters of galaxies hold together, how light bends as it crosses space, we repeatedly find signs of far more mass than we can see.",
+   "file": "seg_09_00_84d0b5d6dc.wav"
+  },
+  {
+   "start": 383.63785416666667,
+   "end": 386.9795208333333,
+   "text": "This unseen component is called dark matter.",
+   "file": "seg_09_01_ff47a38f08.wav"
+  },
+  {
+   "start": 387.9158125,
+   "end": 394.5077708333333,
+   "text": "It does not appear to emit, absorb, or reflect light in any way we have been able to detect.",
+   "file": "seg_09_02_ac9d11cd8f.wav"
+  },
+  {
+   "start": 395.4440625,
+   "end": 402.45872916666667,
+   "text": "We infer it from its gravitational pull, much as you might infer the wind from the motion of leaves.",
+   "file": "seg_09_03_ea288fbfb0.wav"
+  },
+  {
+   "start": 404.86633333333333,
+   "end": 408.0072083333333,
+   "text": "There is a second mystery, and it is stranger.",
+   "file": "seg_10_00_a1c60e0d14.wav"
+  },
+  {
+   "start": 408.9435,
+   "end": 417.441375,
+   "text": "Late in the twentieth century, observations of exploding stars showed that the expansion of the universe is speeding up.",
+   "file": "seg_10_01_3997c9d732.wav"
+  },
+  {
+   "start": 418.37766666666664,
+   "end": 422.811875,
+   "text": "Whatever is responsible has been given the name dark energy.",
+   "file": "seg_10_02_300b1a01db.wav"
+  },
+  {
+   "start": 423.7481666666667,
+   "end": 429.9524583333333,
+   "text": "Despite the similar names, dark matter and dark energy behave in very different ways.",
+   "file": "seg_10_03_6d0f699997.wav"
+  },
+  {
+   "start": 430.88875,
+   "end": 435.89804166666664,
+   "text": "Dark matter gathers around galaxies and helps hold structures together.",
+   "file": "seg_10_04_2340f3bea0.wav"
+  },
+  {
+   "start": 436.83433333333335,
+   "end": 445.9436666666667,
+   "text": "Dark energy appears to be spread almost evenly through space, and it is associated with the universe pulling apart ever faster.",
+   "file": "seg_10_05_776417114e.wav"
+  },
+  {
+   "start": 448.35127083333333,
+   "end": 461.7931875,
+   "text": "In the standard model of cosmology, ordinary matter, the stuff of stars, planets, oceans, and people, makes up only about five percent of the total energy content of the universe.",
+   "file": "seg_11_00_bfcbc4c6b5.wav"
+  },
+  {
+   "start": 462.7294791666667,
+   "end": 466.3466041666667,
+   "text": "Dark matter accounts for roughly twenty-seven percent.",
+   "file": "seg_11_01_bf53fa1675.wav"
+  },
+  {
+   "start": 467.2828958333333,
+   "end": 470.5790625,
+   "text": "Dark energy makes up about sixty-eight percent.",
+   "file": "seg_11_02_e354c685de.wav"
+  },
+  {
+   "start": 471.51535416666667,
+   "end": 480.5343541666667,
+   "text": "Even within that small ordinary share, most is not in stars at all, but in thin gas spread between and around galaxies.",
+   "file": "seg_11_03_e3c70b7edd.wav"
+  },
+  {
+   "start": 481.4706458333333,
+   "end": 486.6660625,
+   "text": "These figures come from several independent kinds of measurement, fitted together.",
+   "file": "seg_11_04_9a7d94e17e.wav"
+  },
+  {
+   "start": 487.60235416666666,
+   "end": 495.8440625,
+   "text": "They describe amounts with real precision, while telling us very little about what the two larger ingredients actually are.",
+   "file": "seg_11_05_f298cde34d.wav"
+  },
+  {
+   "start": 498.25166666666667,
+   "end": 502.5183333333333,
+   "text": "So the word dark, in this story, is best read as an admission.",
+   "file": "seg_12_00_b09a38aa0a.wav"
+  },
+  {
+   "start": 503.454625,
+   "end": 510.6140833333333,
+   "text": "It marks the places where our observations demand something, and our understanding has not yet caught up.",
+   "file": "seg_12_01_54a8ae6186.wav"
+  },
+  {
+   "start": 511.550375,
+   "end": 516.3045,
+   "text": "It would be a mistake to treat these ideas as guesses plucked from the air.",
+   "file": "seg_12_02_a8ab34cfa3.wav"
+  },
+  {
+   "start": 517.2407916666667,
+   "end": 521.266625,
+   "text": "It would be an equal mistake to treat them as finished knowledge.",
+   "file": "seg_12_03_f2c85b553f.wav"
+  },
+  {
+   "start": 522.2029166666666,
+   "end": 525.821,
+   "text": "Much of what follows lives in the space between those two.",
+   "file": "seg_12_04_455ea18d32.wav"
+  },
+  {
+   "start": 528.3496458333333,
+   "end": 535.4463541666667,
+   "text": "On the thirtieth of August, two thousand and twenty-six, a new observatory left Earth from Florida.",
+   "file": "seg_13_00_c5972365d3.wav"
+  },
+  {
+   "start": 536.3826458333333,
+   "end": 550.8794375,
+   "text": "The Nancy Grace Roman Space Telescope was built to survey enormous areas of sky in sharp infrared detail, and to help astronomers test what dark matter and dark energy might be.",
+   "file": "seg_13_01_1bfb823520.wav"
+  },
+  {
+   "start": 551.8157291666666,
+   "end": 559.9394791666666,
+   "text": "As this documentary was produced, in late November of that year, it was still being prepared for its scientific work.",
+   "file": "seg_13_02_9a0fd3d50a.wav"
+  },
+  {
+   "start": 560.8757708333334,
+   "end": 564.3865625,
+   "text": "We will meet it properly near the end of our journey.",
+   "file": "seg_13_03_4ff0e38767.wav"
+  },
+  {
+   "start": 566.7941666666667,
+   "end": 574.7660833333333,
+   "text": "First, we need to understand how anyone came to suspect that the visible universe was only a small part of the whole.",
+   "file": "seg_14_00_3ff54bc541.wav"
+  },
+  {
+   "start": 575.702375,
+   "end": 584.9904166666666,
+   "text": "The path runs through photographic plates, patient arithmetic, spinning galaxies, and the faint afterglow of the early cosmos.",
+   "file": "seg_14_01_291e86d0c2.wav"
+  },
+  {
+   "start": 585.9267083333333,
+   "end": 587.6040416666667,
+   "text": "There is no hurry.",
+   "file": "seg_14_02_4a19a78b1b.wav"
+  },
+  {
+   "start": 588.5403333333334,
+   "end": 600.3998333333333,
+   "text": "The light we will be talking about has been travelling for a very long time, and we can take our time following it, beginning with the discovery that the universe is not standing still.",
+   "file": "seg_14_03_2cc7481214.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 29.673375,
+   "end": 66.4533125,
+   "vis": [
+    "milky way night sky",
+    "stars over observatory",
+    "night sky dark site"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 66.4533125,
+   "end": 104.81904166666666,
+   "vis": [
+    "milky way panorama",
+    "milky way dust lanes",
+    "galactic center wide field"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 104.81904166666666,
+   "end": 142.0155625,
+   "vis": [
+    "star field bright stars",
+    "pleiades",
+    "star cluster hubble"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 142.0155625,
+   "end": 176.6825,
+   "vis": [
+    "andromeda galaxy",
+    "andromeda galaxy wide field",
+    "andromeda hubble mosaic"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 176.6825,
+   "end": 210.58785416666666,
+   "vis": [
+    "hubble deep field",
+    "hubble ultra deep field",
+    "webb deep field galaxies"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 210.58785416666666,
+   "end": 252.71995833333332,
+   "vis": [
+    "galaxy cluster deep field",
+    "cosmic microwave background map",
+    "universe galaxies survey"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 252.71995833333332,
+   "end": 298.4385208333333,
+   "vis": [
+    "visible light spectrum",
+    "electromagnetic spectrum",
+    "infrared multiwavelength galaxy"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 298.4385208333333,
+   "end": 336.82033333333334,
+   "vis": [
+    "multiwavelength crab nebula",
+    "chandra x-ray galaxy composite",
+    "radio telescope"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 336.82033333333334,
+   "end": 367.7553125,
+   "vis": [
+    "radio telescope array night",
+    "space telescope in orbit",
+    "observatory telescope dome"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 367.7553125,
+   "end": 404.86633333333333,
+   "vis": [
+    "galaxy cluster hubble",
+    "spiral galaxy face on",
+    "galaxy halo simulation"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 404.86633333333333,
+   "end": 448.35127083333333,
+   "vis": [
+    "expanding universe illustration",
+    "distant supernova hubble",
+    "dark energy illustration nasa"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 448.35127083333333,
+   "end": 498.25166666666667,
+   "vis": [
+    "universe composition chart",
+    "planck cmb map",
+    "cosmology illustration dark matter dark energy"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 498.25166666666667,
+   "end": 528.3496458333333,
+   "vis": [
+    "night sky milky way telescope",
+    "starlight observatory",
+    "earth from space night"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 528.3496458333333,
+   "end": 566.7941666666667,
+   "vis": [
+    "roman space telescope",
+    "roman space telescope illustration",
+    "falcon heavy launch roman"
+   ]
+  },
+  {
+   "index": 14,
+   "start": 566.7941666666667,
+   "end": 600.3998333333333,
+   "vis": [
+    "galaxies deep space",
+    "milky way horizon calm",
+    "spiral galaxy beautiful"
+   ]
+  }
+ ],
+ "intro_end": 21.243041666666667,
+ "card": [
+  21.243041666666667,
+  29.673375
+ ],
+ "duration": 603.0,
+ "frames": 18090,
+ "pause_scale": 1.337561403508771,
+ "speech_seconds": 481.7787916666667,
+ "words": 1184,
+ "wpm_effective": 124.47293964161904
+}

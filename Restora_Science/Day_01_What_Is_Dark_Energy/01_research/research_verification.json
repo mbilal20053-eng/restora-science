@@ -1,0 +1,291 @@
+[
+ {
+  "id": "R01",
+  "claim": "The expansion of the universe is accelerating; the discovery earned the 2011 Nobel Prize in Physics.",
+  "figure": "Nobel Prize 2011",
+  "organisation": "Nobel Prize Outreach",
+  "url": "https://www.nobelprize.org/prizes/physics/2011/press-release/",
+  "quotes": [
+   "for the discovery of the accelerating expansion of the Universe through observations of distant supernovae"
+  ],
+  "used": "Lines 6-7",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R02",
+  "claim": "Two teams did the work: the Supernova Cosmology Project (Saul Perlmutter) and the High-z Supernova Search Team (Brian Schmidt, with Adam Riess).",
+  "figure": "2 teams, 3 laureates",
+  "organisation": "Nobel Prize Outreach",
+  "url": "https://www.nobelprize.org/prizes/physics/2011/popular-information/",
+  "quotes": [
+   "Saul Perlmutter headed one of the two research teams, the Supernova Cosmology Project",
+   "High-z Supernova Search Team, in which Adam Riess was to play a crucial role"
+  ],
+  "used": "Line 3",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R03",
+  "claim": "The result came in 1998, from observations of distant supernovae.",
+  "figure": "1998",
+  "organisation": "NASA Science",
+  "url": "https://science.nasa.gov/dark-energy/",
+  "quotes": [
+   "in 1998, everything changed when two different teams of astronomers observing far-off supernovae"
+  ],
+  "used": "Line 3",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R04",
+  "claim": "Astronomers had expected gravity to slow the expansion.",
+  "figure": "",
+  "organisation": "NASA Science",
+  "url": "https://science.nasa.gov/dark-energy/",
+  "quotes": [
+   "Scientists previously thought that the universe's expansion would likely be slowed down by gravity over time"
+  ],
+  "used": "Line 2",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R05",
+  "claim": "The distant supernovae were fainter than expected.",
+  "figure": "over 50 supernovae",
+  "organisation": "Nobel Prize Outreach",
+  "url": "https://www.nobelprize.org/prizes/physics/2011/press-release/",
+  "quotes": [
+   "over 50 distant supernovae whose light was weaker than expected"
+  ],
+  "used": "Line 4",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R06",
+  "claim": "They were therefore farther away than expected (High-z team paper, submitted May 1998).",
+  "figure": "10% to 15% farther (against a low-density universe without a cosmological constant)",
+  "organisation": "Riess et al., arXiv astro-ph/9805201",
+  "url": "https://arxiv.org/abs/astro-ph/9805201",
+  "quotes": [
+   "10% to 15% farther than expected"
+  ],
+  "used": "Line 5",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R07",
+  "claim": "The Supernova Cosmology Project analysed 42 Type Ia supernovae.",
+  "figure": "42 supernovae",
+  "organisation": "Perlmutter et al., arXiv astro-ph/9812133",
+  "url": "https://arxiv.org/abs/astro-ph/9812133",
+  "quotes": [
+   "analysis of 42 Type Ia supernovae discovered by the Supernova Cosmology Project"
+  ],
+  "used": "Background",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R08",
+  "claim": "Type Ia supernovae have a known luminosity, so their faintness measures distance.",
+  "figure": "",
+  "organisation": "NASA Science",
+  "url": "https://science.nasa.gov/dark-energy/",
+  "quotes": [
+   "which are known to have a certain level of luminosity"
+  ],
+  "used": "Background",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R09",
+  "claim": "Hubble observations, with ground-based observatories, showed the expansion is accelerating.",
+  "figure": "",
+  "organisation": "NASA Science (Hubble)",
+  "url": "https://science.nasa.gov/mission/hubble/science/science-highlights/discovering-a-runaway-universe/",
+  "quotes": [
+   "the universe is not just expanding but accelerating"
+  ],
+  "used": "Lines 6-7",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R10",
+  "claim": "Cosmic energy budget: about 5% ordinary matter, 27% dark matter, 68% dark energy.",
+  "figure": "5 / 27 / 68 %",
+  "organisation": "NASA Science",
+  "url": "https://science.nasa.gov/dark-matter/",
+  "quotes": [
+   "normal or visible matter (5%), dark matter (27%), and dark energy (68%)"
+  ],
+  "used": "Line 9",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R11",
+  "claim": "Planck 2013 results: dark energy 68.3%, dark matter 26.8%, ordinary matter 4.9%.",
+  "figure": "68.3 / 26.8 / 4.9 %",
+  "organisation": "ESA (Planck)",
+  "url": "https://sci.esa.int/web/planck/-/51557-planck-new-cosmic-recipe",
+  "quotes": [
+   "accounts for 68.3%",
+   "26.8%",
+   "4.9%"
+  ],
+  "used": "Line 9",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R12",
+  "claim": "Planck 2018 final parameters: matter density 0.315 +/- 0.007, which in a flat universe leaves about 68.5% for dark energy (derived here).",
+  "figure": "Omega_m = 0.315 +/- 0.007",
+  "organisation": "Planck Collaboration, arXiv 1807.06209",
+  "url": "https://arxiv.org/abs/1807.06209",
+  "quotes": [
+   "0.315\\pm 0.007"
+  ],
+  "used": "Line 9 (cross-check)",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R13",
+  "claim": "Current NASA and ESA pages give slightly different values, 68.3-70% and 69%; the script says 'roughly 68 percent'.",
+  "figure": "68.3-70%; 69%",
+  "organisation": "NASA Science; ESA (Euclid)",
+  "url": "https://science.nasa.gov/dark-energy/",
+  "quotes": [
+   "approximately 68.3 to 70% of the universe is dark energy"
+  ],
+  "used": "Line 9",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R14",
+  "claim": "ESA's Euclid science page gives dark energy as 69% of the energy density.",
+  "figure": "69%",
+  "organisation": "ESA (Euclid)",
+  "url": "https://sci.esa.int/web/euclid/-/42267-science",
+  "quotes": [
+   "accounts for the vast majority (69%) of the energy density of the Universe"
+  ],
+  "used": "Cross-check",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R15",
+  "claim": "Dark energy matters on very large scales, where it drives the expansion faster.",
+  "figure": "",
+  "organisation": "NASA Science (Roman)",
+  "url": "https://science.nasa.gov/mission/roman-space-telescope/dark-energy/",
+  "quotes": [
+   "Though weak on small scales, dark energy dominates across vast stretches of the cosmos"
+  ],
+  "used": "Lines 8, 14",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R16",
+  "claim": "OPEN QUESTION: what dark energy is remains unknown.",
+  "figure": "",
+  "organisation": "Nobel Prize Outreach",
+  "url": "https://www.nobelprize.org/prizes/physics/2011/press-release/",
+  "quotes": [
+   "what that dark energy is remains an enigma"
+  ],
+  "used": "Line 10",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R17",
+  "claim": "OPEN QUESTION: current fundamental physics does not explain its existence or size.",
+  "figure": "",
+  "organisation": "ESA (Euclid)",
+  "url": "https://sci.esa.int/web/euclid/-/42267-science",
+  "quotes": [
+   "cannot be explained with our current knowledge of fundamental physics"
+  ],
+  "used": "Line 10",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R18",
+  "claim": "CANDIDATE: Einstein's cosmological constant (an energy of empty space).",
+  "figure": "",
+  "organisation": "Nobel Prize Outreach",
+  "url": "https://www.nobelprize.org/prizes/physics/2011/popular-information/",
+  "quotes": [
+   "cosmological constant"
+  ],
+  "used": "Line 11",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R19",
+  "claim": "OPEN QUESTION: recent results hint that dark energy may change over time.",
+  "figure": "",
+  "organisation": "NASA Science (Roman)",
+  "url": "https://science.nasa.gov/mission/roman-space-telescope/dark-energy/",
+  "quotes": [
+   "Recent results hint that dark energy may be changing over time"
+  ],
+  "used": "Line 12",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R20",
+  "claim": "CANDIDATE: general relativity may need revision on cosmological scales.",
+  "figure": "",
+  "organisation": "ESA (Euclid)",
+  "url": "https://sci.esa.int/web/euclid/-/42267-science",
+  "quotes": [
+   "our understanding of gravity, needs to be revised on cosmological scales"
+  ],
+  "used": "Line 13",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R21",
+  "claim": "Webb observations confirmed that Hubble's expansion measurements were accurate (the expansion-rate puzzle remains).",
+  "figure": "2023",
+  "organisation": "NASA Science (Webb)",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-hubble-telescopes-affirm-universes-expansion-rate-puzzle-persists/",
+  "quotes": [
+   "an initial Webb observation in 2023 confirmed that Hubble measurements of the expanding universe were accurate"
+  ],
+  "used": "Background",
+  "http_status": 200,
+  "verified": true
+ },
+ {
+  "id": "R22",
+  "claim": "NASA's Nancy Grace Roman Space Telescope, which will study dark energy, launched on 30 August 2026.",
+  "figure": "30 Aug 2026",
+  "organisation": "NASA Science (Roman)",
+  "url": "https://science.nasa.gov/mission/roman-space-telescope/",
+  "quotes": [
+   "Launch August 30, 2026"
+  ],
+  "used": "Background (not in script)",
+  "http_status": 200,
+  "verified": true
+ }
+]

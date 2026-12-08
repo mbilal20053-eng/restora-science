@@ -1,0 +1,114 @@
+[
+ {
+  "line": 0,
+  "beat": "Hook",
+  "text": "Most of the universe is something we cannot see.",
+  "spoken": "Most of the universe is something we cannot see.",
+  "start": 0.45,
+  "end": 3.752
+ },
+ {
+  "line": 1,
+  "beat": "Core",
+  "text": "Astronomers expected gravity to slow the expansion of space.",
+  "spoken": "Astronomers expected gravity to slow the expansion of space.",
+  "start": 4.552,
+  "end": 9.025
+ },
+ {
+  "line": 2,
+  "beat": "Core",
+  "text": "But in 1998, two teams watched distant exploding stars.",
+  "spoken": "But in nineteen ninety-eight, two teams watched distant exploding stars.",
+  "start": 9.702,
+  "end": 14.843
+ },
+ {
+  "line": 3,
+  "beat": "Core",
+  "text": "Their light was fainter than expected.",
+  "spoken": "Their light was fainter than expected.",
+  "start": 15.52,
+  "end": 18.196
+ },
+ {
+  "line": 4,
+  "beat": "Core",
+  "text": "They sat farther away.",
+  "spoken": "They sat farther away.",
+  "start": 18.723,
+  "end": 20.485
+ },
+ {
+  "line": 5,
+  "beat": "Core",
+  "text": "The expansion was not slowing.",
+  "spoken": "The expansion was not slowing.",
+  "start": 21.012,
+  "end": 23.406
+ },
+ {
+  "line": 6,
+  "beat": "Core",
+  "text": "It was speeding up.",
+  "spoken": "It was speeding up.",
+  "start": 23.933,
+  "end": 25.48
+ },
+ {
+  "line": 7,
+  "beat": "Core",
+  "text": "We call it dark energy.",
+  "spoken": "We call it dark energy.",
+  "start": 26.157,
+  "end": 28.19
+ },
+ {
+  "line": 8,
+  "beat": "Core",
+  "text": "It makes up roughly 68 percent of the universe's energy.",
+  "spoken": "It makes up roughly sixty-eight percent of the universe's energy.",
+  "start": 28.867,
+  "end": 33.295
+ },
+ {
+  "line": 9,
+  "beat": "Mystery",
+  "text": "Yet no one knows what it truly is.",
+  "spoken": "Yet no one knows what it truly is.",
+  "start": 34.095,
+  "end": 36.78
+ },
+ {
+  "line": 10,
+  "beat": "Mystery",
+  "text": "Perhaps it is energy woven into empty space.",
+  "spoken": "Perhaps it is energy woven into empty space.",
+  "start": 37.457,
+  "end": 40.985
+ },
+ {
+  "line": 11,
+  "beat": "Mystery",
+  "text": "Or something that slowly changes.",
+  "spoken": "Or something that slowly changes.",
+  "start": 41.662,
+  "end": 44.182
+ },
+ {
+  "line": 12,
+  "beat": "Mystery",
+  "text": "Or a sign our theory of gravity is incomplete.",
+  "spoken": "Or a sign our theory of gravity is incomplete.",
+  "start": 44.859,
+  "end": 48.489
+ },
+ {
+  "line": 13,
+  "beat": "Closing",
+  "text": "And still, in the dark, distant galaxies drift apart.",
+  "spoken": "And still, in the dark, distant galaxies drift apart.",
+  "start": 49.289,
+  "end": 53.123
+ }
+]

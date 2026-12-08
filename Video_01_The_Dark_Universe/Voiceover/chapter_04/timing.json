@@ -1,0 +1,676 @@
+{
+ "chapter": 4,
+ "title": "Evidence for Dark Matter",
+ "sentences": [
+  {
+   "start": 2.2,
+   "end": 4.996166666666666,
+   "text": "Chapter Four. Evidence for Dark Matter.",
+   "file": "title"
+  },
+  {
+   "start": 7.796166666666666,
+   "end": 10.009166666666667,
+   "text": "Galaxies are rarely alone.",
+   "file": "seg_00_00_a85d8ffefd.wav"
+  },
+  {
+   "start": 10.604166666666666,
+   "end": 20.599,
+   "text": "Many gather into clusters, enormous swarms that can hold hundreds or even thousands of members, bound together by their mutual gravity.",
+   "file": "seg_00_01_c45e50cf16.wav"
+  },
+  {
+   "start": 21.194,
+   "end": 27.938375,
+   "text": "One of the nearest large examples is the Coma Cluster, a few hundred million light-years away.",
+   "file": "seg_00_02_83b5e912db.wav"
+  },
+  {
+   "start": 28.533375,
+   "end": 40.582208333333334,
+   "text": "In nineteen thirty-three, the Swiss astronomer Fritz Zwicky, working at the California Institute of Technology, examined the velocities of galaxies within it.",
+   "file": "seg_00_03_c4d728e0dc.wav"
+  },
+  {
+   "start": 41.17720833333333,
+   "end": 48.124916666666664,
+   "text": "They were moving far faster than he expected, with spreads of around a thousand kilometres per second.",
+   "file": "seg_00_04_3902f1301c.wav"
+  },
+  {
+   "start": 49.654916666666665,
+   "end": 54.668708333333335,
+   "text": "At such speeds, the visible galaxies should not be able to hold one another.",
+   "file": "seg_01_00_b8c566ec18.wav"
+  },
+  {
+   "start": 55.263708333333334,
+   "end": 58.335166666666666,
+   "text": "The cluster ought to have dispersed long ago.",
+   "file": "seg_01_01_17b083a06b.wav"
+  },
+  {
+   "start": 58.930166666666665,
+   "end": 69.95604166666666,
+   "text": "Zwicky concluded that, if it was a bound system, it must contain much more mass than its starlight indicated, and he used the German phrase for dark matter.",
+   "file": "seg_01_02_e6d199ebf2.wav"
+  },
+  {
+   "start": 70.55104166666666,
+   "end": 77.38625,
+   "text": "His numerical estimate was far too large, partly because the distances of that era were wrong.",
+   "file": "seg_01_03_64b85f0ba0.wav"
+  },
+  {
+   "start": 77.98125,
+   "end": 82.20358333333333,
+   "text": "The qualitative problem, however, survived every correction.",
+   "file": "seg_01_04_35c7029618.wav"
+  },
+  {
+   "start": 82.79858333333334,
+   "end": 89.46470833333333,
+   "text": "A few years later, Sinclair Smith found a similar discrepancy in the nearby Virgo Cluster.",
+   "file": "seg_01_05_b1cc09ccb4.wav"
+  },
+  {
+   "start": 90.99470833333334,
+   "end": 94.72416666666666,
+   "text": "For decades, there remained an obvious possibility.",
+   "file": "seg_02_00_215f517e96.wav"
+  },
+  {
+   "start": 95.31916666666666,
+   "end": 101.80775,
+   "text": "Perhaps the missing material was ordinary gas that simply did not shine in visible light.",
+   "file": "seg_02_01_f4cf0b5699.wav"
+  },
+  {
+   "start": 102.40275,
+   "end": 112.91570833333333,
+   "text": "When X-ray telescopes rose above the atmosphere, beginning to map the sky in detail around nineteen seventy, they found exactly such gas.",
+   "file": "seg_02_02_12ceb8dae2.wav"
+  },
+  {
+   "start": 113.51070833333333,
+   "end": 121.681375,
+   "text": "Galaxy clusters are filled with thin plasma heated to tens of millions of degrees, glowing brightly in X-rays.",
+   "file": "seg_02_03_20bf326f74.wav"
+  },
+  {
+   "start": 122.276375,
+   "end": 127.758625,
+   "text": "In fact, this gas outweighs all the stars in the cluster several times over.",
+   "file": "seg_02_04_c2bb9b957e.wav"
+  },
+  {
+   "start": 128.353625,
+   "end": 132.912125,
+   "text": "A great reservoir of hidden ordinary matter had been discovered.",
+   "file": "seg_02_05_7f8df1a9f7.wav"
+  },
+  {
+   "start": 134.442125,
+   "end": 135.98920833333332,
+   "text": "It was not enough.",
+   "file": "seg_03_00_363e02eeaf.wav"
+  },
+  {
+   "start": 136.58420833333332,
+   "end": 140.39408333333333,
+   "text": "The same hot gas provides a new way to weigh the cluster.",
+   "file": "seg_03_01_4bc35095a0.wav"
+  },
+  {
+   "start": 140.98908333333333,
+   "end": 151.16454166666668,
+   "text": "Gas at that temperature would boil away unless gravity confined it, so its temperature and distribution reveal how strong the gravity must be.",
+   "file": "seg_03_02_cb472657a0.wav"
+  },
+  {
+   "start": 151.75954166666668,
+   "end": 157.47833333333332,
+   "text": "The answer calls for several times more mass than the stars and gas combined.",
+   "file": "seg_03_03_70417e76c4.wav"
+  },
+  {
+   "start": 158.07333333333332,
+   "end": 164.70775,
+   "text": "In typical large clusters, ordinary matter makes up only something like a seventh of the total.",
+   "file": "seg_03_04_45bce5da92.wav"
+  },
+  {
+   "start": 165.30275,
+   "end": 173.40095833333334,
+   "text": "Two methods, one using the motions of galaxies and one using the behavior of gas, point in the same direction.",
+   "file": "seg_03_05_5b5e2e7fec.wav"
+  },
+  {
+   "start": 174.93095833333334,
+   "end": 178.43991666666668,
+   "text": "A third method uses light from behind the cluster.",
+   "file": "seg_04_00_2566c62622.wav"
+  },
+  {
+   "start": 179.03491666666667,
+   "end": 187.40470833333333,
+   "text": "Mass bends the paths of light rays, so a cluster acts as an imperfect lens, distorting the galaxies beyond it.",
+   "file": "seg_04_01_3ce5a35ae6.wav"
+  },
+  {
+   "start": 187.99970833333333,
+   "end": 193.18066666666667,
+   "text": "The distortion depends on all the mass present, whether it shines or not.",
+   "file": "seg_04_02_376a442f9f.wav"
+  },
+  {
+   "start": 193.77566666666667,
+   "end": 202.767375,
+   "text": "Lensing measurements of many clusters agree broadly with the other estimates, and the next chapter examines the technique closely.",
+   "file": "seg_04_03_39133335e8.wav"
+  },
+  {
+   "start": 204.297375,
+   "end": 207.695,
+   "text": "One system offers an especially vivid test.",
+   "file": "seg_05_00_0a9224b50e.wav"
+  },
+  {
+   "start": 208.29,
+   "end": 217.66183333333333,
+   "text": "Known as the Bullet Cluster, it is the aftermath of a collision between two clusters of galaxies, several billion light-years away.",
+   "file": "seg_05_01_2f0677cab4.wav"
+  },
+  {
+   "start": 218.25683333333333,
+   "end": 227.47929166666665,
+   "text": "When they passed through one another, the individual galaxies, widely separated like two sparse flocks of birds, mostly sailed on.",
+   "file": "seg_05_02_43f0c06bec.wav"
+  },
+  {
+   "start": 228.07429166666665,
+   "end": 239.35883333333334,
+   "text": "The clouds of hot gas, which interact through pressure and electromagnetic forces, slammed together and lagged behind, glowing in X-rays near the middle.",
+   "file": "seg_05_03_57b8e82efa.wav"
+  },
+  {
+   "start": 240.88883333333334,
+   "end": 243.90091666666666,
+   "text": "Most of the ordinary matter is in that gas.",
+   "file": "seg_06_00_8909cf64f2.wav"
+  },
+  {
+   "start": 244.49591666666666,
+   "end": 251.86920833333335,
+   "text": "If visible matter supplied all the gravity, lensing should show the mass concentrated where the gas is.",
+   "file": "seg_06_01_89c2ac87c2.wav"
+  },
+  {
+   "start": 252.46420833333335,
+   "end": 264.30420833333335,
+   "text": "Instead, a study published in two thousand and six found the main concentrations of mass out ahead, near the groups of galaxies, clearly separated from the gas.",
+   "file": "seg_06_02_45d4f1fa1d.wav"
+  },
+  {
+   "start": 264.8992083333333,
+   "end": 274.816375,
+   "text": "The simplest interpretation is that each cluster carries a large halo of material that passed through the collision with little disturbance.",
+   "file": "seg_06_03_e3c8b2023c.wav"
+  },
+  {
+   "start": 275.411375,
+   "end": 282.54041666666666,
+   "text": "Newer observations with the James Webb Space Telescope have refined these maps in finer detail.",
+   "file": "seg_06_04_6293fa39c9.wav"
+  },
+  {
+   "start": 283.1354166666667,
+   "end": 290.6050833333333,
+   "text": "Other merging clusters show related patterns, although some are more complicated and harder to interpret.",
+   "file": "seg_06_05_5b2f401226.wav"
+  },
+  {
+   "start": 292.13508333333334,
+   "end": 295.7950416666667,
+   "text": "The next line of evidence comes from a very different age.",
+   "file": "seg_07_00_e96cc2b6c2.wav"
+  },
+  {
+   "start": 296.39004166666666,
+   "end": 306.07533333333333,
+   "text": "For its first few hundred thousand years, the universe was a hot, dense fog of charged particles in which light could not travel freely.",
+   "file": "seg_07_01_a778fcd202.wav"
+  },
+  {
+   "start": 306.67033333333336,
+   "end": 314.89875,
+   "text": "About three hundred and eighty thousand years after the beginning, it cooled enough for atoms to form, and the fog cleared.",
+   "file": "seg_07_02_ad1a112ee9.wav"
+  },
+  {
+   "start": 315.49375,
+   "end": 321.509,
+   "text": "The light released then is what we observe today as the cosmic microwave background.",
+   "file": "seg_07_03_6630a99ede.wav"
+  },
+  {
+   "start": 323.039,
+   "end": 328.08070833333335,
+   "text": "This ancient light is astonishingly uniform, but not perfectly so.",
+   "file": "seg_08_00_08c655402c.wav"
+  },
+  {
+   "start": 328.6757083333333,
+   "end": 341.37733333333335,
+   "text": "In nineteen ninety-two, the team behind NASA's COBE satellite announced faint variations in temperature across the sky, at a level of about one part in a hundred thousand.",
+   "file": "seg_08_01_24a9904072.wav"
+  },
+  {
+   "start": 341.9723333333333,
+   "end": 347.7667916666667,
+   "text": "John Mather and George Smoot later shared a Nobel Prize for the mission's work.",
+   "file": "seg_08_02_2a000b3448.wav"
+  },
+  {
+   "start": 348.36179166666665,
+   "end": 360.18804166666666,
+   "text": "NASA's WMAP satellite, launched in two thousand and one, and Europe's Planck satellite, launched in two thousand and nine, mapped these ripples with far greater sharpness.",
+   "file": "seg_08_03_5cb4fe1386.wav"
+  },
+  {
+   "start": 361.7180416666667,
+   "end": 364.66204166666665,
+   "text": "The ripples are the imprint of sound waves.",
+   "file": "seg_09_00_7685d3c60d.wav"
+  },
+  {
+   "start": 365.2570416666667,
+   "end": 374.68308333333334,
+   "text": "In the primordial fog, gravity pulled matter into denser regions while the pressure of light pushed it back out, setting up oscillations.",
+   "file": "seg_09_01_dead20c921.wav"
+  },
+  {
+   "start": 375.2780833333333,
+   "end": 379.756875,
+   "text": "Ordinary matter, tightly coupled to light, took part in the bouncing.",
+   "file": "seg_09_02_71a7cc39f0.wav"
+  },
+  {
+   "start": 380.351875,
+   "end": 385.69095833333336,
+   "text": "Matter that ignores light would not be pushed back, and would simply keep gathering.",
+   "file": "seg_09_03_f75b3f2a81.wav"
+  },
+  {
+   "start": 386.2859583333333,
+   "end": 391.716875,
+   "text": "The two leave distinct signatures in the pattern of spot sizes on the sky.",
+   "file": "seg_09_04_1faa8236c4.wav"
+  },
+  {
+   "start": 392.311875,
+   "end": 403.2115416666667,
+   "text": "By analysing that pattern, cosmologists find that matter which does not interact with light outweighs ordinary matter by a little more than five to one.",
+   "file": "seg_09_05_cf35dabcd0.wav"
+  },
+  {
+   "start": 404.74154166666665,
+   "end": 408.20779166666665,
+   "text": "A further check reaches back to the first few minutes.",
+   "file": "seg_10_00_3e3cbcdb15.wav"
+  },
+  {
+   "start": 408.8027916666667,
+   "end": 420.38191666666665,
+   "text": "As the young universe cooled, protons and neutrons fused into light nuclei, mainly hydrogen and helium, with small traces of deuterium and lithium.",
+   "file": "seg_10_01_d3416328cf.wav"
+  },
+  {
+   "start": 420.9769166666667,
+   "end": 426.3804166666667,
+   "text": "The yields depend sensitively on how much ordinary matter was available.",
+   "file": "seg_10_02_ab5e4e38e0.wav"
+  },
+  {
+   "start": 426.97541666666666,
+   "end": 438.0345,
+   "text": "Deuterium is especially informative, because it is easily destroyed in stars and was made in meaningful quantity only in that early episode.",
+   "file": "seg_10_03_9b92bf1cd4.wav"
+  },
+  {
+   "start": 438.6295,
+   "end": 448.32225,
+   "text": "Measurements of pristine gas clouds indicate that ordinary matter amounts to only about five percent of the universe's energy budget.",
+   "file": "seg_10_04_b9f741379f.wav"
+  },
+  {
+   "start": 448.91725,
+   "end": 453.2529166666667,
+   "text": "That is far too little to account for all the gravity we observe.",
+   "file": "seg_10_05_0cf271af88.wav"
+  },
+  {
+   "start": 453.84791666666666,
+   "end": 457.69916666666666,
+   "text": "The extra material cannot be made of normal atoms.",
+   "file": "seg_10_06_44f77635f4.wav"
+  },
+  {
+   "start": 459.2291666666667,
+   "end": 469.24154166666665,
+   "text": "This result, drawn from nuclear physics in the first minutes, agrees well with the value drawn from sound waves hundreds of thousands of years later.",
+   "file": "seg_11_00_6c8751ad06.wav"
+  },
+  {
+   "start": 469.8365416666667,
+   "end": 471.605375,
+   "text": "One puzzle persists.",
+   "file": "seg_11_01_e7c0ae5b2e.wav"
+  },
+  {
+   "start": 472.200375,
+   "end": 477.26783333333333,
+   "text": "The predicted amount of lithium does not match what is seen in old stars.",
+   "file": "seg_11_02_6799769e09.wav"
+  },
+  {
+   "start": 478.79783333333336,
+   "end": 482.16945833333335,
+   "text": "Then there is the simple fact that galaxies exist.",
+   "file": "seg_12_00_5807e53f13.wav"
+  },
+  {
+   "start": 482.7644583333333,
+   "end": 488.03633333333335,
+   "text": "Gravity can amplify tiny differences in density, but it needs time.",
+   "file": "seg_12_01_81735a2ae8.wav"
+  },
+  {
+   "start": 488.6313333333333,
+   "end": 496.29,
+   "text": "Ordinary matter could not begin collapsing effectively until it had separated from the glare of the early universe.",
+   "file": "seg_12_02_b822a334e9.wav"
+  },
+  {
+   "start": 496.885,
+   "end": 505.8876666666667,
+   "text": "Starting from variations as slight as those in the microwave background, it would not have had time to build the rich structure we see today.",
+   "file": "seg_12_03_efe8f4f613.wav"
+  },
+  {
+   "start": 506.48266666666666,
+   "end": 516.1268333333334,
+   "text": "Dark matter, free from the pressure of light, could start clumping earlier, creating gravitational hollows into which ordinary gas later fell.",
+   "file": "seg_12_04_bec4939416.wav"
+  },
+  {
+   "start": 516.7218333333333,
+   "end": 524.408625,
+   "text": "Computer simulations built on this idea reproduce the broad arrangement of galaxies remarkably well.",
+   "file": "seg_12_05_d330f575c5.wav"
+  },
+  {
+   "start": 525.938625,
+   "end": 528.4758333333333,
+   "text": "There are even clues in the exceptions.",
+   "file": "seg_13_00_c892e0c2e6.wav"
+  },
+  {
+   "start": 529.0708333333333,
+   "end": 539.6264166666666,
+   "text": "In two thousand and eighteen, astronomers reported a faint galaxy, catalogued as DF2, that appeared to hold little or no dark matter.",
+   "file": "seg_13_01_0da6a5dcaa.wav"
+  },
+  {
+   "start": 540.2214166666666,
+   "end": 542.598625,
+   "text": "Its distance has been debated.",
+   "file": "seg_13_02_59f028eef9.wav"
+  },
+  {
+   "start": 543.193625,
+   "end": 556.0117916666667,
+   "text": "If such galaxies are confirmed, dark matter can be separated from ordinary matter, which is natural for a real substance, and awkward for a purely modified law of gravity.",
+   "file": "seg_13_03_5f61ac4977.wav"
+  },
+  {
+   "start": 557.5417916666667,
+   "end": 571.1097916666666,
+   "text": "Researchers who explore modified gravity continue to work on these challenges, and some relativistic versions have been constructed that can reproduce features of the microwave background.",
+   "file": "seg_14_00_ee21ba0bfe.wav"
+  },
+  {
+   "start": 571.7047916666667,
+   "end": 582.2007916666666,
+   "text": "So far, most scientists judge that explanations without any unseen matter require extra assumptions to match the full set of observations.",
+   "file": "seg_14_01_0a6a8438a8.wav"
+  },
+  {
+   "start": 582.7957916666667,
+   "end": 591.60275,
+   "text": "The standard picture, in which cold, slow-moving dark matter pervades the cosmos, remains the most successful account.",
+   "file": "seg_14_02_9e706d7817.wav"
+  },
+  {
+   "start": 593.13275,
+   "end": 595.799875,
+   "text": "Each strand tells us something particular.",
+   "file": "seg_15_00_32ebbe9562.wav"
+  },
+  {
+   "start": 596.394875,
+   "end": 601.2987083333334,
+   "text": "Cluster motions and hot gas measure how much gravity is present.",
+   "file": "seg_15_01_ebb2e2e950.wav"
+  },
+  {
+   "start": 601.8937083333333,
+   "end": 607.1076666666667,
+   "text": "Colliding clusters show that much of it can sit apart from the ordinary gas.",
+   "file": "seg_15_02_b6dc48cc5b.wav"
+  },
+  {
+   "start": 607.7026666666667,
+   "end": 615.3642916666666,
+   "text": "The microwave background and the light elements show that the missing material is not made of normal atoms.",
+   "file": "seg_15_03_e63bb5c52b.wav"
+  },
+  {
+   "start": 615.9592916666667,
+   "end": 620.7683333333333,
+   "text": "The growth of galaxies shows that it was there early, and moved slowly.",
+   "file": "seg_15_04_b245cec65c.wav"
+  },
+  {
+   "start": 621.3633333333333,
+   "end": 624.7800416666666,
+   "text": "No single observation carries the whole case.",
+   "file": "seg_15_05_864ddbeac5.wav"
+  },
+  {
+   "start": 625.3750416666667,
+   "end": 627.0347083333334,
+   "text": "Their agreement does.",
+   "file": "seg_15_06_a58e99cc39.wav"
+  },
+  {
+   "start": 627.6297083333334,
+   "end": 634.339625,
+   "text": "And one of these methods, the bending of light, lets us go further, and draw maps of what we cannot see.",
+   "file": "seg_15_07_3d1793b6fc.wav"
+  }
+ ],
+ "scenes": [
+  {
+   "index": 0,
+   "start": 7.796166666666666,
+   "end": 49.654916666666665,
+   "vis": [
+    "coma cluster hubble",
+    "coma cluster galaxies",
+    "galaxy cluster"
+   ]
+  },
+  {
+   "index": 1,
+   "start": 49.654916666666665,
+   "end": 90.99470833333334,
+   "vis": [
+    "fritz zwicky",
+    "coma cluster core",
+    "cluster of galaxies hubble"
+   ]
+  },
+  {
+   "index": 2,
+   "start": 90.99470833333334,
+   "end": 134.442125,
+   "vis": [
+    "chandra x-ray galaxy cluster",
+    "perseus cluster x-ray",
+    "cluster hot gas chandra composite"
+   ]
+  },
+  {
+   "index": 3,
+   "start": 134.442125,
+   "end": 174.93095833333334,
+   "vis": [
+    "abell cluster x-ray chandra",
+    "galaxy cluster hot gas",
+    "xmm-newton cluster"
+   ]
+  },
+  {
+   "index": 4,
+   "start": 174.93095833333334,
+   "end": 204.297375,
+   "vis": [
+    "sunyaev zeldovich cluster",
+    "galaxy cluster planck",
+    "cluster abell 2218 lensing"
+   ]
+  },
+  {
+   "index": 5,
+   "start": 204.297375,
+   "end": 240.88883333333334,
+   "vis": [
+    "bullet cluster",
+    "bullet cluster chandra composite",
+    "bullet cluster webb"
+   ]
+  },
+  {
+   "index": 6,
+   "start": 240.88883333333334,
+   "end": 292.13508333333334,
+   "vis": [
+    "bullet cluster lensing mass map",
+    "colliding galaxy clusters",
+    "merging cluster chandra hubble"
+   ]
+  },
+  {
+   "index": 7,
+   "start": 292.13508333333334,
+   "end": 323.039,
+   "vis": [
+    "cosmic microwave background planck",
+    "planck satellite illustration",
+    "cmb map all sky"
+   ]
+  },
+  {
+   "index": 8,
+   "start": 323.039,
+   "end": 361.7180416666667,
+   "vis": [
+    "cobe satellite map",
+    "wmap satellite",
+    "wmap cmb nine year"
+   ]
+  },
+  {
+   "index": 9,
+   "start": 361.7180416666667,
+   "end": 404.74154166666665,
+   "vis": [
+    "planck power spectrum",
+    "cmb acoustic oscillations visualization",
+    "early universe sound waves illustration"
+   ]
+  },
+  {
+   "index": 10,
+   "start": 404.74154166666665,
+   "end": 459.2291666666667,
+   "vis": [
+    "big bang nucleosynthesis",
+    "hydrogen helium early universe illustration",
+    "nebula gas primordial"
+   ]
+  },
+  {
+   "index": 11,
+   "start": 459.2291666666667,
+   "end": 478.79783333333336,
+   "vis": [
+    "gas cloud quasar absorption illustration",
+    "quasar illustration",
+    "lyman alpha forest"
+   ]
+  },
+  {
+   "index": 12,
+   "start": 478.79783333333336,
+   "end": 525.938625,
+   "vis": [
+    "cosmic web simulation",
+    "structure formation simulation dark matter",
+    "early galaxies illustration"
+   ]
+  },
+  {
+   "index": 13,
+   "start": 525.938625,
+   "end": 557.5417916666667,
+   "vis": [
+    "dwarf galaxy no dark matter ngc1052",
+    "ultra diffuse galaxy hubble",
+    "dwarf galaxy"
+   ]
+  },
+  {
+   "index": 14,
+   "start": 557.5417916666667,
+   "end": 593.13275,
+   "vis": [
+    "galaxy cluster deep hubble frontier",
+    "abell 2744",
+    "galaxy cluster webb"
+   ]
+  },
+  {
+   "index": 15,
+   "start": 593.13275,
+   "end": 634.339625,
+   "vis": [
+    "dark matter map hubble cosmos",
+    "dark matter distribution",
+    "galaxy cluster dark matter blue overlay"
+   ]
+  }
+ ],
+ "card": [
+  0.0,
+  7.796166666666666
+ ],
+ "duration": 636.9666666666667,
+ "frames": 19109,
+ "pause_scale": 0.85,
+ "speech_seconds": 564.3234583333333,
+ "words": 1289,
+ "wpm_effective": 123.43916287264723
+}

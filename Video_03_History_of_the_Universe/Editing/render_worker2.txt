@@ -1,0 +1,118 @@
+ch18 1800/12188 3.6 fps
+ch18 3600/12188 4.2 fps
+ch18 5400/12188 4.3 fps
+ch18 7200/12188 4.3 fps
+ch18 9000/12188 3.9 fps
+ch18 10800/12188 3.6 fps
+DONE ch18 held_frames=0 12188 frames in 62.7 min
+ch20 1800/13759 1.4 fps
+ch20 3600/13759 0.1 fps
+ch20 5400/13759 0.2 fps
+ch20 7200/13759 0.3 fps
+ch20 9000/13759 0.3 fps
+ch20 10800/13759 0.4 fps
+ch20 12600/13759 0.5 fps
+DONE ch20 held_frames=0 13759 frames in 462.8 min
+ch24 1800/14111 22.7 fps
+ch24 3600/14111 24.7 fps
+ch24 5400/14111 25.1 fps
+ch24 7200/14111 21.5 fps
+ch24 9000/14111 19.2 fps
+ch24 10800/14111 18.3 fps
+ch24 12600/14111 17.4 fps
+DONE ch24 held_frames=0 14111 frames in 15.2 min
+ch23 1800/13758 9.1 fps
+ch23 3600/13758 9.2 fps
+ch23 5400/13758 9.5 fps
+ch23 7200/13758 8.7 fps
+ch23 9000/13758 9.0 fps
+ch23 10800/13758 9.4 fps
+ch23 12600/13758 9.4 fps
+DONE ch23 held_frames=0 13758 frames in 24.1 min
+ch22 1800/15001 8.1 fps
+ch22 3600/15001 8.5 fps
+ch22 5400/15001 8.7 fps
+ch22 7200/15001 8.8 fps
+ch22 9000/15001 9.2 fps
+ch22 10800/15001 9.5 fps
+ch22 12600/15001 9.8 fps
+ch22 14400/15001 9.8 fps
+DONE ch22 held_frames=0 15001 frames in 25.7 min
+ch21 1800/14315 8.5 fps
+ch21 3600/14315 11.0 fps
+ch21 5400/14315 11.4 fps
+ch21 7200/14315 12.0 fps
+ch21 9000/14315 12.2 fps
+ch21 10800/14315 12.2 fps
+ch21 12600/14315 11.9 fps
+DONE ch21 held_frames=0 14315 frames in 20.4 min
+ch19 1800/14431 7.4 fps
+ch19 3600/14431 8.8 fps
+ch19 5400/14431 7.3 fps
+ch19 7200/14431 6.5 fps
+ch19 9000/14431 6.6 fps
+ch19 10800/14431 6.9 fps
+ch19 12600/14431 7.2 fps
+ch19 14400/14431 7.4 fps
+DONE ch19 held_frames=0 14431 frames in 32.6 min
+ch16 1800/11418 8.9 fps
+ch16 3600/11418 8.7 fps
+ch16 5400/11418 9.1 fps
+ch16 7200/11418 9.5 fps
+ch16 9000/11418 9.5 fps
+ch16 10800/11418 10.2 fps
+DONE ch16 held_frames=0 11418 frames in 19.0 min
+ch15 1800/11041 7.6 fps
+ch15 3600/11041 9.6 fps
+ch15 5400/11041 10.8 fps
+ch15 7200/11041 11.7 fps
+ch15 9000/11041 11.8 fps
+ch15 10800/11041 11.8 fps
+DONE ch15 held_frames=0 11041 frames in 15.6 min
+ch14 1800/13313 7.7 fps
+ch14 3600/13313 8.7 fps
+ch14 5400/13313 7.9 fps
+ch14 7200/13313 7.8 fps
+ch14 9000/13313 7.2 fps
+ch14 10800/13313 6.8 fps
+ch14 12600/13313 6.4 fps
+Traceback (most recent call last):
+  File "C:\Users\Ali Huzaifa\Desktop\youtube-channel\RestoraScience\_pipeline_v03\render.py", line 301, in <module>
+    render(n, force)
+  File "C:\Users\Ali Huzaifa\Desktop\youtube-channel\RestoraScience\_pipeline_v03\render.py", line 267, in render
+    enc.stdin.write(img.tobytes() if not img.flags["C_CONTIGUOUS"] else memoryview(img))
+OSError: [Errno 22] Invalid argument
+chapter 14 failed with 1
+ch17 1800/13347 4.9 fps
+ch17 3600/13347 5.5 fps
+ch17 5400/13347 6.2 fps
+ch17 7200/13347 6.2 fps
+ch17 9000/13347 6.5 fps
+ch17 10800/13347 6.8 fps
+ch17 12600/13347 6.7 fps
+DONE ch17 held_frames=0 13347 frames in 32.9 min
+ch14 1800/13313 6.1 fps
+ch14 3600/13313 7.2 fps
+ch14 5400/13313 7.6 fps
+ch14 7200/13313 8.2 fps
+ch14 9000/13313 8.1 fps
+ch14 10800/13313 8.2 fps
+ch14 12600/13313 8.3 fps
+DONE ch14 held_frames=0 13313 frames in 26.3 min
+ch13 1800/13655 7.7 fps
+ch13 3600/13655 8.5 fps
+ch13 5400/13655 9.1 fps
+ch13 7200/13655 9.1 fps
+ch13 9000/13655 9.3 fps
+ch13 10800/13655 9.5 fps
+ch13 12600/13655 9.4 fps
+Traceback (most recent call last):
+  File "C:\Users\Ali Huzaifa\Desktop\youtube-channel\RestoraScience\_pipeline_v03\render.py", line 301, in <module>
+    render(n, force)
+  File "C:\Users\Ali Huzaifa\Desktop\youtube-channel\RestoraScience\_pipeline_v03\render.py", line 275, in render
+    tmp.replace(target)
+  File "C:\Users\Ali Huzaifa\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1376, in replace
+    os.replace(self, target)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\Ali Huzaifa\\Desktop\\youtube-channel\\RestoraScience\\Video_03_History_of_the_Universe\\Editing\\chapter_projects\\chapter_13.partial.mp4' -> 'C:\\Users\\Ali Huzaifa\\Desktop\\youtube-channel\\RestoraScience\\Video_03_History_of_the_Universe\\Editing\\chapter_projects\\chapter_13.mp4'
+chapter 13 failed with 1
+worker 2 finished
